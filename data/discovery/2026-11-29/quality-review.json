@@ -1,0 +1,283 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "date": "2026-11-29",
+    "reviewer": "breadth_20261129",
+    "scope": "Independent sampled metadata review of two of six parent-stream identities, not full upstream audit.",
+    "reviewed": [
+      {
+        "full_name": "maryomely/jira-checklist-templates",
+        "repository_id": 1474663146,
+        "commit": "82844d2c2da84d019337a30bc68e92aa8a2d552a",
+        "tree": "586407fc669a4a79de674d4a4607f43c231f1afe",
+        "decision": "pass_for_metadata_admission",
+        "review_scope": "Independently re-fetched official identity, fixed commit/tree and all reported files; verified Git blob/SHA256/bytes. Read full README, representative SKILL and applicable license/NOTICE or security/helper notes. Checked complete skill/rights path inventory; no candidate execution.",
+        "skill_paths": [
+          "skills/write-jira-checklist/SKILL.md"
+        ],
+        "license_notice_paths": [
+          "LICENSE",
+          "NOTICE",
+          "templates/it-and-engineering/t025-software-licensing-management.md"
+        ],
+        "conclusion": "One real drafting skill; 78 checklist files are templates, not skills. README/NOTICE explicitly license repository content under MIT while retaining TitanApps adaptations and excluding external websites/application rights. Drafting is independent of Jira credentials; actual app import/validator behavior is correctly unclaimed.",
+        "fixed_object_verification": {
+          "passed": true,
+          "full_name": "maryomely/jira-checklist-templates",
+          "repository_id": 1474663146,
+          "commit": "82844d2c2da84d019337a30bc68e92aa8a2d552a",
+          "tree": "586407fc669a4a79de674d4a4607f43c231f1afe",
+          "public_source_verified": true,
+          "fork": false,
+          "refs_sha256": "fc4fe03ab5f8bd7a6a94e763f420908dd913e28026cb1d53ce97d04ede52277c",
+          "verified_refs": [
+            {
+              "path": "README.md",
+              "blob_sha": "827249e3a4823180725a929b3b26bcff0c38c850",
+              "sha256": "d096159b0015dc347d4266148a4e11acc0d01cddad470a2cbc570b47d1520296",
+              "url": "https://github.com/maryomely/jira-checklist-templates/blob/82844d2c2da84d019337a30bc68e92aa8a2d552a/README.md",
+              "bytes": 11489
+            },
+            {
+              "path": "LICENSE",
+              "blob_sha": "e868bf77fe700304fa2dbc5edec2e2489d72f45a",
+              "sha256": "b89a8df130f8d56233aede3f565d3ad4fad2982a87817c061d17cecaf8acd16a",
+              "url": "https://github.com/maryomely/jira-checklist-templates/blob/82844d2c2da84d019337a30bc68e92aa8a2d552a/LICENSE",
+              "bytes": 1083
+            },
+            {
+              "path": "skills/write-jira-checklist/SKILL.md",
+              "blob_sha": "9bbbe689164fec1043bd0bc9af1c9d73d1af5778",
+              "sha256": "b7bb897b21c3dfcc0fd5acf9dde4fca38237033b85a2a801c5d60713ef8abf80",
+              "url": "https://github.com/maryomely/jira-checklist-templates/blob/82844d2c2da84d019337a30bc68e92aa8a2d552a/skills/write-jira-checklist/SKILL.md",
+              "bytes": 5904
+            },
+            {
+              "path": "NOTICE",
+              "blob_sha": "d15aa2687d7e4ef99b5050e14f6994c2485c7116",
+              "sha256": "8c9445d85e2ddd0cf3a75290803ec5876cf526908d9cf670d12de88f13b4d3df",
+              "url": "https://github.com/maryomely/jira-checklist-templates/blob/82844d2c2da84d019337a30bc68e92aa8a2d552a/NOTICE",
+              "bytes": 695
+            }
+          ],
+          "reference_count": 4,
+          "distinct_blob_fetches": 4,
+          "supporting_symlink_paths": [],
+          "tree_reference_method": "complete recursive tree"
+        }
+      },
+      {
+        "full_name": "Chase-Yi/api-call-guardrail",
+        "repository_id": 1475490126,
+        "commit": "b4c5b9531e7826d160e1c8551acc2c3e55b80f72",
+        "tree": "93b99e3ca0bbb3508a80e62cff2ecd5b85728925",
+        "decision": "pass_for_metadata_admission",
+        "review_scope": "Independently re-fetched official identity, fixed commit/tree and all reported files; verified Git blob/SHA256/bytes. Read full README, representative SKILL and applicable license/NOTICE or security/helper notes. Checked complete skill/rights path inventory; no candidate execution.",
+        "skill_paths": [
+          "skills/api-call-guardrail/SKILL.md"
+        ],
+        "license_notice_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "Stable ID confirms api-cost-guardrail redirects to api-call-guardrail, one admission. One SKILL plus five helper templates. Mandatory standing-memory writes, inherited environment/readonly dependency links and human run approval are prose controls, not sandbox enforcement. The successful-response LLM counter example conflicts with complete failed-attempt accounting; parent limitations already state this clearly.",
+        "fixed_object_verification": {
+          "passed": true,
+          "full_name": "Chase-Yi/api-call-guardrail",
+          "repository_id": 1475490126,
+          "commit": "b4c5b9531e7826d160e1c8551acc2c3e55b80f72",
+          "tree": "93b99e3ca0bbb3508a80e62cff2ecd5b85728925",
+          "public_source_verified": true,
+          "fork": false,
+          "refs_sha256": "5fcef56f3f84782530aebb673c66f6d42c829b5206be749db1f5513b20e5d425",
+          "verified_refs": [
+            {
+              "path": "README.md",
+              "blob_sha": "94d083e798764be4ded15640f9f5f19d0f9e9777",
+              "sha256": "a11619f4a0726d9dce8f41c907dc3c70a6c9dec27835607bda1138a4a7cc22f2",
+              "url": "https://github.com/Chase-Yi/api-call-guardrail/blob/b4c5b9531e7826d160e1c8551acc2c3e55b80f72/README.md",
+              "bytes": 5258
+            },
+            {
+              "path": "LICENSE",
+              "blob_sha": "42db0226636a6abb6e9082d24169556e9ec8f866",
+              "sha256": "4ec5abb7b25bd416bf5ef031239af4f3d829ee937d7a89395179960667c6b45d",
+              "url": "https://github.com/Chase-Yi/api-call-guardrail/blob/b4c5b9531e7826d160e1c8551acc2c3e55b80f72/LICENSE",
+              "bytes": 1067
+            },
+            {
+              "path": "skills/api-call-guardrail/SKILL.md",
+              "blob_sha": "a7f91c0863d58dd889f80e691a2fa7f204d7dd4d",
+              "sha256": "8098aac8d2c1a20b18c40ada66622c781a05ade45330b1d6535357db85bdef89",
+              "url": "https://github.com/Chase-Yi/api-call-guardrail/blob/b4c5b9531e7826d160e1c8551acc2c3e55b80f72/skills/api-call-guardrail/SKILL.md",
+              "bytes": 48549
+            },
+            {
+              "path": "SECURITY.md",
+              "blob_sha": "264dba5b50d1d6958f3045d0ff113bf70b3c43c3",
+              "sha256": "bb58b1b55c6a19ecbd8b8b19ceb8ba71871addf7ec6d5d7e9b0cb21cdb362cd2",
+              "url": "https://github.com/Chase-Yi/api-call-guardrail/blob/b4c5b9531e7826d160e1c8551acc2c3e55b80f72/SECURITY.md",
+              "bytes": 3255
+            },
+            {
+              "path": "skills/api-call-guardrail/scripts/README.md",
+              "blob_sha": "d7456dda53bc98786ee66d4fb9af1075e686719c",
+              "sha256": "bbf09746d39588a1186c9629b4b479c032fdd9b408060eb53e6ccbd2b26bf373",
+              "url": "https://github.com/Chase-Yi/api-call-guardrail/blob/b4c5b9531e7826d160e1c8551acc2c3e55b80f72/skills/api-call-guardrail/scripts/README.md",
+              "bytes": 5103
+            }
+          ],
+          "reference_count": 5,
+          "distinct_blob_fetches": 5,
+          "supporting_symlink_paths": [],
+          "tree_reference_method": "complete recursive tree"
+        }
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limitations": [
+      "No candidate code, installation, Jira writes, private-project scanning, memory mutation, credentials or paid model calls executed.",
+      "Object verification proves fixed evidence integrity, not runtime safety, complete accounting, licensing advice or client compatibility."
+    ]
+  },
+  "quality-science.json": {
+    "date": "2026-11-29",
+    "stage": "complete",
+    "reviewer": "product-stream-independent-review",
+    "subject_stream": "science",
+    "samples": [
+      {
+        "full_name": "VectorSpaceLab/AREX-Skill",
+        "repository_id": 1251940198,
+        "commit": "ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6",
+        "tree": "f296164196222772e4fbd541f2c7657766a9c3f2",
+        "verdict": "pass",
+        "scope": "Independent full root README and selected representative/loader; scoped license declarations and relevant distribution guide reviewed. All reported references independently refetched through official GitHub API and raw Git/SHA256 bytes verified. Not a whole-library audit.",
+        "findings": "Root README explicitly makes per-skill licensing authoritative and scopes the CLI to MIT with Pi attribution; this matches root Apache-2.0 plus cli/LICENSE and cli/THIRD_PARTY_NOTICES. The complete loader is real skill infrastructure (frontmatter/roles, collision handling, lazy model-visible discovery). The sampled alphafold2-pytorch leaf declares MIT and preserves a source-version/provenance distinction. All 6045 raw paths are only an inventory, not an admitted public-leaf count; the report accurately avoids whole-library licensing or runtime claims.",
+        "evidence_paths": [
+          "README.md",
+          "LICENSE",
+          "cli/packages/coding-agent/src/core/skills.ts",
+          "skills/repositories/repo-skills/alphafold2/sub-skills/core-model/SKILL.md",
+          "skills/repositories/repo-skills/alphafold2/references/repo-provenance.md",
+          "cli/LICENSE",
+          "cli/THIRD_PARTY_NOTICES.md",
+          "skills/README.md"
+        ],
+        "fixed_object_verification": {
+          "passed": true,
+          "reference_count": 8,
+          "tree_reference_method": "explicit nonrecursive path traversal",
+          "refs_sha256": "5b982b66c0579686d9d082b9a781f286f525b17e147002ce9b3ee00da2c3959c"
+        }
+      },
+      {
+        "full_name": "shanputaoye/freecad-ai-skill",
+        "repository_id": 1194966014,
+        "commit": "f65eb76661e5d10acd550c9c27ee914c8b1e01d8",
+        "tree": "844454730111429fb27fb203fa69f65e532049fe",
+        "verdict": "pass",
+        "scope": "Independent full root README and selected representative/loader; scoped license declarations and relevant distribution guide reviewed. All reported references independently refetched through official GitHub API and raw Git/SHA256 bytes verified. Not a whole-library audit.",
+        "findings": "README distributes one complete WorkBuddy skill package. LICENSE explicitly separates original MIT scripts/AI Copilot material from adapted FreeCAD Manual/Wiki references under CC-BY-3.0 with attribution. Root SKILL.md frontmatter MIT therefore must not erase the reference exception; the reported composite scope is accurate. Placeholder homepage and untested FreeCAD/PySide/API compatibility are already disclosed.",
+        "evidence_paths": [
+          "README.md",
+          "LICENSE",
+          "SKILL.md"
+        ],
+        "fixed_object_verification": {
+          "passed": true,
+          "reference_count": 3,
+          "tree_reference_method": "complete recursive tree",
+          "refs_sha256": "630ecfa7bf0a7618f6cb8fc6b34561783eddefa487e052d2b9d4b4e794fd7e52"
+        }
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limitations": "Two targeted samples only. AREX raw inventory counts were reconciled to cached complete node paths, not semantically classified leaf by leaf; representative paths were verified against authoritative trees using nonrecursive traversal where the recursive tree truncated. No installation, candidate/helper execution, paid model calls, hardware or scientific-result validation."
+  },
+  "quality-product.json": {
+    "date": "2026-11-29",
+    "stage": "complete",
+    "reviewer": "parent-independent-review",
+    "subject_stream": "product",
+    "samples": [
+      {
+        "full_name": "mstuart/homebrew-axi",
+        "repository_id": 1328474520,
+        "commit": "8a86fcf1d56aaca62bbb84863fcaa73f18884ff0",
+        "tree": "b6da362209591d0062a5f5215a07d97cff83c386",
+        "verdict": "pass",
+        "scope": "README distribution/behavior/requirements and complete representative; MIT root license and package manifest; fixed package manifest independently refetched. Not a source or npm installation audit.",
+        "finding": "Distinct task and service scope, not mirrors: Homebrew formula/cask plus installed-state inspection versus PyPI release/dependency/download inspection. Each generates one consumer skill and publishes it in its own package. Hook setup/update can change configuration or installed software despite read-only data commands.",
+        "evidence_paths": [
+          "README.md",
+          "skills/homebrew-axi/SKILL.md",
+          "LICENSE",
+          "package.json"
+        ]
+      },
+      {
+        "full_name": "mstuart/pypi-axi",
+        "repository_id": 1328473888,
+        "commit": "18f17dab6c2fc711de26268fe2fa874d29a355b6",
+        "tree": "7e8921d76c178e9546948ac4662bff926bdcac45",
+        "verdict": "pass",
+        "scope": "README distribution/behavior/requirements and complete representative; MIT root license and package manifest; fixed package manifest independently refetched. Not a source or npm installation audit.",
+        "finding": "Distinct task and service scope, not mirrors: Homebrew formula/cask plus installed-state inspection versus PyPI release/dependency/download inspection. Each generates one consumer skill and publishes it in its own package. Hook setup/update can change configuration or installed software despite read-only data commands.",
+        "evidence_paths": [
+          "README.md",
+          "skills/pypi-axi/SKILL.md",
+          "LICENSE",
+          "package.json"
+        ]
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limits": "Two targeted cross-checks; no live package-service calls, skill/hook install or runtime validation."
+  },
+  "quality-breadth.json": {
+    "date": "2026-11-29",
+    "stage": "complete",
+    "reviewer": "parent-independent-review",
+    "subject_stream": "breadth",
+    "samples": [
+      {
+        "full_name": "realdoziedan/clinical-encounter-simulator",
+        "repository_id": 1469763554,
+        "commit": "9620f8a75399d2a2c27a666a0db5f56f3267a02e",
+        "tree": "dbbd9c0d7663425dbc76b9ff72acf7d8a629ab10",
+        "verdict": "pass",
+        "scope": "Complete representative; clinical README and current-license transition text; collate distribution inventory and complete fixed licensing matrix/NOTICE/plugin refetched. Not an exhaustive second review of all reference workflows.",
+        "finding": "Current 1.6.0 is CC-BY-NC-4.0; LICENSE preserves MIT only for copies obtained through 1.5.1. Noncommercial restriction applies. One root SKILL; dist editions, templates, adapters and source masters excluded. Fictional education only; not clinical decision support or validated credentials. Private persistence requires opt-in and verified storage. No candidate installation, execution, client compatibility or output efficacy was verified.",
+        "evidence_paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE"
+        ]
+      },
+      {
+        "full_name": "MidnightDarling/collate",
+        "repository_id": 1214500513,
+        "commit": "0900969055fc545c85e2eb2fa4b362b6b57de1a9",
+        "tree": "2609d32731d1b1d6009cdfb3b777628e8045ea9d",
+        "verdict": "pass",
+        "scope": "Complete representative; clinical README and current-license transition text; collate distribution inventory and complete fixed licensing matrix/NOTICE/plugin refetched. Not an exhaustive second review of all reference workflows.",
+        "finding": "Apache-2.0: SKILL.md, code/configs. CC-BY-4.0: README, prose/references and authored artwork per LICENSING.md/NOTICE. Dependencies, services and input documents retain separate terms. 15 canonical skills: 8 pipeline and 7 reading; 2 orchestration commands, agents and host adapters excluded. Representative chunqiu reviewed. Cloud MinerU uploads PDFs via public catbox hosting according to README; sensitive material needs a suitable local/private workflow. Host/OCR claims remain untested. No candidate installation, execution, client compatibility or output efficacy was verified.",
+        "evidence_paths": [
+          "README.md",
+          "skills/chunqiu/SKILL.md",
+          "LICENSE",
+          "LICENSING.md",
+          "NOTICE",
+          ".claude-plugin/plugin.json"
+        ]
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limits": "No patient simulation, clinical guidance validation, OCR/upload, client installation or efficacy evaluation performed."
+  },
+  "integration_application": []
+}
