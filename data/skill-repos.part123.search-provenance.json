@@ -1,0 +1,296 @@
+{
+  "date": "2026-11-29",
+  "backend": "GitHub official API via gh; parallel read-only discovery streams",
+  "search_windows": {
+    "science": {
+      "queries": [
+        {
+          "query": "\"SKILL.md\" (geospatial OR climate) in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:05:58.640913+00:00",
+          "completed_at": "2026-11-29T01:06:01.895226+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 547639,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed.",
+          "query_interpretation_note": "Grouped OR repository search returned an overly broad window; four follow-up single-term queries were run and logged separately."
+        },
+        {
+          "query": "\"SKILL.md\" (agriculture OR irrigation) in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:06:11.901598+00:00",
+          "completed_at": "2026-11-29T01:06:15.762870+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 547641,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed."
+        },
+        {
+          "query": "\"SKILL.md\" (ROS2 OR OpenFOAM) in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:06:25.768997+00:00",
+          "completed_at": "2026-11-29T01:06:29.380530+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 547643,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed."
+        },
+        {
+          "query": "\"SKILL.md\" (genomics OR chemistry) in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:06:39.386922+00:00",
+          "completed_at": "2026-11-29T01:06:43.033045+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 547642,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed."
+        },
+        {
+          "query": "\"SKILL.md\" geospatial in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:07:29.430803+00:00",
+          "completed_at": "2026-11-29T01:07:33.286504+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 969,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed."
+        },
+        {
+          "query": "\"SKILL.md\" agriculture in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:08:03.295804+00:00",
+          "completed_at": "2026-11-29T01:08:07.171930+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 595,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed."
+        },
+        {
+          "query": "\"SKILL.md\" ROS2 in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:08:37.184428+00:00",
+          "completed_at": "2026-11-29T01:08:41.049034+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 474,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed."
+        },
+        {
+          "query": "\"SKILL.md\" chemistry in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "started_at": "2026-11-29T01:09:11.064943+00:00",
+          "completed_at": "2026-11-29T01:09:14.985813+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 1320,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_note": "First 100 results only; no exhaustive coverage claimed."
+        }
+      ],
+      "retrieved_new_unique_candidates": 388,
+      "baseline_duplicate_hits": 106,
+      "already_reviewed_identities_excluded": 17
+    },
+    "product": {
+      "queries": [
+        {
+          "query": "\"SKILL.md\" \"SDK\" \"npx skills\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:05:32.026023+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 60,
+          "total": 5265,
+          "retrieved": 60,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"CLI\" \"install\" in:readme fork:false archived:false stars:>1",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:05:45.030000+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 60,
+          "total": 40554,
+          "retrieved": 60,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"agent skills\" \"registry\" \"license\" in:readme fork:false archived:false stars:>1",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:05:57.715114+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 60,
+          "total": 9056,
+          "retrieved": 60,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"skills\" \"marketplace.json\" \"official\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:06:10.420110+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 60,
+          "total": 7659,
+          "retrieved": 60,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"validator\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:06:23.544606+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 60,
+          "total": 165581,
+          "retrieved": 60,
+          "incomplete_results": false
+        }
+      ],
+      "retrieved_new_unique_candidates": 217,
+      "baseline_duplicate_hits": 33
+    },
+    "breadth": {
+      "queries": [
+        {
+          "query": "\"SKILL.md\" \"education\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:06:04.574949+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 80,
+          "total": 7029,
+          "retrieved": 80,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"accessibility\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:06:37.902245+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 80,
+          "total": 31203,
+          "retrieved": 80,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"humanities\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:07:11.230543+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 80,
+          "total": 503,
+          "retrieved": 80,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"language learning\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:07:43.912577+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 80,
+          "total": 305,
+          "retrieved": 80,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"green software\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:08:17.041121+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 80,
+          "total": 19,
+          "retrieved": 19,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"nonprofit\" in:readme fork:false archived:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:08:48.610304+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 80,
+          "total": 828,
+          "retrieved": 80,
+          "incomplete_results": false
+        },
+        {
+          "query": "\"SKILL.md\" \"creative\" in:readme fork:false archived:false stars:>1",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-11-29",
+          "observed_at": "2026-11-29T01:09:21.877142+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 80,
+          "total": 3804,
+          "retrieved": 80,
+          "incomplete_results": false
+        }
+      ],
+      "retrieved_new_unique_candidates": 380,
+      "baseline_duplicate_hits": 72,
+      "already_reviewed_identities_excluded": 24
+    },
+    "parent": {
+      "queries": [
+        {
+          "source": "historical_unreviewed_reserve",
+          "source_date": "2026-11-28",
+          "observed_date": "2026-11-29",
+          "description": "Six selected leads from the prior parent discovery search; all metadata and fixed evidence are refetched today. No new parent-line search claimed."
+        }
+      ],
+      "retrieved_new_unique_candidates": 6,
+      "baseline_duplicate_hits": 0
+    }
+  },
+  "policy": "No success-count early stop or numeric acceptance cap. Selected review sets and unreviewed query results are separate."
+}
