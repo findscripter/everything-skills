@@ -1,0 +1,1269 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "date": "2026-12-01",
+    "reviewer_stream": "breadth",
+    "target_stream": "parent",
+    "checked": [
+      {
+        "full_name": "evanscastonguay/skills",
+        "repository_id": 1476038811,
+        "commit": "3ee61c128c61d110be4cb36316a1476fc16a9d54",
+        "tree": "fc0a1d48e1a84368899e660eccfa359995081b75",
+        "result": "pass",
+        "identity_tree_and_three_file_hashes_reverified_via_official_api": true,
+        "tree_truncated": false,
+        "count_basis_review": "Seven exported entries align with six sequential stages plus one alternate clarification interview; plugin container and client routes are not extra skills. Root MIT and plugin license align.",
+        "read_scope": "README distribution/license/count passages, full actual license, complete path inventory and distribution manifests; second-cut companions read fully",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "bf56c7860c33b766be5c6b1582ce9d4ba35178de",
+            "sha256": "6dd8d0c9937ed0dd6800ea4ab4a221df214f2477aa757d2a1637f41830014ca0",
+            "url": "https://github.com/evanscastonguay/skills/blob/3ee61c128c61d110be4cb36316a1476fc16a9d54/README.md",
+            "bytes": 8157
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "22cc0061706f58706e48d19ee604bc204de480b7",
+            "sha256": "ff5e526533325b3ba32477416778f91d0d174e30dc69355d19ae8681ea5a86f2",
+            "url": "https://github.com/evanscastonguay/skills/blob/3ee61c128c61d110be4cb36316a1476fc16a9d54/LICENSE",
+            "bytes": 1073
+          },
+          {
+            "path": "plugins/problem-solving/skills/s1-explore/SKILL.md",
+            "blob_sha": "068c2efec083189cc4028fffc3816af3891eeb64",
+            "sha256": "a3eb712e1e5ee2273acad0075e8ca2fe7e817ebb9e92591a596aa5209e090a84",
+            "url": "https://github.com/evanscastonguay/skills/blob/3ee61c128c61d110be4cb36316a1476fc16a9d54/plugins/problem-solving/skills/s1-explore/SKILL.md",
+            "bytes": 1503
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "16bb8345b6ea4edd6b2302a0c891f5479905ea45",
+            "sha256": "5277a94536a1821c7530eb45fd6af18a804a1814a157201a3562120201d7bba9",
+            "url": "https://github.com/evanscastonguay/skills/blob/3ee61c128c61d110be4cb36316a1476fc16a9d54/.claude-plugin/marketplace.json",
+            "bytes": 801
+          },
+          {
+            "path": "plugins/problem-solving/.claude-plugin/plugin.json",
+            "blob_sha": "ebd2b7ad687b68efe6a3e84bb48a9e0f1e15dfbf",
+            "sha256": "ff510a1664be3f7acf006c162b4ff559f445cbb4d03de9ca6306f26b5b50bba1",
+            "url": "https://github.com/evanscastonguay/skills/blob/3ee61c128c61d110be4cb36316a1476fc16a9d54/plugins/problem-solving/.claude-plugin/plugin.json",
+            "bytes": 877
+          }
+        ]
+      },
+      {
+        "full_name": "psm8/openspec-mattpocock-bridge",
+        "repository_id": 1460480764,
+        "commit": "3aee76117305f9d9a40d05f2e6751b017dac32c7",
+        "tree": "8e47f976c07e7c5ddd518cb546980002bdd57061",
+        "result": "pass",
+        "identity_tree_and_three_file_hashes_reverified_via_official_api": true,
+        "tree_truncated": false,
+        "count_basis_review": "One local bootstrap skill under assets; separate Matt skills, OpenSpec stock commands and schemas are not counted. Full representative and README confirm configuration/CI/archive mutations; Apache text read.",
+        "read_scope": "Full fixed README, full representative and actual license text",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "387e7d14e60b3412b848df1adc89a0108df03a63",
+            "sha256": "5e5ea72693a642cd9c7b5c08f985d71d14e38fede925e688c769352ab05be6bb",
+            "url": "https://github.com/psm8/openspec-mattpocock-bridge/blob/3aee76117305f9d9a40d05f2e6751b017dac32c7/README.md",
+            "bytes": 4939
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "url": "https://github.com/psm8/openspec-mattpocock-bridge/blob/3aee76117305f9d9a40d05f2e6751b017dac32c7/LICENSE",
+            "bytes": 11357
+          },
+          {
+            "path": "assets/skills/matt-bootstrap/SKILL.md",
+            "blob_sha": "2c9a4e9d7d43d067bb68fb57ea7550324d509790",
+            "sha256": "abfde3c6383aa0070bf90a1b753fe4a3d5be21cebd2eb3890d4b88e762612530",
+            "url": "https://github.com/psm8/openspec-mattpocock-bridge/blob/3aee76117305f9d9a40d05f2e6751b017dac32c7/assets/skills/matt-bootstrap/SKILL.md",
+            "bytes": 3045
+          },
+          {
+            "path": "package.json",
+            "blob_sha": "544c073a291ff2e81da8e2aa9e18cb97c89cdb7f",
+            "sha256": "476142e23b52377cb63340dd6f8dcb16ce867e2c0cbb0fc08c5b0c821521a948",
+            "url": "https://github.com/psm8/openspec-mattpocock-bridge/blob/3aee76117305f9d9a40d05f2e6751b017dac32c7/package.json",
+            "bytes": 769
+          }
+        ]
+      },
+      {
+        "full_name": "atheodosiou/technical-author-skill",
+        "repository_id": 1477921152,
+        "commit": "51cc6ce76532e69491c043c2c9709d6dab3689f8",
+        "tree": "959dbb6438c4e8b63dc5c143b686e7e3dc59b07c",
+        "result": "pass",
+        "identity_tree_and_three_file_hashes_reverified_via_official_api": true,
+        "tree_truncated": false,
+        "count_basis_review": "One canonical skill with 13 modes, no inflated mode count. Root MIT aligns with both manifests. Early-beta and release-on-hold text is explicitly retained in limitations.",
+        "read_scope": "README distribution/license/count passages, full actual license, complete path inventory and distribution manifests; second-cut companions read fully",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "136f4408bd090c867c75d1cab2d7ef39ba698351",
+            "sha256": "feb67582dc78cacf935c87c8b9991e451d7b349bef6dde714d00b886e7b7ed0d",
+            "url": "https://github.com/atheodosiou/technical-author-skill/blob/51cc6ce76532e69491c043c2c9709d6dab3689f8/README.md",
+            "bytes": 6866
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "b644d1c129c71eb0563d461c12d9e804aed6bbf5",
+            "sha256": "fd5851f653c4f93bf4d63ea3f80045ab65724d30aec928218a1694c185cb3e29",
+            "url": "https://github.com/atheodosiou/technical-author-skill/blob/51cc6ce76532e69491c043c2c9709d6dab3689f8/LICENSE",
+            "bytes": 1078
+          },
+          {
+            "path": "skills/technical-author/SKILL.md",
+            "blob_sha": "d559cc25dabcf6ecbafbf181394de8183446614c",
+            "sha256": "4d6f823bd2ea19592298ba7952efa988b3ae6dcced6507c5de1df1830aedf2b6",
+            "url": "https://github.com/atheodosiou/technical-author-skill/blob/51cc6ce76532e69491c043c2c9709d6dab3689f8/skills/technical-author/SKILL.md",
+            "bytes": 6981
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "8b905ec7d33434653df0915113985fcdfd3316e9",
+            "sha256": "194fb0a03979eb291bc3e82c89c630b9356730daf27b51397b527e6c051d20b5",
+            "url": "https://github.com/atheodosiou/technical-author-skill/blob/51cc6ce76532e69491c043c2c9709d6dab3689f8/.claude-plugin/marketplace.json",
+            "bytes": 249
+          },
+          {
+            "path": ".claude-plugin/plugin.json",
+            "blob_sha": "96e5f336c4747f2dcc0d18261e5cfbdbe13c70fb",
+            "sha256": "1fd10a3841cb13525a0009843a54fb0004c6fb89ea195151b2897bc0a09df7a5",
+            "url": "https://github.com/atheodosiou/technical-author-skill/blob/51cc6ce76532e69491c043c2c9709d6dab3689f8/.claude-plugin/plugin.json",
+            "bytes": 289
+          },
+          {
+            "path": "plugin.json",
+            "blob_sha": "e49c02f82e0fa452d3b9551528f32773a83ff3c4",
+            "sha256": "71de6147b685ecf7d38b86db767ccd26056a456eb12985ad3baed9bc59d06d6d",
+            "url": "https://github.com/atheodosiou/technical-author-skill/blob/51cc6ce76532e69491c043c2c9709d6dab3689f8/plugin.json",
+            "bytes": 364
+          }
+        ]
+      },
+      {
+        "full_name": "richhaase/toolshed",
+        "repository_id": 1200512321,
+        "commit": "ffa63bb99178c1a9824aeaa4496e65e58564dfd6",
+        "tree": "d1761db19d72f177705bb6425f57c6fff7ec6e4d",
+        "result": "pass",
+        "identity_tree_and_three_file_hashes_reverified_via_official_api": true,
+        "tree_truncated": false,
+        "count_basis_review": "Twelve physical skill files: eleven distributed through five plugins, one .agents maintenance entry excluded. Two marketplaces point to the same plugin roots; root and BigBoard MIT match.",
+        "read_scope": "README distribution/license/count passages, full actual license, complete path inventory and distribution manifests; second-cut companions read fully",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "2cadfbe202ffb9cabf07d495e91c2a36d73873ee",
+            "sha256": "510e816a921f30febe9858a5151cd4c8bb817ec490777eb789a65aca38e42de4",
+            "url": "https://github.com/richhaase/toolshed/blob/ffa63bb99178c1a9824aeaa4496e65e58564dfd6/README.md",
+            "bytes": 6284
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "9e81c9b6a381380f8130ee69cbc340ebe47cc1fb",
+            "sha256": "bc49cd715a9c7887d8cd97be8e34215856e5e152267deb726fbc1ed8ca7d8b43",
+            "url": "https://github.com/richhaase/toolshed/blob/ffa63bb99178c1a9824aeaa4496e65e58564dfd6/LICENSE",
+            "bytes": 1067
+          },
+          {
+            "path": "plugins/actuary/skills/skill-audit/SKILL.md",
+            "blob_sha": "a64d42fff6f90594f55c6379836f52f7b8b1e56f",
+            "sha256": "48c2414047f096584641ea8fdaa8dac7e625154756dfa52dee711ce776a40f24",
+            "url": "https://github.com/richhaase/toolshed/blob/ffa63bb99178c1a9824aeaa4496e65e58564dfd6/plugins/actuary/skills/skill-audit/SKILL.md",
+            "bytes": 6237
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "381de2b8b19d27751c880547701ae029e443e2e3",
+            "sha256": "94d9b6257db19453dd481bf44a77cff5f8cc8a5bba41e599ba74382bdd9a9a86",
+            "url": "https://github.com/richhaase/toolshed/blob/ffa63bb99178c1a9824aeaa4496e65e58564dfd6/.claude-plugin/marketplace.json",
+            "bytes": 1296
+          },
+          {
+            "path": ".agents/plugins/marketplace.json",
+            "blob_sha": "e51064cbefda6732491d612161ec6c15db7aed83",
+            "sha256": "6eb341cff9971c85367e545c84b20cfd01335dac0317e1d96bda15b7aa14294c",
+            "url": "https://github.com/richhaase/toolshed/blob/ffa63bb99178c1a9824aeaa4496e65e58564dfd6/.agents/plugins/marketplace.json",
+            "bytes": 1425
+          },
+          {
+            "path": "plugins/bigboard/LICENSE",
+            "blob_sha": "9e81c9b6a381380f8130ee69cbc340ebe47cc1fb",
+            "sha256": "bc49cd715a9c7887d8cd97be8e34215856e5e152267deb726fbc1ed8ca7d8b43",
+            "url": "https://github.com/richhaase/toolshed/blob/ffa63bb99178c1a9824aeaa4496e65e58564dfd6/plugins/bigboard/LICENSE",
+            "bytes": 1067
+          }
+        ]
+      },
+      {
+        "full_name": "wvuhskr/which-skill",
+        "repository_id": 1478581399,
+        "commit": "5a667b4728605f479211c67d3111fa6651cd480b",
+        "tree": "13760d02eb4bb197f12d5b08f4eacb2c103493fc",
+        "result": "pass",
+        "identity_tree_and_three_file_hashes_reverified_via_official_api": true,
+        "tree_truncated": false,
+        "count_basis_review": "One distributed recommender plus one hostile test fixture excluded. Full representative confirms metadata catalogue is not bundled skill bodies, public-only still marks installed names, and no installs/invocations are requested.",
+        "read_scope": "Full fixed README, full representative and actual license text",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "471bb64f2825f0b157a1ad7c4af54d189277fdef",
+            "sha256": "3469ac8b3b0ee5bcc25f77abffb5f9ab30b2cc8de61f39f43833e6f7419a8638",
+            "url": "https://github.com/wvuhskr/which-skill/blob/5a667b4728605f479211c67d3111fa6651cd480b/README.md",
+            "bytes": 8289
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "6184e61327b3079577fe4c61c411d6a449fb4fa9",
+            "sha256": "bef0e63b7016be703732fcc3b1fc598c18b4cdf778f7d1b86e88e5edd7b68741",
+            "url": "https://github.com/wvuhskr/which-skill/blob/5a667b4728605f479211c67d3111fa6651cd480b/LICENSE",
+            "bytes": 1064
+          },
+          {
+            "path": "skills/which-skill/SKILL.md",
+            "blob_sha": "f7fe6d72e56152e71b1d598ab379a1ef93c4e3dc",
+            "sha256": "6db51ed95c2dc8080273f0a6d69bcf0b13f24da5f40b650688b74033e3d51cce",
+            "url": "https://github.com/wvuhskr/which-skill/blob/5a667b4728605f479211c67d3111fa6651cd480b/skills/which-skill/SKILL.md",
+            "bytes": 8716
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "cd3fece10deeeb5b7eccf346bc1ddd728020a4d8",
+            "sha256": "a5f20f83925897b04e39b1d60ff30e65e03499b36e795bcf1a56b9c234cd6839",
+            "url": "https://github.com/wvuhskr/which-skill/blob/5a667b4728605f479211c67d3111fa6651cd480b/.claude-plugin/marketplace.json",
+            "bytes": 451
+          },
+          {
+            "path": ".claude-plugin/plugin.json",
+            "blob_sha": "19a93228598a5f48d048598836f876c59b725490",
+            "sha256": "29e2a5a119b81d6d7a228ee9479ba2db509f7789027c677e0d3360eb9404f579",
+            "url": "https://github.com/wvuhskr/which-skill/blob/5a667b4728605f479211c67d3111fa6651cd480b/.claude-plugin/plugin.json",
+            "bytes": 467
+          }
+        ]
+      },
+      {
+        "full_name": "ThouShaltNotLoaf/second-cut",
+        "repository_id": 1478513794,
+        "commit": "5f40c9ad879682d4239c0a0c03849e2aed5ca415",
+        "tree": "20393d68d30efbf2cd87b7a264e7e6865b03ace4",
+        "result": "pass",
+        "identity_tree_and_three_file_hashes_reverified_via_official_api": true,
+        "tree_truncated": false,
+        "count_basis_review": "Three independently documented skill entries align with root and two companion install URLs. Helpers, FIRST-PASS and font catalogue excluded; private npm package is not represented as a published npm release.",
+        "read_scope": "README distribution/license/count passages, full actual license, complete path inventory and distribution manifests; second-cut companions read fully",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "c1cf43ddff174bf4d86ca189ab537056b1c9c7e0",
+            "sha256": "6ff7b0c8ba626347dbea4cec63c68981207f9669cb1a61e4d8fb304d701820a7",
+            "url": "https://github.com/ThouShaltNotLoaf/second-cut/blob/5f40c9ad879682d4239c0a0c03849e2aed5ca415/README.md",
+            "bytes": 13188
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "a3e88959f900348029f3ac7e901a2503f2cbf4c6",
+            "sha256": "3a83b6de07074c7a37d08161787c00a8c1f48a45fa0d657e77f300fcf13a3546",
+            "url": "https://github.com/ThouShaltNotLoaf/second-cut/blob/5f40c9ad879682d4239c0a0c03849e2aed5ca415/LICENSE",
+            "bytes": 1067
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "b5301b84da813d71255c26cdddccefc691d7cdec",
+            "sha256": "e054c106b04fabecf0a7a07686115ea7c49a83f9d3d621843c7a0c72e3b4291e",
+            "url": "https://github.com/ThouShaltNotLoaf/second-cut/blob/5f40c9ad879682d4239c0a0c03849e2aed5ca415/SKILL.md",
+            "bytes": 6423
+          },
+          {
+            "path": "package.json",
+            "blob_sha": "0da13b6450f3a2c2ae55d7ddf99c23be46b93a73",
+            "sha256": "41a9ea25632a5075a3358360083ea819362d5b72d5eecfe07b6ebcf61b89d916",
+            "url": "https://github.com/ThouShaltNotLoaf/second-cut/blob/5f40c9ad879682d4239c0a0c03849e2aed5ca415/package.json",
+            "bytes": 407
+          },
+          {
+            "path": "skills/action-hierarchy/SKILL.md",
+            "blob_sha": "74e1381af2d336e153af64a659c34f6d6522c052",
+            "sha256": "88da79198c4ef39b94facd590e685e2046d279dd45d5076f432689278ea10a67",
+            "url": "https://github.com/ThouShaltNotLoaf/second-cut/blob/5f40c9ad879682d4239c0a0c03849e2aed5ca415/skills/action-hierarchy/SKILL.md",
+            "bytes": 2925
+          },
+          {
+            "path": "skills/data-presentation/SKILL.md",
+            "blob_sha": "ad855f326158e4ecebc2300f0296746c999380c9",
+            "sha256": "6b42c0823146e6eaeabd2ed81ba99c36d3670418f79c5387e6fd2ab70b219cd4",
+            "url": "https://github.com/ThouShaltNotLoaf/second-cut/blob/5f40c9ad879682d4239c0a0c03849e2aed5ca415/skills/data-presentation/SKILL.md",
+            "bytes": 2158
+          }
+        ]
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limits": [
+      "All six stable identities, frozen commit-to-tree relationships, non-truncated skill inventories and README/license/representative bytes were independently fetched through gh official API and rehashed.",
+      "Two complete primary representatives plus their full README/license texts read; other four metadata/count/licensing checks used bounded README sections and distribution evidence.",
+      "No candidate helper execution, installation, model call, external workflow, semantic task-performance test or full dependency/license audit performed."
+    ]
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "scope": "Independent check of all 34 science dispositions and live public repository identities; all 33 accepted metadata records and 132 fixed-reference occurrences rehashed from original cached bytes. Four high-risk samples read from 16 fresh fixed files; four Seeed drift files and four arugoa baseline comparison files additionally fetched (24 fixed files total), with five commit-to-real-tree bindings.",
+    "checked": [
+      {
+        "full_name": "andquemori/strata-skills",
+        "repository_id": 1477851302,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "dcc-mcp/dcc-asset-geospatial",
+        "repository_id": 1303150265,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "capskov/agentic-map-tracing",
+        "repository_id": 1431103697,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "henriod/geospatial-map-skill",
+        "repository_id": 1259783368,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "GeoVerseLabs/geoverse-skills",
+        "repository_id": 1303517166,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": "完整固定README、实际generate-region-layout（非templates模板）、BUSL条款新抓全读。production use附加授权排除向第三方提供实质功能的hosted/managed service；Apache转换有日期/四周年取早条件。原scope中competing缩窄已由science修正。",
+        "result": "pass"
+      },
+      {
+        "full_name": "FOR-CAST/ai_workflows",
+        "repository_id": 1376677547,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "williamjot/earthsci-figures",
+        "repository_id": 1477189094,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "shanemmattner/first-robotics-ai-kit",
+        "repository_id": 1478562469,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "alicanrowe/shop-machine-cad",
+        "repository_id": 1463470575,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "zhinno-robotics/luxmv-machine-vision-lighting-guide",
+        "repository_id": 1471795708,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "tagirshin/chem-slides",
+        "repository_id": 1474693583,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "roncofaber/nano-lrc-skills",
+        "repository_id": 1393860645,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "UXARRAY/uxarray-mcp-server",
+        "repository_id": 1136226396,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "kirmani/robotics-codex-plugin",
+        "repository_id": 1478066268,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": "完整固定README、robot-workcell、NOTICE已新抓全读；root/plugin完整Apache许可证与本轮已读agentproto标准Apache对象完全同blob。明确19个上游工作流+8个MuJoCo指南+1个新workcell接口，有独立Codex分发与控制器适配价值，未宣称上游内容原创。",
+        "result": "pass"
+      },
+      {
+        "full_name": "leesj24601/robotics-research-skills",
+        "repository_id": 1392157330,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "EI-robot/embodied-council",
+        "repository_id": 1476651193,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "antioch-robotics/antioch-agent-plugin",
+        "repository_id": 1332580483,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "skousik/claude-skills",
+        "repository_id": 1468745020,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "s-frantz/sleek-geospatial-skills",
+        "repository_id": 1350068571,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "wikieden/humanoid-robotics-skills",
+        "repository_id": 1467199251,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "forcefieldsilicon/mdengine-plugins",
+        "repository_id": 1366788291,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "RobinMAJ/forcefield-generator",
+        "repository_id": 1412903984,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "joevstaas/awesome-claude-skills",
+        "repository_id": 1172921262,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "eizorerad/visual-lesson-kit",
+        "repository_id": 1369799369,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "LeoYYXX/snapgene-lab-workflow",
+        "repository_id": 1472920402,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "TaoELi/MaxwellLink",
+        "repository_id": 1066436166,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "Dev-Saeed/cad-to-urdf",
+        "repository_id": 1476951557,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": "完整固定README、SKILL、MIT已新抓并全读。与11/29已收录arugoa固定版本对照：135与52个blob集合交集为0，README和任务结构也不同；前者多引擎cad2sim/sim2sim编译器，后者CAD实测、质量来源、逐规则URDF/xacro流程。不是仅凭fork:false判独立。",
+        "result": "pass"
+      },
+      {
+        "full_name": "Seeed-Projects/Seeed-Jetson-DevelopTool",
+        "repository_id": 1170036921,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": "完整固定README、ai-nvr、根MIT与Johnny近端MIT已新抓全读。树复算100对路径，98对同blob、2对不同；4个差异正文新抓校验并读定向diff，确认不是单纯metadata漂移：BSP包副本省略SKU/幂等/缺失启动文件恢复提示，torch包副本缺少选定解释器和配对torchvision指引。",
+        "result": "pass"
+      },
+      {
+        "full_name": "Ppp2048/geoproduct-engineer-skill",
+        "repository_id": 1466797964,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "brown-sussy/cesium-design-system",
+        "repository_id": 1433302745,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "matsunagalab/mdclaw",
+        "repository_id": 1078707190,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "BioSymphony/small-molecules",
+        "repository_id": 1276307601,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "Radianjayjay/marine-extremes",
+        "repository_id": 1474006356,
+        "disposition": "accepted",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "必需字段、许可/计数/分发范围逐项检查；全部准入固定引用缓存字节和tree路径绑定重新核验。",
+        "sample_review": null,
+        "result": "pass"
+      },
+      {
+        "full_name": "fame-healthscreening/ZD-claude-plugin",
+        "repository_id": 735569187,
+        "disposition": "rejected",
+        "identity": "GitHub官方实时API核验公开规范身份、非fork及不在基线；34项集合闭合。",
+        "metadata": "排除理由、固定证据及输入身份绑定已核对。",
+        "sample_review": null,
+        "result": "pass"
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "GeoVerseLabs/geoverse-skills",
+        "applied": true,
+        "field_updates": {
+          "license_scope": "Business Source License 1.1. Additional production-use grant excludes offering the work, in whole or part, to third parties as a hosted or managed service providing access to any substantial set of its features or functionality. Apache-2.0 applies on 2030-07-17 or the fourth anniversary of first public distribution of the specific version, whichever comes first. The current snapshot is source-available under BUSL, not already Apache-2.0."
+        },
+        "reason": "已由science应用：移除competing缩窄并恢复转换时点取早条件。"
+      },
+      {
+        "full_name": "Dev-Saeed/cad-to-urdf",
+        "field_updates": {
+          "count_basis": "One root CAD conversion skill; worked robot examples are not extra skills. Compared with existing arugoa/cad-to-urdf at 0941c09b8b43e6e3f94a71d00944915afe1faa6c: this snapshot has a distinct root skill/rules/scripts measurement pipeline, not the cad2sim/sim2sim compiler; the 52 versus 135 blob sets share no exact blobs. Independent scope is supported by content and distribution, not repository-ID novelty."
+        }
+      },
+      {
+        "full_name": "Seeed-Projects/Seeed-Jetson-DevelopTool",
+        "field_updates": {
+          "limitations": "Static source review only; no candidate installation, commands, external services, paid models, robotics hardware or scientific results were executed or validated. Two source/package skill pairs have version drift. Hardware flashing, sudo/system changes, networking and deployment behavior were not run; 100 is deduplicated entry count, not a fully audited capability count. The package copy of hybrid-bsp-dk-to-recomputer omits, among other differences, SKU/DTB cautions, idempotent backup checks and incomplete-flash-skeleton recovery guidance present in the root copy. The packaged torch-install omits explicit interpreter selection and matching TorchVision steps. Consumers should resolve which copy is installed before following hardware/system-changing instructions.",
+          "additional_evidence": [
+            {
+              "path": "skills/openclaw/rebot-arm-grasp/LICENSE",
+              "blob_sha": "f6ead19ed912c7f6cdb17205dcef581f4b75a0f2",
+              "sha256": "c5c75ea9792e454a57ce2273aa2416b90235ea5e3ae1f8d38a993442b7b8944b",
+              "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/skills/openclaw/rebot-arm-grasp/LICENSE",
+              "bytes": 1063
+            },
+            {
+              "path": "skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+              "blob_sha": "fe5cd0c0eafa4d055bab669617b57803a725936b",
+              "sha256": "ab1c3cf4f10321a4ae1969175b9020c57909f5ec6b37ef46b671cc9eebe5010e",
+              "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+              "bytes": 37628
+            },
+            {
+              "path": "seeed_jetson_develop/skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+              "blob_sha": "670ffd78c1859000cca4617f289038057b998b83",
+              "sha256": "63dd9dd47fd91b1d76b4f31b990b612f412a82a39a22ad1ac9aa2f92daa43b02",
+              "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/seeed_jetson_develop/skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+              "bytes": 26104
+            },
+            {
+              "path": "skills/openclaw/torch-install/SKILL.md",
+              "blob_sha": "3dbdd4d7173c37e5361366a1b6f0b1ecf7670911",
+              "sha256": "da795a09ef33c47bd3d0619df920ea5ad9cfac8aa7c2c8c797d8877163c888f2",
+              "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/skills/openclaw/torch-install/SKILL.md",
+              "bytes": 5021
+            },
+            {
+              "path": "seeed_jetson_develop/skills/openclaw/torch-install/SKILL.md",
+              "blob_sha": "5737e5be5c25807f63e709716dd3578036ffc516",
+              "sha256": "c28adf3b3cb047d71369bce5833bd03ac71bd993388c289bb0292ed8c653eec3",
+              "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/seeed_jetson_develop/skills/openclaw/torch-install/SKILL.md",
+              "bytes": 4171
+            }
+          ]
+        }
+      }
+    ],
+    "source_comparison": {
+      "full_name": "arugoa/cad-to-urdf",
+      "repository_id": 1389791113,
+      "commit": "0941c09b8b43e6e3f94a71d00944915afe1faa6c",
+      "tree": "de7b82fe605c664907c1ac6155968ad21b1cd024",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "38acd7b4a62e8fb1a98a768699596ca10addb4e5",
+          "sha256": "22c971a459410b6c14373a56b26d07a2ab9d36efb12b8bc533aa937bded49a45",
+          "url": "https://github.com/arugoa/cad-to-urdf/blob/0941c09b8b43e6e3f94a71d00944915afe1faa6c/README.md",
+          "bytes": 5669
+        },
+        {
+          "path": ".agents/skills/cad2sim/SKILL.md",
+          "blob_sha": "d00b9c1444743fed2f6c0defd6006bec2d3748f2",
+          "sha256": "49d4cbc56fd9a163c0497369c80b0fa3486e59c19a294330e2ec40213a3cf990",
+          "url": "https://github.com/arugoa/cad-to-urdf/blob/0941c09b8b43e6e3f94a71d00944915afe1faa6c/.agents/skills/cad2sim/SKILL.md",
+          "bytes": 17962
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "2fe0f43c5870e2fd8eed60a43fd221be23093d06",
+          "sha256": "54380db954f56d936c86a64ad8cf4ce820f257c85beccac6185daf7ced5fb52b",
+          "url": "https://github.com/arugoa/cad-to-urdf/blob/0941c09b8b43e6e3f94a71d00944915afe1faa6c/LICENSE",
+          "bytes": 1063
+        },
+        {
+          "path": "THIRD_PARTY.md",
+          "blob_sha": "91700b75583e2b66b19d378cb591c1e28a50e729",
+          "sha256": "63326f918004e5e02663b3b3d5149f7622d3d9f4825e0fb9a75c84af0663b98a",
+          "url": "https://github.com/arugoa/cad-to-urdf/blob/0941c09b8b43e6e3f94a71d00944915afe1faa6c/THIRD_PARTY.md",
+          "bytes": 3495
+        }
+      ],
+      "shared_blobs_with_Dev_Saeed": 0
+    },
+    "limits": [
+      "Fresh checks cover 24 selected fixed files; other hash checks recompute cached original bytes. Parent independently verifies current admitted objects.",
+      "Representative plus targeted differential sampling, not full audit of all 100 Seeed or 60 humanoid skills, runtime/hardware behavior, scientific conclusions, third-party model redistribution or all helpers.",
+      "No candidate installed or executed; no models, paid APIs, account credentials, messages or device operations were used."
+    ]
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "checked": {
+      "input_identities": 34,
+      "accepted": 28,
+      "held": 5,
+      "rejected": 1,
+      "pending": 0,
+      "live_identity_checks": 34,
+      "complete_sample_reviews": [
+        "MivernLabs/mivern-atlas",
+        "devantler-tech/setup-agent-skills-action",
+        "glapsfun/gskill",
+        "privco/privco-claude-plugin"
+      ],
+      "sample_fixed_blob_fetches": 12,
+      "sample_commit_tree_checks": 4,
+      "metadata_scope": "All input identities and disposition partition; all accepted required fields, baseline IDs, frozen metadata, tree/blob association and immutable reference shapes."
+    },
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "MivernLabs/mivern-atlas",
+        "field_updates": {
+          "license_spdx": "MIT"
+        },
+        "reason": "Actual license contains a complete MIT grant plus retained MIT attribution; API NOASSERTION was too weak. Product owner has applied this correction."
+      }
+    ],
+    "limits": [
+      "Four sample README/representative/license texts read completely; Apache terms were compared ignoring whitespace to the already-read canonical full text. Twelve fixed blobs freshly fetched and hash-checked with Git blob SHA, SHA256 and byte lengths.",
+      "c64bridge and kimun were authored as delegated initial reviews by this reviewer and only included in structural cross-checks, not counted as independent sample reviews.",
+      "No candidate installs, commands, paid models, real clients, credentials, network permissions or complete workflows were executed. Runtime safety, market claims and external service access remain unverified.",
+      "Other accepted repositories had metadata/distribution record checks, not a second full content audit."
+    ]
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "date": "2026-12-01",
+    "reviewer_role": "parent independent of breadth collector",
+    "source_report_sha256": "74471cf5eef9b12ad9976b5fd5888f09eb27160dc75a65b4e29014214d552c71",
+    "scope": "All 34 dispositions and 22 admitted metadata/count/license boundaries; four full representative reviews, two targeted deferral checks.",
+    "checked": [
+      {
+        "full_name": "fmamitrotta/edu-notebooks",
+        "repository_id": 1478523806,
+        "scope": "Complete primary SKILL and scoped LICENSE.md, README installation/license/series setup passages.",
+        "finding": "Instruction/prose CC-BY-4.0 versus code BSD-3-Clause allocation and user-supplied reference-library dependency are explicit.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "8c1c9ca4f6cd6b7504315818d1e722dbf59a5e42",
+            "sha256": "4d0a6e09555fbecd0c23a0adaec7ac873ee06c31bcb30d6b3e40258af9bedc53",
+            "url": "https://github.com/fmamitrotta/edu-notebooks/blob/e55927330838741d79a90e73a33f5ec111d9951d/README.md",
+            "bytes": 11839
+          },
+          {
+            "path": "LICENSE.md",
+            "blob_sha": "e04cd49ceec8b17adcd9e8420a95e0071b44780c",
+            "sha256": "36eab93a927c3d5918c89e6022f0e75396c9ae7a23da167ae1ac5ec4730e3344",
+            "url": "https://github.com/fmamitrotta/edu-notebooks/blob/e55927330838741d79a90e73a33f5ec111d9951d/LICENSE.md",
+            "bytes": 3745
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "41f4ad93405acb2cc472873eafcc1cec317d99a6",
+            "sha256": "5808d100849f2ef7d3acfd2f7869bea479a81688874295da2cc6470132be0b93",
+            "url": "https://github.com/fmamitrotta/edu-notebooks/blob/e55927330838741d79a90e73a33f5ec111d9951d/SKILL.md",
+            "bytes": 13124
+          }
+        ]
+      },
+      {
+        "full_name": "ihaivuk/ai-teaching-assistant",
+        "repository_id": 1477115915,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "lrochetta/design-skill",
+        "repository_id": 1308188390,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "dos-apes/dos-apes-marketing-site-skill",
+        "repository_id": 1470655517,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "owoevan-dev/music-skill",
+        "repository_id": 1442818066,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "imdadishere/pro-motion-studio",
+        "repository_id": 1478455873,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "wcfcarolina13/motion-studio",
+        "repository_id": 1393015002,
+        "scope": "Complete README, primary SKILL and root MIT.",
+        "finding": "One public film workflow; owner-specific unbundled narration checks and private policy remain a portability condition, while rendered-media and publishing effects were not exercised.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "26d0f35505451cea061f42b8dc7b33240404d4a7",
+            "sha256": "bd77591a3bbd460c0805cc39302666c5a41b8a424a36907b709006e0b7590d91",
+            "url": "https://github.com/wcfcarolina13/motion-studio/blob/0cfdc008a08da4514bef8a1fbaf836b060a329e4/README.md",
+            "bytes": 9926
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "04681bd81cf118adb814dbb59a355b9272212ef8",
+            "sha256": "0cb23b208d0834f778b470e341685ce50f4cfe8379f3d2b0f09c111e5a377796",
+            "url": "https://github.com/wcfcarolina13/motion-studio/blob/0cfdc008a08da4514bef8a1fbaf836b060a329e4/LICENSE",
+            "bytes": 1070
+          },
+          {
+            "path": "plugin/skills/motion-studio/SKILL.md",
+            "blob_sha": "c47b6788afc4cdf5a27367da375ff60bc0bdb245",
+            "sha256": "928501d5cb682ac9029a5ad280e296877b88487515c895c5f3806116cc921877",
+            "url": "https://github.com/wcfcarolina13/motion-studio/blob/0cfdc008a08da4514bef8a1fbaf836b060a329e4/plugin/skills/motion-studio/SKILL.md",
+            "bytes": 17321
+          },
+          {
+            "path": "plugin/skills/motion-studio/scripts/LICENSE-product-film.txt",
+            "blob_sha": "2fac7b944c4e60d7c185e443982b8184c00769c1",
+            "sha256": "60b658e7e893fa7100f2e79b0d80cf86bb2b08fc11a66f0470bee0a99d8ab8ff",
+            "url": "https://github.com/wcfcarolina13/motion-studio/blob/0cfdc008a08da4514bef8a1fbaf836b060a329e4/plugin/skills/motion-studio/scripts/LICENSE-product-film.txt",
+            "bytes": 1334
+          },
+          {
+            "path": "plugin/skills/motion-studio/scripts/LICENSE-sprite-stacking.txt",
+            "blob_sha": "5398a45354b949da64b28ae60c3e996ec2ad87f4",
+            "sha256": "d3523195bb2ee6114246bbd9fbbe85addbb84695152bd56910e55a6c9c89eeb9",
+            "url": "https://github.com/wcfcarolina13/motion-studio/blob/0cfdc008a08da4514bef8a1fbaf836b060a329e4/plugin/skills/motion-studio/scripts/LICENSE-sprite-stacking.txt",
+            "bytes": 1495
+          }
+        ]
+      },
+      {
+        "full_name": "BIN-BIN-BIN-BIN/Ai-Paper-Workflow",
+        "repository_id": 1469770815,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "GgauravJ05/decklume",
+        "repository_id": 1415470121,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "ItIsCuthNotCup/ukiyoe-3d-storybook-skill",
+        "repository_id": 1478472471,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "kanorio/skills",
+        "repository_id": 1467616993,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "ismailbanouigu/polli-pocket-museum",
+        "repository_id": 1477491500,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "steffen74/agentic-course-creation",
+        "repository_id": 1444933302,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "BuboTheWise/Aedifico",
+        "repository_id": 1450135640,
+        "scope": "Complete README, edification representative and root MIT.",
+        "finding": "The advertised copy-install is one edification package; other stable internal practices are outside the documented public package. Memory/cron/skill mutation and cross-agent posting require authorized execution.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "e93e9f68197a944fbf03cdf122a50d89c2ad9873",
+            "sha256": "4acc5c8ba00188874d1e28e5df7ad2126f52044b07995a40a5660c70a663af96",
+            "url": "https://github.com/BuboTheWise/Aedifico/blob/68a8366a4234ca494e62ce6b61a3184eb98f34b8/README.md",
+            "bytes": 8218
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "b0089668ca044875cc7093ddc7cc08fe729fd8f0",
+            "sha256": "7d6a37edb55067c75db8eead4cc7ba430e9efc638dcfe017a719c614d1f190e9",
+            "url": "https://github.com/BuboTheWise/Aedifico/blob/68a8366a4234ca494e62ce6b61a3184eb98f34b8/LICENSE",
+            "bytes": 1068
+          },
+          {
+            "path": "skills/productivity/edification/SKILL.md",
+            "blob_sha": "de88b1b0dfe6307233d4bb8dad470e37288872c7",
+            "sha256": "0f89e78be24d134a811880a10dd3562c150a56dc002cbc0b8fa75d291f32e741",
+            "url": "https://github.com/BuboTheWise/Aedifico/blob/68a8366a4234ca494e62ce6b61a3184eb98f34b8/skills/productivity/edification/SKILL.md",
+            "bytes": 15674
+          },
+          {
+            "path": "team-health/SKILL.md",
+            "blob_sha": "bb53c1ddae7dfa1af9184fd05eb5ba6514179eae",
+            "sha256": "1fc3fc958845f12c0cdea149de0dee84ee131013072888ed1c43ef1fb5e691bc",
+            "url": "https://github.com/BuboTheWise/Aedifico/blob/68a8366a4234ca494e62ce6b61a3184eb98f34b8/team-health/SKILL.md",
+            "bytes": 15153
+          }
+        ]
+      },
+      {
+        "full_name": "depuschm/procedural-generation-guidelines",
+        "repository_id": 1476043026,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "zarlor/suno-band-manager",
+        "repository_id": 1187648278,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "hainet50b/plain-language",
+        "repository_id": 1364776491,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "ruthannepai-tech/nonprofit-capacity-strategist",
+        "repository_id": 1311310036,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "ruthannepai-tech/sustainability-and-partnerships-strategist",
+        "repository_id": 1311309947,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "alchimestre/music-tagger",
+        "repository_id": 1415555784,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "axx-KSA/claude-skill-nomusic",
+        "repository_id": 1475408345,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "ReacherRicher/rtl-ready",
+        "repository_id": 1473804630,
+        "scope": "Complete SKILL and MIT; README installer/autofix/runtime audit sections.",
+        "finding": "One public skill with adapters; static transformations and live-browser findings are separate from conformance or locale correctness.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "2bc6a451d5e80717dbae64f6f333c9260532977d",
+            "sha256": "b44a99ea07da7c525f9d833ddcc34fa65d43682b57dbb4a354808ca85380cbd7",
+            "url": "https://github.com/ReacherRicher/rtl-ready/blob/9e9b754ba61aa6bdf6b6bc80da1343bf69be8c72/README.md",
+            "bytes": 10939
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "723a995faf0c8d3aedf221ba1797ad3818b38849",
+            "sha256": "127b1dd97e36280e170a42546152a5c44a6d82d1cd8f95f8a50e334864c16785",
+            "url": "https://github.com/ReacherRicher/rtl-ready/blob/9e9b754ba61aa6bdf6b6bc80da1343bf69be8c72/LICENSE",
+            "bytes": 1070
+          },
+          {
+            "path": "skills/rtl-ready/SKILL.md",
+            "blob_sha": "66ab448fd91882b51eaf7948567cb865051e72d8",
+            "sha256": "adce7d6f259daa67885886b81d277b074ff6f73f385e8274364c4e687ca90436",
+            "url": "https://github.com/ReacherRicher/rtl-ready/blob/9e9b754ba61aa6bdf6b6bc80da1343bf69be8c72/skills/rtl-ready/SKILL.md",
+            "bytes": 8643
+          }
+        ]
+      },
+      {
+        "full_name": "vasspolina/Accessibility-Scan",
+        "repository_id": 1316312099,
+        "scope": "Complete third-party NOTICE plus frozen path inventory.",
+        "finding": "Deferral matches explicit non-redistributable trial-font notices and retained trial font paths; no font binary executed or redistributed.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "184eec5703dbfabd8bd4ecd690912ebeda4f711a",
+            "sha256": "4cf5f001923dcb76b468e3c18ac2ce6a3b8bd29e3cb9bbedad8ce5a70d68ce0b",
+            "url": "https://github.com/vasspolina/Accessibility-Scan/blob/6a0065fbe24f55a3fdff1330ada133cd86d45153/README.md",
+            "bytes": 7485
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "6d8cea430e21d06532225018850da91a3f44abf5",
+            "sha256": "57fb42fbcd0b037ce528ed8f72f1ec095d67bc6825ecf1448ff39be1fe68a4b4",
+            "url": "https://github.com/vasspolina/Accessibility-Scan/blob/6a0065fbe24f55a3fdff1330ada133cd86d45153/LICENSE",
+            "bytes": 13792
+          },
+          {
+            "path": "plugins/a11y-scan/skills/accessibility-audit/SKILL.md",
+            "blob_sha": "29211b68bace14c1199ef35357b596555cc82322",
+            "sha256": "3d9efc73743878b45b356f45856a583c3b0c313fbaeed26480f31311c7d2f0a1",
+            "url": "https://github.com/vasspolina/Accessibility-Scan/blob/6a0065fbe24f55a3fdff1330ada133cd86d45153/plugins/a11y-scan/skills/accessibility-audit/SKILL.md",
+            "bytes": 9268
+          },
+          {
+            "path": "docs/SKILL.md",
+            "blob_sha": "5c1d0dbaf0aa0fa8f55bb22e89ec244366fce4b2",
+            "sha256": "4913205b91c250188717b1cb513818bcba04a6f0aa29c8ea088f6829afc2170b",
+            "url": "https://github.com/vasspolina/Accessibility-Scan/blob/6a0065fbe24f55a3fdff1330ada133cd86d45153/docs/SKILL.md",
+            "bytes": 3214
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "7f1b280b881b467014a5d5a66a58dc8d3bf490d6",
+            "sha256": "b18f320bb03595d8cc8d9d7737fe4bf5d3b7f025451d4b5bfca83340e96b59d0",
+            "url": "https://github.com/vasspolina/Accessibility-Scan/blob/6a0065fbe24f55a3fdff1330ada133cd86d45153/.claude-plugin/marketplace.json",
+            "bytes": 730
+          },
+          {
+            "path": "NOTICE.md",
+            "blob_sha": "8aeb9a497ca015bfd81bc4e07f9a15606d007466",
+            "sha256": "774d696cfeca7f8ef097d57ef71ae16ed445fdf1f81bad8482cf85a86e6a420c",
+            "url": "https://github.com/vasspolina/Accessibility-Scan/blob/6a0065fbe24f55a3fdff1330ada133cd86d45153/NOTICE.md",
+            "bytes": 1744
+          },
+          {
+            "path": "backend/LICENSE",
+            "blob_sha": "6d8cea430e21d06532225018850da91a3f44abf5",
+            "sha256": "57fb42fbcd0b037ce528ed8f72f1ec095d67bc6825ecf1448ff39be1fe68a4b4",
+            "url": "https://github.com/vasspolina/Accessibility-Scan/blob/6a0065fbe24f55a3fdff1330ada133cd86d45153/backend/LICENSE",
+            "bytes": 13792
+          }
+        ]
+      },
+      {
+        "full_name": "konglingyu0215-cpu/music-exp-lab",
+        "repository_id": 1478509672,
+        "scope": "Targeted representative validity requirements, data-layout, delivery checks and portability passages.",
+        "finding": "Deferral matches mandatory pretest non-significance and posttest significance as delivery conditions, plus a hardcoded interpreter. No statistical run was performed.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "870c1470648c567f90632b675e036da4d8e57fcf",
+            "sha256": "559c0760ea2cc342bbaaa683439e91496a2c220e851e00fcd365a1233e3c4468",
+            "url": "https://github.com/konglingyu0215-cpu/music-exp-lab/blob/0337d60c17b31204d951af50872ca1be9fe11a6b/README.md",
+            "bytes": 7495
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "07b7b1662e1339428f79b8a786dfa3ddccb1db34",
+            "sha256": "3da457145306861879956b41f62ed54b7ee2e24311338007e876b811b55be9a5",
+            "url": "https://github.com/konglingyu0215-cpu/music-exp-lab/blob/0337d60c17b31204d951af50872ca1be9fe11a6b/LICENSE",
+            "bytes": 1080
+          },
+          {
+            "path": "音乐教育实验(music-exp-lab)/SKILL.md",
+            "blob_sha": "876b5dcf85d93a5372b24ad7a435157df415b69d",
+            "sha256": "5e78ccee9491f1e04fd2ed7572572ca79d632f3cbffea0a19c269def4c9301fa",
+            "url": "https://github.com/konglingyu0215-cpu/music-exp-lab/blob/0337d60c17b31204d951af50872ca1be9fe11a6b/音乐教育实验(music-exp-lab)/SKILL.md",
+            "bytes": 28328
+          }
+        ]
+      },
+      {
+        "full_name": "zakerby/greensoftware-harness-plugin",
+        "repository_id": 1476988851,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "Shuke1999/digital-humanity-skills",
+        "repository_id": 1223667953,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "Shweta456-PIXEL/critical-literary-text-analyst",
+        "repository_id": 1447851754,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "siddhirashi/Project_4_LLM_Skill",
+        "repository_id": 1446857299,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "johnjallday/music-project-management",
+        "repository_id": 1377576510,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "nathanielgraham/musical-mnemonic-learning",
+        "repository_id": 1473733142,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "musicx/musicx-skills",
+        "repository_id": 1458235613,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "alxjnnings/MusicCreationSkills",
+        "repository_id": 1472488706,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "mcleinn/openxen-aitutor",
+        "repository_id": 1475798630,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      },
+      {
+        "full_name": "DavidVogel/musicianship",
+        "repository_id": 1474707351,
+        "scope": "Metadata/disposition consistency and selected-set review",
+        "finding": "No unaccounted identity."
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "wcfcarolina13/motion-studio",
+        "field_updates": {
+          "limitations": "Requires Python, Chrome/Playwright and FFmpeg; text also depends on owner-local narration-edit/check rules not bundled. Upload/model/Colab paths, portability and media output remain untested. Named-owner narration checks depend on private rules outside the package, and the instruction to bank improvements would modify installed skills; these are authorization and portability constraints, not evidence that every published workflow is self-contained."
+        }
+      }
+    ],
+    "limits": [
+      "Only the four named representatives received full second reading; other entries did not receive another exhaustive content audit.",
+      "Official object verification is separate and does not establish runtime outcomes or rights over third-party materials.",
+      "No candidate installer, renderer, model/API request, learner-data action, publishing, memory mutation or script executed."
+    ]
+  },
+  "integration_application": [
+    {
+      "full_name": "GeoVerseLabs/geoverse-skills",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "license_scope": "Business Source License 1.1. Additional production-use grant excludes offering the work, in whole or part, to third parties as a hosted or managed service providing access to any substantial set of its features or functionality. Apache-2.0 applies on 2030-07-17 or the fourth anniversary of first public distribution of the specific version, whichever comes first. The current snapshot is source-available under BUSL, not already Apache-2.0."
+      }
+    },
+    {
+      "full_name": "Dev-Saeed/cad-to-urdf",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "count_basis": "One root CAD conversion skill; worked robot examples are not extra skills. Compared with existing arugoa/cad-to-urdf at 0941c09b8b43e6e3f94a71d00944915afe1faa6c: this snapshot has a distinct root skill/rules/scripts measurement pipeline, not the cad2sim/sim2sim compiler; the 52 versus 135 blob sets share no exact blobs. Independent scope is supported by content and distribution, not repository-ID novelty."
+      }
+    },
+    {
+      "full_name": "Seeed-Projects/Seeed-Jetson-DevelopTool",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": "Static source review only; no candidate installation, commands, external services, paid models, robotics hardware or scientific results were executed or validated. Two source/package skill pairs have version drift. Hardware flashing, sudo/system changes, networking and deployment behavior were not run; 100 is deduplicated entry count, not a fully audited capability count. The package copy of hybrid-bsp-dk-to-recomputer omits, among other differences, SKU/DTB cautions, idempotent backup checks and incomplete-flash-skeleton recovery guidance present in the root copy. The packaged torch-install omits explicit interpreter selection and matching TorchVision steps. Consumers should resolve which copy is installed before following hardware/system-changing instructions.",
+        "additional_evidence": [
+          {
+            "path": "skills/openclaw/rebot-arm-grasp/LICENSE",
+            "blob_sha": "f6ead19ed912c7f6cdb17205dcef581f4b75a0f2",
+            "sha256": "c5c75ea9792e454a57ce2273aa2416b90235ea5e3ae1f8d38a993442b7b8944b",
+            "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/skills/openclaw/rebot-arm-grasp/LICENSE",
+            "bytes": 1063
+          },
+          {
+            "path": "skills/openclaw/rebot-arm-grasp/LICENSE",
+            "blob_sha": "f6ead19ed912c7f6cdb17205dcef581f4b75a0f2",
+            "sha256": "c5c75ea9792e454a57ce2273aa2416b90235ea5e3ae1f8d38a993442b7b8944b",
+            "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/skills/openclaw/rebot-arm-grasp/LICENSE",
+            "bytes": 1063
+          },
+          {
+            "path": "skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+            "blob_sha": "fe5cd0c0eafa4d055bab669617b57803a725936b",
+            "sha256": "ab1c3cf4f10321a4ae1969175b9020c57909f5ec6b37ef46b671cc9eebe5010e",
+            "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+            "bytes": 37628
+          },
+          {
+            "path": "seeed_jetson_develop/skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+            "blob_sha": "670ffd78c1859000cca4617f289038057b998b83",
+            "sha256": "63dd9dd47fd91b1d76b4f31b990b612f412a82a39a22ad1ac9aa2f92daa43b02",
+            "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/seeed_jetson_develop/skills/openclaw/hybrid-bsp-dk-to-recomputer/SKILL.md",
+            "bytes": 26104
+          },
+          {
+            "path": "skills/openclaw/torch-install/SKILL.md",
+            "blob_sha": "3dbdd4d7173c37e5361366a1b6f0b1ecf7670911",
+            "sha256": "da795a09ef33c47bd3d0619df920ea5ad9cfac8aa7c2c8c797d8877163c888f2",
+            "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/skills/openclaw/torch-install/SKILL.md",
+            "bytes": 5021
+          },
+          {
+            "path": "seeed_jetson_develop/skills/openclaw/torch-install/SKILL.md",
+            "blob_sha": "5737e5be5c25807f63e709716dd3578036ffc516",
+            "sha256": "c28adf3b3cb047d71369bce5833bd03ac71bd993388c289bb0292ed8c653eec3",
+            "url": "https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/blob/4446106e05c455a7880a19cc7f96d1fbd135c3bf/seeed_jetson_develop/skills/openclaw/torch-install/SKILL.md",
+            "bytes": 4171
+          }
+        ]
+      }
+    },
+    {
+      "full_name": "MivernLabs/mivern-atlas",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "license_spdx": "MIT"
+      }
+    },
+    {
+      "full_name": "wcfcarolina13/motion-studio",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": "Requires Python, Chrome/Playwright and FFmpeg; text also depends on owner-local narration-edit/check rules not bundled. Upload/model/Colab paths, portability and media output remain untested. Named-owner narration checks depend on private rules outside the package, and the instruction to bank improvements would modify installed skills; these are authorization and portability constraints, not evidence that every published workflow is self-contained."
+      }
+    }
+  ]
+}
