@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "recorded_at": "2026-12-01T01:27:26.786024+00:00",
+  "status": "published",
+  "published_on": "2026-12-01",
+  "target_minimum": 50,
+  "acceptance_cap": null,
+  "added_new_repository_ids": 89,
+  "baseline_catalog_rows": 5836,
+  "final_catalog_rows": 5925,
+  "formal_skill_files": 1115,
+  "selected_review_items": 108,
+  "selected_distinct_repositories": 108,
+  "held": 16,
+  "rejected": 3,
+  "unreviewed_reserve": 1962,
+  "new_identities": [
+    {
+      "full_name": "agentproto/ts",
+      "repository_id": 1226118316
+    },
+    {
+      "full_name": "alchimestre/music-tagger",
+      "repository_id": 1415555784
+    },
+    {
+      "full_name": "alicanrowe/shop-machine-cad",
+      "repository_id": 1463470575
+    },
+    {
+      "full_name": "andquemori/strata-skills",
+      "repository_id": 1477851302
+    },
+    {
+      "full_name": "antioch-robotics/antioch-agent-plugin",
+      "repository_id": 1332580483
+    },
+    {
+      "full_name": "atheodosiou/technical-author-skill",
+      "repository_id": 1477921152
+    },
+    {
+      "full_name": "axx-KSA/claude-skill-nomusic",
+      "repository_id": 1475408345
+    },
+    {
+      "full_name": "BIN-BIN-BIN-BIN/Ai-Paper-Workflow",
+      "repository_id": 1469770815
+    },
+    {
+      "full_name": "BioSymphony/small-molecules",
+      "repository_id": 1276307601
+    },
+    {
+      "full_name": "brokspace/brok",
+      "repository_id": 1432283154
+    },
+    {
+      "full_name": "brown-sussy/cesium-design-system",
+      "repository_id": 1433302745
+    },
+    {
+      "full_name": "BuboTheWise/Aedifico",
+      "repository_id": 1450135640
+    },
+    {
+      "full_name": "calebvbi/creatorskills-mcp",
+      "repository_id": 1239184338
+    },
+    {
+      "full_name": "capskov/agentic-map-tracing",
+      "repository_id": 1431103697
+    },
+    {
+      "full_name": "chrisgleissner/c64bridge",
+      "repository_id": 1079791419
+    },
+    {
+      "full_name": "dcc-mcp/dcc-asset-geospatial",
+      "repository_id": 1303150265
+    },
+    {
+      "full_name": "depuschm/procedural-generation-guidelines",
+      "repository_id": 1476043026
+    },
+    {
+      "full_name": "Dev-Saeed/cad-to-urdf",
+      "repository_id": 1476951557
+    },
+    {
+      "full_name": "devantler-tech/setup-agent-skills-action",
+      "repository_id": 1434995387
+    },
+    {
+      "full_name": "dos-apes/dos-apes-marketing-site-skill",
+      "repository_id": 1470655517
+    },
+    {
+      "full_name": "driftsys/upskill",
+      "repository_id": 1196598975
+    },
+    {
+      "full_name": "EI-robot/embodied-council",
+      "repository_id": 1476651193
+    },
+    {
+      "full_name": "eizorerad/visual-lesson-kit",
+      "repository_id": 1369799369
+    },
+    {
+      "full_name": "evanscastonguay/skills",
+      "repository_id": 1476038811
+    },
+    {
+      "full_name": "fmamitrotta/edu-notebooks",
+      "repository_id": 1478523806
+    },
+    {
+      "full_name": "FOR-CAST/ai_workflows",
+      "repository_id": 1376677547
+    },
+    {
+      "full_name": "forcefieldsilicon/mdengine-plugins",
+      "repository_id": 1366788291
+    },
+    {
+      "full_name": "frugal-hq/frugal",
+      "repository_id": 1402462350
+    },
+    {
+      "full_name": "gagarin-cloud/plugin",
+      "repository_id": 1450766507
+    },
+    {
+      "full_name": "GeoVerseLabs/geoverse-skills",
+      "repository_id": 1303517166
+    },
+    {
+      "full_name": "GgauravJ05/decklume",
+      "repository_id": 1415470121
+    },
+    {
+      "full_name": "giantswarm/skill-manager",
+      "repository_id": 1446842248
+    },
+    {
+      "full_name": "glapsfun/gskill",
+      "repository_id": 1275360824
+    },
+    {
+      "full_name": "hainet50b/plain-language",
+      "repository_id": 1364776491
+    },
+    {
+      "full_name": "henriod/geospatial-map-skill",
+      "repository_id": 1259783368
+    },
+    {
+      "full_name": "hoangisreal/skillman",
+      "repository_id": 1466261247
+    },
+    {
+      "full_name": "ihaivuk/ai-teaching-assistant",
+      "repository_id": 1477115915
+    },
+    {
+      "full_name": "imdadishere/pro-motion-studio",
+      "repository_id": 1478455873
+    },
+    {
+      "full_name": "iorl566/bridgedeck",
+      "repository_id": 1454964503
+    },
+    {
+      "full_name": "ismailbanouigu/polli-pocket-museum",
+      "repository_id": 1477491500
+    },
+    {
+      "full_name": "ItIsCuthNotCup/ukiyoe-3d-storybook-skill",
+      "repository_id": 1478472471
+    },
+    {
+      "full_name": "Jerome1337/ccc",
+      "repository_id": 1166371638
+    },
+    {
+      "full_name": "joevstaas/awesome-claude-skills",
+      "repository_id": 1172921262
+    },
+    {
+      "full_name": "kanorio/skills",
+      "repository_id": 1467616993
+    },
+    {
+      "full_name": "Kapital-Labs/kitrove",
+      "repository_id": 1360443188
+    },
+    {
+      "full_name": "kirmani/robotics-codex-plugin",
+      "repository_id": 1478066268
+    },
+    {
+      "full_name": "leesj24601/robotics-research-skills",
+      "repository_id": 1392157330
+    },
+    {
+      "full_name": "LeoYYXX/snapgene-lab-workflow",
+      "repository_id": 1472920402
+    },
+    {
+      "full_name": "levencode-labs/deploom-npm",
+      "repository_id": 1465619391
+    },
+    {
+      "full_name": "lnds/kimun",
+      "repository_id": 1152270496
+    },
+    {
+      "full_name": "lrochetta/design-skill",
+      "repository_id": 1308188390
+    },
+    {
+      "full_name": "matsunagalab/mdclaw",
+      "repository_id": 1078707190
+    },
+    {
+      "full_name": "merrkry/yaasm",
+      "repository_id": 1357426108
+    },
+    {
+      "full_name": "MivernLabs/mivern-atlas",
+      "repository_id": 1467213721
+    },
+    {
+      "full_name": "owoevan-dev/music-skill",
+      "repository_id": 1442818066
+    },
+    {
+      "full_name": "pantheon-org/pantheon-adr",
+      "repository_id": 1427164318
+    },
+    {
+      "full_name": "pantheon-org/pantheon-agentic-harness-dev-kit",
+      "repository_id": 1426089157
+    },
+    {
+      "full_name": "piotar/skillmesh",
+      "repository_id": 1276144148
+    },
+    {
+      "full_name": "Ppp2048/geoproduct-engineer-skill",
+      "repository_id": 1466797964
+    },
+    {
+      "full_name": "privco/privco-claude-plugin",
+      "repository_id": 1292902429
+    },
+    {
+      "full_name": "psm8/openspec-mattpocock-bridge",
+      "repository_id": 1460480764
+    },
+    {
+      "full_name": "QianyeSu/wordx",
+      "repository_id": 1477778349
+    },
+    {
+      "full_name": "Radianjayjay/marine-extremes",
+      "repository_id": 1474006356
+    },
+    {
+      "full_name": "ReacherRicher/rtl-ready",
+      "repository_id": 1473804630
+    },
+    {
+      "full_name": "richhaase/toolshed",
+      "repository_id": 1200512321
+    },
+    {
+      "full_name": "RobinMAJ/forcefield-generator",
+      "repository_id": 1412903984
+    },
+    {
+      "full_name": "roncofaber/nano-lrc-skills",
+      "repository_id": 1393860645
+    },
+    {
+      "full_name": "ruthannepai-tech/nonprofit-capacity-strategist",
+      "repository_id": 1311310036
+    },
+    {
+      "full_name": "ruthannepai-tech/sustainability-and-partnerships-strategist",
+      "repository_id": 1311309947
+    },
+    {
+      "full_name": "s-frantz/sleek-geospatial-skills",
+      "repository_id": 1350068571
+    },
+    {
+      "full_name": "Seeed-Projects/Seeed-Jetson-DevelopTool",
+      "repository_id": 1170036921
+    },
+    {
+      "full_name": "sekuraai/sekura-cli",
+      "repository_id": 1246246770
+    },
+    {
+      "full_name": "shanemmattner/first-robotics-ai-kit",
+      "repository_id": 1478562469
+    },
+    {
+      "full_name": "skousik/claude-skills",
+      "repository_id": 1468745020
+    },
+    {
+      "full_name": "spock2300/vmake",
+      "repository_id": 1275101285
+    },
+    {
+      "full_name": "steffen74/agentic-course-creation",
+      "repository_id": 1444933302
+    },
+    {
+      "full_name": "SupaBeast-Org/supabeast-mcp",
+      "repository_id": 1478559212
+    },
+    {
+      "full_name": "superzcj/react-native-debug-toolkit",
+      "repository_id": 1225465003
+    },
+    {
+      "full_name": "tagirshin/chem-slides",
+      "repository_id": 1474693583
+    },
+    {
+      "full_name": "TaoELi/MaxwellLink",
+      "repository_id": 1066436166
+    },
+    {
+      "full_name": "ThouShaltNotLoaf/second-cut",
+      "repository_id": 1478513794
+    },
+    {
+      "full_name": "UXARRAY/uxarray-mcp-server",
+      "repository_id": 1136226396
+    },
+    {
+      "full_name": "wcfcarolina13/motion-studio",
+      "repository_id": 1393015002
+    },
+    {
+      "full_name": "Widal-Inc/widal-code",
+      "repository_id": 1459979312
+    },
+    {
+      "full_name": "wikieden/humanoid-robotics-skills",
+      "repository_id": 1467199251
+    },
+    {
+      "full_name": "williamjot/earthsci-figures",
+      "repository_id": 1477189094
+    },
+    {
+      "full_name": "wvuhskr/which-skill",
+      "repository_id": 1478581399
+    },
+    {
+      "full_name": "zarlor/suno-band-manager",
+      "repository_id": 1187648278
+    },
+    {
+      "full_name": "zhinno-robotics/luxmv-machine-vision-lighting-guide",
+      "repository_id": 1471795708
+    }
+  ],
+  "verification": {
+    "fixed_object_references": 375,
+    "baseline_directory_data_blobs_preserved": 120,
+    "windows_tests_by_branch": {
+      "main": {
+        "tests": 133,
+        "pass": 132,
+        "fail": 0,
+        "skipped": 1
+      },
+      "zh": {
+        "tests": 133,
+        "pass": 132,
+        "fail": 0,
+        "skipped": 1
+      }
+    },
+    "linux_pr_tests_by_branch": {
+      "main": {
+        "tests": 133,
+        "pass": 133,
+        "fail": 0,
+        "skipped": 0
+      },
+      "zh": {
+        "tests": 133,
+        "pass": 133,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    "offline_example_checks": 4,
+    "english_and_chinese_build_site_generated_checks": "passed",
+    "archive_skill_members_verified": 0,
+    "live_pages_catalog": {
+      "url": "https://findscripter.github.io/everything-skills/catalog.json",
+      "published_repository_count": 5925,
+      "published_repository_rows": 5925,
+      "published_bundled_skill_count": 1115,
+      "verified_new_repositories": 89,
+      "verified_sample": [
+        "BIN-BIN-BIN-BIN/Ai-Paper-Workflow",
+        "BioSymphony/small-molecules",
+        "BuboTheWise/Aedifico",
+        "Dev-Saeed/cad-to-urdf"
+      ],
+      "method": "Read the deployed public catalog and checked all admitted canonical names after the main merge deployment."
+    },
+    "independent_final_tree_review": {
+      "verdict": "pass",
+      "trees": {
+        "main": "f25b3b69817d2af228cc875603738f03855041e7",
+        "zh": "951a4e6c63533224fe09ca6d0b3578f7c19de215"
+      },
+      "source_data_tree": "517859a2b342befab5396ac9bcd9348105365b1f",
+      "changed_file_count_per_language": 14
+    }
+  },
+  "publication": {
+    "main": {
+      "pr": 146,
+      "url": "https://github.com/findscripter/everything-skills/pull/146",
+      "data_commit": "2fa864355fd19e9954f972df26c9dc2009c8cbd4",
+      "merge_commit": "59222d17ec821cd8476439130a6872a454001268"
+    },
+    "zh": {
+      "pr": 147,
+      "url": "https://github.com/findscripter/everything-skills/pull/147",
+      "data_commit": "a3849e4ecabdc1e32f376904d192ca51aca5f80e",
+      "merge_commit": "7514a75969d730e84ec1cd4db28c9335a763fb02"
+    }
+  },
+  "successful_ci": [
+    {
+      "surface": "main_pr",
+      "workflow": "publish-site",
+      "run_id": 46552966356,
+      "head_sha": "2fa864355fd19e9954f972df26c9dc2009c8cbd4",
+      "conclusion": "success",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/46552966356"
+    },
+    {
+      "surface": "main_pr",
+      "workflow": "generated-index",
+      "run_id": 46552966281,
+      "head_sha": "2fa864355fd19e9954f972df26c9dc2009c8cbd4",
+      "conclusion": "success",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/46552966281"
+    },
+    {
+      "surface": "main_merge",
+      "workflow": "generated-index",
+      "run_id": 46553248809,
+      "head_sha": "59222d17ec821cd8476439130a6872a454001268",
+      "conclusion": "success",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/46553248809"
+    },
+    {
+      "surface": "main_merge",
+      "workflow": "publish-site",
+      "run_id": 46553248988,
+      "head_sha": "59222d17ec821cd8476439130a6872a454001268",
+      "conclusion": "success",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/46553248988"
+    },
+    {
+      "surface": "zh_pr",
+      "workflow": "publish-site",
+      "run_id": 46552978143,
+      "head_sha": "a3849e4ecabdc1e32f376904d192ca51aca5f80e",
+      "conclusion": "success",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/46552978143"
+    },
+    {
+      "surface": "zh_pr",
+      "workflow": "generated-index",
+      "run_id": 46552978109,
+      "head_sha": "a3849e4ecabdc1e32f376904d192ca51aca5f80e",
+      "conclusion": "success",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/46552978109"
+    },
+    {
+      "surface": "zh_merge",
+      "workflow": "generated-index",
+      "run_id": 46553269501,
+      "head_sha": "7514a75969d730e84ec1cd4db28c9335a763fb02",
+      "conclusion": "success",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/46553269501"
+    }
+  ],
+  "known_cross_branch_differences": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "INDEX/skill-repos.md",
+    "README.md",
+    "site/index.html"
+  ],
+  "automation": {
+    "existing_daily_automation_configuration_verified": true,
+    "schedule": "Every day at 09:00 Asia/Shanghai",
+    "scheduled_heartbeat_received_at": "2026-12-01T00:55:30.143Z",
+    "configuration_changed_this_run": false
+  },
+  "evidence": {
+    "audit": "../../skill-repos.part125.audit.md",
+    "coverage": "coverage.json",
+    "fixed_objects": "fixed-object-verification.json",
+    "quality": "quality-review.json"
+  },
+  "limits": [
+    "Only admitted and published independent repository IDs count as daily additions.",
+    "Metadata-only representative/static infrastructure review; no candidate installed or executed.",
+    "The fixed-reference total counts Git objects. Separately cited external license text is retained in scoped review evidence and is not counted as an independent Git-object verification.",
+    "Finite search windows and unreviewed retrieval reserves remain separate; no exhaustive all-body, runtime, safety, scientific/financial or reuse-right certification.",
+    "CI references bind the data and merge commits. Receipt-commit checks are observed separately and are not self-referenced."
+  ],
+  "merged_feature_branch_cleanup": {
+    "146": {
+      "branch": "findscripter/discovery-20261201",
+      "verified_merged_head": "2fa864355fd19e9954f972df26c9dc2009c8cbd4",
+      "target_branch": "main",
+      "merge_commit": "59222d17ec821cd8476439130a6872a454001268",
+      "target_verified_at": "59222d17ec821cd8476439130a6872a454001268",
+      "deleted": true
+    },
+    "147": {
+      "branch": "findscripter/discovery-20261201-zh",
+      "verified_merged_head": "a3849e4ecabdc1e32f376904d192ca51aca5f80e",
+      "target_branch": "zh",
+      "merge_commit": "7514a75969d730e84ec1cd4db28c9335a763fb02",
+      "target_verified_at": "7514a75969d730e84ec1cd4db28c9335a763fb02",
+      "deleted": true
+    }
+  }
+}
