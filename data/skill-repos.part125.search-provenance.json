@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-01",
+  "backend": "GitHub official API via gh; parallel read-only discovery streams",
+  "search_windows": {
+    "science": {
+      "queries": [
+        {
+          "query": "geospatial skill in:name,description",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "observed_at": "2026-12-01T00:58:34.844021+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 219,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_complete": false
+        },
+        {
+          "query": "climate \"SKILL.md\" in:readme",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "observed_at": "2026-12-01T00:58:47.145033+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 1622,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_complete": false
+        },
+        {
+          "query": "robotics skill in:name,description",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "observed_at": "2026-12-01T00:58:59.319318+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 2018,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_complete": false
+        },
+        {
+          "query": "molecular skill in:name,description",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "observed_at": "2026-12-01T00:59:10.467783+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 110,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "window_complete": false
+        }
+      ],
+      "retrieved_new_unique_candidates": 348,
+      "baseline_duplicate_hits": 52
+    },
+    "product": {
+      "queries": [
+        {
+          "query": "\"SKILL.md\" \"CLI\" in:readme fork:false",
+          "channel": "GitHub official repository search API via agent-reach gh",
+          "observed_at": "2026-12-01T00:58:41.462451+00:00",
+          "source_date": "2026-12-01",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total_count": 235946,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" \"SDK\" in:readme fork:false",
+          "channel": "GitHub official repository search API via agent-reach gh",
+          "observed_at": "2026-12-01T00:58:47.852494+00:00",
+          "source_date": "2026-12-01",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total_count": 51863,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" \"installer\" in:name,description fork:false",
+          "channel": "GitHub official repository search API via agent-reach gh",
+          "observed_at": "2026-12-01T00:58:54.495607+00:00",
+          "source_date": "2026-12-01",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total_count": 10595,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" \"manager\" in:name,description fork:false",
+          "channel": "GitHub official repository search API via agent-reach gh",
+          "observed_at": "2026-12-01T00:59:01.569387+00:00",
+          "source_date": "2026-12-01",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total_count": 6438,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        }
+      ],
+      "retrieved_new_unique_candidates": 313,
+      "baseline_duplicate_hits": 0
+    },
+    "breadth": {
+      "queries": [
+        {
+          "query": "\"SKILL.md\" education in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:13.427642+00:00",
+          "finished_at": "2026-12-01T00:59:18.445254+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 7127,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" accessibility in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:20.447219+00:00",
+          "finished_at": "2026-12-01T00:59:25.117199+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 31810,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" music in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:27.120568+00:00",
+          "finished_at": "2026-12-01T00:59:30.897621+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 13351,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" humanities in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:32.899987+00:00",
+          "finished_at": "2026-12-01T00:59:38.209080+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 512,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" agriculture in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:40.212322+00:00",
+          "finished_at": "2026-12-01T00:59:45.208088+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 597,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" sustainability in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:47.211597+00:00",
+          "finished_at": "2026-12-01T00:59:51.000557+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 4817,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" language learning in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:53.004591+00:00",
+          "finished_at": "2026-12-01T00:59:57.406536+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 16631,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" museum in:readme fork:false",
+          "backend": "GitHub official repository search API via gh",
+          "observed_date": "2026-12-01",
+          "started_at": "2026-12-01T00:59:59.410667+00:00",
+          "finished_at": "2026-12-01T01:00:04.941226+00:00",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 875,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        }
+      ],
+      "retrieved_new_unique_candidates": 534,
+      "baseline_duplicate_hits": 146
+    },
+    "parent": {
+      "queries": [
+        {
+          "query": "topic:agent-skills pushed:>=2026-11-29 fork:false",
+          "backend": "GitHub official repository search API",
+          "observed_date": "2026-12-01",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 4563,
+          "retrieved": 100,
+          "incomplete_results": false
+        }
+      ],
+      "retrieved_new_unique_candidates": 70,
+      "baseline_duplicate_hits": 30
+    }
+  },
+  "policy": "No success-count early stop or numeric acceptance cap. Selected review sets and unreviewed query results are separate."
+}
