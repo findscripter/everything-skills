@@ -19,7 +19,7 @@ A separate isolated Edge browser subsequently verified the actual clipboard afte
 
 The local website was opened in the actual in-app browser. Homepage guide links switched with English/Chinese; the PPT guide's language link and its next-guide link reached the corresponding pages. The PPT and repository-onboarding Chinese pages were visually inspected at a 390×844 mobile viewport; the PPT page's document width was within the viewport. The temporary viewport override was reset afterwards.
 
-The homepage's native video control was also clicked in the in-app browser. The served WebM decoded as 1280×720 with a duration of 70.52 seconds, reached `readyState=4`, advanced in playback without a media error, and was paused after inspection. It uses `preload="none"` and does not autoplay.
+The original silent walkthrough's native video control was also clicked in the in-app browser. That WebM decoded as 1280×720 with a duration of 70.52 seconds, reached `readyState=4`, advanced in playback without a media error, and was paused after inspection. The original player used `preload="none"` and did not autoplay. The later narrated edition is documented separately in `assets/demos/README.md` and uses a poster plus metadata preload.
 
 `node --test tests/site.test.mjs` checks built routes, sitemap entries, canonical/hreflang links, expected skill installation instructions and referenced current skill paths. It also retains existing search, ranking, trust-boundary and asset-fingerprint checks.
 

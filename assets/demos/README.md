@@ -1,6 +1,30 @@
 # Recorded demonstrations
 
-## Task search and three guides
+## Narrated task walkthrough — current edition
+
+[Watch the narrated MP4](task-guides-narrated-20261202.mp4) · [Chinese captions](task-guides-narrated-20261202.zh.vtt) · [Timing and media evidence](task-guides-narrated-20261202.json)
+
+[![Task-first search with Chinese narration](task-guides-narrated-20261202-poster.jpg)](task-guides-narrated-20261202.mp4)
+
+Re-recorded on 2026-12-02 from the actual local site built from source commit `c149fb897a7940d8750a6ea7c6db59b2a56dafc8`. The 109.32-second, 1280×720 MP4 uses H.264 video and AAC audio. Nine short Chinese narration sections explain the selection decisions; nineteen synchronized captions are burned into the video, with a separate WebVTT download. The voice is the stock offline Microsoft Huihui system voice, not a human voice recording or clone.
+
+The cursor follows eased paths, pauses before clicks, shows a brief click ring, and points beside the relevant choice or acceptance criterion. Its position survives navigation. Readable focus outlines and chapter labels are recording annotations; product content and result rows are unchanged. Spoken scenes retain their recorded speed. Three unvoiced navigation transitions are compressed to 1.6×; narration and caption times use the same remapped timeline.
+
+| Approximate time | Focus |
+| --- | --- |
+| 0–10 s | Start from the intended deliverable |
+| 10–19 s | Search and enter the precise task comparison |
+| 19–29 s | Understand the first choice and script alternative |
+| 31–39 s | Copy and share the comparison |
+| 43–66 s | Check the PPT environment, brief and acceptance criteria |
+| 71–82 s | Inspect the repository teaching example and its evidence |
+| 88–109 s | Inspect the API example and recap the workflow |
+
+The raw capture passed discovery and rehearsal with no page errors. A visible chapter marker calibrated the capture clock against the encoded 25 fps frames. Caption boundaries come from the actual PCM sample lengths of each spoken phrase. The final file was decoded in full; audio measurement was −16.92 LUFS integrated and −4.21 dBTP true peak. These checks cover media integrity, timing and signal levels, not a user study or subjective voice-quality benchmark.
+
+This remains a website walkthrough. It does not show agent execution, skill installation, PowerPoint generation or running the example checkers. Only public pages and example instructions appear. The homepage provides a poster, native playback controls and the caption download; playback does not start automatically.
+
+## Original silent task walkthrough — superseded
 
 [Watch the 70-second walkthrough](task-guides-walkthrough-20261202.webm) · [Task tutorials and narration draft](../../marketing/launch-2026-12-02.md)
 

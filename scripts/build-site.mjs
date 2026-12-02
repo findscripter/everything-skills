@@ -15,7 +15,9 @@ const guideRoutes = ['rest-api-review', 'create-pptx', 'repository-onboarding']
 await fs.mkdir(OUT, { recursive: true });
 for (const filename of ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'googlee4f871bd0d1a3014.html']) await fs.copyFile(path.join(ROOT, 'site', filename), path.join(OUT, filename));
 await fs.copyFile(path.join(ROOT, 'assets/brand/logo-static.svg'), path.join(OUT, 'logo.svg'));
-await fs.copyFile(path.join(ROOT, 'assets/demos/task-guides-walkthrough-20261202.webm'), path.join(OUT, 'task-guides-walkthrough-20261202.webm'));
+for (const filename of ['task-guides-walkthrough-20261202.webm', 'task-guides-narrated-20261202.mp4', 'task-guides-narrated-20261202-poster.jpg', 'task-guides-narrated-20261202.zh.vtt', 'task-guides-narrated-20261202.json']) {
+  await fs.copyFile(path.join(ROOT, 'assets/demos', filename), path.join(OUT, filename));
+}
 await fs.copyFile(path.join(ROOT, 'scripts/skill-ranking.mjs'), path.join(OUT, 'skill-ranking.mjs'));
 const rankingSource = await fs.readFile(path.join(OUT, 'skill-ranking.mjs'), 'utf8');
 const rows = JSON.parse(await fs.readFile(path.join(ROOT, 'INDEX/search.json'), 'utf8'));
