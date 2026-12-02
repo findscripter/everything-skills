@@ -1,0 +1,3928 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "repositories": [
+    {
+      "passed": true,
+      "full_name": "AeonArcHQ/language-teaching-skills",
+      "repository_id": 1406127439,
+      "commit": "753aee3446aadecbcf9c7c09f2ebb4313d213886",
+      "tree": "8c4fb3418d32f7093dee6e2bee02f7f854a7d8cb",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "de3d5ca7ca0ce6947fb6dddd07d3ec0895e1c5ea70d62ce80ea3894896150521",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "2ef0933cbdf76816edb60fe290e5eff7c406bddf",
+          "sha256": "190bd0b884fe4a1f47c5e73f8a6b54d7f3602a7a58aa1cbeff5a32e581fca46f",
+          "url": "https://github.com/AeonArcHQ/language-teaching-skills/blob/753aee3446aadecbcf9c7c09f2ebb4313d213886/README.md",
+          "bytes": 4057
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "37519e5def533cea8c918ec57b075475daffc9fe",
+          "sha256": "a1066539e6f80083a32cf9243fad081fcb15e5800f272e7830c9ffcf7feb3b89",
+          "url": "https://github.com/AeonArcHQ/language-teaching-skills/blob/753aee3446aadecbcf9c7c09f2ebb4313d213886/LICENSE",
+          "bytes": 1079
+        },
+        {
+          "path": "skills/language-course-architecture/SKILL.md",
+          "blob_sha": "f2134645fd7ef06e706c4f32819b62658ba000bb",
+          "sha256": "0de7e4ef356a6f2d19b92f3e2338895bbc9c98467a2978d720a3cdef1242925c",
+          "url": "https://github.com/AeonArcHQ/language-teaching-skills/blob/753aee3446aadecbcf9c7c09f2ebb4313d213886/skills/language-course-architecture/SKILL.md",
+          "bytes": 3143
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "agent-in-the-shell/aits",
+      "repository_id": 1416397315,
+      "commit": "dc5ebd4fb01071e2b8cd8b1d70e4f68ecc4febe9",
+      "tree": "13bbf969c2430a4ddd78b227a48035d043104dbf",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "a3190808f4e921b8ff865671c9013a2d354ff98cecc69b702e48d57c302315be",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "b066894056a82670102d9641478ae3a9a4bbb5b8",
+          "sha256": "783a48824f19e3797e3e2573f88bbf0f32e9cbe7c73fdf3bc59a431adf6ddc77",
+          "url": "https://github.com/agent-in-the-shell/aits/blob/dc5ebd4fb01071e2b8cd8b1d70e4f68ecc4febe9/README.md",
+          "bytes": 4234
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "e6125ce0a042af951964bbecc966d7c6468d08ff",
+          "sha256": "a50e2b25497ae76181a61b6a5d147ad3a4f6503385607acf6652b3aede695ee7",
+          "url": "https://github.com/agent-in-the-shell/aits/blob/dc5ebd4fb01071e2b8cd8b1d70e4f68ecc4febe9/LICENSE",
+          "bytes": 1073
+        },
+        {
+          "path": "skills/aits/SKILL.md",
+          "blob_sha": "01c27a29c062c7c6287ab7078293d15b8efdb008",
+          "sha256": "e4a02fdf4f7002633bc94b4642c8d24274998f54dae586276bca2a821e91f8c8",
+          "url": "https://github.com/agent-in-the-shell/aits/blob/dc5ebd4fb01071e2b8cd8b1d70e4f68ecc4febe9/skills/aits/SKILL.md",
+          "bytes": 32838
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "aihpi/tool-teaching-skills",
+      "repository_id": 1468975618,
+      "commit": "1f6786354fe82c2577c9c62765111008d4d27be1",
+      "tree": "9e9340782aad39d3eeba2926ca58e551eb972b0d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "53a3976f0c7219a14af7dcf6d7322d664ea9d5c3433ab2e5154ffeafef35d75b",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "c148786027ed05c427f9e4994beae04374310c15",
+          "sha256": "c611f2ae96bf36ba7ef21c3f8286cb4c25319c27536d64e89f63c22456d06cdb",
+          "url": "https://github.com/aihpi/tool-teaching-skills/blob/1f6786354fe82c2577c9c62765111008d4d27be1/README.md",
+          "bytes": 5444
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "3c631b255dbee79922f45bceb3a2fd8df05370f5",
+          "sha256": "563de72f25fdc2445139fd19d7fae8ae3b2bd5e978f4dc28d3cb5569e4895667",
+          "url": "https://github.com/aihpi/tool-teaching-skills/blob/1f6786354fe82c2577c9c62765111008d4d27be1/LICENSE",
+          "bytes": 1093
+        },
+        {
+          "path": "plugins/kisz-house-style/skills/figures-bw/SKILL.md",
+          "blob_sha": "852dbc727935630709c4a4e99065a3a06d83011b",
+          "sha256": "0ffc0d2825e10741c3a922acde9e8540974b6211e66c5eaadb4b873f670b12f9",
+          "url": "https://github.com/aihpi/tool-teaching-skills/blob/1f6786354fe82c2577c9c62765111008d4d27be1/plugins/kisz-house-style/skills/figures-bw/SKILL.md",
+          "bytes": 3962
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "f2fb0f2f224db53d4c53c7f9a6fe9b4554ab2135",
+          "sha256": "07b760c4dfedadf45341775af7824685a5a15f5df8bdabf463fed314deae8396",
+          "url": "https://github.com/aihpi/tool-teaching-skills/blob/1f6786354fe82c2577c9c62765111008d4d27be1/.claude-plugin/marketplace.json",
+          "bytes": 1318
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "alexastrum/skl",
+      "repository_id": 1252706328,
+      "commit": "87e786338ed1062d7b86f234ed1f015d663eb029",
+      "tree": "fdf58da7a2316c6d1835134fa154f07f5defbfea",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "2d94912f6318ce98722dd0079a8bf289119f22f1847da1504ad0e8b37c9944ea",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "3aaba5c1c8d6b2a30840b566588bef10c0af3f52",
+          "sha256": "e44976b50abe37d5ff942171c89ba2526b695fa3387bc001f880d3026c38c106",
+          "url": "https://github.com/alexastrum/skl/blob/87e786338ed1062d7b86f234ed1f015d663eb029/README.md",
+          "bytes": 23404
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "4a9551197a79c5bbc8bfc0c458ddce93d1f05dd1",
+          "sha256": "ae0db6cd7dbdf14e81856ad37271d38a32d4c1c00c8e2d4cea11900907c3f530",
+          "url": "https://github.com/alexastrum/skl/blob/87e786338ed1062d7b86f234ed1f015d663eb029/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "src/skl/frontmatter.go",
+          "blob_sha": "48638d1a336712dbec21fc6a2fb762d8daa0a5ed",
+          "sha256": "5a2d632a850cf9c761c70e15884ade70098b9dc393c47f66ecfe77a1b3b82cfb",
+          "url": "https://github.com/alexastrum/skl/blob/87e786338ed1062d7b86f234ed1f015d663eb029/src/skl/frontmatter.go",
+          "bytes": 9500
+        },
+        {
+          "path": "go.mod",
+          "blob_sha": "86afdff81ba8eeb6dfe9640eb759c206d5b75d6d",
+          "sha256": "500b4b1f7826cba8a9af6d0e8a90b5fb6513280369c809f844c6394a103145c9",
+          "url": "https://github.com/alexastrum/skl/blob/87e786338ed1062d7b86f234ed1f015d663eb029/go.mod",
+          "bytes": 162
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "AlexCarter2026/lyricslab-song-skill",
+      "repository_id": 1479498452,
+      "commit": "40d834cd309ea56c046358bf2b533d140e96d753",
+      "tree": "f74d6baca0dfeaed1779f3b12ace34ca1b6d7502",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "0b222efee08393c5481978eb2f8010d877ab9e492c442532d401e575c770dd02",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "487c2ade3cf9dab8153ee26c621cf13d88e9317c",
+          "sha256": "dbc6e6f45725e52da62a18b3bb9376dff7aa944fe554937a108b981d026868fa",
+          "url": "https://github.com/AlexCarter2026/lyricslab-song-skill/blob/40d834cd309ea56c046358bf2b533d140e96d753/README.md",
+          "bytes": 4709
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d616393e20a9566a352dd05b6923352c60ae71ac",
+          "sha256": "cd6d239551576e54dfd44298eb281419905fdea3b57697264d584bd78561bc75",
+          "url": "https://github.com/AlexCarter2026/lyricslab-song-skill/blob/40d834cd309ea56c046358bf2b533d140e96d753/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "5736ef697a54e8031a906055277b7ef8d4b0f40c",
+          "sha256": "aefc79f900801f4d04f4750e117dd8a16606defe4df6c23931e493c5aec4ffe1",
+          "url": "https://github.com/AlexCarter2026/lyricslab-song-skill/blob/40d834cd309ea56c046358bf2b533d140e96d753/SKILL.md",
+          "bytes": 4284
+        },
+        {
+          "path": "references/parameters-and-presets.md",
+          "blob_sha": "26bbc07eeac02bb70b33ead9a64c9020efad503c",
+          "sha256": "be1d3250399782a8fa660871cd179fe35875e9b46fa78231e3350937313722b6",
+          "url": "https://github.com/AlexCarter2026/lyricslab-song-skill/blob/40d834cd309ea56c046358bf2b533d140e96d753/references/parameters-and-presets.md",
+          "bytes": 2659
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "blob_sha": "b92d40d8d43016cf132862999d7ad9cafc7b1a2a",
+          "sha256": "3ee57abbd9e73bd900057f64cf224171b14be9f4a25f4f36b76fd0b60c29e9bd",
+          "url": "https://github.com/AlexCarter2026/lyricslab-song-skill/blob/40d834cd309ea56c046358bf2b533d140e96d753/references/troubleshooting.md",
+          "bytes": 2095
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "ali-saad-khan/versereel",
+      "repository_id": 1477554164,
+      "commit": "fd654ee4626045bd1393b8fa750cf9bfd836af05",
+      "tree": "582144ea4a1709a93fd523817e26854b93521e6e",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "5f4e6c7413e01e5734baf996e9035512d9146d8469b44a5af5caddaa0a841ccc",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "5c2c7a3ecafd360e704b7a93abfbc64f52049ec8",
+          "sha256": "c7e8952a35273e09f5d99a84f87e6fa05d4c698e35049bbbcc82964634445b8b",
+          "url": "https://github.com/ali-saad-khan/versereel/blob/fd654ee4626045bd1393b8fa750cf9bfd836af05/README.md",
+          "bytes": 4425
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "def7c6a5fb7284d95ceaf33ef90a2b513b35180e",
+          "sha256": "509d58082b535e7ee9edb77ecc47b60edd57dcefe0fb380658774e46e541752d",
+          "url": "https://github.com/ali-saad-khan/versereel/blob/fd654ee4626045bd1393b8fa750cf9bfd836af05/LICENSE",
+          "bytes": 1079
+        },
+        {
+          "path": "skill/versereel/SKILL.md",
+          "blob_sha": "47f13f08760906e62c3a48e0b7430a8473a81ea0",
+          "sha256": "8fffea48fa22400839d09a0923a9b94de199835adab380bb3b880490e13fce2c",
+          "url": "https://github.com/ali-saad-khan/versereel/blob/fd654ee4626045bd1393b8fa750cf9bfd836af05/skill/versereel/SKILL.md",
+          "bytes": 2964
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "ameer-agent-dev/governance-board-minutes-distiller",
+      "repository_id": 1472355628,
+      "commit": "ba77a7567e9eb704fdd76edef54a0bbff6de92be",
+      "tree": "454475650220f93a34035bc46d40f757eb3d1433",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "29ebbd368cdfd4b2b33c8553637ef6b1bfc6a61be9bb8efb39985daeba6b9add",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "f11ba674355b6921e9dfd2ffaa4cae9d4848c22e",
+          "sha256": "7dcb5061a0fb14ad3e358f974bcb92a6b22772110ada5f8b9e7ec1e68ca72071",
+          "url": "https://github.com/ameer-agent-dev/governance-board-minutes-distiller/blob/ba77a7567e9eb704fdd76edef54a0bbff6de92be/README.md",
+          "bytes": 8877
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "2ae612026895126105030fbac7bb664b0e6ca19f",
+          "sha256": "92bc2db6a974a0873b29d5ab8057e528d2ab9eeeeff912c65bde3fd94bb77341",
+          "url": "https://github.com/ameer-agent-dev/governance-board-minutes-distiller/blob/ba77a7567e9eb704fdd76edef54a0bbff6de92be/LICENSE",
+          "bytes": 1072
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "70ec5e037dbba351ae333fd79b04555418b1cc0f",
+          "sha256": "99bfb4c911b01a110564f06137e6ce4c1f1717144d07b6b3a35203c31c00ddbe",
+          "url": "https://github.com/ameer-agent-dev/governance-board-minutes-distiller/blob/ba77a7567e9eb704fdd76edef54a0bbff6de92be/SKILL.md",
+          "bytes": 7120
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "AntelopeJS/tooling-configs",
+      "repository_id": 1355631604,
+      "commit": "db872ff7cb6ca4656eb79e97e3e2620ad6b910c0",
+      "tree": "873915e7284583f5c9c5f427281e53864d9ad4e9",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "46e4074086326421692c9cc2fd51c587b88c21353a2ae13e14a3360ecaa77895",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "58e9693be7163003dc9e5ea59fedd62cb3c3108e",
+          "sha256": "9c8ad2e063cc7c99f57c9114df559309a728fedca0d4f880d01e4aec231361e6",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/README.md",
+          "bytes": 172500
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "fe01760e23dd2609e24ac8971a883c40956dccaa",
+          "sha256": "1698489d6c2e92b5552f202f04a78673a31a06c8887e4739731fc63e152053a5",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/LICENSE",
+          "bytes": 10774
+        },
+        {
+          "path": ".agents/skills/technical-writing/SKILL.md",
+          "blob_sha": "021520fa97ecfc7f6150f23e41c2677d21bd0c04",
+          "sha256": "31fc243e3604d8bc408fb98cdc0a3a860a84a6b9d7204c13fd508f02e3db535c",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/.agents/skills/technical-writing/SKILL.md",
+          "bytes": 9061
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "14af5abd7939181f8666db5ce5992e3318681bd5",
+          "sha256": "1155ca433fc8d9cf503d283a477006d22d8a0c7809957143df0ad96b38b05b4a",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/package.json",
+          "bytes": 6313
+        },
+        {
+          "path": "src/docs/technical-writing-skill.ts",
+          "blob_sha": "bb8ed53a667c51d8b78603ef5fa119eed927caae",
+          "sha256": "d7860006362c0e633a95529ed6b4e5adeffbdaeb52c97130d1e6f1bfaeb139b1",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/src/docs/technical-writing-skill.ts",
+          "bytes": 9950
+        },
+        {
+          "path": "src/docs/unslop-skill.ts",
+          "blob_sha": "19624444008388f0b01b66d078f3c669c761dbb8",
+          "sha256": "823d0effb174d9537b54eb8ab6a63949326530c44f0cac2c2a5904880ff94e98",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/src/docs/unslop-skill.ts",
+          "bytes": 754
+        },
+        {
+          "path": "src/guardrails/docs-skills.ts",
+          "blob_sha": "cbdb7d6ae3565cf1c1029e04e81511966a526c72",
+          "sha256": "868ed9b77b645894136f9b00c0053b93d2727c7cc3cdd58715dd3f9b34dfc402",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/src/guardrails/docs-skills.ts",
+          "bytes": 6465
+        },
+        {
+          "path": "src/guardrails/verify-changes-skill.ts",
+          "blob_sha": "f63d9734678c61055ed3c3a163a4a249503c9153",
+          "sha256": "732d6f90754ed1e0282f23a26e77bd46acf94776c5b8317e6f8546ec62be722a",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/src/guardrails/verify-changes-skill.ts",
+          "bytes": 5430
+        },
+        {
+          "path": "src/oxc/anti-slop/LICENSE",
+          "blob_sha": "69239ead1ed4a05db45c0da08d1b8f64c0a76ee4",
+          "sha256": "10ed33bf340d6d63dc0633dfc917a346b369b6aa41fe20734aefc6a3fb75ba17",
+          "url": "https://github.com/AntelopeJS/tooling-configs/blob/db872ff7cb6ca4656eb79e97e3e2620ad6b910c0/src/oxc/anti-slop/LICENSE",
+          "bytes": 1070
+        }
+      ],
+      "reference_count": 9,
+      "distinct_blob_fetches": 9,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "artifex223/bg-teach",
+      "repository_id": 1469528391,
+      "commit": "a6fef5d1bd51fedfe23283ab71a40bf71eeeca02",
+      "tree": "628408215ddd96808d06ab8b1a563dea89fa95bb",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6ed74e5b8716b4f6f8cb740d78d166d300d851b1a2b8933582003fc76010470b",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "89dfeb3644345538916784e4753730626b9740ac",
+          "sha256": "49accb2e8bacbf7554929c9d7ed5b713b7a5c6c3bfaaf93adbd1600cb3c97e1c",
+          "url": "https://github.com/artifex223/bg-teach/blob/a6fef5d1bd51fedfe23283ab71a40bf71eeeca02/README.md",
+          "bytes": 3964
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "5cb5fbd026fb14ce4d1f9ae95c38135fcb2934cd",
+          "sha256": "f3ced1836cfc27364c4b0f248bd306bf68e8e63af3f05209ad18d1a1ee401045",
+          "url": "https://github.com/artifex223/bg-teach/blob/a6fef5d1bd51fedfe23283ab71a40bf71eeeca02/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "57b0926a3690e54ec87a04e5a18177f903a51e99",
+          "sha256": "a3a6701c85b97ff94679dfffc2ab16f07b12b8a9962a5415cd5fb602d9078eba",
+          "url": "https://github.com/artifex223/bg-teach/blob/a6fef5d1bd51fedfe23283ab71a40bf71eeeca02/SKILL.md",
+          "bytes": 6128
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "asterixix/polish-academic-skills",
+      "repository_id": 1312720627,
+      "commit": "f2465eb616f1d87effee2c63f4258dfd6124be90",
+      "tree": "e491a153449c043c05de550e3fae905784197c8f",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "4bc6d74eb92e847101dd6318acc3e79b523062488e0156809633de0a418d86e1",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "882bb0da1481d2dd701d32271adb2e47c9b46def",
+          "sha256": "7c6df362ea70a4295238ab1b1e3f6930b2fffa0528215b1524cc0105ce3861d8",
+          "url": "https://github.com/asterixix/polish-academic-skills/blob/f2465eb616f1d87effee2c63f4258dfd6124be90/README.md",
+          "bytes": 24406
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a8d3006e31a76570fa9f7950d695b9923f437a8b",
+          "sha256": "1a422020c50ffd99e04169436a21ae4983a52d6c58833160d41e1950a6b5d840",
+          "url": "https://github.com/asterixix/polish-academic-skills/blob/f2465eb616f1d87effee2c63f4258dfd6124be90/LICENSE",
+          "bytes": 1070
+        },
+        {
+          "path": "skills/polish-academic-repositories/SKILL.md",
+          "blob_sha": "74a8e451045b462b2c89724007adbee90e53085a",
+          "sha256": "7f7af1e236d37aec7f3b39142596e805e2d7d2a9a0ff5f10ae06f1df57c246ce",
+          "url": "https://github.com/asterixix/polish-academic-skills/blob/f2465eb616f1d87effee2c63f4258dfd6124be90/skills/polish-academic-repositories/SKILL.md",
+          "bytes": 20315
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "d8a121fe8b46c5571a232034b21c392313636c7d",
+          "sha256": "be9350349afd4a0b28da56a9811dd7f5cf5a78af714190af3e426ed4040785b9",
+          "url": "https://github.com/asterixix/polish-academic-skills/blob/f2465eb616f1d87effee2c63f4258dfd6124be90/.claude-plugin/marketplace.json",
+          "bytes": 8001
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "billymakes/exp",
+      "repository_id": 1455016090,
+      "commit": "0b34dbfac658e00051055c5b33b6d6ea76fe0462",
+      "tree": "ba6267eaef323202b514781d3907e18e6d77c447",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "04b26fe4ec6a5e856d0eeb557fdccc6e9f8d143352dbcd23235a51df86add07c",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "d2991ecff2532e3b03c656a686038b39e25b39e5",
+          "sha256": "c688a24276e20eb849020095ff1c41361403b2495bd412d529045287a8489deb",
+          "url": "https://github.com/billymakes/exp/blob/0b34dbfac658e00051055c5b33b6d6ea76fe0462/README.md",
+          "bytes": 19979
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d460d39a73d1203bdc02bde8fe6f05a451f14497",
+          "sha256": "33eb16e7b772581a7adcf6d3febe85413dd504d0ff56b291734b0fa3392a14c2",
+          "url": "https://github.com/billymakes/exp/blob/0b34dbfac658e00051055c5b33b6d6ea76fe0462/LICENSE",
+          "bytes": 1075
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "65c5d85537fb64c90c7a52c5a5d1ad00e14381bc",
+          "sha256": "13de2682861c2c44ae6ebfd423de6eaf3dd4c72c3b386434951f14e3d93f1ef7",
+          "url": "https://github.com/billymakes/exp/blob/0b34dbfac658e00051055c5b33b6d6ea76fe0462/SKILL.md",
+          "bytes": 29010
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "Bostickk/ggplot-publication-figures",
+      "repository_id": 1350204291,
+      "commit": "93dd3bc25a7ef096a885f54e752744803cc4812f",
+      "tree": "8d80cdeb35f2fda13a09fbfa4776872ee95ef8cf",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "a7da577772a24e46e29ece60d18e59f7c885c1ddd4b9e5262408ccc95595ee3e",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "9f94f5c7026985241da3286b0fe1303e076fb335",
+          "sha256": "bf980316524bcf1482a7681c7a13f67d59d9aeac7c4cc1268cfba400836ced9d",
+          "url": "https://github.com/Bostickk/ggplot-publication-figures/blob/93dd3bc25a7ef096a885f54e752744803cc4812f/README.md",
+          "bytes": 11806
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ef0014620351959428979c19be537944d47306fa",
+          "sha256": "319b4aaee95985b7f5fca44f97d36834706ea895378d0cfe33ef8790c6b46ed5",
+          "url": "https://github.com/Bostickk/ggplot-publication-figures/blob/93dd3bc25a7ef096a885f54e752744803cc4812f/LICENSE",
+          "bytes": 1065
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "8e4b075d1fcdcd8aeba655d598f6c167ee861188",
+          "sha256": "ce3246a92a529f622018c81192db4ede99f9a11729b8bc78e9e2aff1d485827e",
+          "url": "https://github.com/Bostickk/ggplot-publication-figures/blob/93dd3bc25a7ef096a885f54e752744803cc4812f/SKILL.md",
+          "bytes": 4354
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "cad-show/skills",
+      "repository_id": 1442205789,
+      "commit": "8b532d923d6899856fd17c29ead2f230a01a1355",
+      "tree": "ec4295c241d1f247516f2e0a2d5e070018957acb",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "42a7c08e276545a43eab6c86527342a9301b3ff8484eb8c7bde3987b2f4a3967",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "20951c5f7b8ee3dbfe803bc1ab5e50098848fe13",
+          "sha256": "feb8dc9c2e1bcf6043e7549bb0dea000ff544f68e93614e43d6ea58cb4e1e107",
+          "url": "https://github.com/cad-show/skills/blob/8b532d923d6899856fd17c29ead2f230a01a1355/README.md",
+          "bytes": 931
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "url": "https://github.com/cad-show/skills/blob/8b532d923d6899856fd17c29ead2f230a01a1355/LICENSE",
+          "bytes": 11358
+        },
+        {
+          "path": "skills/cad-show/SKILL.md",
+          "blob_sha": "24225ddb59772a640c0ae116e3e05557640f98f5",
+          "sha256": "ba7f148badb3aa32ad31807c2ff68d0f2c2bccff66d6f69abbc432a288b2ce0e",
+          "url": "https://github.com/cad-show/skills/blob/8b532d923d6899856fd17c29ead2f230a01a1355/skills/cad-show/SKILL.md",
+          "bytes": 14950
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "1aa8b684eff786ed700bee3b5133795a379e03cf",
+          "sha256": "586a45177a54a7e0acb691394ca58c71f36fb771c86935d7b20a68bba077a31a",
+          "url": "https://github.com/cad-show/skills/blob/8b532d923d6899856fd17c29ead2f230a01a1355/.claude-plugin/marketplace.json",
+          "bytes": 470
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "bd6a1393443a5d563c29ac1b87eba3db0686e804",
+          "sha256": "890e1562a3848f93b5ffe2a63edc9b2ad6204d2145c1c0d78b1eaae22abb6e8c",
+          "url": "https://github.com/cad-show/skills/blob/8b532d923d6899856fd17c29ead2f230a01a1355/.claude-plugin/plugin.json",
+          "bytes": 555
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "cassiomc1/skill-suno-premium",
+      "repository_id": 1470312612,
+      "commit": "895eadef80a05507415d463a1e2acc5e79050261",
+      "tree": "79bd39087713dd14ae80ea9ac234d01c53c021a9",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "aaac477cb73c71d835bcd9d50da4c2dd2ac27b2d678ebc7d9c901f60020c7b36",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "46dbd0681f39fd4b043f7e468549bfb8d3eb6939",
+          "sha256": "11ebd45eb074760c9d598238086902cac1f8ec31f57555602af77be3fb4eb6df",
+          "url": "https://github.com/cassiomc1/skill-suno-premium/blob/895eadef80a05507415d463a1e2acc5e79050261/README.md",
+          "bytes": 8937
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "176558a4e14484c54729e6eebe2d5e66e5844762",
+          "sha256": "0a77fabbf43fbbce24e740e57a4b8d60985c9d47d5d12d054e1d8dcbc6c7a9f9",
+          "url": "https://github.com/cassiomc1/skill-suno-premium/blob/895eadef80a05507415d463a1e2acc5e79050261/LICENSE",
+          "bytes": 1078
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "648abdad76109ea7cea7bf829b8889bab0427221",
+          "sha256": "6022097ff67403f0f2e5133519a78856aee763e835b6412fba571f6a5f9b4ce1",
+          "url": "https://github.com/cassiomc1/skill-suno-premium/blob/895eadef80a05507415d463a1e2acc5e79050261/SKILL.md",
+          "bytes": 17986
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "Ch1nYu/lykeion",
+      "repository_id": 1424067165,
+      "commit": "37fd2c0cfe9467752f7ed268c013e4c3625145c2",
+      "tree": "80241ddb12867cf3e1e4da1bad2a78f2d5af836e",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "615a58c4972c20e54b48b994ad0a92ba9ba05b6f831572024e21587e318c9fd0",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "8b28c36b3fd5951aba98893dbd88fcd74bb731ec",
+          "sha256": "d5fbf6f99ba1481f7b2779bcc09e461f67774beabd779f4e79656cc8f9e73642",
+          "url": "https://github.com/Ch1nYu/lykeion/blob/37fd2c0cfe9467752f7ed268c013e4c3625145c2/README.md",
+          "bytes": 5370
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "116c6ae5fcc003f41b1946172b3a03fff1bcb959",
+          "sha256": "e35e9b2bbc5ed4b2d442ec68c87add84365142532433a48110e856151b4c8a38",
+          "url": "https://github.com/Ch1nYu/lykeion/blob/37fd2c0cfe9467752f7ed268c013e4c3625145c2/LICENSE",
+          "bytes": 1077
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "af3e373f72d806a5e73fc867871f25a5014d64e8",
+          "sha256": "d9064ef3aba84640b8c9183daf719435e358f740523bbc63df49c87c602d7487",
+          "url": "https://github.com/Ch1nYu/lykeion/blob/37fd2c0cfe9467752f7ed268c013e4c3625145c2/SKILL.md",
+          "bytes": 1573
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "5ea6934907feb66d839ddb955bced5a836b411a8",
+          "sha256": "408f5522f24b6610b38d8c077254a693bc9b1e3616cd776593b1e8dd0e6f7250",
+          "url": "https://github.com/Ch1nYu/lykeion/blob/37fd2c0cfe9467752f7ed268c013e4c3625145c2/package.json",
+          "bytes": 502
+        },
+        {
+          "path": "docs/workflow.md",
+          "blob_sha": "5f259376a1a989f59186fa4292d391de56729d6b",
+          "sha256": "efc914e2722eb9c7c2fcdcb1f0a7993ae2758d39c3807f56aa4300b3df71e42f",
+          "url": "https://github.com/Ch1nYu/lykeion/blob/37fd2c0cfe9467752f7ed268c013e4c3625145c2/docs/workflow.md",
+          "bytes": 13993
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "Christopher-Schulze/MailCLI",
+      "repository_id": 1344821575,
+      "commit": "278d334ad8e75664db3da05f70a3f7bd115ad1be",
+      "tree": "5eed62ecf9537d070322c47f1071c5b4f6f7fbe5",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "c5117bc67265ef454be8e9a93dcfe60f790cbb790630ed52f248c7ebc513e818",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "a8730f211bd12e3f7bc215299ca8e2c649552f90",
+          "sha256": "60c40fd54cff263c0c2d0295f637c9439be09f09af60b7f04ab02e469c0090a4",
+          "url": "https://github.com/Christopher-Schulze/MailCLI/blob/278d334ad8e75664db3da05f70a3f7bd115ad1be/README.md",
+          "bytes": 36594
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "922078f85a17c4a0b09fb73fb8accd7b537fc2ff",
+          "sha256": "452bcf6aba3e915911d2e1ad59397d5754ceff66fec318fd8527ada13c217b40",
+          "url": "https://github.com/Christopher-Schulze/MailCLI/blob/278d334ad8e75664db3da05f70a3f7bd115ad1be/LICENSE",
+          "bytes": 1076
+        },
+        {
+          "path": "skills/mailcli-linux/SKILL.md",
+          "blob_sha": "0a1ad56b7e2f7276508a11a6fa770d9a9452b16f",
+          "sha256": "10ea6d96b56e1c0637d11bea05ac9b6ebc08adf3ed9142fa049500b5dd37f327",
+          "url": "https://github.com/Christopher-Schulze/MailCLI/blob/278d334ad8e75664db3da05f70a3f7bd115ad1be/skills/mailcli-linux/SKILL.md",
+          "bytes": 4158
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "CurtisTong/nebis",
+      "repository_id": 1479023922,
+      "commit": "380abcd6ef50526d0b2cc32931c919580086d38e",
+      "tree": "11d9afc2737d5427069c961a0762090add6b2a7d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "b742151dd423231238a11350fd6d8882d44d0e1b24fbd99352ca549cadcbe387",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "e9f0d64d108d46365ae578717bfef1d945d56f4a",
+          "sha256": "4267237b8413ad46a6e0fb59e1ec763f7706eb885785a9fb923f278bcf3c2146",
+          "url": "https://github.com/CurtisTong/nebis/blob/380abcd6ef50526d0b2cc32931c919580086d38e/README.md",
+          "bytes": 49635
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "36bae908cc96482ccfd33d147f7800deb75ab522",
+          "sha256": "79f5609a7547dc6677c20e5d8ec7fd8b9f6d309a3c924622309f942b3072ef63",
+          "url": "https://github.com/CurtisTong/nebis/blob/380abcd6ef50526d0b2cc32931c919580086d38e/LICENSE",
+          "bytes": 1075
+        },
+        {
+          "path": "packages/skill/skills/nebis/SKILL.md",
+          "blob_sha": "eea767b69abac315659e66e6ab043167ae43578b",
+          "sha256": "5f62ba176ed27fed3e4da3a4b79540afc6f9e549b209aafdb910a02318924c85",
+          "url": "https://github.com/CurtisTong/nebis/blob/380abcd6ef50526d0b2cc32931c919580086d38e/packages/skill/skills/nebis/SKILL.md",
+          "bytes": 9345
+        },
+        {
+          "path": "packages/skill/package.json",
+          "blob_sha": "ceb8a54dc8d1c53f23d0aeae0ca43f91903c925f",
+          "sha256": "7984f41d6e5ec27eca452d6112a465d99d851d063aaa38c7a455808ec751bb93",
+          "url": "https://github.com/CurtisTong/nebis/blob/380abcd6ef50526d0b2cc32931c919580086d38e/packages/skill/package.json",
+          "bytes": 748
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "dancingteeth/unified-code-review",
+      "repository_id": 1311529044,
+      "commit": "adad936da1c0536e0d9bd144d2feeb10bba79c67",
+      "tree": "c896a7752e40b98c3c204a84d66adefe08562c8e",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "b9a416d8e92dc435398da471963cd98d7e1d8cf5f76e2eef0c3d493c95ff75fa",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "42f115d69a8c782b29e6e7caa56ef55da78507ba",
+          "sha256": "5131a31ffaad02b25076d35269276e3b39dc138d0f3db3fb9b2b3f646a1a44b9",
+          "url": "https://github.com/dancingteeth/unified-code-review/blob/adad936da1c0536e0d9bd144d2feeb10bba79c67/README.md",
+          "bytes": 7299
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "22c67feda5675cb185b57a50985957ac90e8cba0",
+          "sha256": "db7594b6f3ac5e6fe87605a5aeaffa8d970d29ba8311984b319f39b60d63ef36",
+          "url": "https://github.com/dancingteeth/unified-code-review/blob/adad936da1c0536e0d9bd144d2feeb10bba79c67/LICENSE",
+          "bytes": 1084
+        },
+        {
+          "path": "skills/unified-code-review/SKILL.md",
+          "blob_sha": "f2557d0fe567837ae7c8e1c240a4d780788d1258",
+          "sha256": "0eb11a5121a4fd90445c56057574f1dc63723b190ffa5f52acff8c686425c9a0",
+          "url": "https://github.com/dancingteeth/unified-code-review/blob/adad936da1c0536e0d9bd144d2feeb10bba79c67/skills/unified-code-review/SKILL.md",
+          "bytes": 37949
+        },
+        {
+          "path": "plugin.json",
+          "blob_sha": "708ed57aed43e4000608fa80f9112a1a6a22036c",
+          "sha256": "37bf24a3e18233f912eed4e519a6fcfadceace2ede7a329f0801403e936c9e22",
+          "url": "https://github.com/dancingteeth/unified-code-review/blob/adad936da1c0536e0d9bd144d2feeb10bba79c67/plugin.json",
+          "bytes": 613
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "DannylydST/sorftime-data-cli",
+      "repository_id": 1324643388,
+      "commit": "3699d5847ac672def25a7bf1f8887bbbc3740b1b",
+      "tree": "e7a34b09a8b1dd549da5b527c6d2f9fc8f1ebee4",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6c9463671f3f20c98dbe2c1cfd81b2d3ec00380a8b52814eaa6648dd188b52b9",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "85b9e573d9855efd43bb83b1c21ebc010c86d700",
+          "sha256": "35276c51442e8d042f2e28fce3ae80f884cc8f30fa46b0fa9377e5aefc4920eb",
+          "url": "https://github.com/DannylydST/sorftime-data-cli/blob/3699d5847ac672def25a7bf1f8887bbbc3740b1b/README.md",
+          "bytes": 19829
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "879ed9ae43db94d1200e2cd97e20ffa4dd93ad63",
+          "sha256": "0a7eee9e6212020c56b877c76c981ba5836e40bad63320b63952467d115e86bb",
+          "url": "https://github.com/DannylydST/sorftime-data-cli/blob/3699d5847ac672def25a7bf1f8887bbbc3740b1b/LICENSE",
+          "bytes": 1095
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "746fb0b8d1ab685d16f2932d5751402b94013f02",
+          "sha256": "b0b754cfaf5601bbbc1aab7a1d16c6d5ca12a64865b92ee0faeb772aa660c2a1",
+          "url": "https://github.com/DannylydST/sorftime-data-cli/blob/3699d5847ac672def25a7bf1f8887bbbc3740b1b/SKILL.md",
+          "bytes": 32096
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "dhls201/pdb-select",
+      "repository_id": 1422142833,
+      "commit": "6c114ad2fa6f288711b12ae7ec009cafdfa02afd",
+      "tree": "1956ebc08cbe425378e23d8777c237134ecd9109",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "ee752a660dc46a76dc9715f80049378c49c640182ecbcf4d00adb5338af052dc",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "30356d30584d5b926d7ee0545c80ff8160f942dd",
+          "sha256": "aefbb3eeb325a36c2a0153e8fc5e3ca6a888da70371ccc4162278146d99683e6",
+          "url": "https://github.com/dhls201/pdb-select/blob/6c114ad2fa6f288711b12ae7ec009cafdfa02afd/README.md",
+          "bytes": 11584
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "220a2c6d66e8b076c62b696de53e1cd54777aea9",
+          "sha256": "a38ea8d3f5963dadddce43ee826c7fbf1b4b7b3bce47c739b5f38544911f407e",
+          "url": "https://github.com/dhls201/pdb-select/blob/6c114ad2fa6f288711b12ae7ec009cafdfa02afd/LICENSE",
+          "bytes": 1077
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "6e1abdca6499749eb0c197dcf0c1ac98c17ddf92",
+          "sha256": "2128fea6108c814c5ecca0a88c87ff65e8779f1b855232fac5b25701b861a787",
+          "url": "https://github.com/dhls201/pdb-select/blob/6c114ad2fa6f288711b12ae7ec009cafdfa02afd/SKILL.md",
+          "bytes": 7780
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "dungnotnull/saline-intrusion-coastal-farming-agent-skill",
+      "repository_id": 1307256140,
+      "commit": "8001287d4351b6d07c3e5f1f95d8aebb4b9ca7e8",
+      "tree": "b5654da8416c0722ab1e896fe31c453aee7975ee",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "dbd4f10352b056c2315415c7a79f123e4167a7444f263abf477faf41d0d53a16",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "56a8d29777ae19c63dc8884c075f6ea4f1a8eff1",
+          "sha256": "079d95fd69a25a5280056e2e16bda06dea7e33b30268444f5b4d38958b2251bf",
+          "url": "https://github.com/dungnotnull/saline-intrusion-coastal-farming-agent-skill/blob/8001287d4351b6d07c3e5f1f95d8aebb4b9ca7e8/README.md",
+          "bytes": 10474
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "bb485ce14bb789ef1b03dfd40245bcc708046570",
+          "sha256": "37e27e638b37aecd08bdec1d92dc6809f2626bb5bab7f6b3022b5689b4a04229",
+          "url": "https://github.com/dungnotnull/saline-intrusion-coastal-farming-agent-skill/blob/8001287d4351b6d07c3e5f1f95d8aebb4b9ca7e8/LICENSE",
+          "bytes": 1102
+        },
+        {
+          "path": "saline_skill/registry.py",
+          "blob_sha": "79d265ca4872629dc8e93810a2ee4d025d6efcfa",
+          "sha256": "3bdf3d6e05050da80ef6d4f7a5b5908a4f6c86fb236f9b6aa48c0a6ac219c3aa",
+          "url": "https://github.com/dungnotnull/saline-intrusion-coastal-farming-agent-skill/blob/8001287d4351b6d07c3e5f1f95d8aebb4b9ca7e8/saline_skill/registry.py",
+          "bytes": 4621
+        },
+        {
+          "path": "saline_skill/agents/registry_init.py",
+          "blob_sha": "cd7b9fe317ea4f53d9e15b8453decaa21cbf16dd",
+          "sha256": "76863337832f68fd040303c611ce17d9d8156aacc082dd690f25565afa59ae92",
+          "url": "https://github.com/dungnotnull/saline-intrusion-coastal-farming-agent-skill/blob/8001287d4351b6d07c3e5f1f95d8aebb4b9ca7e8/saline_skill/agents/registry_init.py",
+          "bytes": 1108
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "1f101cf71307e1e2cdb64e0a1ee63f5624ef37d9",
+          "sha256": "97228489de05dec831f3b288d06a4a5f6edc2124b64d0900868ffcd21263a68f",
+          "url": "https://github.com/dungnotnull/saline-intrusion-coastal-farming-agent-skill/blob/8001287d4351b6d07c3e5f1f95d8aebb4b9ca7e8/SKILL.md",
+          "bytes": 10804
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "EduardoFazolo/sharedthink",
+      "repository_id": 1474967967,
+      "commit": "6cedf8a7654d3213279827f89d85edff5ee5a584",
+      "tree": "2e47147dbde47bb794dd5e7424c200a8ef9c9c59",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "0bbbfc5d8b2edb0b64787bae7f27c5bfd15b2a5ac9f79cbfff9973dc0cacc114",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "a36581cac3aa7a7beb35bfb361e0fdf8574931b3",
+          "sha256": "6e878859661817da4a3437e79081ed9a122c12d4576d990c93f53507bc31ceac",
+          "url": "https://github.com/EduardoFazolo/sharedthink/blob/6cedf8a7654d3213279827f89d85edff5ee5a584/README.md",
+          "bytes": 20672
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "896f21a9c9e7e0e428605b2e288f45c84601602b",
+          "sha256": "0343a6c1c3e33e9cb1d1453b629c237c699e9446276516b4c832ebc92d142457",
+          "url": "https://github.com/EduardoFazolo/sharedthink/blob/6cedf8a7654d3213279827f89d85edff5ee5a584/LICENSE",
+          "bytes": 4214
+        },
+        {
+          "path": "cli/sharedthink.mjs",
+          "blob_sha": "bccad33b2ec7153146ee93696f2e73d211312522",
+          "sha256": "c1c2e9615c12ffd0ed797c64854bf290ba293c58dce4691e5fcc885af960245e",
+          "url": "https://github.com/EduardoFazolo/sharedthink/blob/6cedf8a7654d3213279827f89d85edff5ee5a584/cli/sharedthink.mjs",
+          "bytes": 72610
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "99079a8bdcb5f559d6085945c0a032a591c64c73",
+          "sha256": "84cc80c122becc99737900cd3a644f2b7e2566db9fa912245a42817523e411e2",
+          "url": "https://github.com/EduardoFazolo/sharedthink/blob/6cedf8a7654d3213279827f89d85edff5ee5a584/package.json",
+          "bytes": 842
+        },
+        {
+          "path": "SECURITY.md",
+          "blob_sha": "992c3829c7ea47e1a1d1f6f4dc7d3cf992b4bba2",
+          "sha256": "3c9a53e06f8d9e57b480ab113d0b6242d0950a70a48cab5c5dbf038a6ca4a33b",
+          "url": "https://github.com/EduardoFazolo/sharedthink/blob/6cedf8a7654d3213279827f89d85edff5ee5a584/SECURITY.md",
+          "bytes": 4909
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "emskills-mcp/em-skills",
+      "repository_id": 1347491866,
+      "commit": "a7b65c656aea4cc8f2953a65491b9a9adb60f56f",
+      "tree": "5d7fc36f305c56aa79b87c15cb89b5bf1cce1c2a",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "8a77b0c8ce89ec7fe5f80cc5a306f3a148f60aadec283121ff515fdfe50650e6",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "7db4316d4e517af154634b950870a054f4d42624",
+          "sha256": "0469624c51a08d0dfa47913c35dbc11ab9a32efa9c6a15837553b0917c7a9def",
+          "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/README.md",
+          "bytes": 6056
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ac5205905bd5f95c8801dc983a51226a6e4693ee",
+          "sha256": "2558ff6b72ec93f134f704b607f95ba701d0de366fe9bb67d57783a20651bd13",
+          "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/LICENSE",
+          "bytes": 1069
+        },
+        {
+          "path": "scripts/validate_skills.py",
+          "blob_sha": "53f50408b67f6f251b88c40933d77c5869bdecfc",
+          "sha256": "899cc1f6f08e2d4403aa1c60fc6e8ec11ea5c2c329ea9a21fd4ff4cc104d98e5",
+          "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/scripts/validate_skills.py",
+          "bytes": 11253
+        },
+        {
+          "path": "skills/cryo2d-classify/SKILL.md",
+          "blob_sha": "aca8b97a985f80b2a44b56b8ef90b69be4dae9ec",
+          "sha256": "0fbb3d8f9e1eb0db9936328df4c91fc1e7fbdeb7bb1a6a8e1cd64275b081002c",
+          "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/skills/cryo2d-classify/SKILL.md",
+          "bytes": 2049
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "eranw2000/plain-english-skills",
+      "repository_id": 1352207425,
+      "commit": "d55ea53c68998a3a890881bf19033099e0ec186c",
+      "tree": "cad64f9808880bfcd90a294a65d9dd590dccfa73",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "36dcb326914c3415bf99403e4fcf25948732e5783a035304ba94b956ab228c9e",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "b536422c35ad86c74165338b641c14e43f2d84e0",
+          "sha256": "70498e1161b15c3bba7c5831846f205661dd24919144a65b31d8f0cb41f40fe3",
+          "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/README.md",
+          "bytes": 7023
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "3df3a8aadf5db99adc603da584690fc9abf4904a",
+          "sha256": "2ae06c128dc8c1097488213c7154243e2347cef74578d55721f0e364846bbfee",
+          "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "document-accessibility/SKILL.md",
+          "blob_sha": "b0f1eed979e594dac6f1fbcdd9eaa00722ea3874",
+          "sha256": "fc9828491a98f66b8adbdc3e7cb330ac0c4fe9fb456c81fc22b2309af3a14e3d",
+          "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/document-accessibility/SKILL.md",
+          "bytes": 6614
+        },
+        {
+          "path": "write-in-ste/dictionary/README.md",
+          "blob_sha": "40d95addb520695eff8c8e7ba07b842d5b9d79aa",
+          "sha256": "a5a3dabd265567c939c44e2630d36783f855c0c5b473c1cdb219b7bedc85f704",
+          "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/write-in-ste/dictionary/README.md",
+          "bytes": 3933
+        },
+        {
+          "path": "write-in-ste/dictionary/not_approved.txt",
+          "blob_sha": "941754a37c7d615bad674fa6c42dd75f7debba5a",
+          "sha256": "dba418c6fce5d8e98ebc674d7b2de82f03b7d4e20592332ce2b260d5eba97775",
+          "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/write-in-ste/dictionary/not_approved.txt",
+          "bytes": 3660
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "FeliksMaks/OpenSCAD-Printable_Skill",
+      "repository_id": 1479859609,
+      "commit": "3ccdd8cb52b759a9d92b3798ad1497dae3197547",
+      "tree": "a7367bd85fb98fc5df8c3bd8c246de39a731ab8b",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "3535ceca8fedb0a1962f4cfa2195c02ca23076fbbbc461ec57633bb3178e87d7",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "e9003bda3726f6bb4603615324a42be57dfe42df",
+          "sha256": "7c192ea2ef8ddfc921ec46a0d98c012e126f755692d221d332d3d91cc27521c6",
+          "url": "https://github.com/FeliksMaks/OpenSCAD-Printable_Skill/blob/3ccdd8cb52b759a9d92b3798ad1497dae3197547/README.md",
+          "bytes": 4256
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "07ee3a0c7ba3b2578d72a4221d8bb3d22b460243",
+          "sha256": "3735f9b010ee24215c7d949944425a709c570a8718b157342e50ca3d28ddfb3a",
+          "url": "https://github.com/FeliksMaks/OpenSCAD-Printable_Skill/blob/3ccdd8cb52b759a9d92b3798ad1497dae3197547/LICENSE",
+          "bytes": 1087
+        },
+        {
+          "path": "skills/openscad-printable/SKILL.md",
+          "blob_sha": "b1ecd9bcbcd32fa43e225821069b0899823b0ef5",
+          "sha256": "c7baaf683e94ae6f5aad55eeef5775616d95522f869207bd51f3c36689089e87",
+          "url": "https://github.com/FeliksMaks/OpenSCAD-Printable_Skill/blob/3ccdd8cb52b759a9d92b3798ad1497dae3197547/skills/openscad-printable/SKILL.md",
+          "bytes": 6155
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "fholz-allplan/allplan-agent-skills",
+      "repository_id": 1479702078,
+      "commit": "6e98dfac1ff6c2963bd405369892edd9144dd959",
+      "tree": "5aad5d35d57f55e917c89a832285b5e63b140d08",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6267dcbcce45276c4edf93c83121f4b077302132524ab434a2c738a6b6306b2e",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "69412550f99e23cb3b32f7e48456c8c8266ba787",
+          "sha256": "1bc8e028102e5a10d3b0ff736bac6d286fbf95d3fc102b00f448af8224c3a24c",
+          "url": "https://github.com/fholz-allplan/allplan-agent-skills/blob/6e98dfac1ff6c2963bd405369892edd9144dd959/README.md",
+          "bytes": 3589
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "167fc280474fd1fd7156b4dab957c26d83476da2",
+          "sha256": "104c43fa56f239811229f65cf0d784b207113eed09e49dc8b490b08d66579f4f",
+          "url": "https://github.com/fholz-allplan/allplan-agent-skills/blob/6e98dfac1ff6c2963bd405369892edd9144dd959/LICENSE",
+          "bytes": 1069
+        },
+        {
+          "path": "skills/allplan-interactive-pythonparts/SKILL.md",
+          "blob_sha": "1b8b0c57f70bf3e0aecddeb8711495b9cc5b9d78",
+          "sha256": "c8c301ad80782271ed873363ed6a91ba41ae547995990bdae3fc035002b2e181",
+          "url": "https://github.com/fholz-allplan/allplan-agent-skills/blob/6e98dfac1ff6c2963bd405369892edd9144dd959/skills/allplan-interactive-pythonparts/SKILL.md",
+          "bytes": 7927
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "grimoire-rs/grimoire-vscode",
+      "repository_id": 1297942573,
+      "commit": "188f8fa3c7b53d11c7f6c9283330080fb7954bff",
+      "tree": "fdeb4a19117900e8da0d24f2b3525e99003646bf",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "c4e1538808ecb2d375466d45e21575e59513a8a6e859163dac72bf99bd43ff09",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "6742f0ce09151adac265cc6aa1add4322dd92508",
+          "sha256": "a1f1a2a29924ed024771d7f9cee9183de453377ba92e2103ecb0310ba04049ee",
+          "url": "https://github.com/grimoire-rs/grimoire-vscode/blob/188f8fa3c7b53d11c7f6c9283330080fb7954bff/README.md",
+          "bytes": 17748
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "7efd052f60f76e1788fc28378a59cabc95940b8e",
+          "sha256": "6fcdfefa06ae4e80a1ea2c37e92e86f8aa1dd17415b4b108462ed4ca17b30b1b",
+          "url": "https://github.com/grimoire-rs/grimoire-vscode/blob/188f8fa3c7b53d11c7f6c9283330080fb7954bff/LICENSE",
+          "bytes": 11317
+        },
+        {
+          "path": "src/catalog.ts",
+          "blob_sha": "b6426d5b93fa497397fc6c6a49af7f22e2cf40fc",
+          "sha256": "e8c70a84ab1717eee1374b20d748e29ff303175789d5562395498be7f38cba1e",
+          "url": "https://github.com/grimoire-rs/grimoire-vscode/blob/188f8fa3c7b53d11c7f6c9283330080fb7954bff/src/catalog.ts",
+          "bytes": 27270
+        },
+        {
+          "path": "src/installer.ts",
+          "blob_sha": "8d430462a34bf9e6b716019b61bdebcb8d61dc43",
+          "sha256": "26c83f237df241866ab22a4e8737b69a7588910d4711cf7116e5f669885d0c3f",
+          "url": "https://github.com/grimoire-rs/grimoire-vscode/blob/188f8fa3c7b53d11c7f6c9283330080fb7954bff/src/installer.ts",
+          "bytes": 14558
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "c185e392c7d4da416b2077628e05cc0ff5f7c2fa",
+          "sha256": "3bb8ca0ac16669e67b0686946667bb5852a619ef13cf00059413afcea9b8bdbc",
+          "url": "https://github.com/grimoire-rs/grimoire-vscode/blob/188f8fa3c7b53d11c7f6c9283330080fb7954bff/package.json",
+          "bytes": 12706
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "grundmanise/agentx",
+      "repository_id": 1371469357,
+      "commit": "abf16d43675a263a65e71fa190d08338a1484971",
+      "tree": "8c571b84800de7a513bbbd300ea299b871135eec",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "afe9ab8d622dfb9901f8bf2d8cba6c8f6296064a35905516efffe3ffe29e527e",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "ab7c84cd7f35305838da128f777a75a2b75971f7",
+          "sha256": "47b8c54c3c9c914481e5671281f89b14d6ebdb30f4baab09e337cc2668978b79",
+          "url": "https://github.com/grundmanise/agentx/blob/abf16d43675a263a65e71fa190d08338a1484971/README.md",
+          "bytes": 4623
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "caa8dbeb32a35d84e9918deeba7bca5e810c10ec",
+          "sha256": "90e237920a56372acbdafdaa054659f0fcdf7b15045210439b764e57c213267b",
+          "url": "https://github.com/grundmanise/agentx/blob/abf16d43675a263a65e71fa190d08338a1484971/LICENSE",
+          "bytes": 11347
+        },
+        {
+          "path": "apps/cli/internal/scan/discover.go",
+          "blob_sha": "e456e0c85a22ef377b7ef454538dbbfdb852a382",
+          "sha256": "0990d55b884cb279975eb51cd1679d969d2c620f805ab1c6295b0df09863b361",
+          "url": "https://github.com/grundmanise/agentx/blob/abf16d43675a263a65e71fa190d08338a1484971/apps/cli/internal/scan/discover.go",
+          "bytes": 4976
+        },
+        {
+          "path": "packaging/homebrew/agentx-cli.rb",
+          "blob_sha": "efca1150547ccd7c7f452dc813adea9998699a30",
+          "sha256": "1c747efe80999fb45c1c9a4cfa5a7472417f603b5c6d868483ac4c76311b1969",
+          "url": "https://github.com/grundmanise/agentx/blob/abf16d43675a263a65e71fa190d08338a1484971/packaging/homebrew/agentx-cli.rb",
+          "bytes": 1390
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "hraness/coral",
+      "repository_id": 1478537484,
+      "commit": "91a66312e588adf39964a52ed270516bcd014214",
+      "tree": "15f9db90a125f94650b9264eec6d1680d12dd511",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "ae01dc3d5af1596d0677fac2a3b5d368abe2a6fb2470dc155381ffc220348981",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "79a24387aba2317701e87e033bb83f21d6756615",
+          "sha256": "76c22832de1fc1f7ded52c00710b63a39800b59704f6e9b07f75aa92cced1ed6",
+          "url": "https://github.com/hraness/coral/blob/91a66312e588adf39964a52ed270516bcd014214/README.md",
+          "bytes": 8438
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "dcc857020cc929521cfb03da24e47777f9b9e71a",
+          "sha256": "fa7d249dcd800e7faa648a60289865073d8819d477ab3f5edcd626345160d452",
+          "url": "https://github.com/hraness/coral/blob/91a66312e588adf39964a52ed270516bcd014214/LICENSE",
+          "bytes": 1077
+        },
+        {
+          "path": "apps/sponge/SKILL.md",
+          "blob_sha": "b25be81299fd9026ab06edbb74fa55022e9709df",
+          "sha256": "b001f227d1d1e9fe90eb7679cc9b3066b2c03504934df94cb0fe1d0835eb2492",
+          "url": "https://github.com/hraness/coral/blob/91a66312e588adf39964a52ed270516bcd014214/apps/sponge/SKILL.md",
+          "bytes": 14971
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "inayan60/hermes-skill-manager",
+      "repository_id": 1447310743,
+      "commit": "6c1a35bcdfb6fbaecc184e447d7584cfbd737c13",
+      "tree": "488bbb040033313a420bf784411bdbc54131b24a",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "45c747932328b85db12c6b721b4cd6d32dc95b3aaba48d438f4f9d484d196742",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "187ff88d442e539f06d5622e24fd2b907e621706",
+          "sha256": "1db6593f28a399eeff59488a79f68a3e9a0ce8d5f02df300b9f278e70370afef",
+          "url": "https://github.com/inayan60/hermes-skill-manager/blob/6c1a35bcdfb6fbaecc184e447d7584cfbd737c13/README.md",
+          "bytes": 8716
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a35d2d0555b7533c07c43e8c8ea9abc39df8e47d",
+          "sha256": "36f4c788ffe4c8539e053554a5bf9ae401f57d72cf40c554609e8a8a5c9234ad",
+          "url": "https://github.com/inayan60/hermes-skill-manager/blob/6c1a35bcdfb6fbaecc184e447d7584cfbd737c13/LICENSE",
+          "bytes": 1065
+        },
+        {
+          "path": "dashboard/plugin_api.py",
+          "blob_sha": "9eb076eedc269cac733a096349c996ef5a984131",
+          "sha256": "2f909e9633b9a4cb10088f541f1df1f8e90474f1f749d761248b7536151fa572",
+          "url": "https://github.com/inayan60/hermes-skill-manager/blob/6c1a35bcdfb6fbaecc184e447d7584cfbd737c13/dashboard/plugin_api.py",
+          "bytes": 40138
+        },
+        {
+          "path": "plugin.yaml",
+          "blob_sha": "47f5fc18ebc98d1e05d5a843dbcfdf6137399130",
+          "sha256": "53a8307f85dfb656ec10765d2a37d9bd1d6dc730eece60a26c5bed1bb0608b6f",
+          "url": "https://github.com/inayan60/hermes-skill-manager/blob/6c1a35bcdfb6fbaecc184e447d7584cfbd737c13/plugin.yaml",
+          "bytes": 295
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "ivanviragine/magoo-pr",
+      "repository_id": 1478346711,
+      "commit": "5cb6ab417d31bccdf0770ed4cf1d2c737f972e47",
+      "tree": "bb5d401d06e9997fedaae9c944ecc0ac083fdfdb",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "f62608595057334fd2b4455a2c10c286cfdbab73663c5610e94a42bc2d78b965",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "97dd020c12276fbc94d2730a7f30721501abe2e1",
+          "sha256": "2b5f6d4f25a806639ef0294a262cdb231883da19a077d02e362f2ec9cc307fb9",
+          "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/README.md",
+          "bytes": 5954
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "912c1cd9c018d7495aa578616a5902d31bb0d13e",
+          "sha256": "dc1009ddde719397a905dfa3983ef32a1dbb682e83c7a09657ed196d37fb133d",
+          "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/LICENSE",
+          "bytes": 1070
+        },
+        {
+          "path": "src/magoo/skill/SKILL.md",
+          "blob_sha": "2a86a689020e1ebfae3d65669253d126c510c842",
+          "sha256": "0f01426a862042c152597aa9b417c1adc8af674aaa4643e6201a4130ec23ad11",
+          "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/src/magoo/skill/SKILL.md",
+          "bytes": 6186
+        },
+        {
+          "path": "src/magoo/skill/magoo-recipe/SKILL.md",
+          "blob_sha": "5cad922657ff26d62f84e4726d1b2b4da0fe1f09",
+          "sha256": "fc59e21ee9ef1038ea6dad24706384522ad67627bb16bcac42824eb720a843b6",
+          "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/src/magoo/skill/magoo-recipe/SKILL.md",
+          "bytes": 7898
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "a7755f3dfd3b2738089ad34521ed3fae19128f3a",
+          "sha256": "0b25103962d20bb4a01721dfdc675a31c2d48be41e4133258466d625d74bfc35",
+          "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/pyproject.toml",
+          "bytes": 2912
+        },
+        {
+          "path": "docs/trust-and-isolation.md",
+          "blob_sha": "b977c42a1deb9e69c9b97e37f17deda33cd708f2",
+          "sha256": "94f5eecfa5bbca32b4f589437479806351a208ac7e529cd388e02dd9dbb3c4bd",
+          "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/docs/trust-and-isolation.md",
+          "bytes": 3579
+        }
+      ],
+      "reference_count": 6,
+      "distinct_blob_fetches": 6,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "jaemk/mind",
+      "repository_id": 1272866323,
+      "commit": "9b63abb4cf88474890e766c229ac8b978da66877",
+      "tree": "ef75b93d958ff265d33167bbbd3d0799a4aba5e8",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "92827360f3411b1ad1f34661c8944e543af7ee8bfc8b9dfc6a846e38ef68229d",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "7bbf4f79f14292068f2bd81f819bc1937d170fc2",
+          "sha256": "8c8a63f4134380529d26f2b24c2b6ef534fb7bf281e0464106858c34628c42d0",
+          "url": "https://github.com/jaemk/mind/blob/9b63abb4cf88474890e766c229ac8b978da66877/README.md",
+          "bytes": 5574
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "81331a3da2879e9f6777c3d8b1cd17fe0f6e291a",
+          "sha256": "945ddedf6f4ae27c552c24a391ba84db794de1ebcb994bed1e99fdf53253608f",
+          "url": "https://github.com/jaemk/mind/blob/9b63abb4cf88474890e766c229ac8b978da66877/LICENSE",
+          "bytes": 1071
+        },
+        {
+          "path": "src/commands/review.rs",
+          "blob_sha": "50055ca3549221c51eb305ae19ccd1f69cb5c36e",
+          "sha256": "ff45dabba2f51acb39b8114a3332a0853ffdf2732e21ed3a1d260d7c3890203b",
+          "url": "https://github.com/jaemk/mind/blob/9b63abb4cf88474890e766c229ac8b978da66877/src/commands/review.rs",
+          "bytes": 4502
+        },
+        {
+          "path": "Cargo.toml",
+          "blob_sha": "ec46a52ccd462fe4e16838786ad6cb3ab95b7557",
+          "sha256": "ad61cd5a6f542db084084c5d12139ce0f260fdea8c13a5d22a06151ccd05180f",
+          "url": "https://github.com/jaemk/mind/blob/9b63abb4cf88474890e766c229ac8b978da66877/Cargo.toml",
+          "bytes": 3617
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "JairoTorregrosa/spinecord",
+      "repository_id": 1467024635,
+      "commit": "8c38536c7d5a6378343d8b5fa7b2d6ed45ecce89",
+      "tree": "0a1dd03a6862e34ec02c873ba8470ac8433639d2",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "a6ac3b4110f4284f4b13337d9cf08a9665c74adcfb16ad4fd4f496ddccfd3ce1",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "833259922678f037cb966075d18a2eace380e142",
+          "sha256": "230799555d98a01a5261eda63f4eb43518bd947bd545202378ffaacf8d883b08",
+          "url": "https://github.com/JairoTorregrosa/spinecord/blob/8c38536c7d5a6378343d8b5fa7b2d6ed45ecce89/README.md",
+          "bytes": 3528
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "07b51b8af6e2f29892157f0ef8c3bb10c263697b",
+          "sha256": "9f2d72b225a6abb9d44157dd3246e1a566ec4c0f06793e7333590a16bb5cf9e9",
+          "url": "https://github.com/JairoTorregrosa/spinecord/blob/8c38536c7d5a6378343d8b5fa7b2d6ed45ecce89/LICENSE",
+          "bytes": 1073
+        },
+        {
+          "path": ".claude/skills/robot-twin/SKILL.md",
+          "blob_sha": "cdfab0f9be51b3b3e6f8787cb53cdfdc7db43557",
+          "sha256": "962e66beb1e98774ce92d8edc4e0290749f6d8a2334b6ee377150ea2353fe85d",
+          "url": "https://github.com/JairoTorregrosa/spinecord/blob/8c38536c7d5a6378343d8b5fa7b2d6ed45ecce89/.claude/skills/robot-twin/SKILL.md",
+          "bytes": 19567
+        },
+        {
+          "path": "apps/twin-view/meshes/ATTRIBUTION.md",
+          "blob_sha": "479ac7529ca5aa69063beedcdcc7f657448020c7",
+          "sha256": "423f9d57752863b23597662da876bff1ce7f0aca044f758b298a5a3a23f2c322",
+          "url": "https://github.com/JairoTorregrosa/spinecord/blob/8c38536c7d5a6378343d8b5fa7b2d6ed45ecce89/apps/twin-view/meshes/ATTRIBUTION.md",
+          "bytes": 7749
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "jg-abreu/professor-ingles",
+      "repository_id": 1480038690,
+      "commit": "8ea0f8bc195871a69befec2f55b0251fc51b1a44",
+      "tree": "af6eaef6b6c6e6dd60c0c32b51808fd1f57ce636",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "f1aafeb1bba011639877a06ff7dd01be5c893b91702b0aa36da0f2213b4f6402",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "31d5e49cf68fb2e7f15669ee17071510eb512d6e",
+          "sha256": "337ef2706c9df2b916af260c00b797ee8476686b620f34c072021452ab494f52",
+          "url": "https://github.com/jg-abreu/professor-ingles/blob/8ea0f8bc195871a69befec2f55b0251fc51b1a44/README.md",
+          "bytes": 11560
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ec480ebc5f5ed9735e0d31c447e1630e4a570a2a",
+          "sha256": "70551d855975696adfe3aa7c737b0a358533b570b5c804a8b2bfb83c0c4f204b",
+          "url": "https://github.com/jg-abreu/professor-ingles/blob/8ea0f8bc195871a69befec2f55b0251fc51b1a44/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "skills/professor-ingles/SKILL.md",
+          "blob_sha": "3015a3507985ac8c579fe49e41755a683f633e4a",
+          "sha256": "efa1d485facfc2e3312af0775f9bfba6f6de2ad715280724094b7b70c8d85c87",
+          "url": "https://github.com/jg-abreu/professor-ingles/blob/8ea0f8bc195871a69befec2f55b0251fc51b1a44/skills/professor-ingles/SKILL.md",
+          "bytes": 15664
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "0dca6a0341f111a278920fef2f5665bba5394e39",
+          "sha256": "20ac807b4e8f15bc086ad1deae609e82a029086eaf6c6a930bad979f8a7dec5d",
+          "url": "https://github.com/jg-abreu/professor-ingles/blob/8ea0f8bc195871a69befec2f55b0251fc51b1a44/.claude-plugin/marketplace.json",
+          "bytes": 392
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "0920cf3fc7e677e4dc4af4f52a85316142453560",
+          "sha256": "726d2b2522e219bc4e689ed113b58a751840272b892cce644da32d387713addf",
+          "url": "https://github.com/jg-abreu/professor-ingles/blob/8ea0f8bc195871a69befec2f55b0251fc51b1a44/.claude-plugin/plugin.json",
+          "bytes": 512
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "jiutongzhao/scientific-plotting-conventions",
+      "repository_id": 1255356567,
+      "commit": "804f3514277c02b014dd806699f9e150b8f56532",
+      "tree": "26e442bedde1f6fa4fdf184fb05cf16061e59976",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "3c6b2fbb0f4d39b1e2779788d8b68f838b652c9dc19d269ef9d4bac561dc156e",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "4c2dc5749d1c689a3aca6e3ad139c82736b42d52",
+          "sha256": "ac0775fb36b06a5e6b805225cda94d97af814ab4809e323aac068ff91d16c4af",
+          "url": "https://github.com/jiutongzhao/scientific-plotting-conventions/blob/804f3514277c02b014dd806699f9e150b8f56532/README.md",
+          "bytes": 50913
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6327cc88a2aba71a5ba8718547e2dd856323ab33",
+          "sha256": "2537f8979b80bb3f9379e00c2b9eaafdd90ed6567bc735816287c686932d5db4",
+          "url": "https://github.com/jiutongzhao/scientific-plotting-conventions/blob/804f3514277c02b014dd806699f9e150b8f56532/LICENSE",
+          "bytes": 1069
+        },
+        {
+          "path": "skill/plot-conventions/SKILL.md",
+          "blob_sha": "fe315079763a9d9aae91538b35ba96c764bb1281",
+          "sha256": "8287d4667c5a0bd890a27cdc46f5e90eca8b3f0a20d7b41aa17a86659212e141",
+          "url": "https://github.com/jiutongzhao/scientific-plotting-conventions/blob/804f3514277c02b014dd806699f9e150b8f56532/skill/plot-conventions/SKILL.md",
+          "bytes": 8471
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "joshuaforwork10-sys/nonprofit-agent-kit",
+      "repository_id": 1479972496,
+      "commit": "d433146e55bf455932bce79eef20e44514cbe010",
+      "tree": "470f648a1f9dcd386600fa389a842d8d32b1da39",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "7860a4c9f4cfcb4e416c496e9794118e028631c685507eed9a472142bc7e3f8a",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "8606c1641f85af4e57c69d4708b42572b7c79b21",
+          "sha256": "226a97e4170eadbfbc00e741a86e74c3c2871eb5c48270d68b63cdc2ed15083b",
+          "url": "https://github.com/joshuaforwork10-sys/nonprofit-agent-kit/blob/d433146e55bf455932bce79eef20e44514cbe010/README.md",
+          "bytes": 5894
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "9a6de9bb8c994e93994e071f74b2bd3facaa4b46",
+          "sha256": "b05d1858e2fc63d22810a7f2f18768d906a8d4d1c13a3ccace4f9b0369441fa4",
+          "url": "https://github.com/joshuaforwork10-sys/nonprofit-agent-kit/blob/d433146e55bf455932bce79eef20e44514cbe010/LICENSE",
+          "bytes": 1069
+        },
+        {
+          "path": ".claude/skills/np-finance/SKILL.md",
+          "blob_sha": "5f029c8e61310c21751b640ab68bfd7341632cbe",
+          "sha256": "acb2040f5b3909a7266b10514f11e1f5bb71ac11e695354ca177e37d03224ed2",
+          "url": "https://github.com/joshuaforwork10-sys/nonprofit-agent-kit/blob/d433146e55bf455932bce79eef20e44514cbe010/.claude/skills/np-finance/SKILL.md",
+          "bytes": 1312
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "KAFKA2306/agent-resources",
+      "repository_id": 1171620233,
+      "commit": "65394ded3e0f5a80e78ada060a0e6d1ce47851c0",
+      "tree": "71eb7c03fb9fcff7d1b9df2bfd54f21048f8d8ab",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "b81595c4d3ac1a2df5da9152dba8077e7ac9a117eed804bac34282baecdb8b00",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "01a196ae38ba09dba890fb363abca674faeafd1d",
+          "sha256": "fe5e7bdce54ad7b005647b22196bfc186d7aa28f5b3efb8525c39b6c13feaeb5",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/README.md",
+          "bytes": 5371
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "42972a1eb0ff7dc801afb833f6f876883189925a",
+          "sha256": "f9ddbdf63fb9c614ce92f7f5509fd32819da1046c4607168850e5f416ec5de7c",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "plugins/issue-resolution-collaboration/skills/issue-critic/SKILL.md",
+          "blob_sha": "6a422bb84ad1eaa93dfb7443aa1815b526c0e441",
+          "sha256": "970d6260c0dfde9140d0421adea53e7761f043fb52fcb5908b2a03acae40a360",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/plugins/issue-resolution-collaboration/skills/issue-critic/SKILL.md",
+          "bytes": 937
+        },
+        {
+          "path": "agr/commands/add.py",
+          "blob_sha": "217445739ccae5f7093f9dcfc663daf1a1fd1734",
+          "sha256": "c71ef34ea4a299674055893c1d2417fe3599870a15909b48190f36491cd19549",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/agr/commands/add.py",
+          "bytes": 6208
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "f2f8ff3a76e45c644aba000b202af15214f9a3bb",
+          "sha256": "e91304591202abdcb1df89f6f239ab07eb68d77ebc51edd198c999fb12002544",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/pyproject.toml",
+          "bytes": 901
+        },
+        {
+          "path": "plugins/issue-resolution-collaboration/README.md",
+          "blob_sha": "a55e50779320a0a354d7c747b26f05d13225071c",
+          "sha256": "01bf3696e3453a448a4d2d4b41ea19aafa698cbd0212348ceed9ce17b5494235",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/plugins/issue-resolution-collaboration/README.md",
+          "bytes": 1065
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "ad67fa4ead41324b778bc6412a52d08f85e206fb",
+          "sha256": "c98c3e8fdb4111fb87bfd7feb92fe771a7d81e3b897275cbca108d4d17510dc8",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/.claude-plugin/marketplace.json",
+          "bytes": 1035
+        },
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "blob_sha": "f028db49a0bc2fc73ffc40d0a5fd1730dc0f824b",
+          "sha256": "31fb22aca704a04231017c4f89529365d009117ed4c294573fb1a057f29116d7",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/.agents/plugins/marketplace.json",
+          "bytes": 711
+        },
+        {
+          "path": "plugins/issue-resolution-collaboration/.codex-plugin/plugin.json",
+          "blob_sha": "5cd6b8a94c03503fd03211b6aaeb3d4584c92327",
+          "sha256": "fa80e9519eda665d24cb56c6e6740d079bd8638e557f9e02913bbcb1c7327a6d",
+          "url": "https://github.com/KAFKA2306/agent-resources/blob/65394ded3e0f5a80e78ada060a0e6d1ce47851c0/plugins/issue-resolution-collaboration/.codex-plugin/plugin.json",
+          "bytes": 1174
+        }
+      ],
+      "reference_count": 9,
+      "distinct_blob_fetches": 9,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "kalkanozgur/solidcraft-kickstarter",
+      "repository_id": 1479885377,
+      "commit": "ed18475435356174deec2ac58cb873fdd032481f",
+      "tree": "0ae0b79cef41faf4d77587bd84a9356c18d079d0",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "301faa24469647f21cac9f2d8f742a85ce4126a5e8c8b6ba3b7a89c104634cd1",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "58356e8b6bd6c25b2e08e9882a242069599797d2",
+          "sha256": "5472186d88c1d1fa7e650059b2041859856378a036cf8bdaac2b03655e0d5b36",
+          "url": "https://github.com/kalkanozgur/solidcraft-kickstarter/blob/ed18475435356174deec2ac58cb873fdd032481f/README.md",
+          "bytes": 2248
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "c7677186ee586aa5760895b80698f4fa8977d162",
+          "sha256": "33d85a8e5697354353ee0bc9d73f4a4580c85512208c041ade93e1a42486ae66",
+          "url": "https://github.com/kalkanozgur/solidcraft-kickstarter/blob/ed18475435356174deec2ac58cb873fdd032481f/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "4c4a8dea1586a60c746c6565e2adfc25e6564095",
+          "sha256": "6e5091e3c39ed53e69e4c969283c18a6aa1effb05762f741207361acef705aa1",
+          "url": "https://github.com/kalkanozgur/solidcraft-kickstarter/blob/ed18475435356174deec2ac58cb873fdd032481f/SKILL.md",
+          "bytes": 3963
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "KaziTanzina/bioinformatics-agent-skills",
+      "repository_id": 1478876391,
+      "commit": "a0357b6295e225d951f70c9eec805002ec434b65",
+      "tree": "66621337bc411276189609a6044e4778f7390bef",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "58a3b645b19a289066a1b86bcdf4ad9725cdbe276dade2bd891e755bfd05e9a9",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "a7262cc088d9412878435f94a5b0267846923d5c",
+          "sha256": "ee70972d80f9df150f48db192858ca84f3ef7bfb47fdabc530fb1398743b648b",
+          "url": "https://github.com/KaziTanzina/bioinformatics-agent-skills/blob/a0357b6295e225d951f70c9eec805002ec434b65/README.md",
+          "bytes": 7579
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "caa7787a993a222f91c7370ed57aa535984de421",
+          "sha256": "d243b661480479e783688527218bf55d0553efbf3e57aa8dd7f9d77c678242ab",
+          "url": "https://github.com/KaziTanzina/bioinformatics-agent-skills/blob/a0357b6295e225d951f70c9eec805002ec434b65/LICENSE",
+          "bytes": 1075
+        },
+        {
+          "path": "skills/bcr-prediction-validation/SKILL.md",
+          "blob_sha": "561433e54f24dc168fa164cc101e781070f4dcb6",
+          "sha256": "df2c9761ebef8f1f2b0d81fbfe5c38da6a50f067e6b18afb1442f640d031c42d",
+          "url": "https://github.com/KaziTanzina/bioinformatics-agent-skills/blob/a0357b6295e225d951f70c9eec805002ec434b65/skills/bcr-prediction-validation/SKILL.md",
+          "bytes": 1777
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "kerryhatcher/cad-skills",
+      "repository_id": 1449732794,
+      "commit": "777638228d97cd3d7b43fe6466a3e34a45319dce",
+      "tree": "1cbc8aacf7977e76fd8bf8bf4aaca2d74c5d1033",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "b6be4a00adeb3e8a01c22c76a7a5dad718e9c6b62c3b1e3b8a40d366b0ddbe70",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "e56f97a2e7dea505f3c14d06256f17907a92215d",
+          "sha256": "edb9cc04e9426d3a22f6053d3e9ec5895683c5c2eaeaef9f9acbe9e915dd35dd",
+          "url": "https://github.com/kerryhatcher/cad-skills/blob/777638228d97cd3d7b43fe6466a3e34a45319dce/README.md",
+          "bytes": 9610
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "2bc8fbf5e5514bccc805a70cf7ed5da72f76bb6a",
+          "sha256": "affb2dca39c3a59eefffd8043ae05e72d9423663f35ddd0faea7f61d039aa7dd",
+          "url": "https://github.com/kerryhatcher/cad-skills/blob/777638228d97cd3d7b43fe6466a3e34a45319dce/LICENSE",
+          "bytes": 1070
+        },
+        {
+          "path": "skills/cadquery/SKILL.md",
+          "blob_sha": "65bbf40f8d6dfe77e61aa9e898601d1e03fdf7fe",
+          "sha256": "a56e30cf595f0eacb052cd2875f2f4f5ccec99bc205c51a01c6ffbee2988d74b",
+          "url": "https://github.com/kerryhatcher/cad-skills/blob/777638228d97cd3d7b43fe6466a3e34a45319dce/skills/cadquery/SKILL.md",
+          "bytes": 15278
+        },
+        {
+          "path": "docs/release-licensing.md",
+          "blob_sha": "91044ef8436a36f9363e17417b67d118f6f07e34",
+          "sha256": "1dec5b4eb5bba7bedd8dcc5bd39d914224c7ffdddfe65fa7d07b6a430210debe",
+          "url": "https://github.com/kerryhatcher/cad-skills/blob/777638228d97cd3d7b43fe6466a3e34a45319dce/docs/release-licensing.md",
+          "bytes": 13729
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "2c7b24950f4fc326274a279cbd55cde2527d2db8",
+          "sha256": "97db2ec672eca0bb7cf64595fd229d56d506e7d435eb80fbb4ecbf6df0afd9e2",
+          "url": "https://github.com/kerryhatcher/cad-skills/blob/777638228d97cd3d7b43fe6466a3e34a45319dce/.claude-plugin/marketplace.json",
+          "bytes": 665
+        },
+        {
+          "path": "plugins/cad-skills/.claude-plugin/plugin.json",
+          "blob_sha": "f6b2a4ccd342f993c3c0d8f98634dd3ea525d2eb",
+          "sha256": "9c25a4e7ae2e98972dc5a41e9f7ff22eed3b1c7a27e01e3652d6c077e77fd9dd",
+          "url": "https://github.com/kerryhatcher/cad-skills/blob/777638228d97cd3d7b43fe6466a3e34a45319dce/plugins/cad-skills/.claude-plugin/plugin.json",
+          "bytes": 453
+        }
+      ],
+      "reference_count": 6,
+      "distinct_blob_fetches": 6,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "linuxdynasty/debrief",
+      "repository_id": 1474689883,
+      "commit": "adbb9dc78ba6e4368355de84a661db400347df4f",
+      "tree": "bbe16e37433507ffae4700126759d69e995d1e83",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "9181615c4990414347adbffdecfc664f8216d8a4403ad13ea187cbb322c11e8a",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "9db994c0bd27752bf0c9162bb1f4b1fdb2884dc0",
+          "sha256": "a6b61ac25d07d970fcb35f41bcdbbdad835f6214ecf1047d8d28a73014939ee1",
+          "url": "https://github.com/linuxdynasty/debrief/blob/adbb9dc78ba6e4368355de84a661db400347df4f/README.md",
+          "bytes": 24534
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "fa04e7e949e82b90234f9714c7146417bc6bab90",
+          "sha256": "488d1dcc0d3005033e3ea13e5be29654a836343de9c114d5188c1f7d70a81e58",
+          "url": "https://github.com/linuxdynasty/debrief/blob/adbb9dc78ba6e4368355de84a661db400347df4f/LICENSE",
+          "bytes": 1071
+        },
+        {
+          "path": "skills/debrief/SKILL.md",
+          "blob_sha": "873d3fca30317dafe7fbdcc82e270ea33bc421d7",
+          "sha256": "950f26fe262edce1edb2b4f7017a2783e85d4d33d0ed8912d8d83fc5e9e0450f",
+          "url": "https://github.com/linuxdynasty/debrief/blob/adbb9dc78ba6e4368355de84a661db400347df4f/skills/debrief/SKILL.md",
+          "bytes": 18749
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "LuFennema/fluent",
+      "repository_id": 1437049803,
+      "commit": "694eb5107a063d2f195eb69273f146fe25a68a65",
+      "tree": "a36ed867d2078a7f3311ef9df2eb2bcdccffe0d3",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "1d81494a4ba5a844a7a353b9521c9b9068315fe012f254336f4733036564764c",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "566a31b90cb3c3a07f9bea4ae8dcbeb74e0ed8d3",
+          "sha256": "cbe03ee2292d43a72a1666abcb979819c084ff9182e476be3114690efc536ff0",
+          "url": "https://github.com/LuFennema/fluent/blob/694eb5107a063d2f195eb69273f146fe25a68a65/README.md",
+          "bytes": 34506
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "5be72efd33c72710fe1970586ae068df8e84175e",
+          "sha256": "0189033eab4049c7e3ea750a88b8be513f9e5c5d7c75e1346d80052786430049",
+          "url": "https://github.com/LuFennema/fluent/blob/694eb5107a063d2f195eb69273f146fe25a68a65/LICENSE",
+          "bytes": 1100
+        },
+        {
+          "path": ".claude/skills/fluent-pronunciation/SKILL.md",
+          "blob_sha": "de1761e6465c15bcc7fdef348236d875e701bbdc",
+          "sha256": "f6c4d2680eb0850f83e719289800bdfa91b1f3e1dfc2eb2eee2263fdf7f9fb52",
+          "url": "https://github.com/LuFennema/fluent/blob/694eb5107a063d2f195eb69273f146fe25a68a65/.claude/skills/fluent-pronunciation/SKILL.md",
+          "bytes": 13023
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "f98de1989202d300fba9676fc14565c3ebddfd65",
+          "sha256": "94a355720d79656f9f6902c830a458fdb1bf01b95e390a8613c7d8c8b2bd7152",
+          "url": "https://github.com/LuFennema/fluent/blob/694eb5107a063d2f195eb69273f146fe25a68a65/.claude-plugin/marketplace.json",
+          "bytes": 1569
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "341d34ac69978645a6c3add9e4cdb44d55f67e84",
+          "sha256": "a851bf112c1614e91edef54805bdd10af5226c5c01ebff7fc7422326d3739645",
+          "url": "https://github.com/LuFennema/fluent/blob/694eb5107a063d2f195eb69273f146fe25a68a65/.claude-plugin/plugin.json",
+          "bytes": 1131
+        },
+        {
+          "path": ".claude/hooks/voice-say.py",
+          "blob_sha": "d0a16f77eb5c55c68b52f1ac503fac4f065e4e6e",
+          "sha256": "07117e80e145151e026af80cbb58805b0f46206e01780cfd7192139903935269",
+          "url": "https://github.com/LuFennema/fluent/blob/694eb5107a063d2f195eb69273f146fe25a68a65/.claude/hooks/voice-say.py",
+          "bytes": 2782
+        }
+      ],
+      "reference_count": 6,
+      "distinct_blob_fetches": 6,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "luo34luo33-ui/HydroTune-Hydrological-skills-CN",
+      "repository_id": 1394451357,
+      "commit": "15d3b933ac29bbe07f33ddfe3bdbf526a433aeca",
+      "tree": "9c547c55c439f71a9a9b0deafd9ce2e9e7ae2299",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "16fa48e479d92c5cf564f78f4ebe503b3d77cfb8c734144d530fa8de24137db3",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "8e7472d89e9460fef4eadec093c445ae06cc2764",
+          "sha256": "2769f47a92262e2eb1eb95c63ab569ff88cd7cf5de1913e39b27f0adb54233dc",
+          "url": "https://github.com/luo34luo33-ui/HydroTune-Hydrological-skills-CN/blob/15d3b933ac29bbe07f33ddfe3bdbf526a433aeca/README.md",
+          "bytes": 22410
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "e402b54232f39ce4b4eb25268f0a80124a4032f0",
+          "sha256": "b1c8f34db724661d1f088da0bb9f8c3cb8ab1a3acbb8ceab97c6d27c56828463",
+          "url": "https://github.com/luo34luo33-ui/HydroTune-Hydrological-skills-CN/blob/15d3b933ac29bbe07f33ddfe3bdbf526a433aeca/LICENSE",
+          "bytes": 1087
+        },
+        {
+          "path": "data-processing/derive-potential-evapotranspiration/SKILL.md",
+          "blob_sha": "c899356309fefd7df0f6e7acce13e9921fc7e59f",
+          "sha256": "fa41e8bc21be9e09eb881a809640b6058011cff7e8e43c8ab79bb7799588ff7a",
+          "url": "https://github.com/luo34luo33-ui/HydroTune-Hydrological-skills-CN/blob/15d3b933ac29bbe07f33ddfe3bdbf526a433aeca/data-processing/derive-potential-evapotranspiration/SKILL.md",
+          "bytes": 976
+        },
+        {
+          "path": "hydrological-modeling/run-semi-distributed-swat-model/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "b947e662f56f43548b1dc4196eb88797257fb9b6",
+          "sha256": "cd71d4a219de0a25c0ee3a1c60342f9170b84fdcedc46703a5a66b613aa0f405",
+          "url": "https://github.com/luo34luo33-ui/HydroTune-Hydrological-skills-CN/blob/15d3b933ac29bbe07f33ddfe3bdbf526a433aeca/hydrological-modeling/run-semi-distributed-swat-model/THIRD_PARTY_NOTICES.md",
+          "bytes": 3479
+        },
+        {
+          "path": "hydrological-modeling/run-semi-distributed-swat-model/examples/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "b947e662f56f43548b1dc4196eb88797257fb9b6",
+          "sha256": "cd71d4a219de0a25c0ee3a1c60342f9170b84fdcedc46703a5a66b613aa0f405",
+          "url": "https://github.com/luo34luo33-ui/HydroTune-Hydrological-skills-CN/blob/15d3b933ac29bbe07f33ddfe3bdbf526a433aeca/hydrological-modeling/run-semi-distributed-swat-model/examples/THIRD_PARTY_NOTICES.md",
+          "bytes": 3479
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "lychen2/blender-optical-path",
+      "repository_id": 1403101859,
+      "commit": "e7837345d249abfdf33a47c0675ab1650b75d9de",
+      "tree": "cb446469e2d72e1ff6ea193eb258de66c7ed04b5",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "73fd17020c131095bb2c5c69d63f4b1236e9714baee871b944425e26983bb94b",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "e4cbc225ce2255c7ee76fbe47da8fea04d1709ba",
+          "sha256": "af9781b4d288dd141ad57a7620f8fbca319bfd272ed9deb59edc17cd9b9b67ac",
+          "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/README.md",
+          "bytes": 6485
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "90df44d1c25c5c8f9de802d74850ac1de92ff14e",
+          "sha256": "067e7ca07f34c0030d8d411492cb5f57f081ab28478f4d1b92dff60d67e06ef4",
+          "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/LICENSE",
+          "bytes": 1248
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "2c3516295e72af0ed5c3fd72dbe3e7cac78e64de",
+          "sha256": "32486a360e4274c4d73651a55695daf52102d0d7599c3d1634979c03a3e301ca",
+          "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/SKILL.md",
+          "bytes": 7976
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob_sha": "48c471122add69ad3263846aa6424e800fcf0b30",
+          "sha256": "602589a768d9a41e68124e4e8f5eb6845435641b94471eba5dece5ac39505628",
+          "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/THIRD_PARTY_NOTICES.md",
+          "bytes": 2161
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "m4bwav/threewright",
+      "repository_id": 1389549883,
+      "commit": "73453faa31472e5aa16775e5d241c9184cbad258",
+      "tree": "56b24678582ad82eb24683b5e6e73f6db32ed15b",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "e79c87791f3aa823d11dfdba0a55bcb2fe4839947c1774ce8c868c210ce716c2",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "95b1d51e53b79bb56258d8803916b77dffd20ff3",
+          "sha256": "3c1d0d26f5f113bc777987191d60c526297648834b83fb26123e8ccab94e9b8c",
+          "url": "https://github.com/m4bwav/threewright/blob/73453faa31472e5aa16775e5d241c9184cbad258/README.md",
+          "bytes": 12196
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "df12ec31fbeb150c3cd5565566277aac32f0c5ea",
+          "sha256": "cdce612bd45d3fa17928a6f30286defec60fc6944fe331ce21c6dd14c29c780c",
+          "url": "https://github.com/m4bwav/threewright/blob/73453faa31472e5aa16775e5d241c9184cbad258/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "skills/threewright-assets/SKILL.md",
+          "blob_sha": "a21753fbac96db29b61fe52087e4755124879e55",
+          "sha256": "d986d7abe7e26c11e6d4e12dc4e9ff0e346d41d80a20c694dda17a5d2cd179cf",
+          "url": "https://github.com/m4bwav/threewright/blob/73453faa31472e5aa16775e5d241c9184cbad258/skills/threewright-assets/SKILL.md",
+          "bytes": 5486
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "Mapika/inklet",
+      "repository_id": 1358535509,
+      "commit": "b0a38233c3cf91d01bc64d219c878d248d9402b6",
+      "tree": "82b67479c65ca1c57e57929273ba52939c34aadf",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "0e55ecd7daa6dfbca22a4057117ff4e67416d469ead6119625c6b795a1bbb9a6",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "4f44df588d9a1612334e1982b2e2a2ebd8eb0071",
+          "sha256": "f7f387c607762620e35a72c74e1c7db86f854a5ba834e44fbbc378f678d21b77",
+          "url": "https://github.com/Mapika/inklet/blob/b0a38233c3cf91d01bc64d219c878d248d9402b6/README.md",
+          "bytes": 15337
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b82750ec596321b8124020981a318776e5a801ed",
+          "sha256": "7763604ae12e84ec338e1afba9133b5993a22e01fec51a760ebbea4018379fb5",
+          "url": "https://github.com/Mapika/inklet/blob/b0a38233c3cf91d01bc64d219c878d248d9402b6/LICENSE",
+          "bytes": 1092
+        },
+        {
+          "path": "plugins/inklet/skills/inklet/SKILL.md",
+          "blob_sha": "13dfdd6f55819f71bee1f96a2b1634e96e8b941e",
+          "sha256": "7da00a20d37f72ba9cd6ed39363834b0301d76cf12754b323f721c64494a38aa",
+          "url": "https://github.com/Mapika/inklet/blob/b0a38233c3cf91d01bc64d219c878d248d9402b6/plugins/inklet/skills/inklet/SKILL.md",
+          "bytes": 22849
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "ef5e7891b920fed59101701df61ab63b13bb2d29",
+          "sha256": "9340e2a2e45d59332119d56e6ac634f32b66c5e2ab0be2e7b274d67f303ee1f3",
+          "url": "https://github.com/Mapika/inklet/blob/b0a38233c3cf91d01bc64d219c878d248d9402b6/.claude-plugin/marketplace.json",
+          "bytes": 288
+        },
+        {
+          "path": "plugins/inklet/.claude-plugin/plugin.json",
+          "blob_sha": "47920fdaf6c9a230c83aae286a1615f877a7821d",
+          "sha256": "f9436db16205a38356b8ee65dd9c4a3d5f84b364ff4b6596aca91a12a9b6a3ef",
+          "url": "https://github.com/Mapika/inklet/blob/b0a38233c3cf91d01bc64d219c878d248d9402b6/plugins/inklet/.claude-plugin/plugin.json",
+          "bytes": 369
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob_sha": "726842d0656972fbba448411e92c1263d66366de",
+          "sha256": "9cb6e2dc2b6e1d48dd8e2c25aa6f8079b69e390035ed330251354cddca1e84eb",
+          "url": "https://github.com/Mapika/inklet/blob/b0a38233c3cf91d01bc64d219c878d248d9402b6/THIRD_PARTY_NOTICES.md",
+          "bytes": 14554
+        }
+      ],
+      "reference_count": 6,
+      "distinct_blob_fetches": 6,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "mastro993/SkillBinder",
+      "repository_id": 1378480946,
+      "commit": "e5d05a44848bc2b4abf40e2638909374c4dac4a5",
+      "tree": "43b2f50c1e43b1d46155a6364d46dcb499ee1888",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "ac418e6a83bb300172db04fd2bfab62441f645737d0119a57c96d577f1c7e46f",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "445684bb550331e3d308b7bca812cfe13e982158",
+          "sha256": "dc6fb63704bb3c3e8a73de1f6bb7b49b9834774e334f2f2d42ab606c7ef9857f",
+          "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/README.md",
+          "bytes": 14443
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "c9c463190453df69e9c3c92c3994adedad69f3be",
+          "sha256": "1cbb0d463783a1cca4d56f490cef2586c1432057115e1361f1c944d037ed25da",
+          "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/LICENSE",
+          "bytes": 1074
+        },
+        {
+          "path": "crates/engine/src/scan/walk.rs",
+          "blob_sha": "bb4dc3b0c1269eaf7040691a32b37bc736de514b",
+          "sha256": "b3d97c6dfc7f7fe6e72578aac5575b7fadcc2af2df13cdbafe22ea4c1570fbbe",
+          "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/crates/engine/src/scan/walk.rs",
+          "bytes": 6194
+        },
+        {
+          "path": "crates/engine/src/git/discovery.rs",
+          "blob_sha": "26f986ba2a1b1fe0ce182b74a952d657003a50b5",
+          "sha256": "df1e9543c03471aa00cd348cfd6c304529d0d6557bef2800b812a52aff4e7bac",
+          "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/crates/engine/src/git/discovery.rs",
+          "bytes": 7499
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob_sha": "98509b7575cbbbe18183af08ce0ab8e80c0284a1",
+          "sha256": "166cf0f71e12021ff36f2b2a0119212991a0e35c52e108591c42dc7fc1b55a6a",
+          "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/THIRD_PARTY_NOTICES.md",
+          "bytes": 8590
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "maumoya/skill-search",
+      "repository_id": 1479915104,
+      "commit": "9e905c53da2d07f3718b36481d8e11778356e32d",
+      "tree": "2efa3520551fb918df8abb978c5fb133b9f8a1c1",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "817857ee0d4105eeb2b0c7639b1ccc442a4a1742e0f693c2e0f21ad4d6731c6d",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "92573fc7ae08ef5e6619e0e064b8cdb136e84913",
+          "sha256": "dc2c384862f0c846bff840e783fa10ab54777aa42cbcb90a3b5c80a45c292298",
+          "url": "https://github.com/maumoya/skill-search/blob/9e905c53da2d07f3718b36481d8e11778356e32d/README.md",
+          "bytes": 7403
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "316962459fe8b54aceb333c1eed6ee2b59b6a081",
+          "sha256": "f939dbdfe18271e8b195e750cdfdea3b3df3e6747f11b968fdebaa6fff5fdd6b",
+          "url": "https://github.com/maumoya/skill-search/blob/9e905c53da2d07f3718b36481d8e11778356e32d/LICENSE",
+          "bytes": 1083
+        },
+        {
+          "path": "skills/skill-search/SKILL.md",
+          "blob_sha": "58d514f35b5033340414024de1b3d36956a36fba",
+          "sha256": "5d377a3b65505d7cb059489b18362ad9d638f7e1f5709da9ed55192edaae5598",
+          "url": "https://github.com/maumoya/skill-search/blob/9e905c53da2d07f3718b36481d8e11778356e32d/skills/skill-search/SKILL.md",
+          "bytes": 3912
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "metyatech/skill-teaching-style-patterns",
+      "repository_id": 1206739893,
+      "commit": "37e0e0d49ab86980d42501f58c06dae6edc8d6ea",
+      "tree": "d2f21ca9cc92b5f1b92fe9551dc0ea49337191f6",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "86e48ea0a60d0a7e1bb353221b1d60c597a7dbce091a3325c18cc5512d876612",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "16b9498718d0b5fcba97814c690e035644aa057b",
+          "sha256": "c40b06dbc023a8ef24467a7fb42b90b2ddb9ad7684e5c030738aac09a3aa32fb",
+          "url": "https://github.com/metyatech/skill-teaching-style-patterns/blob/37e0e0d49ab86980d42501f58c06dae6edc8d6ea/README.md",
+          "bytes": 1519
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0c722881e848d0431a7563e34fb2f83dc7b5cbaa",
+          "sha256": "2d69e2fe0be2697ddde60d699e71a2328a763245891315efd7efbae4866d603b",
+          "url": "https://github.com/metyatech/skill-teaching-style-patterns/blob/37e0e0d49ab86980d42501f58c06dae6edc8d6ea/LICENSE",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "d81cc7c1fbef371fe27a02e5b76dc57fd39f1f8a",
+          "sha256": "13743f4c873af3b2501f0c7d254c382ff6f717ac4dfde117233726ae8795516d",
+          "url": "https://github.com/metyatech/skill-teaching-style-patterns/blob/37e0e0d49ab86980d42501f58c06dae6edc8d6ea/SKILL.md",
+          "bytes": 2817
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "e0eba99923cf8de7b5eb9494893a1a99ebac0da7",
+          "sha256": "6ebf9ee9c774f71384116bc58bf41b24141da9565ea4a79271dca3d2bac668fd",
+          "url": "https://github.com/metyatech/skill-teaching-style-patterns/blob/37e0e0d49ab86980d42501f58c06dae6edc8d6ea/package.json",
+          "bytes": 926
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "mh-mansouri/help_with_swedish",
+      "repository_id": 1318734928,
+      "commit": "93defdaff73c4a8ab07c64af13e4548e064c9e97",
+      "tree": "aaca97d6a47f200f153e0acfe8c96faee2e478de",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "7ed580cc7abd674f83755e98cc9d5bf2d676472f597c23c47ad52d52a9b3b12f",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "c8b823d48b66c84952b4f36b8a277d3ed2bbb9df",
+          "sha256": "6ffc6e8ce4243dab05a01217edf955609808875e3028b80a132a1520028074d7",
+          "url": "https://github.com/mh-mansouri/help_with_swedish/blob/93defdaff73c4a8ab07c64af13e4548e064c9e97/README.md",
+          "bytes": 16698
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+          "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+          "url": "https://github.com/mh-mansouri/help_with_swedish/blob/93defdaff73c4a8ab07c64af13e4548e064c9e97/LICENSE",
+          "bytes": 1056
+        },
+        {
+          "path": "swedish_mentor/SKILL.md",
+          "blob_sha": "a81aa695165eb7aeecf549868fc5fa0651b5c501",
+          "sha256": "596e931d714b84e50f7c64428e9d03d531c8555f62687a06dffc1a18f941732e",
+          "url": "https://github.com/mh-mansouri/help_with_swedish/blob/93defdaff73c4a8ab07c64af13e4548e064c9e97/swedish_mentor/SKILL.md",
+          "bytes": 8784
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "mimocomputer/agent-skills",
+      "repository_id": 1464023061,
+      "commit": "a408d15ba96925f95b31f7eb67ff1ab94be77386",
+      "tree": "089b51c1e8ef8b9899221c82816ca105906025c0",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "efdbef6356e669fd4b92f5e334a83520f6256a8f93c96df4845ebdb40483c47b",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "520ee10ac8ad4cc38934d006cd94121e2d38ce29",
+          "sha256": "17543801f861ca15af23f3bf1a16e53180a8332af55c2236c8aed19570874add",
+          "url": "https://github.com/mimocomputer/agent-skills/blob/a408d15ba96925f95b31f7eb67ff1ab94be77386/README.md",
+          "bytes": 4651
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "570da753ef6d7fcff6a22f4a717070f0389a8852",
+          "sha256": "d3a9c5aefd169746e0d0686db3883a971524e7244a1b25a5d68dcca6690b3d3c",
+          "url": "https://github.com/mimocomputer/agent-skills/blob/a408d15ba96925f95b31f7eb67ff1ab94be77386/LICENSE",
+          "bytes": 1069
+        },
+        {
+          "path": "abandoned-software-recovery/SKILL.md",
+          "blob_sha": "155fa41c4937c3236032f3de0b3886464093df12",
+          "sha256": "23f81db1c5b24089a58dac03d59db403dce62ff9249337d98a546057dc4434eb",
+          "url": "https://github.com/mimocomputer/agent-skills/blob/a408d15ba96925f95b31f7eb67ff1ab94be77386/abandoned-software-recovery/SKILL.md",
+          "bytes": 5612
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "murafdev/epub-translation-id",
+      "repository_id": 1461504138,
+      "commit": "c390273f7f236a02095f6fa96af031066e71daf3",
+      "tree": "163a6b601a3c275e67c06b89069a4b74958e69fc",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "ba3df98370ab7fe9a84d2998f11cdc3982fd663f59936a06851db3747448bb3f",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "8ea5ccb6a4a6dbc722641dfef61f2c8789cf0d00",
+          "sha256": "4242ced2580246e82efc3fced6635d59bb55a529b7ecd9878e9769918985e1b6",
+          "url": "https://github.com/murafdev/epub-translation-id/blob/c390273f7f236a02095f6fa96af031066e71daf3/README.md",
+          "bytes": 3389
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "1342129dd8fd59968264f2a6502978c2431a48e1",
+          "sha256": "ce29c700ee3bf5168b93ef59088dab0febb1e16207c5524e54d34190d5f97caa",
+          "url": "https://github.com/murafdev/epub-translation-id/blob/c390273f7f236a02095f6fa96af031066e71daf3/LICENSE",
+          "bytes": 1065
+        },
+        {
+          "path": "skills/epub-translation-id/SKILL.md",
+          "blob_sha": "e05010ebcac7446c18016fe84d56cac401f4c10f",
+          "sha256": "67bc25b84b7fdfcdfc91d739019273eeff9a312edbe2dc76bf28af3b405f48d0",
+          "url": "https://github.com/murafdev/epub-translation-id/blob/c390273f7f236a02095f6fa96af031066e71daf3/skills/epub-translation-id/SKILL.md",
+          "bytes": 15420
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "myleshungerford/ferpa-guardrail",
+      "repository_id": 1180330925,
+      "commit": "426c2cc7b414c893c5d5f3deb00d794cc91558f3",
+      "tree": "9f647cd17bf4968ea6708a582b8b6e36c75d89e5",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "0d74980401616ebc9308633fcfca8c539c1e3fd320f08f3e8e1555a06cf8d0bc",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "a183239117860943b3cae2782e1ea112c41228ec",
+          "sha256": "93e656f3e26c55e1aaf411081d6179abeecd37b7b4652fe7b9179dd0cc908a86",
+          "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/README.md",
+          "bytes": 9956
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "9eefab5a0c53e6574bedc2f3ec396c7b22000af3",
+          "sha256": "edd65a8496f12b7a94d018c212b3adf96c01e1387d4e29f9c1d137e236e3216d",
+          "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/LICENSE",
+          "bytes": 1073
+        },
+        {
+          "path": "skills/ferpa-guardrail/SKILL.md",
+          "blob_sha": "7372312b191463236992e7bfea0b2e15ac7b7bd0",
+          "sha256": "5059a6fa7535eeca1b01facbbee9d633a63e31a2f66df85dd926902a299cace4",
+          "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/skills/ferpa-guardrail/SKILL.md",
+          "bytes": 6322
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "758fdf56149b750053102c11a50620f8335afd50",
+          "sha256": "73debd72d80c7d92db8481514669e3dac654de01d4fa67295761457258f90595",
+          "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/.claude-plugin/marketplace.json",
+          "bytes": 626
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "e034d329c188e234d1156df165c416d11c18a468",
+          "sha256": "525c243f3491c8018df5b2b9c4895a9c19229b82fb1612a9f03675462b3a4d79",
+          "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/.claude-plugin/plugin.json",
+          "bytes": 628
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "nagarjunak-pixel/skillbench",
+      "repository_id": 1468148069,
+      "commit": "901c87c57451ff6ff50b139c15cedae499093d40",
+      "tree": "2459cc70e5ed5cb2e19c1e1bb6ea520b280544f9",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "7cf75b05c59efa52f5392f5dfcf76ba8e3bee2267cb758d9dde0b4ecd976a937",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "5453876f6dfb5b382233cf40c36ec4c016dfc6fb",
+          "sha256": "fa5d7226ecb2f7747ec0ef8deb21e1b57ead255b56f44b387b9d68556f84408f",
+          "url": "https://github.com/nagarjunak-pixel/skillbench/blob/901c87c57451ff6ff50b139c15cedae499093d40/README.md",
+          "bytes": 11760
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "9e7e4a4b49ca2033499c5b5190d7cb80a98f8d89",
+          "sha256": "a5e708aabc9f9ee1d3f3982baf7509aaf6b56daa8ebf11b018e409162d730798",
+          "url": "https://github.com/nagarjunak-pixel/skillbench/blob/901c87c57451ff6ff50b139c15cedae499093d40/LICENSE",
+          "bytes": 748
+        },
+        {
+          "path": "src/skillbench/cli.py",
+          "blob_sha": "fafd238ae853e6244df0fa69e9783ddc4873b20e",
+          "sha256": "af0f34bf8b052b66c8012168ab0d55ac71de72617b3e82a29b0beecbb3840b95",
+          "url": "https://github.com/nagarjunak-pixel/skillbench/blob/901c87c57451ff6ff50b139c15cedae499093d40/src/skillbench/cli.py",
+          "bytes": 3744
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "3d3fa67cad52a7abb6c19e8f5f62ca9a79f33a5d",
+          "sha256": "1110146ed0fe4f05ac9f2e629106c007edc7405d43d70f614597d394c0db4258",
+          "url": "https://github.com/nagarjunak-pixel/skillbench/blob/901c87c57451ff6ff50b139c15cedae499093d40/pyproject.toml",
+          "bytes": 1600
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "nicholasgower/ada-compliance",
+      "repository_id": 1478353195,
+      "commit": "a955dd179d22057147efe21d0b468ccc99b34643",
+      "tree": "77fe8a769b4dbc8f1524583fd5d08522cdcd9eaa",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "f63199f94c5df1cf0dd3085f5473dad5d462cfebdfec644125ad9074d7001f39",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "961d09d8b9c5e3de2ca4bbf2d9240c6e225a3f89",
+          "sha256": "a3138a134463bdd10f94339d34739cf78e5af042f8706b8e2ab7764389a0bbc5",
+          "url": "https://github.com/nicholasgower/ada-compliance/blob/a955dd179d22057147efe21d0b468ccc99b34643/README.md",
+          "bytes": 11401
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "7c53b5fdaf0769a9a87125162b0edd77f4b91440",
+          "sha256": "816bfdaeff40ff843beeb488a0ce14a3b416e1ebf2eaafc982dfbbd7722ee256",
+          "url": "https://github.com/nicholasgower/ada-compliance/blob/a955dd179d22057147efe21d0b468ccc99b34643/LICENSE",
+          "bytes": 1071
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "4309c5d0d8c3068d85647ddedee81be0ee50025b",
+          "sha256": "515a4ceb8ec482c7d384e19f26a4669d1c02ae188ebad024cbe2f35bbd567e7b",
+          "url": "https://github.com/nicholasgower/ada-compliance/blob/a955dd179d22057147efe21d0b468ccc99b34643/SKILL.md",
+          "bytes": 16848
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "olgunozoktas/laravel-page-performance",
+      "repository_id": 1347719049,
+      "commit": "deb684387aebe71b2727c52e1067069e3e22206b",
+      "tree": "32e7df9cb5ec8664480142d931e117d829074f8d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "2b35a73479c9828db19d3b791458639c7bb75bdf721ed134679798cc17e4880b",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "93203a1919076ba812c2183d6babc13f27de6b7b",
+          "sha256": "0c7d1e9a8a36c8b900b37443a4d864127333bc23faed1e77dcf33120c7580aaf",
+          "url": "https://github.com/olgunozoktas/laravel-page-performance/blob/deb684387aebe71b2727c52e1067069e3e22206b/README.md",
+          "bytes": 48635
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "186239b028406ed11de1d9de455c5a25674cb293",
+          "sha256": "b44cbbf57cfc9aee270d2c4bf02f08fd953a3b89bbe27c85b801b4c398f01482",
+          "url": "https://github.com/olgunozoktas/laravel-page-performance/blob/deb684387aebe71b2727c52e1067069e3e22206b/LICENSE",
+          "bytes": 1072
+        },
+        {
+          "path": ".claude/skills/page-performance/SKILL.md",
+          "blob_sha": "b13d7610e2e69dec5552b6d65bf78c8884820370",
+          "sha256": "cbec3748df055e4a98e1e6939032a5d27c1c4428ea1c45e810356913a90894d6",
+          "url": "https://github.com/olgunozoktas/laravel-page-performance/blob/deb684387aebe71b2727c52e1067069e3e22206b/.claude/skills/page-performance/SKILL.md",
+          "bytes": 4435
+        },
+        {
+          "path": "composer.json",
+          "blob_sha": "992c18cc06bfbcff08da4180b018b7d8f8b78fd9",
+          "sha256": "66e398ac0adda831ef6dedb7e40f14d8ce753590e8ad9c0ead4345f59580794d",
+          "url": "https://github.com/olgunozoktas/laravel-page-performance/blob/deb684387aebe71b2727c52e1067069e3e22206b/composer.json",
+          "bytes": 2441
+        },
+        {
+          "path": ".gitattributes",
+          "blob_sha": "4e438ef892b97f202b455c78b6b366141e4c5d8b",
+          "sha256": "a8ccfa7a6572c9626f4849af0384bcbb5b6aeadb2725ae37ece59e692ddab312",
+          "url": "https://github.com/olgunozoktas/laravel-page-performance/blob/deb684387aebe71b2727c52e1067069e3e22206b/.gitattributes",
+          "bytes": 314
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "open-science-pillars/hydrology",
+      "repository_id": 1290207321,
+      "commit": "f9850d08c526139407eedf13ee3f12effbe83594",
+      "tree": "3955eee2e7a3a329001aaf3c7e4cfcc01a2968a8",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "3a92e22e8279c7c4e2d450ba1f447964bfdee6775c5e105299c8e11d5851dd94",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "ffbd1795888b4ed860c742a581f7a7927f02746e",
+          "sha256": "3eb33d6bee354036b32eadda0beaf64ad4982a9a19b8d5425e9909b44c4cb159",
+          "url": "https://github.com/open-science-pillars/hydrology/blob/f9850d08c526139407eedf13ee3f12effbe83594/README.md",
+          "bytes": 10022
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "url": "https://github.com/open-science-pillars/hydrology/blob/f9850d08c526139407eedf13ee3f12effbe83594/LICENSE",
+          "bytes": 11358
+        },
+        {
+          "path": "skills/basin-water-balance/SKILL.md",
+          "blob_sha": "5c34a7b2b10944f26d3459a2d779b8aadab4edff",
+          "sha256": "d7bb0e2e6f69ca9f19dca14dce9443c15a9b586ceff29c9c78f955255ef119c4",
+          "url": "https://github.com/open-science-pillars/hydrology/blob/f9850d08c526139407eedf13ee3f12effbe83594/skills/basin-water-balance/SKILL.md",
+          "bytes": 7383
+        },
+        {
+          "path": "plugin.json",
+          "blob_sha": "a7601d5743c63155663c44a35f6b471f68bcb4ff",
+          "sha256": "3da78af59a25343f2e028c815e7d5d74c1e12551c8cc1bb66553bd6470636c07",
+          "url": "https://github.com/open-science-pillars/hydrology/blob/f9850d08c526139407eedf13ee3f12effbe83594/plugin.json",
+          "bytes": 1478
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "776fd8b8fd6bf6304c9dc0839ad635cff0ac9dbe",
+          "sha256": "52c811ad98f140d63892414b82ab6ebe600bc5a35706b804740259227ede3957",
+          "url": "https://github.com/open-science-pillars/hydrology/blob/f9850d08c526139407eedf13ee3f12effbe83594/.claude-plugin/plugin.json",
+          "bytes": 891
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "oskarijuurikkala/ac-hub-starter",
+      "repository_id": 1442912550,
+      "commit": "8765502cb2eaeb93dbee8f7b3fbe4230e486495f",
+      "tree": "a7709d1450dcbe0d3b3eb03b994be6134aa0a782",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "7c7f7336804927007483ed912b88ceb413ea3f4724336790bf6ce760bba2842f",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "5f2706e01e43bbccf4ec1c05787d667fcfe59e0a",
+          "sha256": "6640ff669fdedbcd135f7bd7e88b57d5899b09819aa0feba9bb50fa49f173811",
+          "url": "https://github.com/oskarijuurikkala/ac-hub-starter/blob/8765502cb2eaeb93dbee8f7b3fbe4230e486495f/README.md",
+          "bytes": 5157
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+          "url": "https://github.com/oskarijuurikkala/ac-hub-starter/blob/8765502cb2eaeb93dbee8f7b3fbe4230e486495f/LICENSE",
+          "bytes": 18657
+        },
+        {
+          "path": "plugins/study/skills/study/SKILL.md",
+          "blob_sha": "3599c08ce79a60c4cf9371cb6d69ee875326ecd8",
+          "sha256": "c6b57c5d1e7bf6b548d21e442b156a3c1a799f704ddfb0e56e8468cf70e4aaf5",
+          "url": "https://github.com/oskarijuurikkala/ac-hub-starter/blob/8765502cb2eaeb93dbee8f7b3fbe4230e486495f/plugins/study/skills/study/SKILL.md",
+          "bytes": 50913
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "25287406afb92ab7b09e4a3891df3f0ca875bed4",
+          "sha256": "81a38f2f217e09d69857a5506e07d1f2f8a90de56f07f5f45fbf3c92c68652bc",
+          "url": "https://github.com/oskarijuurikkala/ac-hub-starter/blob/8765502cb2eaeb93dbee8f7b3fbe4230e486495f/.claude-plugin/marketplace.json",
+          "bytes": 477
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "papajo/nonprofit-ai-policy",
+      "repository_id": 1476032715,
+      "commit": "dea3d7b648455f0a3a3f3d1e08ea4f7e3a489792",
+      "tree": "51f12680c006cccd70bf626f20e8a54d59bd78fe",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "022642ea64028ad7c91fcebe266d9f459bc722a8b8fc05f10af8e9830311c1fa",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "6aa47226cbc1659669ab5a14de3940f37fe70502",
+          "sha256": "98b419ed0cd41da4b95641072a6253d94768f8535b76d3ae44e302aef996565c",
+          "url": "https://github.com/papajo/nonprofit-ai-policy/blob/dea3d7b648455f0a3a3f3d1e08ea4f7e3a489792/README.md",
+          "bytes": 1976
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "01a6e545ca90d0980f2e87c5fbe36ba3ac6995db",
+          "sha256": "f25cb90b180b116292d91dfe72c74f258a66e44964da4ae959209975424be9f0",
+          "url": "https://github.com/papajo/nonprofit-ai-policy/blob/dea3d7b648455f0a3a3f3d1e08ea4f7e3a489792/LICENSE",
+          "bytes": 1073
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "3042e878fd5555ba096b0180859b49bed5d8ba37",
+          "sha256": "33768da84b5711507a8211ead47f8590311e2ef3cf58993283541f294db9ed5d",
+          "url": "https://github.com/papajo/nonprofit-ai-policy/blob/dea3d7b648455f0a3a3f3d1e08ea4f7e3a489792/SKILL.md",
+          "bytes": 4345
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "percyff-go/ai4fpv",
+      "repository_id": 1478688759,
+      "commit": "9fb457224bd8b2814bfddd8ea49911cbd0e6a398",
+      "tree": "1b8ca6bebe81fe20bd70446698c0db6b118c4d4e",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "9a94c4ff37bf199bd68a9cb71feea46c5048783057aa352eaa269804257b1154",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "df9695b07ab9079162f6ed41ffaa3c5f46c5a039",
+          "sha256": "66901e317617aca9760cd58208d1e639e937992f86dbb5f79ecef6835f828917",
+          "url": "https://github.com/percyff-go/ai4fpv/blob/9fb457224bd8b2814bfddd8ea49911cbd0e6a398/README.md",
+          "bytes": 9566
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ce6650340df40edc8402085d8ed7fae4f4b51e50",
+          "sha256": "f9408bfe05640dcd6c48097562a060c57cba01529e35f05c7b258bef787325b1",
+          "url": "https://github.com/percyff-go/ai4fpv/blob/9fb457224bd8b2814bfddd8ea49911cbd0e6a398/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "skills/rtl-fpv-workflow/SKILL.md",
+          "blob_sha": "199d03f73df711198019170fac45c2b9fab853d5",
+          "sha256": "ef43de62c81ca1c57f33e49a4a7c6288af5de5fba92bb5ac5c9ee6c60a686e0d",
+          "url": "https://github.com/percyff-go/ai4fpv/blob/9fb457224bd8b2814bfddd8ea49911cbd0e6a398/skills/rtl-fpv-workflow/SKILL.md",
+          "bytes": 9266
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "Poisoneddiety/claude-skills-for-humanities",
+      "repository_id": 1316852277,
+      "commit": "da20000b8edc9516f6fcf7bc840b616305793268",
+      "tree": "b2c8e8dd705048447d4efe35f87a42ef96171aa1",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "2d30a43794b7723d000b0c1e1dfb086b930085fd3d4c5a14d8adce06d9358318",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "5f3ab636e0970ff8e9b936889639d24df36bbc11",
+          "sha256": "fe8e5747d17017b149f94b9fb6c1f281a4d38db2be14592a79ff705001abed42",
+          "url": "https://github.com/Poisoneddiety/claude-skills-for-humanities/blob/da20000b8edc9516f6fcf7bc840b616305793268/README.md",
+          "bytes": 5354
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6ae48bfe4064ff5837001e6fb7344f9ebb6eae2b",
+          "sha256": "93e63f0e24b07e66f3115660a7adad15492fe057dbac94cf99e2cfb4c02ca4d7",
+          "url": "https://github.com/Poisoneddiety/claude-skills-for-humanities/blob/da20000b8edc9516f6fcf7bc840b616305793268/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "skills/academic-prose-audit/SKILL.md",
+          "blob_sha": "2d1f62536467cc657c7155225ed216d9fd2498fa",
+          "sha256": "2c45ab957c28585135f7de2b271c05c7e21333e56151a459933e950c0b76a3af",
+          "url": "https://github.com/Poisoneddiety/claude-skills-for-humanities/blob/da20000b8edc9516f6fcf7bc840b616305793268/skills/academic-prose-audit/SKILL.md",
+          "bytes": 7487
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "PresleyRen/scholar-route",
+      "repository_id": 1426494260,
+      "commit": "b1637905805a47e85f0ba55da7d74b4523f7cd00",
+      "tree": "0e5d27296fb92bf3fa24f74f2eb149e74b347d7d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6f8398514d3a796ddd3cff84ab9fffc4b0ebd48701bda480a2b0781d474e4d11",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "340c072b1c287c013932d7b60d81eaf91e18e00a",
+          "sha256": "94d079cd3d3b0c417e9008a70c1fea9657d8c9cb37811e535ae7448e7b12cc1a",
+          "url": "https://github.com/PresleyRen/scholar-route/blob/b1637905805a47e85f0ba55da7d74b4523f7cd00/README.md",
+          "bytes": 32938
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a34061146364e881f987ae2b8b14fdb3fd21df65",
+          "sha256": "69a6beb2154ce34e2d1a09b5327c319f8421408bfafd595d82ee0d10a8a1a473",
+          "url": "https://github.com/PresleyRen/scholar-route/blob/b1637905805a47e85f0ba55da7d74b4523f7cd00/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "skills/scholar-route/SKILL.md",
+          "blob_sha": "72bc6c0f6bf93361e409a7cb12b96bd19646acca",
+          "sha256": "99d2020ebf181b393f26c7fa4911e34b6fe82c9a09379e141fb6aa1ba9244e39",
+          "url": "https://github.com/PresleyRen/scholar-route/blob/b1637905805a47e85f0ba55da7d74b4523f7cd00/skills/scholar-route/SKILL.md",
+          "bytes": 14007
+        },
+        {
+          "path": "docs/source-audit.md",
+          "blob_sha": "b0ea6d77c18de44a2dbc797ffefe8b112b0ad6e9",
+          "sha256": "540afb6ceb25c1e8baf58e009253622aa08381cee7924df8f6e622db01c81b26",
+          "url": "https://github.com/PresleyRen/scholar-route/blob/b1637905805a47e85f0ba55da7d74b4523f7cd00/docs/source-audit.md",
+          "bytes": 62570
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "relatedb/relate",
+      "repository_id": 1445876569,
+      "commit": "9c3c0ef0e85b98934dbd79ce308161310f19c87e",
+      "tree": "6c5169cf0555fc687e2b9bff5969c2f512fe5da1",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "f0b6d6eb1b5b373148ee76a2090b60f2deb055441383882d5bd414f469b674c2",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "8985c27af1827294d2d5bba32a733dc14445d99b",
+          "sha256": "140b5c1ed98f22cb93681f31616e0bce376424df475dce5cb389a52c5749558b",
+          "url": "https://github.com/relatedb/relate/blob/9c3c0ef0e85b98934dbd79ce308161310f19c87e/README.md",
+          "bytes": 32902
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "f11041a00c52b6f85d2324905924fba5106d9a78",
+          "sha256": "64bba3e697b863171013eb3d942a67615d6c9383c4fcf0fc4abb994040e71dc4",
+          "url": "https://github.com/relatedb/relate/blob/9c3c0ef0e85b98934dbd79ce308161310f19c87e/LICENSE",
+          "bytes": 11341
+        },
+        {
+          "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+          "blob_sha": "0d8b5b70dee7953567218ea476d430188d090def",
+          "sha256": "40976886c3792717e1cc64d143d41c7c7cd8c9146dc410f05b7a2737e2c7c5e5",
+          "url": "https://github.com/relatedb/relate/blob/9c3c0ef0e85b98934dbd79ce308161310f19c87e/surfaces/relate-cli/src/skill/bundle/SKILL.md",
+          "bytes": 18187
+        },
+        {
+          "path": "clients/javascript/package.json",
+          "blob_sha": "050a5716503cdbff029381d4568b3512075b05df",
+          "sha256": "5558c840fd6becd9ab2c5e37f940f168b3f7d8bd3dad441603c081561fc3185b",
+          "url": "https://github.com/relatedb/relate/blob/9c3c0ef0e85b98934dbd79ce308161310f19c87e/clients/javascript/package.json",
+          "bytes": 1042
+        },
+        {
+          "path": "surfaces/relate-cli/src/skill_cmd.rs",
+          "blob_sha": "06fe1b1ad04f69c6bf2fbc29c51965d9aae08acb",
+          "sha256": "240dafff7293fd60ec22338709e8c3bb2c4f3298ebed4668b02757b82ac645b3",
+          "url": "https://github.com/relatedb/relate/blob/9c3c0ef0e85b98934dbd79ce308161310f19c87e/surfaces/relate-cli/src/skill_cmd.rs",
+          "bytes": 28285
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "ringsaul/contextual-translate",
+      "repository_id": 1439303888,
+      "commit": "85865e568a351d30d1f07eda3264109a80b9ab1f",
+      "tree": "ef663b2345d2eebb41f2fec23a23f7379832b371",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "0c1a90fbeca747d9bc13f4306652a78caf801e20abf3160b99b3baa4cb39c179",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "c7915f346db229201e371038d343b756ebdbb365",
+          "sha256": "bc0653c0cd5d27ce6e164046153c6d435ca86c536421cbeb992769f28d8df552",
+          "url": "https://github.com/ringsaul/contextual-translate/blob/85865e568a351d30d1f07eda3264109a80b9ab1f/README.md",
+          "bytes": 9738
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a64c01004bd14e1dfe8209b4404d629398688ff6",
+          "sha256": "5fef00509f17d140fa884f274694bab22a827b19634bd76f90b5a59ac9c37be5",
+          "url": "https://github.com/ringsaul/contextual-translate/blob/85865e568a351d30d1f07eda3264109a80b9ab1f/LICENSE",
+          "bytes": 1065
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "710bf6be102f52b258f2a3d0d1730eafc3c08caf",
+          "sha256": "622f692b61fe97a67fa49230257c8284e9f46a9b9a40147e43f23dc82623716f",
+          "url": "https://github.com/ringsaul/contextual-translate/blob/85865e568a351d30d1f07eda3264109a80b9ab1f/SKILL.md",
+          "bytes": 6079
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "samestrin/atcr",
+      "repository_id": 1266862553,
+      "commit": "19bb39d3ebb507347625558fec90aab586543f43",
+      "tree": "a3cce43aef0f19e3eb8a86bfde5d944e11f2940d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "9522a48f4a7c7d4832e909785e00de583c607810b94f7b7272821c89076bc301",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "cf4953d9c1269d14c7bf750516c78ca7e8845079",
+          "sha256": "1f5c5a2d7e4051892affa9ffb645ab4aec067742dd8594c4918066402f0a1826",
+          "url": "https://github.com/samestrin/atcr/blob/19bb39d3ebb507347625558fec90aab586543f43/README.md",
+          "bytes": 61526
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a8971a663e2fd8c83c9e0f5a1d16ac53bd8729a6",
+          "sha256": "19d2c4e8597773bc37c268864e064eb82fe0784a542144d17e75d0ebf3872f54",
+          "url": "https://github.com/samestrin/atcr/blob/19bb39d3ebb507347625558fec90aab586543f43/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "skills/atcr/SKILL.md",
+          "blob_sha": "8843a95db606d0774704954398d21ff23826ff71",
+          "sha256": "e77c974fe2c75bef6df8f3e562179734bc4565fca2bd3525bc586e5d1ce3d345",
+          "url": "https://github.com/samestrin/atcr/blob/19bb39d3ebb507347625558fec90aab586543f43/skills/atcr/SKILL.md",
+          "bytes": 21520
+        },
+        {
+          "path": "reconcile/LICENSE",
+          "blob_sha": "254d455106191fcda519a1a39140dbfacebd4cd0",
+          "sha256": "af62ac86dd9faf652fd2461a8770804187bd6456fc42e2314c75cabb245e36b8",
+          "url": "https://github.com/samestrin/atcr/blob/19bb39d3ebb507347625558fec90aab586543f43/reconcile/LICENSE",
+          "bytes": 11340
+        },
+        {
+          "path": "reconcile/LICENSE-COMMERCIAL.md",
+          "blob_sha": "aff23a1bcde0711b079dcdf9515a2534a7eb5b21",
+          "sha256": "39f58318fc3821ac31a5e6bbf7240133d503338b31bc53a5954a61dd26353d8b",
+          "url": "https://github.com/samestrin/atcr/blob/19bb39d3ebb507347625558fec90aab586543f43/reconcile/LICENSE-COMMERCIAL.md",
+          "bytes": 2685
+        },
+        {
+          "path": "cli/skill.go",
+          "blob_sha": "434a986e6153a120a76fa95c7ffb561e9cac1487",
+          "sha256": "75527df27835e8f999519ced5840cf9a6549a9dc4402d490840916f0f8dbfe2f",
+          "url": "https://github.com/samestrin/atcr/blob/19bb39d3ebb507347625558fec90aab586543f43/cli/skill.go",
+          "bytes": 18830
+        },
+        {
+          "path": "skills/skills.go",
+          "blob_sha": "79b73be912abb5cfa64f21507ac36c7c9d4cbf79",
+          "sha256": "7fe1a1b94abd259c2eee564871ae2010fcd9b785fd4fd833bee40cb74c3bec4f",
+          "url": "https://github.com/samestrin/atcr/blob/19bb39d3ebb507347625558fec90aab586543f43/skills/skills.go",
+          "bytes": 3947
+        }
+      ],
+      "reference_count": 7,
+      "distinct_blob_fetches": 7,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "shared-goals/build123d-modeling",
+      "repository_id": 1479780349,
+      "commit": "544e400322e5ce29068af3cf30ed909da6362f56",
+      "tree": "362b529927e5a466c87dc63535b7e05a0fa38421",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "2a917cd6d805457eda70cd6b8632c48f0bbb0681fc7d773fd061865a94a41747",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "bfccfbf76aa688167b2f73bf4e89c38546373719",
+          "sha256": "43c668374f4fda6fcc3ee4d87bb89293114f70db49857a92d957e51a86077805",
+          "url": "https://github.com/shared-goals/build123d-modeling/blob/544e400322e5ce29068af3cf30ed909da6362f56/README.md",
+          "bytes": 8262
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "73a66a2dcead0123a704a20ac5232ed165cff242",
+          "sha256": "5e55362f28586dc1bfeb45b5d4100ff3a5eabf7ec094a9349cf3f3482fd1c1fb",
+          "url": "https://github.com/shared-goals/build123d-modeling/blob/544e400322e5ce29068af3cf30ed909da6362f56/LICENSE",
+          "bytes": 1082
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "2cacc66fd2e4cffed8fb9174732c79ffd2729906",
+          "sha256": "89e10bd4d64dcaaae9938ca340367c40c5ff37c1fc8e0c21b855bbc53b1d865f",
+          "url": "https://github.com/shared-goals/build123d-modeling/blob/544e400322e5ce29068af3cf30ed909da6362f56/SKILL.md",
+          "bytes": 6469
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "shinyay/natural-japanese-copilot-skill",
+      "repository_id": 1378070385,
+      "commit": "f92254a39a7666b5d4ea257f49f25795f9eec5da",
+      "tree": "1902506c6ff259688799a7fc9489e077d0dee67d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "32c15b23cc93387699ef272118cf32bb88a6ad64ba11e8c0bd6a39df10969d6a",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "77bafa013291c27b419a104836748eafc4760814",
+          "sha256": "ac80ffa063e3e80b40c12cfb38d4e27ce64e55d6a2829a41fbd1e1f370d22d1a",
+          "url": "https://github.com/shinyay/natural-japanese-copilot-skill/blob/f92254a39a7666b5d4ea257f49f25795f9eec5da/README.md",
+          "bytes": 5470
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "e54307704a590a73f2724626101b69b5f4782c1b",
+          "sha256": "bdad35fde5c733925a0c9814c53416c6fa6e33ea4bdd6e83155037cedcc63c46",
+          "url": "https://github.com/shinyay/natural-japanese-copilot-skill/blob/f92254a39a7666b5d4ea257f49f25795f9eec5da/LICENSE",
+          "bytes": 1064
+        },
+        {
+          "path": "skills/natural-japanese-copilot/SKILL.md",
+          "blob_sha": "53f33934a2a3a824059ac2eeb1ab7d522cf8bf4d",
+          "sha256": "61232a95a32cf9d38dfbfa2076b2db9cb1b7210efbb7d86b48d4fe80b38bf105",
+          "url": "https://github.com/shinyay/natural-japanese-copilot-skill/blob/f92254a39a7666b5d4ea257f49f25795f9eec5da/skills/natural-japanese-copilot/SKILL.md",
+          "bytes": 10967
+        },
+        {
+          "path": "skills/natural-japanese-copilot/LICENSE",
+          "blob_sha": "e54307704a590a73f2724626101b69b5f4782c1b",
+          "sha256": "bdad35fde5c733925a0c9814c53416c6fa6e33ea4bdd6e83155037cedcc63c46",
+          "url": "https://github.com/shinyay/natural-japanese-copilot-skill/blob/f92254a39a7666b5d4ea257f49f25795f9eec5da/skills/natural-japanese-copilot/LICENSE",
+          "bytes": 1064
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine",
+      "repository_id": 1396287474,
+      "commit": "db7e1eead394fe85274437dc09e33166247f3760",
+      "tree": "0ad6fab5e458c71206a1b53a123e7ed59f29ea01",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "1cdb5b01d8730ebc5642776c6286235522345aad12d0b9f1d44c6207ffa9ca91",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "4832a97b7598a8c9047cf4d6aca36934b98e1ca6",
+          "sha256": "feae19d65b27d1032d0c8d1caf61c1277069aa2d8b194bdb7a68223dd536f9d0",
+          "url": "https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine/blob/db7e1eead394fe85274437dc09e33166247f3760/README.md",
+          "bytes": 28720
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ca5f3b806f6c4804b0c8e00c3b988b111eec9385",
+          "sha256": "25c900cb3a4df82c7d40dac32dbcae00741640ec0db4b18f1127734a5bd06808",
+          "url": "https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine/blob/db7e1eead394fe85274437dc09e33166247f3760/LICENSE",
+          "bytes": 11350
+        },
+        {
+          "path": "skills/folio/SKILL.md",
+          "blob_sha": "21bb7b062f83fab28a43f541fb3493e5651f5ee5",
+          "sha256": "cfcd28661d61ecc8c176aaaaf86ea3ca7fe016d977d02016b8467c1f1809c37c",
+          "url": "https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine/blob/db7e1eead394fe85274437dc09e33166247f3760/skills/folio/SKILL.md",
+          "bytes": 22610
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "085a53bedfeab4af8826b80a92e6b5503a3cfeeb",
+          "sha256": "50215f38f1c5eb570eea0c1d69b245c6962b29a1e0de00a97e906b0247ac3d55",
+          "url": "https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine/blob/db7e1eead394fe85274437dc09e33166247f3760/.claude-plugin/marketplace.json",
+          "bytes": 580
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "dec57e44ab624e041d56d75ec6c681533762eca9",
+          "sha256": "f3708a0be0caa09081bc300e4e260f20bc8fcec7032a10a7f77271868702bffa",
+          "url": "https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine/blob/db7e1eead394fe85274437dc09e33166247f3760/.claude-plugin/plugin.json",
+          "bytes": 1274
+        },
+        {
+          "path": "CREDITS.md",
+          "blob_sha": "1dc2f9147c117e4c1e63f5ea0d8f92d58f8165ad",
+          "sha256": "fb7d459b2ed15ca51afb8b6073be4f34e4d2e39902eed5d61a863b71f76ecfec",
+          "url": "https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine/blob/db7e1eead394fe85274437dc09e33166247f3760/CREDITS.md",
+          "bytes": 3846
+        },
+        {
+          "path": "skills/folio/reference/humanizer.md",
+          "blob_sha": "06fc4ee0c24398b06890572d530ff9edc919e62e",
+          "sha256": "b0e207ae21561b4b48d34ec0ce80a5b2695ca1a6875665797e3dfe2e410c63f0",
+          "url": "https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine/blob/db7e1eead394fe85274437dc09e33166247f3760/skills/folio/reference/humanizer.md",
+          "bytes": 32919
+        }
+      ],
+      "reference_count": 7,
+      "distinct_blob_fetches": 7,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "strata-space/strata-claude-plugin",
+      "repository_id": 1244173932,
+      "commit": "8d12b3100f49d8a09ee9112f04886ec86df3aade",
+      "tree": "3f6464955954e281f4a60773d00e12152ce8f9d5",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6161d8a2c710bc5181b8b448e53cfd39c0491379c72461b741a6e8a8d1cd3cb2",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "e96d5a9ca0f02352cd7530903ae7f85d43dfd563",
+          "sha256": "3b2f46a6a1ca6f1cce5cd72ac91dd85cab72e560fe4f5de862910217a4e70f0a",
+          "url": "https://github.com/strata-space/strata-claude-plugin/blob/8d12b3100f49d8a09ee9112f04886ec86df3aade/README.md",
+          "bytes": 26159
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "2c6c9ca9e4143df00e23fcd7a2d681830d0b94d9",
+          "sha256": "29c79b81f9a12ccd82b39806369ed939730b8102a448d7a74d83878b894789c2",
+          "url": "https://github.com/strata-space/strata-claude-plugin/blob/8d12b3100f49d8a09ee9112f04886ec86df3aade/LICENSE",
+          "bytes": 1074
+        },
+        {
+          "path": "skills/strata-blog/SKILL.md",
+          "blob_sha": "a199374d0e6b71887bb0de7b063822f9091cc2d9",
+          "sha256": "a30917ca065262188a571bceeaf8656b8a81318e2aaf982be1c54b5dbf57665e",
+          "url": "https://github.com/strata-space/strata-claude-plugin/blob/8d12b3100f49d8a09ee9112f04886ec86df3aade/skills/strata-blog/SKILL.md",
+          "bytes": 7932
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "TABARC-Code/Professor-Verse-Poetry-Critique-Claude-Skill---Workshop-Level",
+      "repository_id": 1260821926,
+      "commit": "d6f0bb2a103123ca39a76fb47aca4cc77dcb6ca8",
+      "tree": "acbab0a6c232cc2249a42dad81b6448128875df9",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6734dbe2ede3813eb80fbebb658a7154394e529cae7ab11da836fbbebda9f1f4",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "e53ceddd6c6dde28bb50daa671a3f506a0d6a6c8",
+          "sha256": "5bc8d58451a0ef99e3997307166d381a90146f42e2b29de2b0400ff78e0df455",
+          "url": "https://github.com/TABARC-Code/Professor-Verse-Poetry-Critique-Claude-Skill---Workshop-Level/blob/d6f0bb2a103123ca39a76fb47aca4cc77dcb6ca8/README.md",
+          "bytes": 7420
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "587fa1e696a3da4630944e29c9a57bbed6054599",
+          "sha256": "fd37d0787cf642e7126c0d9205bc3e781e34c06398fbad6d0439c71831b334de",
+          "url": "https://github.com/TABARC-Code/Professor-Verse-Poetry-Critique-Claude-Skill---Workshop-Level/blob/d6f0bb2a103123ca39a76fb47aca4cc77dcb6ca8/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "virtual-poetry-critique-professor-verse-3-4-0.skill",
+          "blob_sha": "d26062ce467fea3a1c75c7b615187bd19bcc4539",
+          "sha256": "02c9afbf57309100f9095682853232f3426467d26ec3e5be14202a684889e0c8",
+          "url": "https://github.com/TABARC-Code/Professor-Verse-Poetry-Critique-Claude-Skill---Workshop-Level/blob/d6f0bb2a103123ca39a76fb47aca4cc77dcb6ca8/virtual-poetry-critique-professor-verse-3-4-0.skill",
+          "bytes": 137200
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree",
+      "archive_member_verification": {
+        "path": "virtual-poetry-critique-professor-verse/SKILL.md",
+        "bytes": 33214,
+        "sha256": "553e3507293af5a07390cbc4b113eb35fbb6f259d5069ea38cbf9180dbfc84cd",
+        "container_path": "virtual-poetry-critique-professor-verse-3-4-0.skill",
+        "passed": true
+      }
+    },
+    {
+      "passed": true,
+      "full_name": "tangericm/optical-design",
+      "repository_id": 1367564125,
+      "commit": "a9feb8187c2a6300b03f68f8a3401189c5074835",
+      "tree": "9f8f398b6b6891871ec43608a45bfac8ddd9898d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "3440b80fd7f7dbd6e65233c8fffc7e754c12e23c3257772337e9527214582a08",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "3a3359d054d572f6431b998b25cc93fe5ea71def",
+          "sha256": "1803345643e926419afd56c94d25633e5c23bb00e6fffb2c63065fc2e02935ee",
+          "url": "https://github.com/tangericm/optical-design/blob/a9feb8187c2a6300b03f68f8a3401189c5074835/README.md",
+          "bytes": 6847
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "422deb5e5920bc508b0c52bc62fd4f0620409d7c",
+          "sha256": "55443bda2d931fd706d79127bf3448178cac47557fdebe35c37dd8601d7e6bad",
+          "url": "https://github.com/tangericm/optical-design/blob/a9feb8187c2a6300b03f68f8a3401189c5074835/LICENSE",
+          "bytes": 1066
+        },
+        {
+          "path": "skills/optical-design/SKILL.md",
+          "blob_sha": "a572a1abacf9fae8bb950175418772c83cb8c9c0",
+          "sha256": "cdf7fafb4e526d3f07591179a29e3d7f47aacfff5406c398c3f0ea615c4b0f1b",
+          "url": "https://github.com/tangericm/optical-design/blob/a9feb8187c2a6300b03f68f8a3401189c5074835/skills/optical-design/SKILL.md",
+          "bytes": 7184
+        },
+        {
+          "path": "skills/optical-design/LICENSE",
+          "blob_sha": "4f857153d1efc3e8b3cf9176bfb918f76c5b958c",
+          "sha256": "2346a0bd85b8e5bc0e43c1503d725c0adba509fdffe738efd061a17c318ce391",
+          "url": "https://github.com/tangericm/optical-design/blob/a9feb8187c2a6300b03f68f8a3401189c5074835/skills/optical-design/LICENSE",
+          "bytes": 1142
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "f691b37e3e7161243b8f163731e5ae4dd86a20ea",
+          "sha256": "aa4e231d203bad9b5441a025878be6b53f31f371acac9035057c9639d4621dcb",
+          "url": "https://github.com/tangericm/optical-design/blob/a9feb8187c2a6300b03f68f8a3401189c5074835/.claude-plugin/marketplace.json",
+          "bytes": 591
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "7b2bf2ae498276b0969526d32fe41b03bd8d121c",
+          "sha256": "5266d048b9a4cae92e250d90a190aa46078696e5f6fdc07969a4abcfb26672ca",
+          "url": "https://github.com/tangericm/optical-design/blob/a9feb8187c2a6300b03f68f8a3401189c5074835/.claude-plugin/plugin.json",
+          "bytes": 261
+        }
+      ],
+      "reference_count": 6,
+      "distinct_blob_fetches": 6,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "TataneCode/Rusty-agentic-pack-manager",
+      "repository_id": 1432527758,
+      "commit": "9fa4bca86edc8a26d15484ca5760d3433d614375",
+      "tree": "a0ee8620cdb8e4c7ff326c4453ef05fbafa6b08d",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "80250030e5f6e9edb1dcfdba19a2ff5dfff8851726cd6297a55e90c9ba309b1c",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "c6ab7815f8526b071b1d2f2d0dafb8d616968f89",
+          "sha256": "e233cd51b894d84b48ad59149afee0dead787d905de42f30ce62a20133010687",
+          "url": "https://github.com/TataneCode/Rusty-agentic-pack-manager/blob/9fa4bca86edc8a26d15484ca5760d3433d614375/README.md",
+          "bytes": 4780
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6350d4d8611f0176657c1085384a5f5bc3b03a19",
+          "sha256": "37f0b8e158b54da1e5718992de96f82d21031811cbbfda8cf39cc348a4c85432",
+          "url": "https://github.com/TataneCode/Rusty-agentic-pack-manager/blob/9fa4bca86edc8a26d15484ca5760d3433d614375/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "src/infrastructure/pack/scan.rs",
+          "blob_sha": "f7c1045cccad64122feccd1d12c1aaaacc19a38c",
+          "sha256": "eea18f8942f110597dd3d7e2e1c63dcdad2713030c15ccdc305c95b80dc4ccc6",
+          "url": "https://github.com/TataneCode/Rusty-agentic-pack-manager/blob/9fa4bca86edc8a26d15484ca5760d3433d614375/src/infrastructure/pack/scan.rs",
+          "bytes": 5280
+        },
+        {
+          "path": "packs/archify/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "url": "https://github.com/TataneCode/Rusty-agentic-pack-manager/blob/9fa4bca86edc8a26d15484ca5760d3433d614375/packs/archify/LICENSE",
+          "bytes": 11358
+        },
+        {
+          "path": "Cargo.toml",
+          "blob_sha": "5124350d287814fb579a3c0345853cb7571b4820",
+          "sha256": "e4dbef104a67e8957aedf9c7a2724f3a9823d6ed8c46f55ea4f3edc5b7016347",
+          "url": "https://github.com/TataneCode/Rusty-agentic-pack-manager/blob/9fa4bca86edc8a26d15484ca5760d3433d614375/Cargo.toml",
+          "bytes": 1579
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "TheLarkInn/aipm",
+      "repository_id": 1177042583,
+      "commit": "e9e04c9c8938563babc8d937b1075ad49a30c088",
+      "tree": "ac951b0ec0f7cbe882d4adc2cddb84bcd72a3eb2",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "a9d68aa4b715bd54dbe1a40d8bddc5bee6e0493621b8953fa5bd01ad1a7a1911",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "3c444eb94f1dedff48579cdafab58a1396fdef30",
+          "sha256": "97ed104bf839c3f2f70721fb1758ee57efb85d04644abbcf9cfe8ee8c5ef97c8",
+          "url": "https://github.com/TheLarkInn/aipm/blob/e9e04c9c8938563babc8d937b1075ad49a30c088/README.md",
+          "bytes": 37035
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6fde216b515b2e97987030e884e2870ffd19b3e0",
+          "sha256": "85465d8766f5ea0fcb119b4d815ec21816a55c3d79bf155b06a7c5c0080bd6da",
+          "url": "https://github.com/TheLarkInn/aipm/blob/e9e04c9c8938563babc8d937b1075ad49a30c088/LICENSE",
+          "bytes": 1131
+        },
+        {
+          "path": "crates/libaipm/src/discovery/classify.rs",
+          "blob_sha": "2747aa6c31e6be17c5ced67177aba06c96799d64",
+          "sha256": "ae129940c18142c239c0f62c2d137f01661df60f84e477dc607ea1ce126df450",
+          "url": "https://github.com/TheLarkInn/aipm/blob/e9e04c9c8938563babc8d937b1075ad49a30c088/crates/libaipm/src/discovery/classify.rs",
+          "bytes": 10314
+        },
+        {
+          "path": ".ai/aipm-atomic-plugin/LICENSE",
+          "blob_sha": "b1da278977f7b5509b719e15ada4f5a1baf63176",
+          "sha256": "05ccc978617aa9415f26758771b790daf3b834657ea3cfb39d21a9cfff501554",
+          "url": "https://github.com/TheLarkInn/aipm/blob/e9e04c9c8938563babc8d937b1075ad49a30c088/.ai/aipm-atomic-plugin/LICENSE",
+          "bytes": 1081
+        },
+        {
+          "path": "crates/aipm/Cargo.toml",
+          "blob_sha": "a229790ca8e7927e83ecc3fbb66cfb25bda86258",
+          "sha256": "46de23ad5bd19807092852d15f388d4a2614dcf85547fd750b932482ad4eb1ee",
+          "url": "https://github.com/TheLarkInn/aipm/blob/e9e04c9c8938563babc8d937b1075ad49a30c088/crates/aipm/Cargo.toml",
+          "bytes": 1625
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "TobiasWestholm/garden-assistance",
+      "repository_id": 1295091778,
+      "commit": "19b6b8e200871d48638851693eed1d3164ba764b",
+      "tree": "2f1f84f12f01e205ed2ed9764f453d172a5d58e3",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "0682871f94ebbae474e5af5cf03d31d2c1d742ce287f58a47e615b7fc235cc38",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "3febc6bd89436003025b94207ea74a1c43166f71",
+          "sha256": "9d45e2688143c312845fd2eab6b424ad455890fe3f808c9df9b71b1b68f7a1cc",
+          "url": "https://github.com/TobiasWestholm/garden-assistance/blob/19b6b8e200871d48638851693eed1d3164ba764b/README.md",
+          "bytes": 3754
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6ff59b63ba799a5bfc3c50827fa82e150b25995e",
+          "sha256": "dd100089fe9d49107d7b8e276fef624bff51eb1cdba82ac5e0bf5ec420f49eac",
+          "url": "https://github.com/TobiasWestholm/garden-assistance/blob/19b6b8e200871d48638851693eed1d3164ba764b/LICENSE",
+          "bytes": 1072
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "4fce9ddf7f2af0e08591ea7f8e51d18aafc8eb69",
+          "sha256": "97c3a755fa6e1c4cc6a019e44273b6d639783687fe11e0cd0612d755ea39c535",
+          "url": "https://github.com/TobiasWestholm/garden-assistance/blob/19b6b8e200871d48638851693eed1d3164ba764b/SKILL.md",
+          "bytes": 19586
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "tonydzi/skill-transplant",
+      "repository_id": 1479954097,
+      "commit": "0f2b9ec6cfa5fca40f8b1b772540079701aa985d",
+      "tree": "03be0efc6448c651dcf9091d5af9dabf5150d92f",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "31dfb91e055fd672ac78b5c0e15e63692652254f029da5e8c4694c7afde93ac5",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "acef3f645327f0141b499f67bcdfc0a6a6463fc8",
+          "sha256": "779fd19b776acf96b0cb0e5fc68727f2492711abd1de8149162b742752bea196",
+          "url": "https://github.com/tonydzi/skill-transplant/blob/0f2b9ec6cfa5fca40f8b1b772540079701aa985d/README.md",
+          "bytes": 6419
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "c298468422f8bf9f260bd045e34778bf55e4e7b8",
+          "sha256": "d5c62335da978ea4fd00c6c642faaa080431765f587d89b203d40e47b43b603e",
+          "url": "https://github.com/tonydzi/skill-transplant/blob/0f2b9ec6cfa5fca40f8b1b772540079701aa985d/LICENSE",
+          "bytes": 1075
+        },
+        {
+          "path": "skills/skill-transplant/SKILL.md",
+          "blob_sha": "c8dca62a0bfe21fffd8ac88179e3c5cf7b2f3e6f",
+          "sha256": "3df9bb44865573f33d98ecb3f9dabfd3e82d9f8a7c00f19d3521b172f678cd60",
+          "url": "https://github.com/tonydzi/skill-transplant/blob/0f2b9ec6cfa5fca40f8b1b772540079701aa985d/skills/skill-transplant/SKILL.md",
+          "bytes": 8780
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "UAnirudh/claude-skills-to-hermes",
+      "repository_id": 1269477109,
+      "commit": "29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a",
+      "tree": "b136026252e7dafb20390c53451694787483178c",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "f22dc09bba9056dccecca5bc7490f59902998a6990e7f40b17eb35492feebd93",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "bb46679644526376b3d587d733c67db799a09b1c",
+          "sha256": "453ebd16a2a7a831d3e1141978a4c72c42e09176db75e5805da0ae813319bf50",
+          "url": "https://github.com/UAnirudh/claude-skills-to-hermes/blob/29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a/README.md",
+          "bytes": 37273
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6367168aa6535e171961046e116bc14604da913a",
+          "sha256": "60f7d5b760b26361c9f5ccf0366f87727a50c1a8139dba232fe081d3f3589382",
+          "url": "https://github.com/UAnirudh/claude-skills-to-hermes/blob/29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a/LICENSE",
+          "bytes": 1082
+        },
+        {
+          "path": "skill_bridge/converter.py",
+          "blob_sha": "812ea74f38d4cddef75dc5bf361916d8510db212",
+          "sha256": "68f4220c5ab8fbba1e3ba842291e065da9c1e512389f69739afd34b974a2c92b",
+          "url": "https://github.com/UAnirudh/claude-skills-to-hermes/blob/29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a/skill_bridge/converter.py",
+          "bytes": 6124
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "bb582eb730db57810aa06b0563bd3be69fb5a9fe",
+          "sha256": "77f20a66826f1a9397349354256eb7be18ffe8fb60ed1f3c0e429455c0723414",
+          "url": "https://github.com/UAnirudh/claude-skills-to-hermes/blob/29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a/pyproject.toml",
+          "bytes": 1433
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "UX-BL-UI/ship-with-proof",
+      "repository_id": 1480049496,
+      "commit": "56313eb786e75d18d39d9e30ed18028ebed486a2",
+      "tree": "82bc07eb1b62d9349259c576e986f2c79ce5085b",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "22b1fe1130f88cd26bea5198415b52faf6468c323d46fbed45a82fc78354aed7",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "ee3b72f2b0daf051452f90824f029f0350cbb1ce",
+          "sha256": "ce9c554596a9a8cc1d95ccff2b0d2df834f97ac9a0ea2f985485fbe02e5ec81c",
+          "url": "https://github.com/UX-BL-UI/ship-with-proof/blob/56313eb786e75d18d39d9e30ed18028ebed486a2/README.md",
+          "bytes": 7564
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d55a49dd7d57cadc55d14d85f6597dbc55957a27",
+          "sha256": "8b65d8aa17ef0fc4052b4f6a9bdf1b317bc44f3fb0b83f0edb526ffb0e3140fd",
+          "url": "https://github.com/UX-BL-UI/ship-with-proof/blob/56313eb786e75d18d39d9e30ed18028ebed486a2/LICENSE",
+          "bytes": 1085
+        },
+        {
+          "path": "skills/ship-with-proof/SKILL.md",
+          "blob_sha": "25a41603b78c7642da30ac5da8736f8573b00922",
+          "sha256": "0cac2b289a4c611a65f1d98cd955d921bc3cbcd2e8c274baceaa58c130fce5bc",
+          "url": "https://github.com/UX-BL-UI/ship-with-proof/blob/56313eb786e75d18d39d9e30ed18028ebed486a2/skills/ship-with-proof/SKILL.md",
+          "bytes": 5984
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "vboechat/minimal-skills-manager",
+      "repository_id": 1473750702,
+      "commit": "f6829b49166a00e015181d443b04ad6fc4a2f150",
+      "tree": "24ae0399d3ce9cdae0b4f4e42f0ed38e3a855fe1",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "b4da7ee27d1b35d3020a58b0994e79eebe0bf59a185990fe3d2b2c5e99548641",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "d0eef6481c5ef5bfbee6dc1443285d34783ce94c",
+          "sha256": "6e72a5622d1864a06cffdcbddd7b18c808a98e9f909977af9f6391c0217fac15",
+          "url": "https://github.com/vboechat/minimal-skills-manager/blob/f6829b49166a00e015181d443b04ad6fc4a2f150/README.md",
+          "bytes": 4717
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b30d760d6d19e75ffef51957dec53d42d72c7649",
+          "sha256": "d62665c1382c75f0c61231b7092d20e0f6e41d0c973bac58a47d244160aa8639",
+          "url": "https://github.com/vboechat/minimal-skills-manager/blob/f6829b49166a00e015181d443b04ad6fc4a2f150/LICENSE",
+          "bytes": 1079
+        },
+        {
+          "path": "src/server/skills/scan-skills.ts",
+          "blob_sha": "3e99f36ef5344fcd1dae661e7c3c88b4da669d0c",
+          "sha256": "83f931134fce70fa5f7137abad26a1395358ecdc7e8df4fb664f4f566a467acf",
+          "url": "https://github.com/vboechat/minimal-skills-manager/blob/f6829b49166a00e015181d443b04ad6fc4a2f150/src/server/skills/scan-skills.ts",
+          "bytes": 2379
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "1ea2d54528c3884815101d4a03df25fba6b0a719",
+          "sha256": "756ee3076a7159019026f751b70516c4af43c8b8c94cbb743f373e7e3fedb172",
+          "url": "https://github.com/vboechat/minimal-skills-manager/blob/f6829b49166a00e015181d443b04ad6fc4a2f150/package.json",
+          "bytes": 1606
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "vctrchappot/EngineerAnything",
+      "repository_id": 1479368726,
+      "commit": "715216476f37ba3371c2a635ca8c0ef3bf79dd6e",
+      "tree": "e04df908d959db4b18b5244b4dc9f54152b24bbf",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "cecf096295b994f8447e7ee306259b3f0b59d664500217162501a94ed56ba7d0",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "9686647e7cb3e7ccc8ab37e497611dc9ad44d682",
+          "sha256": "836f7cafbd160ed298978ac399dc50183b5f1bfa80acfc3a1da72e8ef9dfd4aa",
+          "url": "https://github.com/vctrchappot/EngineerAnything/blob/715216476f37ba3371c2a635ca8c0ef3bf79dd6e/README.md",
+          "bytes": 11804
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ebfe569c2e1d02a252c2de82cf4da8a79b1340bd",
+          "sha256": "2e521c138486af8d1e6ede36d0d52bba8ebaa178887d2022cbed1801f53c202b",
+          "url": "https://github.com/vctrchappot/EngineerAnything/blob/715216476f37ba3371c2a635ca8c0ef3bf79dd6e/LICENSE",
+          "bytes": 1068
+        },
+        {
+          "path": "additive-manufacturing/SKILL.md",
+          "blob_sha": "6227476a2cc994eb5e28c6ac4e542e264f3b5f1e",
+          "sha256": "df40856f7c51001a8570b2b473245801b3fd1f5dbdeea18019f1246a0a568c41",
+          "url": "https://github.com/vctrchappot/EngineerAnything/blob/715216476f37ba3371c2a635ca8c0ef3bf79dd6e/additive-manufacturing/SKILL.md",
+          "bytes": 3267
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "veganhacktivists/animal-protection-ai-skills",
+      "repository_id": 1360512683,
+      "commit": "62265b72a0d36fe4c01a673d9988e5f76e776a4a",
+      "tree": "29843e932fd6911209782f42659584c8cb9c06c6",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6a17d96b6513c1d8e1de28243c7f171183fffbc8ac5ee9e0c18a6c77720ad704",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "65ab3eee4728828563d24e2659b5b6bb6c68938f",
+          "sha256": "bd1e822f2bc89f6c1d89ff817cb80930ce29e6494fc5ff0dde4222b5058fcd01",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/README.md",
+          "bytes": 8549
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "4f6c2b0c5ddad7e26f6eaf5f20446302a0f6e47e",
+          "sha256": "16fb1fbc9e704690944ed452358736653315642b9c4bbde466bedae9ecfc8c0e",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/LICENSE",
+          "bytes": 1139
+        },
+        {
+          "path": "skills/ai-readiness-self-assessment/SKILL.md",
+          "blob_sha": "64075c55a058dd219d1371d927087e19b5bccf47",
+          "sha256": "f145686226894ed737c816b3e8e0939e5d61c9983603683c6d8e37cba35cbc00",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/ai-readiness-self-assessment/SKILL.md",
+          "bytes": 6378
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "87318a52e7efeb0cde1b1d8f3d1e896dd4ea2721",
+          "sha256": "6f699c898dee6833b2e7f375ad12b48b879c52577eb7d45d6f3ab2142bdb5db6",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/.claude-plugin/marketplace.json",
+          "bytes": 4159
+        },
+        {
+          "path": "skills/nonprofit-ai-work-explorer/LICENSE",
+          "blob_sha": "a9c3b9ed0276739102edee4dc9607e8221a72195",
+          "sha256": "1e550ceae1837ec11da88627977bb9c3d4a04a506c091da7b2c43d3bafba3710",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/nonprofit-ai-work-explorer/LICENSE",
+          "bytes": 1226
+        },
+        {
+          "path": "skills/nonprofit-ai-work-explorer/ATTRIBUTION.md",
+          "blob_sha": "500318f7934c9627f10aaa6a4914fbcb5d443f23",
+          "sha256": "eb6b52d0f75f6757c60804661ea8ad6ef9f204c6307d42a5bf139e6851a8d6e4",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/nonprofit-ai-work-explorer/ATTRIBUTION.md",
+          "bytes": 1807
+        },
+        {
+          "path": "skills/nonprofit-ai-work-explorer/SOURCE-LICENSE.md",
+          "blob_sha": "875dbf082456d942f85038e3d67750d4f24917d1",
+          "sha256": "33b65018ecf4aef4979fdf7d052d34aaef3e195668ac22f76370452b6d21ce82",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/nonprofit-ai-work-explorer/SOURCE-LICENSE.md",
+          "bytes": 1768
+        },
+        {
+          "path": "skills/research-grilling/LICENSE",
+          "blob_sha": "5a1b4c096028ee44c74f31a2d8f11ab678331660",
+          "sha256": "7486f71832026baee0ccc808a3b56c03eb940ee3166869a8d1e18161876858ae",
+          "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/research-grilling/LICENSE",
+          "bytes": 1400
+        }
+      ],
+      "reference_count": 8,
+      "distinct_blob_fetches": 8,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "wave2234/paper-cn-to-en",
+      "repository_id": 1377695779,
+      "commit": "b9baff6f77acc81f727d3aae2a4733c9de783a98",
+      "tree": "f86903436a30a58efa41c28b98314b33d8269c99",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "83a0eb302e1c5e10778e08f89b810304b2e123a43aac992dcb57bcf3c7c70819",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "fa85bf993049c0093e692f9c757e1a2f5f695ffd",
+          "sha256": "6792beaeb09ea7ce9dc9226c78bc7c55a138dfe4df049b9ce393defbfd24e9dc",
+          "url": "https://github.com/wave2234/paper-cn-to-en/blob/b9baff6f77acc81f727d3aae2a4733c9de783a98/README.md",
+          "bytes": 1863
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "e1c617780ae1eb6a61cda15c94c72e38ba9c3d13",
+          "sha256": "00832c226895835ec143d6518b3ea7c10ca94beb826b1b78538136d8cca988fe",
+          "url": "https://github.com/wave2234/paper-cn-to-en/blob/b9baff6f77acc81f727d3aae2a4733c9de783a98/LICENSE",
+          "bytes": 1065
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "0387d28e4141c38a8ca22a1affb4b3489270ee2e",
+          "sha256": "c64dd402d61e00901c7f0ca00ca07460ac1fea5962afca8795e08893df6733ba",
+          "url": "https://github.com/wave2234/paper-cn-to-en/blob/b9baff6f77acc81f727d3aae2a4733c9de783a98/SKILL.md",
+          "bytes": 3542
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "wayanvota/claude-skills",
+      "repository_id": 1293430707,
+      "commit": "2592532a1fe38c2f2b6857c527fd9a02072491f8",
+      "tree": "a2f217551c5635c9ee59bf5863ec714de1345a41",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "0145ec55a8de55edc70dfb17f9aa90aa8ec073866206ea0ab77d3eae846eb8ff",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "c90f055e13f20aafb0b8d0a834a85dae889f5c67",
+          "sha256": "4047a11e8753fdb2215b4d3c10e7947cc78b0a8f5e6b8796c90e494d29317c81",
+          "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/README.md",
+          "bytes": 2659
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "aaa7ed7732a13496dda5393f3dc2e5e69abb77c0",
+          "sha256": "acf47229f1400f48490ec616a8cadbb6eeb9b46933f2b48e90618e224550cf56",
+          "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/LICENSE",
+          "bytes": 663
+        },
+        {
+          "path": "grant-compliance-check.md",
+          "blob_sha": "4beaa47e41ad383f57538a7a057de00de04b548b",
+          "sha256": "aa9b7f6c483b6c2e32e7266d95f2486a8774d0359d3d862e4ae6f024a2032dff",
+          "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/grant-compliance-check.md",
+          "bytes": 7195
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "e32199dd4bd230340030eb5b60cabde8494af448",
+          "sha256": "3980fbc5f5a82bb54f892dcfa3870604f56f54618384e8eaf0d1cd926c1bda88",
+          "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/package.json",
+          "bytes": 457
+        },
+        {
+          "path": "scripts/build-package.mjs",
+          "blob_sha": "8a32aaa155736437b26bb327c6b4bd0bc2066654",
+          "sha256": "5291b53edd258ff128e7ffff776b6feac033e68540d7171a3ec3bad77ee4f9f5",
+          "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/scripts/build-package.mjs",
+          "bytes": 3463
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "yancongya/skilldo",
+      "repository_id": 1351464631,
+      "commit": "0ad4896a9b43287bd12ac636822a85f64c07d18e",
+      "tree": "fe198bd89fb1696011d05f5516178d0617ac23d5",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "fbc2bc0705cbdbe8e1036c3024b02dd01f58fc7d6717996146fbb7b9b8e89ee7",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "4649e19d74fda2b3495575f9f86f2c9a5b3f3c8f",
+          "sha256": "3c06610b1a52005c22d5c8c9c7796d27e842755559a868883d889981d24553cd",
+          "url": "https://github.com/yancongya/skilldo/blob/0ad4896a9b43287bd12ac636822a85f64c07d18e/README.md",
+          "bytes": 28319
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ae712f7654d879870728d2cbc204a6e30ad4b234",
+          "sha256": "3fb87bc69fc487cae3268a509b4845185077feb1db943395770b39d12bcb3d1a",
+          "url": "https://github.com/yancongya/skilldo/blob/0ad4896a9b43287bd12ac636822a85f64c07d18e/LICENSE",
+          "bytes": 1077
+        },
+        {
+          "path": "skills/skilldo-cli/SKILL.md",
+          "blob_sha": "30b3bb7600b04c42e2a17e62f2ca3f2b2252ed58",
+          "sha256": "027d5923a25e316fad3843f536dd4093e09930a3ed64eeefbd7c48d1aefdb2df",
+          "url": "https://github.com/yancongya/skilldo/blob/0ad4896a9b43287bd12ac636822a85f64c07d18e/skills/skilldo-cli/SKILL.md",
+          "bytes": 15290
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "99724640067b5721d499f31f4ed7899c6dd338ad",
+          "sha256": "f72f008abbb97b93bc226c735acce0ebec8a85a1fea8c4b4dad4a262ccd6af7f",
+          "url": "https://github.com/yancongya/skilldo/blob/0ad4896a9b43287bd12ac636822a85f64c07d18e/package.json",
+          "bytes": 2912
+        },
+        {
+          "path": "scripts/install-cli.sh",
+          "blob_sha": "94cf2c795778b3dc9eb810b2dd57f3e80738e8a9",
+          "sha256": "c6d99f705ebc088c8551ee0dfbae0658ccde2599cc2982df5ce22b106665bdb1",
+          "url": "https://github.com/yancongya/skilldo/blob/0ad4896a9b43287bd12ac636822a85f64c07d18e/scripts/install-cli.sh",
+          "bytes": 4147
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "YujxZJCN/teaching-skills",
+      "repository_id": 1265228611,
+      "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+      "tree": "e345720325ac5448f1ba0eb0550f278c2dd57cfe",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "f91d82a83703435979f45129aa1c7f3df840bd9fefb516281363a9d87f015a2e",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "7883b04cb863121fa0234db5ec13eb12fa7b0e90",
+          "sha256": "d71d10b0e7522730ad723a0fad7f859b4743a1f63b9d505b4326dc6f509bdf2b",
+          "url": "https://github.com/YujxZJCN/teaching-skills/blob/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/README.md",
+          "bytes": 12317
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "024003bb56236b1161c03c575372d0e97abd8fc4",
+          "sha256": "91398dfa27a546ec4a9e0b5a6410da507529d170dcaec8ce1f018f6d44bf558d",
+          "url": "https://github.com/YujxZJCN/teaching-skills/blob/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/LICENSE",
+          "bytes": 1067
+        },
+        {
+          "path": "accreditation-mapper/SKILL.md",
+          "blob_sha": "54dd96e6f5411efddf967c2f0f92aa293eda6644",
+          "sha256": "f82250eafb6abff48d6dbce09c1174119b4b726fe9f6e87f81b1607c5819d76b",
+          "url": "https://github.com/YujxZJCN/teaching-skills/blob/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/accreditation-mapper/SKILL.md",
+          "bytes": 5947
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "22adfbefe72684a7edfa2c7b4de778083d9802ef",
+          "sha256": "1d625ec240c98890509f0bdf8b6f4470da875495c0c9c6dd433fa5bde92da72e",
+          "url": "https://github.com/YujxZJCN/teaching-skills/blob/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/.claude-plugin/marketplace.json",
+          "bytes": 545
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "dd6b434ddd090b6c69916c1c6f766bdbb333c6c2",
+          "sha256": "01d236b6b50d0f01939b494ccc7e0ca22e0e40e2318a192d9f94bf7a5de15e9b",
+          "url": "https://github.com/YujxZJCN/teaching-skills/blob/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/.claude-plugin/plugin.json",
+          "bytes": 1018
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "Zereo0317/climate-intervention-governance",
+      "repository_id": 1316193844,
+      "commit": "a34983cdcff443bbd9d4613ecb8b608add0eb4ce",
+      "tree": "1106d7b72f93224f5ea0bce248f2f43bd75ec66e",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "dbb8a792a8b1a1e160c9c62a6767dd468215a89106806cfefb30ee5d1ceb9731",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "ed431ec32250eb14f77dc120ba3e3c58bf0b41b1",
+          "sha256": "1431b7f17f6e0724bb1c2fe0853cc91766d0bfca0317a8f3b57f97a8b4ff22e2",
+          "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/README.md",
+          "bytes": 19935
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "3baae16ca7775ed11dd186d5e57aca7b691b004e",
+          "sha256": "c8a8741de41184fcdedeafbce5472d0e6b2b2a81bcf5b3dde0e84da9e548356d",
+          "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/LICENSE",
+          "bytes": 1331
+        },
+        {
+          "path": "skills/cold-start-interview/SKILL.md",
+          "blob_sha": "52f099db5af73c1803f4f7a636c0f0dd21c407b2",
+          "sha256": "5e8a399b62b8cb9dd7e348a2e803d9b046edea40fb6f6cdb881ce56c5cec25d3",
+          "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/skills/cold-start-interview/SKILL.md",
+          "bytes": 11170
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "86136610106fa1333ec30525124f1a10540cd41b",
+          "sha256": "5104a5a09ba94cb481cc84e0511c98143a75e093544ef12c2da85ecb18f2e72b",
+          "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/.claude-plugin/marketplace.json",
+          "bytes": 1701
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "8856f1fe1667b476d87fd448c5b733de4d42aa27",
+          "sha256": "466372791bce9803801901f0a2696a93e57fc2193899fd92fecbd5eb72ac261e",
+          "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/.claude-plugin/plugin.json",
+          "bytes": 3841
+        }
+      ],
+      "reference_count": 5,
+      "distinct_blob_fetches": 5,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "zmtsikriteas/praxis",
+      "repository_id": 1183818797,
+      "commit": "ba02662f1d801512a7fb2461956d486c7d64d700",
+      "tree": "efec723c5f764a47de673aaa7466b75d90ac7936",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "edefc3bad80524da4f45a427606a1823c97a45b694a7c89504ada33f18859061",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "127264bcfae443b3a9b9186433fdf7750971b9ea",
+          "sha256": "640b0b1e9ca5d96e5dfe26ee73071901a83475e9668d7c6c13c8614e0092738e",
+          "url": "https://github.com/zmtsikriteas/praxis/blob/ba02662f1d801512a7fb2461956d486c7d64d700/README.md",
+          "bytes": 11534
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "34e314f1e14201c5741089a9f3f9f2c3ebb57d01",
+          "sha256": "7d7a433653361d5ab8fdb5e8eb764f2eab57683fe6a2fb498fa08de4ceb20aed",
+          "url": "https://github.com/zmtsikriteas/praxis/blob/ba02662f1d801512a7fb2461956d486c7d64d700/LICENSE",
+          "bytes": 1080
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "f51dcab2607e44538e6b6d6b906a9423eae0796b",
+          "sha256": "b4e4b748d88cd6666bdd9dfc90588f89e68d7bb771584ba6494ff4f9ff8e2944",
+          "url": "https://github.com/zmtsikriteas/praxis/blob/ba02662f1d801512a7fb2461956d486c7d64d700/SKILL.md",
+          "bytes": 6770
+        }
+      ],
+      "reference_count": 3,
+      "distinct_blob_fetches": 3,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "Zovaris/smithy",
+      "repository_id": 1459303606,
+      "commit": "f09826f69bcaf61b020ce90776acdfea9dc28e8f",
+      "tree": "854cc16886335f269ab161e18caad9f5655e969b",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "e2956073f51226faadbf8013a4977214c404424a386ad2ed0a8846d9e5068860",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "9374935f84fcf4e02257125849a74e05142207f6",
+          "sha256": "59e12a0643533eb55e8676c9dd8539801fc45fdd7007b62e4b722e4dbce3508b",
+          "url": "https://github.com/Zovaris/smithy/blob/f09826f69bcaf61b020ce90776acdfea9dc28e8f/README.md",
+          "bytes": 10046
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b1c09f2f73f7e18a13030681ff04b806a812c390",
+          "sha256": "e8469d063f3c602cafbc9a32cbb1fc52e1b4884b7a22a81685aef062954ab4cd",
+          "url": "https://github.com/Zovaris/smithy/blob/f09826f69bcaf61b020ce90776acdfea9dc28e8f/LICENSE",
+          "bytes": 1064
+        },
+        {
+          "path": "skills/hush/SKILL.md",
+          "blob_sha": "839bafa0b995d1b2255faff161cc65cd7a5966dc",
+          "sha256": "51fad6478987d245d97fbf2b1d82ac80f441583e225e1c0e152e56bdbee184eb",
+          "url": "https://github.com/Zovaris/smithy/blob/f09826f69bcaf61b020ce90776acdfea9dc28e8f/skills/hush/SKILL.md",
+          "bytes": 2729
+        },
+        {
+          "path": "internal/agents/skills/skills.go",
+          "blob_sha": "75f2db8afe14044a96583550b56f80e927bcff61",
+          "sha256": "90eef4ba3e3911f75a51cec43405db8f2f1b2ec479ae84793b915dc34a84a406",
+          "url": "https://github.com/Zovaris/smithy/blob/f09826f69bcaf61b020ce90776acdfea9dc28e8f/internal/agents/skills/skills.go",
+          "bytes": 7053
+        }
+      ],
+      "reference_count": 4,
+      "distinct_blob_fetches": 4,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
+    }
+  ],
+  "verified_repositories": 87,
+  "verified_reference_count": 360,
+  "failures": []
+}
