@@ -15,7 +15,12 @@ const guideRoutes = ['rest-api-review', 'create-pptx', 'repository-onboarding']
 await fs.mkdir(OUT, { recursive: true });
 for (const filename of ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'googlee4f871bd0d1a3014.html']) await fs.copyFile(path.join(ROOT, 'site', filename), path.join(OUT, filename));
 await fs.copyFile(path.join(ROOT, 'assets/brand/logo-static.svg'), path.join(OUT, 'logo.svg'));
-for (const filename of ['task-guides-walkthrough-20261202.webm', 'task-guides-narrated-20261202.mp4', 'task-guides-narrated-20261202-poster.jpg', 'task-guides-narrated-20261202.zh.vtt', 'task-guides-narrated-20261202.json']) {
+for (const filename of [
+  'task-guides-captioned-1080p-20261202.mp4', 'task-guides-captioned-1080p-20261202-poster.png',
+  'task-guides-captioned-1080p-20261202.zh.vtt', 'task-guides-captioned-1080p-20261202.json',
+  'task-guides-walkthrough-20261202.webm', 'task-guides-narrated-20261202.mp4',
+  'task-guides-narrated-20261202-poster.jpg', 'task-guides-narrated-20261202.zh.vtt', 'task-guides-narrated-20261202.json',
+]) {
   await fs.copyFile(path.join(ROOT, 'assets/demos', filename), path.join(OUT, filename));
 }
 await fs.copyFile(path.join(ROOT, 'scripts/skill-ranking.mjs'), path.join(OUT, 'skill-ranking.mjs'));
