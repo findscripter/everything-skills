@@ -1,0 +1,1083 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "reviewed_stream": "parent",
+    "date": "2026-12-02",
+    "reviewer": "breadth",
+    "input_identities": [
+      {
+        "full_name": "Zovaris/smithy",
+        "repository_id": 1459303606,
+        "source": "today_search",
+        "source_date": "2026-12-02"
+      },
+      {
+        "full_name": "billymakes/exp",
+        "repository_id": 1455016090,
+        "source": "today_search",
+        "source_date": "2026-12-02"
+      },
+      {
+        "full_name": "UX-BL-UI/ship-with-proof",
+        "repository_id": 1480049496,
+        "source": "today_search",
+        "source_date": "2026-12-02"
+      },
+      {
+        "full_name": "davdittrich/review-code",
+        "repository_id": 1423884635,
+        "source": "today_search",
+        "source_date": "2026-12-02"
+      },
+      {
+        "full_name": "ivanviragine/magoo-pr",
+        "repository_id": 1478346711,
+        "source": "today_search",
+        "source_date": "2026-12-02"
+      },
+      {
+        "full_name": "dancingteeth/unified-code-review",
+        "repository_id": 1311529044,
+        "source": "today_search",
+        "source_date": "2026-12-02"
+      }
+    ],
+    "coverage": {
+      "selected": 6,
+      "metadata_and_license_reviewed": 6,
+      "full_representative_samples": 2,
+      "missing": []
+    },
+    "reviews": [
+      {
+        "full_name": "ivanviragine/magoo-pr",
+        "repository_id": 1478346711,
+        "commit": "5cb6ab417d31bccdf0770ed4cf1d2c737f972e47",
+        "tree": "bb5d401d06e9997fedaae9c944ecc0ac083fdfdb",
+        "metadata_identity_match": true,
+        "commit_tree_match": true,
+        "complete_tree": true,
+        "declared_skill_paths_match": true,
+        "observed_skill_count": 2,
+        "license_terms_read": true,
+        "full_representative_and_readme_read": true,
+        "disposition_supported": "accepted",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "97dd020c12276fbc94d2730a7f30721501abe2e1",
+            "sha256": "2b5f6d4f25a806639ef0294a262cdb231883da19a077d02e362f2ec9cc307fb9",
+            "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/README.md",
+            "bytes": 5954
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "912c1cd9c018d7495aa578616a5902d31bb0d13e",
+            "sha256": "dc1009ddde719397a905dfa3983ef32a1dbb682e83c7a09657ed196d37fb133d",
+            "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/LICENSE",
+            "bytes": 1070
+          },
+          {
+            "path": "src/magoo/skill/SKILL.md",
+            "blob_sha": "2a86a689020e1ebfae3d65669253d126c510c842",
+            "sha256": "0f01426a862042c152597aa9b417c1adc8af674aaa4643e6201a4130ec23ad11",
+            "url": "https://github.com/ivanviragine/magoo-pr/blob/5cb6ab417d31bccdf0770ed4cf1d2c737f972e47/src/magoo/skill/SKILL.md",
+            "bytes": 6186
+          }
+        ]
+      },
+      {
+        "full_name": "UX-BL-UI/ship-with-proof",
+        "repository_id": 1480049496,
+        "commit": "56313eb786e75d18d39d9e30ed18028ebed486a2",
+        "tree": "82bc07eb1b62d9349259c576e986f2c79ce5085b",
+        "metadata_identity_match": true,
+        "commit_tree_match": true,
+        "complete_tree": true,
+        "declared_skill_paths_match": true,
+        "observed_skill_count": 1,
+        "license_terms_read": true,
+        "full_representative_and_readme_read": true,
+        "disposition_supported": "accepted",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "ee3b72f2b0daf051452f90824f029f0350cbb1ce",
+            "sha256": "ce9c554596a9a8cc1d95ccff2b0d2df834f97ac9a0ea2f985485fbe02e5ec81c",
+            "url": "https://github.com/UX-BL-UI/ship-with-proof/blob/56313eb786e75d18d39d9e30ed18028ebed486a2/README.md",
+            "bytes": 7564
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "d55a49dd7d57cadc55d14d85f6597dbc55957a27",
+            "sha256": "8b65d8aa17ef0fc4052b4f6a9bdf1b317bc44f3fb0b83f0edb526ffb0e3140fd",
+            "url": "https://github.com/UX-BL-UI/ship-with-proof/blob/56313eb786e75d18d39d9e30ed18028ebed486a2/LICENSE",
+            "bytes": 1085
+          },
+          {
+            "path": "skills/ship-with-proof/SKILL.md",
+            "blob_sha": "25a41603b78c7642da30ac5da8736f8573b00922",
+            "sha256": "0cac2b289a4c611a65f1d98cd955d921bc3cbcd2e8c274baceaa58c130fce5bc",
+            "url": "https://github.com/UX-BL-UI/ship-with-proof/blob/56313eb786e75d18d39d9e30ed18028ebed486a2/skills/ship-with-proof/SKILL.md",
+            "bytes": 5984
+          }
+        ]
+      },
+      {
+        "full_name": "Zovaris/smithy",
+        "repository_id": 1459303606,
+        "commit": "f09826f69bcaf61b020ce90776acdfea9dc28e8f",
+        "tree": "854cc16886335f269ab161e18caad9f5655e969b",
+        "metadata_identity_match": true,
+        "commit_tree_match": true,
+        "complete_tree": true,
+        "declared_skill_paths_match": true,
+        "observed_skill_count": 9,
+        "license_terms_read": true,
+        "full_representative_and_readme_read": false,
+        "disposition_supported": "accepted",
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "blob_sha": "b1c09f2f73f7e18a13030681ff04b806a812c390",
+            "sha256": "e8469d063f3c602cafbc9a32cbb1fc52e1b4884b7a22a81685aef062954ab4cd",
+            "url": "https://github.com/Zovaris/smithy/blob/f09826f69bcaf61b020ce90776acdfea9dc28e8f/LICENSE",
+            "bytes": 1064
+          }
+        ]
+      },
+      {
+        "full_name": "dancingteeth/unified-code-review",
+        "repository_id": 1311529044,
+        "commit": "adad936da1c0536e0d9bd144d2feeb10bba79c67",
+        "tree": "c896a7752e40b98c3c204a84d66adefe08562c8e",
+        "metadata_identity_match": true,
+        "commit_tree_match": true,
+        "complete_tree": true,
+        "declared_skill_paths_match": true,
+        "observed_skill_count": 1,
+        "license_terms_read": true,
+        "full_representative_and_readme_read": false,
+        "disposition_supported": "accepted",
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "blob_sha": "22c67feda5675cb185b57a50985957ac90e8cba0",
+            "sha256": "db7594b6f3ac5e6fe87605a5aeaffa8d970d29ba8311984b319f39b60d63ef36",
+            "url": "https://github.com/dancingteeth/unified-code-review/blob/adad936da1c0536e0d9bd144d2feeb10bba79c67/LICENSE",
+            "bytes": 1084
+          }
+        ]
+      },
+      {
+        "full_name": "billymakes/exp",
+        "repository_id": 1455016090,
+        "commit": "0b34dbfac658e00051055c5b33b6d6ea76fe0462",
+        "tree": "ba6267eaef323202b514781d3907e18e6d77c447",
+        "metadata_identity_match": true,
+        "commit_tree_match": true,
+        "complete_tree": true,
+        "declared_skill_paths_match": true,
+        "observed_skill_count": 1,
+        "license_terms_read": true,
+        "full_representative_and_readme_read": false,
+        "disposition_supported": "accepted",
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "blob_sha": "d460d39a73d1203bdc02bde8fe6f05a451f14497",
+            "sha256": "33eb16e7b772581a7adcf6d3febe85413dd504d0ff56b291734b0fa3392a14c2",
+            "url": "https://github.com/billymakes/exp/blob/0b34dbfac658e00051055c5b33b6d6ea76fe0462/LICENSE",
+            "bytes": 1075
+          }
+        ]
+      },
+      {
+        "full_name": "davdittrich/review-code",
+        "repository_id": 1423884635,
+        "commit": "466fe6ffe0fadd898861e39ef9d376e29bab3879",
+        "tree": "dd89de008cb9d8935742a67b59ca9e1ed4d47f83",
+        "metadata_identity_match": true,
+        "commit_tree_match": true,
+        "complete_tree": true,
+        "declared_skill_paths_match": true,
+        "observed_skill_count": 1,
+        "license_terms_read": true,
+        "full_representative_and_readme_read": false,
+        "disposition_supported": "held",
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "blob_sha": "619d5872fbe620aaac6be880daf603eacfefbe96",
+            "sha256": "5f5a573f863732c0804cc2b2467f907e13dee593aa55c800642d110d77eb38fa",
+            "url": "https://github.com/davdittrich/review-code/blob/466fe6ffe0fadd898861e39ef9d376e29bab3879/LICENSE",
+            "bytes": 1068
+          }
+        ]
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "observations": [
+      "The davdittrich NOTICE was read in full and explicitly leaves the credited v1.3 additions license unverified; held is supported.",
+      "Smithy has nine entry files including routing and style modes; the count_basis correctly avoids calling them nine independent implementation capabilities.",
+      "Cross-stream reserve consolidation must remove identities accepted by another stream (for example cassiomc1/skill-suno-premium)."
+    ],
+    "limitations": "Read-only official GitHub identity/commit/tree/blob verification and static text review. No installation, model review, candidate helper, repository operation or external message executed; metadata correctness does not certify runtime enforcement."
+  },
+  "quality-science.json": {
+    "date": "2026-12-02",
+    "reviewer_line": "product",
+    "target_line": "science",
+    "stage": "complete",
+    "scope": "四个风险样本独立全文复核，非science全集内容审阅",
+    "reviewed_repositories": 4,
+    "verified_files": 18,
+    "reviews": [
+      {
+        "full_name": "Zereo0317/climate-intervention-governance",
+        "repository_id": 1316193844,
+        "commit": "a34983cdcff443bbd9d4613ecb8b608add0eb4ce",
+        "tree": "1106d7b72f93224f5ea0bce248f2f43bd75ec66e",
+        "result": "pass_with_limitation",
+        "identity_verified": true,
+        "commit_tree_verified": true,
+        "non_truncated_tree": true,
+        "verified_file_count": 5,
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "ed431ec32250eb14f77dc120ba3e3c58bf0b41b1",
+            "sha256": "1431b7f17f6e0724bb1c2fe0853cc91766d0bfca0317a8f3b57f97a8b4ff22e2",
+            "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/README.md",
+            "bytes": 19935
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "3baae16ca7775ed11dd186d5e57aca7b691b004e",
+            "sha256": "c8a8741de41184fcdedeafbce5472d0e6b2b2a81bcf5b3dde0e84da9e548356d",
+            "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/LICENSE",
+            "bytes": 1331
+          },
+          {
+            "path": "skills/cold-start-interview/SKILL.md",
+            "blob_sha": "52f099db5af73c1803f4f7a636c0f0dd21c407b2",
+            "sha256": "5e8a399b62b8cb9dd7e348a2e803d9b046edea40fb6f6cdb881ce56c5cec25d3",
+            "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/skills/cold-start-interview/SKILL.md",
+            "bytes": 11170
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "86136610106fa1333ec30525124f1a10540cd41b",
+            "sha256": "5104a5a09ba94cb481cc84e0511c98143a75e093544ef12c2da85ecb18f2e72b",
+            "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/.claude-plugin/marketplace.json",
+            "bytes": 1701
+          },
+          {
+            "path": ".claude-plugin/plugin.json",
+            "blob_sha": "8856f1fe1667b476d87fd448c5b733de4d42aa27",
+            "sha256": "466372791bce9803801901f0a2696a93e57fc2193899fd92fecbd5eb72ac261e",
+            "url": "https://github.com/Zereo0317/climate-intervention-governance/blob/a34983cdcff443bbd9d4613ecb8b608add0eb4ce/.claude-plugin/plugin.json",
+            "bytes": 3841
+          }
+        ],
+        "conclusion": "完整README、MIT加research-only声明、代表cold-start及两份插件清单全文复核。12项分发与树一致；实际LICENSE比manifest MIT更窄，LicenseRef记录合理。代表步骤9/11仍说其他技能planned，与README已发布12项不一致，应保留版本漂移限制。"
+      },
+      {
+        "full_name": "emskills-mcp/em-skills",
+        "repository_id": 1347491866,
+        "commit": "a7b65c656aea4cc8f2953a65491b9a9adb60f56f",
+        "tree": "5d7fc36f305c56aa79b87c15cb89b5bf1cce1c2a",
+        "result": "pass",
+        "identity_verified": true,
+        "commit_tree_verified": true,
+        "non_truncated_tree": true,
+        "verified_file_count": 4,
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "7db4316d4e517af154634b950870a054f4d42624",
+            "sha256": "0469624c51a08d0dfa47913c35dbc11ab9a32efa9c6a15837553b0917c7a9def",
+            "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/README.md",
+            "bytes": 6056
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "ac5205905bd5f95c8801dc983a51226a6e4693ee",
+            "sha256": "2558ff6b72ec93f134f704b607f95ba701d0de366fe9bb67d57783a20651bd13",
+            "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/LICENSE",
+            "bytes": 1069
+          },
+          {
+            "path": "scripts/validate_skills.py",
+            "blob_sha": "53f50408b67f6f251b88c40933d77c5869bdecfc",
+            "sha256": "899cc1f6f08e2d4403aa1c60fc6e8ec11ea5c2c329ea9a21fd4ff4cc104d98e5",
+            "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/scripts/validate_skills.py",
+            "bytes": 11253
+          },
+          {
+            "path": "skills/cryo2d-classify/SKILL.md",
+            "blob_sha": "aca8b97a985f80b2a44b56b8ef90b69be4dae9ec",
+            "sha256": "0fbb3d8f9e1eb0db9936328df4c91fc1e7fbdeb7bb1a6a8e1cd64275b081002c",
+            "url": "https://github.com/emskills-mcp/em-skills/blob/a7b65c656aea4cc8f2953a65491b9a9adb60f56f/skills/cryo2d-classify/SKILL.md",
+            "bytes": 2049
+          }
+        ],
+        "conclusion": "完整README、根MIT、cryo2d代表注册记录及完整validate_skills.py已读。0叶/infra口径准确避免将16项来源/混合许可注册记录误作本仓原创。--run通过subprocess执行技能bash块，未执行且现有limitations准确。"
+      },
+      {
+        "full_name": "AI-Hydro/Skills",
+        "repository_id": 1246353358,
+        "commit": "8a56fe2856512856b9117424213c4213cbf0fe92",
+        "tree": "c1cf40158caab0adbfc99ffdfefe1771d0c1adf4",
+        "result": "hold_required",
+        "identity_verified": true,
+        "commit_tree_verified": true,
+        "non_truncated_tree": true,
+        "verified_file_count": 5,
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "d20d370a627f666f90316ccd77e8ce8e1f6fac0e",
+            "sha256": "49c0a16946fde466ed22b85dffd0f706c4bda4f05866d111c3fe3a9ad689de2f",
+            "url": "https://github.com/AI-Hydro/Skills/blob/8a56fe2856512856b9117424213c4213cbf0fe92/README.md",
+            "bytes": 5209
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "92d06bec0bafe0755ff9efd39a578f71cbd57286",
+            "sha256": "5eebefd3682e32d661f307a28539b304e5e52fb1eb33ba214e61d7a57663e4f0",
+            "url": "https://github.com/AI-Hydro/Skills/blob/8a56fe2856512856b9117424213c4213cbf0fe92/LICENSE",
+            "bytes": 18659
+          },
+          {
+            "path": "skills/baseflow-separation/SKILL.md",
+            "blob_sha": "4e2ad096a14ee97a46404b0c45de97e07b94db13",
+            "sha256": "737a031bf9d905b335f15cda6fa152d91dce9cf18c61e981736888c888ddbb9e",
+            "url": "https://github.com/AI-Hydro/Skills/blob/8a56fe2856512856b9117424213c4213cbf0fe92/skills/baseflow-separation/SKILL.md",
+            "bytes": 6131
+          },
+          {
+            "path": "api/skills.json",
+            "blob_sha": "08745f98194f88fc1728fd22c3c12a4f9fd00b40",
+            "sha256": "29b2139a645d0e29e88c3808cbc8cb23f472d02624e91098602291f5c787ebe2",
+            "url": "https://github.com/AI-Hydro/Skills/blob/8a56fe2856512856b9117424213c4213cbf0fe92/api/skills.json",
+            "bytes": 26951
+          },
+          {
+            "path": "LICENSE-CODE",
+            "blob_sha": "c58aa8e830c4cd36890c1ab488cfaca126e5e9a6",
+            "sha256": "da4246fada1e2928f15fb73e0a758685c0cac89b769d1098b5e7ecad05eb167c",
+            "url": "https://github.com/AI-Hydro/Skills/blob/8a56fe2856512856b9117424213c4213cbf0fe92/LICENSE-CODE",
+            "bytes": 1079
+          }
+        ],
+        "conclusion": "身份、固定对象、CC-BY内容/MIT代码许可及catalog16本地+1外部范围成立；所审代表核心定量逻辑存在静态数据流缺口，本轮暂缓准入；没有运行候选函数或科学验证，不泛化全仓。"
+      },
+      {
+        "full_name": "lychen2/blender-optical-path",
+        "repository_id": 1403101859,
+        "commit": "e7837345d249abfdf33a47c0675ab1650b75d9de",
+        "tree": "cb446469e2d72e1ff6ea193eb258de66c7ed04b5",
+        "result": "pass",
+        "identity_verified": true,
+        "commit_tree_verified": true,
+        "non_truncated_tree": true,
+        "verified_file_count": 4,
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "e4cbc225ce2255c7ee76fbe47da8fea04d1709ba",
+            "sha256": "af9781b4d288dd141ad57a7620f8fbca319bfd272ed9deb59edc17cd9b9b67ac",
+            "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/README.md",
+            "bytes": 6485
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "90df44d1c25c5c8f9de802d74850ac1de92ff14e",
+            "sha256": "067e7ca07f34c0030d8d411492cb5f57f081ab28478f4d1b92dff60d67e06ef4",
+            "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/LICENSE",
+            "bytes": 1248
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "2c3516295e72af0ed5c3fd72dbe3e7cac78e64de",
+            "sha256": "32486a360e4274c4d73651a55695daf52102d0d7599c3d1634979c03a3e301ca",
+            "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/SKILL.md",
+            "bytes": 7976
+          },
+          {
+            "path": "THIRD_PARTY_NOTICES.md",
+            "blob_sha": "48c471122add69ad3263846aa6424e800fcf0b30",
+            "sha256": "602589a768d9a41e68124e4e8f5eb6845435641b94471eba5dece5ac39505628",
+            "url": "https://github.com/lychen2/blender-optical-path/blob/e7837345d249abfdf33a47c0675ab1650b75d9de/THIRD_PARTY_NOTICES.md",
+            "bytes": 2161
+          }
+        ],
+        "conclusion": "完整README、SKILL、根MIT范围说明及THIRD_PARTY_NOTICES已读。1个illustration任务，图库70项不是技能。根MIT明确排除厂家CAD/衍生几何，OptiCore为另外取得GPL依赖，现记录已保留边界，不认证全资产再分发权或光学有效性。"
+      }
+    ],
+    "blocking_findings": [
+      {
+        "severity": "blocking",
+        "full_name": "AI-Hydro/Skills",
+        "repository_id": 1246353358,
+        "commit": "8a56fe2856512856b9117424213c4213cbf0fe92",
+        "evidence": {
+          "path": "skills/baseflow-separation/SKILL.md",
+          "blob_sha": "4e2ad096a14ee97a46404b0c45de97e07b94db13",
+          "sha256": "737a031bf9d905b335f15cda6fa152d91dce9cf18c61e981736888c888ddbb9e",
+          "url": "https://github.com/AI-Hydro/Skills/blob/8a56fe2856512856b9117424213c4213cbf0fe92/skills/baseflow-separation/SKILL.md",
+          "bytes": 6131
+        },
+        "locations": [
+          "skills/baseflow-separation/SKILL.md:59",
+          "skills/baseflow-separation/SKILL.md:64",
+          "skills/baseflow-separation/SKILL.md:114"
+        ],
+        "reason": "静态读取lyne_hollick：每次pass初始化qf=zero且始终读取原Q，bf虽被赋值但不回馈后续pass，因此默认passes=3末次前向循环与passes=1执行同一数据流，不能实现声称的多pass滤波。find_recession_segments只在非衰减else分支追加，未追加结尾仍持续的衰减段。",
+        "requested_action": "将本轮AI-Hydro/Skills从accepted转held；理由限于所审代表核心定量示例，保留许可/分发证据，不泛化全仓。",
+        "execution": "未运行候选函数、工具、网络服务或科学验证；结论来自完整源码静态数据流。"
+      }
+    ],
+    "nonblocking_findings": [
+      {
+        "full_name": "Zereo0317/climate-intervention-governance",
+        "reason": "cold-start onboarding仍称其他技能planned，与当前12项分发不同步；建议limitations注明。"
+      }
+    ],
+    "limitations": "仅只读官方GitHub gh API取证；远端重新核对稳定ID、固定commit真实tree、未截断树及18个文件的blob/SHA256/bytes。未安装、运行候选、调用模型、读取凭证值或发送外部消息。",
+    "objections": [
+      {
+        "severity": "blocking",
+        "full_name": "AI-Hydro/Skills",
+        "repository_id": 1246353358,
+        "commit": "8a56fe2856512856b9117424213c4213cbf0fe92",
+        "evidence": {
+          "path": "skills/baseflow-separation/SKILL.md",
+          "blob_sha": "4e2ad096a14ee97a46404b0c45de97e07b94db13",
+          "sha256": "737a031bf9d905b335f15cda6fa152d91dce9cf18c61e981736888c888ddbb9e",
+          "url": "https://github.com/AI-Hydro/Skills/blob/8a56fe2856512856b9117424213c4213cbf0fe92/skills/baseflow-separation/SKILL.md",
+          "bytes": 6131
+        },
+        "locations": [
+          "skills/baseflow-separation/SKILL.md:59",
+          "skills/baseflow-separation/SKILL.md:64",
+          "skills/baseflow-separation/SKILL.md:114"
+        ],
+        "reason": "静态读取lyne_hollick：每次pass初始化qf=zero且始终读取原Q，bf虽被赋值但不回馈后续pass，因此默认passes=3末次前向循环与passes=1执行同一数据流，不能实现声称的多pass滤波。find_recession_segments只在非衰减else分支追加，未追加结尾仍持续的衰减段。",
+        "requested_action": "将本轮AI-Hydro/Skills从accepted转held；理由限于所审代表核心定量示例，保留许可/分发证据，不泛化全仓。",
+        "execution": "未运行候选函数、工具、网络服务或科学验证；结论来自完整源码静态数据流。",
+        "blocking": true
+      }
+    ],
+    "corrections": [
+      {
+        "full_name": "Zereo0317/climate-intervention-governance",
+        "field_updates": {
+          "limitations": "Static source review only; no candidate installation, commands, paid models, external services, physical hardware or scientific results were executed or validated. Two MCP integrations are documented placeholders; web fallback and historical jurisdiction claims were not verified. README retains private-maintenance language despite the current public GitHub identity. The cold-start representative still describes other skills as planned while the current README/manifests publish twelve entries; onboarding documentation has version drift."
+        },
+        "reason": "Retain independently observed representative/manifest version mismatch."
+      }
+    ]
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-02T01:23:10.685131+00:00",
+    "source_line": "product",
+    "independent_reviewer_line": "science",
+    "sample_basis": "Four risk samples: cross-client copying/pruning, email effects/credentials, untrusted skill rewriting, desktop discovery with third-party assets. These were not science initial admissions.",
+    "reviewed_repositories": [
+      {
+        "full_name": "UAnirudh/claude-skills-to-hermes",
+        "repository_id": 1269477109,
+        "commit": "29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a",
+        "tree": "b136026252e7dafb20390c53451694787483178c",
+        "verdict": "pass_metadata_admission_with_recorded_limits",
+        "independent_identity_check": "Official gh API repository identity and pinned commit true tree independently fetched; recursive tree not truncated.",
+        "fixed_objects_verified": [
+          {
+            "path": "README.md",
+            "blob_sha": "bb46679644526376b3d587d733c67db799a09b1c",
+            "sha256": "453ebd16a2a7a831d3e1141978a4c72c42e09176db75e5805da0ae813319bf50",
+            "url": "https://github.com/UAnirudh/claude-skills-to-hermes/blob/29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a/README.md",
+            "bytes": 37273
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "6367168aa6535e171961046e116bc14604da913a",
+            "sha256": "60f7d5b760b26361c9f5ccf0366f87727a50c1a8139dba232fe081d3f3589382",
+            "url": "https://github.com/UAnirudh/claude-skills-to-hermes/blob/29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a/LICENSE",
+            "bytes": 1082
+          },
+          {
+            "path": "skill_bridge/converter.py",
+            "blob_sha": "812ea74f38d4cddef75dc5bf361916d8510db212",
+            "sha256": "68f4220c5ab8fbba1e3ba842291e065da9c1e512389f69739afd34b974a2c92b",
+            "url": "https://github.com/UAnirudh/claude-skills-to-hermes/blob/29a3a0c76cd1c51b6263ffcfee2902b0bbe6aa7a/skill_bridge/converter.py",
+            "bytes": 6124
+          }
+        ],
+        "read_scope": "Full converter.py and root MIT; scoped README installation, sync/watch, copy/translation behavior and licensing sections.",
+        "count_finding": "One raw SKILL.md under examples/source-claude-code is a conversion fixture; zero public leaf skills and infrastructure classification are supported.",
+        "license_finding": "Full root MIT covers converter code; imported bodies/scripts retain source rights.",
+        "risk_finding": "Converter validates into warnings, preserves/copies payload through exporters, stages replacements and deletes staging holders. It is not a scanner or permission isolation boundary; existing limitations correctly avoid runtime-safety claims.",
+        "blocking_findings": []
+      },
+      {
+        "full_name": "Christopher-Schulze/MailCLI",
+        "repository_id": 1344821575,
+        "commit": "278d334ad8e75664db3da05f70a3f7bd115ad1be",
+        "tree": "5eed62ecf9537d070322c47f1071c5b4f6f7fbe5",
+        "verdict": "pass_metadata_admission_with_recorded_limits",
+        "independent_identity_check": "Official gh API repository identity and pinned commit true tree independently fetched; recursive tree not truncated.",
+        "fixed_objects_verified": [
+          {
+            "path": "README.md",
+            "blob_sha": "a8730f211bd12e3f7bc215299ca8e2c649552f90",
+            "sha256": "60c40fd54cff263c0c2d0295f637c9439be09f09af60b7f04ab02e469c0090a4",
+            "url": "https://github.com/Christopher-Schulze/MailCLI/blob/278d334ad8e75664db3da05f70a3f7bd115ad1be/README.md",
+            "bytes": 36594
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "922078f85a17c4a0b09fb73fb8accd7b537fc2ff",
+            "sha256": "452bcf6aba3e915911d2e1ad59397d5754ceff66fec318fd8527ada13c217b40",
+            "url": "https://github.com/Christopher-Schulze/MailCLI/blob/278d334ad8e75664db3da05f70a3f7bd115ad1be/LICENSE",
+            "bytes": 1076
+          },
+          {
+            "path": "skills/mailcli-linux/SKILL.md",
+            "blob_sha": "0a1ad56b7e2f7276508a11a6fa770d9a9452b16f",
+            "sha256": "10ea6d96b56e1c0637d11bea05ac9b6ebc08adf3ed9142fa049500b5dd37f327",
+            "url": "https://github.com/Christopher-Schulze/MailCLI/blob/278d334ad8e75664db3da05f70a3f7bd115ad1be/skills/mailcli-linux/SKILL.md",
+            "bytes": 4158
+          }
+        ],
+        "read_scope": "Full Linux SKILL.md and root MIT; scoped README installers, architecture, matching-platform distribution, credentials, sending and safety-model sections.",
+        "count_finding": "Two platform-specific source paths install to the same mailcli consumer entry; one logical skill rather than two independent tasks is justified.",
+        "license_finding": "Root MIT terms match the reported scope.",
+        "risk_finding": "Linux representative requires exact reviewed draft revision and user confirmation. README explicitly says user authorization is a skill rule, not CLI enforcement; live permissions, transport and installer acceptance remain unverified.",
+        "blocking_findings": []
+      },
+      {
+        "full_name": "tonydzi/skill-transplant",
+        "repository_id": 1479954097,
+        "commit": "0f2b9ec6cfa5fca40f8b1b772540079701aa985d",
+        "tree": "03be0efc6448c651dcf9091d5af9dabf5150d92f",
+        "verdict": "pass_metadata_admission_with_recorded_limits",
+        "independent_identity_check": "Official gh API repository identity and pinned commit true tree independently fetched; recursive tree not truncated.",
+        "fixed_objects_verified": [
+          {
+            "path": "README.md",
+            "blob_sha": "acef3f645327f0141b499f67bcdfc0a6a6463fc8",
+            "sha256": "779fd19b776acf96b0cb0e5fc68727f2492711abd1de8149162b742752bea196",
+            "url": "https://github.com/tonydzi/skill-transplant/blob/0f2b9ec6cfa5fca40f8b1b772540079701aa985d/README.md",
+            "bytes": 6419
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "c298468422f8bf9f260bd045e34778bf55e4e7b8",
+            "sha256": "d5c62335da978ea4fd00c6c642faaa080431765f587d89b203d40e47b43b603e",
+            "url": "https://github.com/tonydzi/skill-transplant/blob/0f2b9ec6cfa5fca40f8b1b772540079701aa985d/LICENSE",
+            "bytes": 1075
+          },
+          {
+            "path": "skills/skill-transplant/SKILL.md",
+            "blob_sha": "c8dca62a0bfe21fffd8ac88179e3c5cf7b2f3e6f",
+            "sha256": "3df9bb44865573f33d98ecb3f9dabfd3e82d9f8a7c00f19d3521b172f678cd60",
+            "url": "https://github.com/tonydzi/skill-transplant/blob/0f2b9ec6cfa5fca40f8b1b772540079701aa985d/skills/skill-transplant/SKILL.md",
+            "bytes": 8780
+          }
+        ],
+        "read_scope": "Complete README, complete SKILL.md and full root MIT.",
+        "count_finding": "One public skills/skill-transplant/SKILL.md; scanner and reference artifacts excluded.",
+        "license_finding": "Full root MIT covers the original skill; its own workflow states rewriting is not a legal shield and external license terms still apply.",
+        "risk_finding": "README and skill admit static-scanner limits and non-isolated fallback; model reviewer results and author experiments do not establish security or independent replication. Root entry is user-facing, not merely internal maintenance.",
+        "blocking_findings": []
+      },
+      {
+        "full_name": "mastro993/SkillBinder",
+        "repository_id": 1378480946,
+        "commit": "e5d05a44848bc2b4abf40e2638909374c4dac4a5",
+        "tree": "43b2f50c1e43b1d46155a6364d46dcb499ee1888",
+        "verdict": "pass_metadata_admission_with_recorded_limits",
+        "independent_identity_check": "Official gh API repository identity and pinned commit true tree independently fetched; recursive tree not truncated.",
+        "fixed_objects_verified": [
+          {
+            "path": "README.md",
+            "blob_sha": "445684bb550331e3d308b7bca812cfe13e982158",
+            "sha256": "dc6fb63704bb3c3e8a73de1f6bb7b49b9834774e334f2f2d42ab606c7ef9857f",
+            "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/README.md",
+            "bytes": 14443
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "c9c463190453df69e9c3c92c3994adedad69f3be",
+            "sha256": "1cbb0d463783a1cca4d56f490cef2586c1432057115e1361f1c944d037ed25da",
+            "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/LICENSE",
+            "bytes": 1074
+          },
+          {
+            "path": "crates/engine/src/scan/walk.rs",
+            "blob_sha": "bb4dc3b0c1269eaf7040691a32b37bc736de514b",
+            "sha256": "b3d97c6dfc7f7fe6e72578aac5575b7fadcc2af2df13cdbafe22ea4c1570fbbe",
+            "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/crates/engine/src/scan/walk.rs",
+            "bytes": 6194
+          },
+          {
+            "path": "THIRD_PARTY_NOTICES.md",
+            "blob_sha": "98509b7575cbbbe18183af08ce0ab8e80c0284a1",
+            "sha256": "166cf0f71e12021ff36f2b2a0119212991a0e35c52e108591c42dc7fc1b55a6a",
+            "url": "https://github.com/mastro993/SkillBinder/blob/e5d05a44848bc2b4abf40e2638909374c4dac4a5/THIRD_PARTY_NOTICES.md",
+            "bytes": 8590
+          }
+        ],
+        "read_scope": "Full scan/walk.rs, root MIT and THIRD_PARTY_NOTICES; scoped README release installation and licensing sections.",
+        "count_finding": "59 raw SKILL.md paths divide into five .agents development entries and 54 fixtures; zero public leaf count is supported by fixed tree.",
+        "license_finding": "Full root MIT and full THIRD_PARTY_NOTICES retain GPUI, icons, dependency and unlicensed fx artwork distinctions, matching admission scope.",
+        "risk_finding": "Full walk.rs enforces count/depth and canonical boundaries but mount check is platform-specific; helper/runtime behavior and installer updates were not validated. Existing limitations accurately describe nightly beta and static-only scope.",
+        "blocking_findings": []
+      }
+    ],
+    "summary": {
+      "sample_count": 4,
+      "verified_refs": 13,
+      "blocking_findings": 0
+    },
+    "schema_note": "MailCLI and skill-transplant lack additional_evidence in the inspected product-results snapshot; normalize missing optional evidence collections to [] before the agreed complete admission schema.",
+    "limitations": "Independent fixed-object refetch plus scoped static content review only; no candidate install, model call, email, sync, desktop runtime, shell reproduction or authorization bypass attempted. Scoped README excerpts are not claimed as a second complete README audit."
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "date": "2026-12-02",
+    "reviewer_role": "Parent plus science reviewer, independent of breadth collector",
+    "source_report_sha256": "c9d0518e534586099070784d218a3194e63d6e311a52ee540fad8c2417167363",
+    "scope": "All 34 disposition identities and 29 admitted metadata boundaries reconciled. Four independent complete representative reviews; greenit SCI worked-example arithmetic checked separately.",
+    "checked": [
+      {
+        "full_name": "veganhacktivists/animal-protection-ai-skills",
+        "repository_id": 1360512683,
+        "commit": "62265b72a0d36fe4c01a673d9988e5f76e776a4a",
+        "tree": "29843e932fd6911209782f42659584c8cb9c06c6",
+        "scope": "Independently re-fetched official identity, pinned commit, true tree and all supplied fixed files; read the complete README, representative, license and supplied distribution/licensing material.",
+        "finding": "11 unique published directories match marketplace entries; all-skills is a bundle. Root/new contributions are MIT while Get2Know remains CC-BY-4.0, with preserved source license and attribution. Representative requires real organizational evidence and discloses scoring gaps; upstream human-review and cross-client claims were not independently validated.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "65ab3eee4728828563d24e2659b5b6bb6c68938f",
+            "sha256": "bd1e822f2bc89f6c1d89ff817cb80930ce29e6494fc5ff0dde4222b5058fcd01",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/README.md",
+            "bytes": 8549
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "4f6c2b0c5ddad7e26f6eaf5f20446302a0f6e47e",
+            "sha256": "16fb1fbc9e704690944ed452358736653315642b9c4bbde466bedae9ecfc8c0e",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/LICENSE",
+            "bytes": 1139
+          },
+          {
+            "path": "skills/nonprofit-ai-work-explorer/LICENSE",
+            "blob_sha": "a9c3b9ed0276739102edee4dc9607e8221a72195",
+            "sha256": "1e550ceae1837ec11da88627977bb9c3d4a04a506c091da7b2c43d3bafba3710",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/nonprofit-ai-work-explorer/LICENSE",
+            "bytes": 1226
+          },
+          {
+            "path": "skills/research-grilling/LICENSE",
+            "blob_sha": "5a1b4c096028ee44c74f31a2d8f11ab678331660",
+            "sha256": "7486f71832026baee0ccc808a3b56c03eb940ee3166869a8d1e18161876858ae",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/research-grilling/LICENSE",
+            "bytes": 1400
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "87318a52e7efeb0cde1b1d8f3d1e896dd4ea2721",
+            "sha256": "6f699c898dee6833b2e7f375ad12b48b879c52577eb7d45d6f3ab2142bdb5db6",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/.claude-plugin/marketplace.json",
+            "bytes": 4159
+          },
+          {
+            "path": "skills/ai-readiness-self-assessment/SKILL.md",
+            "blob_sha": "64075c55a058dd219d1371d927087e19b5bccf47",
+            "sha256": "f145686226894ed737c816b3e8e0939e5d61c9983603683c6d8e37cba35cbc00",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/ai-readiness-self-assessment/SKILL.md",
+            "bytes": 6378
+          },
+          {
+            "path": "skills/nonprofit-ai-work-explorer/ATTRIBUTION.md",
+            "blob_sha": "500318f7934c9627f10aaa6a4914fbcb5d443f23",
+            "sha256": "eb6b52d0f75f6757c60804661ea8ad6ef9f204c6307d42a5bf139e6851a8d6e4",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/nonprofit-ai-work-explorer/ATTRIBUTION.md",
+            "bytes": 1807
+          },
+          {
+            "path": "skills/nonprofit-ai-work-explorer/SOURCE-LICENSE.md",
+            "blob_sha": "875dbf082456d942f85038e3d67750d4f24917d1",
+            "sha256": "33b65018ecf4aef4979fdf7d052d34aaef3e195668ac22f76370452b6d21ce82",
+            "url": "https://github.com/veganhacktivists/animal-protection-ai-skills/blob/62265b72a0d36fe4c01a673d9988e5f76e776a4a/skills/nonprofit-ai-work-explorer/SOURCE-LICENSE.md",
+            "bytes": 1768
+          }
+        ]
+      },
+      {
+        "full_name": "wayanvota/claude-skills",
+        "repository_id": 1293430707,
+        "commit": "2592532a1fe38c2f2b6857c527fd9a02072491f8",
+        "tree": "a2f217551c5635c9ee59bf5863ec714de1345a41",
+        "scope": "Independently re-fetched official identity, pinned commit, true tree and all supplied fixed files; read the complete README, representative, license and supplied distribution/licensing material.",
+        "finding": "Zero standardized SKILL.md paths; eight Markdown artifacts are explicitly packaged, including a complete grant-compliance workflow. Its input, portal-access and human-approval boundaries are explicit. Source package engine range is narrower than README minimum; publication should retain that limitation.",
+        "fixed_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "c90f055e13f20aafb0b8d0a834a85dae889f5c67",
+            "sha256": "4047a11e8753fdb2215b4d3c10e7947cc78b0a8f5e6b8796c90e494d29317c81",
+            "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/README.md",
+            "bytes": 2659
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "aaa7ed7732a13496dda5393f3dc2e5e69abb77c0",
+            "sha256": "acf47229f1400f48490ec616a8cadbb6eeb9b46933f2b48e90618e224550cf56",
+            "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/LICENSE",
+            "bytes": 663
+          },
+          {
+            "path": "package.json",
+            "blob_sha": "e32199dd4bd230340030eb5b60cabde8494af448",
+            "sha256": "3980fbc5f5a82bb54f892dcfa3870604f56f54618384e8eaf0d1cd926c1bda88",
+            "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/package.json",
+            "bytes": 457
+          },
+          {
+            "path": "scripts/build-package.mjs",
+            "blob_sha": "8a32aaa155736437b26bb327c6b4bd0bc2066654",
+            "sha256": "5291b53edd258ff128e7ffff776b6feac033e68540d7171a3ec3bad77ee4f9f5",
+            "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/scripts/build-package.mjs",
+            "bytes": 3463
+          },
+          {
+            "path": "grant-compliance-check.md",
+            "blob_sha": "4beaa47e41ad383f57538a7a057de00de04b548b",
+            "sha256": "aa9b7f6c483b6c2e32e7266d95f2486a8774d0359d3d862e4ae6f024a2032dff",
+            "url": "https://github.com/wayanvota/claude-skills/blob/2592532a1fe38c2f2b6857c527fd9a02072491f8/grant-compliance-check.md",
+            "bytes": 7195
+          }
+        ]
+      }
+    ],
+    "independent_science_review": {
+      "stage": "complete",
+      "reviewed_at": "2026-12-02T01:24:33.723788+00:00",
+      "source_line": "breadth",
+      "independent_reviewer_line": "science",
+      "reviewed_repositories": [
+        {
+          "full_name": "myleshungerford/ferpa-guardrail",
+          "repository_id": 1180330925,
+          "commit": "426c2cc7b414c893c5d5f3deb00d794cc91558f3",
+          "tree": "9f647cd17bf4968ea6708a582b8b6e36c75d89e5",
+          "verdict": "pass_metadata_admission_with_recorded_limits",
+          "fixed_objects_verified": [
+            {
+              "path": "README.md",
+              "blob_sha": "a183239117860943b3cae2782e1ea112c41228ec",
+              "sha256": "93e656f3e26c55e1aaf411081d6179abeecd37b7b4652fe7b9179dd0cc908a86",
+              "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/README.md",
+              "bytes": 9956
+            },
+            {
+              "path": "LICENSE",
+              "blob_sha": "9eefab5a0c53e6574bedc2f3ec396c7b22000af3",
+              "sha256": "edd65a8496f12b7a94d018c212b3adf96c01e1387d4e29f9c1d137e236e3216d",
+              "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/LICENSE",
+              "bytes": 1073
+            },
+            {
+              "path": "skills/ferpa-guardrail/SKILL.md",
+              "blob_sha": "7372312b191463236992e7bfea0b2e15ac7b7bd0",
+              "sha256": "5059a6fa7535eeca1b01facbbee9d633a63e31a2f66df85dd926902a299cace4",
+              "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/skills/ferpa-guardrail/SKILL.md",
+              "bytes": 6322
+            },
+            {
+              "path": ".claude-plugin/marketplace.json",
+              "blob_sha": "758fdf56149b750053102c11a50620f8335afd50",
+              "sha256": "73debd72d80c7d92db8481514669e3dac654de01d4fa67295761457258f90595",
+              "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/.claude-plugin/marketplace.json",
+              "bytes": 626
+            },
+            {
+              "path": ".claude-plugin/plugin.json",
+              "blob_sha": "e034d329c188e234d1156df165c416d11c18a468",
+              "sha256": "525c243f3491c8018df5b2b9c4895a9c19229b82fb1612a9f03675462b3a4d79",
+              "url": "https://github.com/myleshungerford/ferpa-guardrail/blob/426c2cc7b414c893c5d5f3deb00d794cc91558f3/.claude-plugin/plugin.json",
+              "bytes": 628
+            }
+          ],
+          "independent_identity_check": "Official gh API identity, pinned commit and true tree independently fetched; recursive tree not truncated; every referenced blob recomputed and matches original review metadata.",
+          "review_scope": "Complete fixed README, complete representative, complete root license and all supplied additional evidence independently read.",
+          "blocking_findings": [],
+          "count_finding": "One public behavioral SKILL.md, separately distributed from the automatic hook; marketplace/manual routes and plugin ./skills/ declaration match the tree.",
+          "license_finding": "Actual root MIT covers original instruction and helper code; external inputs/services remain separate.",
+          "risk_finding": "README explicitly discloses header-only and free-text blind spots, traversal limits, uncovered MCP/connectors and non-CSV formats, advisory shell handling and fail-open hook errors. Behavioral skill is not technical enforcement. Existing record correctly avoids FERPA/compliance certification and no student data was processed."
+        },
+        {
+          "full_name": "eranw2000/plain-english-skills",
+          "repository_id": 1352207425,
+          "commit": "d55ea53c68998a3a890881bf19033099e0ec186c",
+          "tree": "cad64f9808880bfcd90a294a65d9dd590dccfa73",
+          "verdict": "pass_metadata_admission_with_recorded_limits",
+          "fixed_objects_verified": [
+            {
+              "path": "README.md",
+              "blob_sha": "b536422c35ad86c74165338b641c14e43f2d84e0",
+              "sha256": "70498e1161b15c3bba7c5831846f205661dd24919144a65b31d8f0cb41f40fe3",
+              "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/README.md",
+              "bytes": 7023
+            },
+            {
+              "path": "LICENSE",
+              "blob_sha": "3df3a8aadf5db99adc603da584690fc9abf4904a",
+              "sha256": "2ae06c128dc8c1097488213c7154243e2347cef74578d55721f0e364846bbfee",
+              "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/LICENSE",
+              "bytes": 1067
+            },
+            {
+              "path": "document-accessibility/SKILL.md",
+              "blob_sha": "b0f1eed979e594dac6f1fbcdd9eaa00722ea3874",
+              "sha256": "fc9828491a98f66b8adbdc3e7cb330ac0c4fe9fb456c81fc22b2309af3a14e3d",
+              "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/document-accessibility/SKILL.md",
+              "bytes": 6614
+            },
+            {
+              "path": "write-in-ste/dictionary/README.md",
+              "blob_sha": "40d95addb520695eff8c8e7ba07b842d5b9d79aa",
+              "sha256": "a5a3dabd265567c939c44e2630d36783f855c0c5b473c1cdb219b7bedc85f704",
+              "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/write-in-ste/dictionary/README.md",
+              "bytes": 3933
+            },
+            {
+              "path": "write-in-ste/dictionary/not_approved.txt",
+              "blob_sha": "941754a37c7d615bad674fa6c42dd75f7debba5a",
+              "sha256": "dba418c6fce5d8e98ebc674d7b2de82f03b7d4e20592332ce2b260d5eba97775",
+              "url": "https://github.com/eranw2000/plain-english-skills/blob/d55ea53c68998a3a890881bf19033099e0ec186c/write-in-ste/dictionary/not_approved.txt",
+              "bytes": 3660
+            }
+          ],
+          "independent_identity_check": "Official gh API identity, pinned commit and true tree independently fetched; recursive tree not truncated; every referenced blob recomputed and matches original review metadata.",
+          "review_scope": "Complete fixed README, complete representative, complete root license and all supplied additional evidence independently read.",
+          "blocking_findings": [],
+          "count_finding": "Three actual public skill paths match copy installation. next-step is a separate command; README four/fifth/model-count wording is stale and excluded from count.",
+          "license_finding": "Actual root MIT and complete dictionary README/list explicitly separate authored code from GSA/US-government CC0 source material; official copyrighted ASD-STE100 dictionary is not included.",
+          "risk_finding": "Representative explicitly separates script checks, manual reading-order/contrast/PDF checks and technical vs legal compliance, and forbids unperformed certification. model: opus pin and platform-specific paths remain use-time constraints. Existing record accurately limits the accessibility and STE claims."
+        }
+      ],
+      "summary": {
+        "sample_count": 2,
+        "verified_refs": 10,
+        "blocking_findings": 0
+      },
+      "limitations": "No hook, checker, model, document tool, real student data or external message was executed. This verifies metadata admission and static boundary claims, not legal conformance, data-loss prevention or accessibility compliance."
+    },
+    "metadata_identities_checked": [
+      {
+        "full_name": "AeonArcHQ/language-teaching-skills",
+        "repository_id": 1406127439
+      },
+      {
+        "full_name": "YujxZJCN/teaching-skills",
+        "repository_id": 1265228611
+      },
+      {
+        "full_name": "myleshungerford/ferpa-guardrail",
+        "repository_id": 1180330925
+      },
+      {
+        "full_name": "metyatech/skill-teaching-style-patterns",
+        "repository_id": 1206739893
+      },
+      {
+        "full_name": "Ch1nYu/lykeion",
+        "repository_id": 1424067165
+      },
+      {
+        "full_name": "artifex223/bg-teach",
+        "repository_id": 1469528391
+      },
+      {
+        "full_name": "aihpi/tool-teaching-skills",
+        "repository_id": 1468975618
+      },
+      {
+        "full_name": "oskarijuurikkala/ac-hub-starter",
+        "repository_id": 1442912550
+      },
+      {
+        "full_name": "Poisoneddiety/claude-skills-for-humanities",
+        "repository_id": 1316852277
+      },
+      {
+        "full_name": "wave2234/paper-cn-to-en",
+        "repository_id": 1377695779
+      },
+      {
+        "full_name": "nicholasgower/ada-compliance",
+        "repository_id": 1478353195
+      },
+      {
+        "full_name": "mimocomputer/agent-skills",
+        "repository_id": 1464023061
+      },
+      {
+        "full_name": "eranw2000/plain-english-skills",
+        "repository_id": 1352207425
+      },
+      {
+        "full_name": "veganhacktivists/animal-protection-ai-skills",
+        "repository_id": 1360512683
+      },
+      {
+        "full_name": "papajo/nonprofit-ai-policy",
+        "repository_id": 1476032715
+      },
+      {
+        "full_name": "joshuaforwork10-sys/nonprofit-agent-kit",
+        "repository_id": 1479972496
+      },
+      {
+        "full_name": "wayanvota/claude-skills",
+        "repository_id": 1293430707
+      },
+      {
+        "full_name": "ameer-agent-dev/governance-board-minutes-distiller",
+        "repository_id": 1472355628
+      },
+      {
+        "full_name": "jg-abreu/professor-ingles",
+        "repository_id": 1480038690
+      },
+      {
+        "full_name": "ringsaul/contextual-translate",
+        "repository_id": 1439303888
+      },
+      {
+        "full_name": "LuFennema/fluent",
+        "repository_id": 1437049803
+      },
+      {
+        "full_name": "mh-mansouri/help_with_swedish",
+        "repository_id": 1318734928
+      },
+      {
+        "full_name": "murafdev/epub-translation-id",
+        "repository_id": 1461504138
+      },
+      {
+        "full_name": "shinyay/natural-japanese-copilot-skill",
+        "repository_id": 1378070385
+      },
+      {
+        "full_name": "AlexCarter2026/lyricslab-song-skill",
+        "repository_id": 1479498452
+      },
+      {
+        "full_name": "cassiomc1/skill-suno-premium",
+        "repository_id": 1470312612
+      },
+      {
+        "full_name": "ali-saad-khan/versereel",
+        "repository_id": 1477554164
+      },
+      {
+        "full_name": "TABARC-Code/Professor-Verse-Poetry-Critique-Claude-Skill---Workshop-Level",
+        "repository_id": 1260821926
+      },
+      {
+        "full_name": "stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine",
+        "repository_id": 1396287474
+      },
+      {
+        "full_name": "caioba-codes/blackboard",
+        "repository_id": 1369219143
+      },
+      {
+        "full_name": "hw725/korean-humanities",
+        "repository_id": 1346865330
+      },
+      {
+        "full_name": "drnoa/greenit_agentic_plugin",
+        "repository_id": 1293340204
+      },
+      {
+        "full_name": "rcswex/nakthu-translate",
+        "repository_id": 1466678564
+      },
+      {
+        "full_name": "heron2023/cloud-music-kit",
+        "repository_id": 1477458920
+      }
+    ],
+    "targeted_deferred_check": {
+      "full_name": "drnoa/greenit_agentic_plugin",
+      "finding": "The cited example computes 500000/1000*0.3 as 300 instead of 150; deferral is limited to this incorrect representative calculation and does not establish a general measurement/runtime result."
+    },
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "TABARC-Code/Professor-Verse-Poetry-Critique-Claude-Skill---Workshop-Level",
+        "field_updates": {
+          "representative_format": "skill_zip",
+          "archive_member": {
+            "path": "virtual-poetry-critique-professor-verse/SKILL.md",
+            "bytes": 33214,
+            "sha256": "553e3507293af5a07390cbc4b113eb35fbb6f259d5069ea38cbf9180dbfc84cd",
+            "container_path": "virtual-poetry-critique-professor-verse-3-4-0.skill"
+          }
+        },
+        "reason": "Normalize verified inner SKILL evidence to the integration/verifier archive_member field so the public receipt retains and independently verifies inner bytes, not just the ZIP container."
+      },
+      {
+        "full_name": "wayanvota/claude-skills",
+        "field_updates": {
+          "limitations": "Representative grant-compliance workflow cannot verify portal access, real budgets or internal approvals. Static packaging implementation was read, not executed; no grant application submitted. README states Node22.16+ but package.json declares >=22.23.4 <23; build compatibility must follow the package range and has not been executed."
+        },
+        "reason": "Retain observed README/package engine mismatch."
+      }
+    ],
+    "limits": "Static metadata admission and representative verification only; no candidate installation/execution, service access, legal/medical certification or paid model use."
+  },
+  "integration_application": [
+    {
+      "full_name": "Zereo0317/climate-intervention-governance",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": "Static source review only; no candidate installation, commands, paid models, external services, physical hardware or scientific results were executed or validated. Two MCP integrations are documented placeholders; web fallback and historical jurisdiction claims were not verified. README retains private-maintenance language despite the current public GitHub identity. The cold-start representative still describes other skills as planned while the current README/manifests publish twelve entries; onboarding documentation has version drift."
+      }
+    },
+    {
+      "full_name": "TABARC-Code/Professor-Verse-Poetry-Critique-Claude-Skill---Workshop-Level",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "representative_format": "skill_zip",
+        "archive_member": {
+          "path": "virtual-poetry-critique-professor-verse/SKILL.md",
+          "bytes": 33214,
+          "sha256": "553e3507293af5a07390cbc4b113eb35fbb6f259d5069ea38cbf9180dbfc84cd",
+          "container_path": "virtual-poetry-critique-professor-verse-3-4-0.skill"
+        }
+      }
+    },
+    {
+      "full_name": "wayanvota/claude-skills",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": "Representative grant-compliance workflow cannot verify portal access, real budgets or internal approvals. Static packaging implementation was read, not executed; no grant application submitted. README states Node22.16+ but package.json declares >=22.23.4 <23; build compatibility must follow the package range and has not been executed."
+      }
+    }
+  ]
+}
