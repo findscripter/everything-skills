@@ -193,17 +193,18 @@ test('page links to the real outcome and teaching cases without HTML injection',
 test('task guide landing pages publish both languages, real skill links and sitemap entries', async () => {
   const build = spawnSync(process.execPath, ['scripts/build-site.mjs'], { cwd: new URL('..', import.meta.url), encoding: 'utf8', windowsHide: true });
   assert.equal(build.status, 0, build.stderr);
-  for (const demo of ['task-guides-walkthrough-20261202.webm', 'task-guides-narrated-20261202.mp4', 'task-guides-narrated-20261202-poster.jpg', 'task-guides-narrated-20261202.zh.vtt', 'task-guides-narrated-20261202.json']) {
+  for (const demo of ['task-guides-walkthrough-20261202.webm', 'task-guides-narrated-20261202.mp4', 'task-guides-narrated-20261202-poster.jpg', 'task-guides-narrated-20261202.zh.vtt', 'task-guides-narrated-20261202.json', 'task-guides-captioned-1080p-20261202.mp4', 'task-guides-captioned-1080p-20261202-poster.png', 'task-guides-captioned-1080p-20261202.zh.vtt', 'task-guides-captioned-1080p-20261202.json']) {
     assert.deepEqual(await readFile(new URL(`../_site/${demo}`, import.meta.url)),
       await readFile(new URL(`../assets/demos/${demo}`, import.meta.url)));
   }
-  const narration = JSON.parse(await readFile(new URL('../_site/task-guides-narrated-20261202.json', import.meta.url), 'utf8'));
-  const captions = await readFile(new URL('../_site/task-guides-narrated-20261202.zh.vtt', import.meta.url), 'utf8');
+  const walkthrough = JSON.parse(await readFile(new URL('../_site/task-guides-captioned-1080p-20261202.json', import.meta.url), 'utf8'));
+  const captions = await readFile(new URL('../_site/task-guides-captioned-1080p-20261202.zh.vtt', import.meta.url), 'utf8');
+  assert.deepEqual([walkthrough.format.width, walkthrough.format.height, walkthrough.format.audio], [1920, 1080, 'none']);
   assert.ok(captions.startsWith('WEBVTT\n'));
-  assert.ok(narration.captions.length > 0);
+  assert.ok(walkthrough.captions.length > 0);
   let lastEnd = 0;
-  for (const cue of narration.captions) {
-    assert.ok(cue.start >= lastEnd && cue.end > cue.start && cue.end <= narration.format.duration_seconds);
+  for (const cue of walkthrough.captions) {
+    assert.ok(cue.start >= lastEnd && cue.end > cue.start && cue.end <= walkthrough.format.duration_seconds);
     assert.ok(captions.includes(cue.text));
     lastEnd = cue.end;
   }
