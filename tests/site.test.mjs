@@ -183,10 +183,37 @@ test('links and install commands reject traversal and command injection', () => 
 test('page links to the real outcome and teaching cases without HTML injection', async () => {
   const html = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
   const app = await readFile(new URL('../site/app.mjs', import.meta.url), 'utf8');
-  for (const name of ['nix-discovery', 'repository-onboarding', 'paper-reading']) assert.ok(html.includes(`/examples/${name}`));
+  assert.ok(html.includes('/examples/nix-discovery'));
+  for (const name of ['create-pptx', 'repository-onboarding', 'rest-api-review']) assert.ok(html.includes(`guides/${name}/`));
   assert.ok(html.includes('role="search"'));
   assert.ok(html.includes('aria-live="polite"'));
   assert.ok(!app.includes('.innerHTML'));
+});
+
+test('task guide landing pages publish both languages, real skill links and sitemap entries', async () => {
+  const build = spawnSync(process.execPath, ['scripts/build-site.mjs'], { cwd: new URL('..', import.meta.url), encoding: 'utf8', windowsHide: true });
+  assert.equal(build.status, 0, build.stderr);
+  const demo = 'task-guides-walkthrough-20261202.webm';
+  assert.deepEqual(await readFile(new URL(`../_site/${demo}`, import.meta.url)),
+    await readFile(new URL(`../assets/demos/${demo}`, import.meta.url)));
+  const base = 'https://findscripter.github.io/everything-skills/';
+  const sitemap = await readFile(new URL('../_site/sitemap.xml', import.meta.url), 'utf8');
+  for (const [task, skill] of [['create-pptx', 'pptx-document-processing'], ['repository-onboarding', 'codebase-onboarding-doc']]) {
+    for (const [prefix, locale] of [['', 'en'], ['zh/', 'zh-CN']]) {
+      const route = `${prefix}guides/${task}/`;
+      const html = await readFile(new URL(`../_site/${route}index.html`, import.meta.url), 'utf8');
+      assert.ok(html.includes(`<html lang="${locale}">`));
+      assert.ok(html.includes(`rel="canonical" href="${base + route}"`));
+      assert.ok(html.includes(`hreflang="en" href="${base}guides/${task}/"`));
+      assert.ok(html.includes(`hreflang="zh-CN" href="${base}zh/guides/${task}/"`));
+      assert.ok(sitemap.includes(`<loc>${base + route}</loc>`));
+      assert.equal((html.match(/<h1\b/g) || []).length, 1);
+      assert.ok(html.includes(`--skill ${skill} --agent codex --copy`));
+      for (const [, target] of html.matchAll(/href="https:\/\/github.com\/findscripter\/everything-skills\/blob\/main\/([^"]+\/SKILL.md)"/g)) {
+        assert.ok(rows.some(row => row.path === target && row.status !== 'deprecated'), target);
+      }
+    }
+  }
 });
 
 test('the homepage links to a shareable on-site comparison catalog', async () => {
