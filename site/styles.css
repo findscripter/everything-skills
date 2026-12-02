@@ -178,6 +178,9 @@ p { margin-block: 0 1em; }
 .task-guide li + li { margin-top: 10px; }
 .examples-section { padding-block: 38px; background: var(--soft); border-block: 1px solid var(--line); }
 .example-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.guide-demo { margin-top: 24px; }
+.guide-demo video { display: block; width: 100%; height: auto; margin-block: 12px; border-radius: 8px; }
+.guide-demo p { color: var(--muted); font-size: 13px; }
 .example-card { display: flex; flex-direction: column; padding-top: 12px; border-top: 2px solid #a5bda0; }
 .example-card h3 { margin: 3px 0 8px; font-size: 18px; line-height: 1.35; }
 .example-card p, .install-section p:not(.eyebrow) { font-size: 13px; color: var(--muted); }
