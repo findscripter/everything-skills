@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose an agent skill for editable PowerPoint files. Compare PPTX delivery with Python-script generation, prepare a brief, and check the finished slides.">
+  <title>Choose a skill for an editable PowerPoint deck | Everything Skills</title>
+  <link rel="canonical" href="https://findscripter.github.io/everything-skills/guides/create-pptx/">
+  <link rel="alternate" hreflang="en" href="https://findscripter.github.io/everything-skills/guides/create-pptx/">
+  <link rel="alternate" hreflang="zh-CN" href="https://findscripter.github.io/everything-skills/zh/guides/create-pptx/">
+  <link rel="icon" href="../../logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#guide">Skip to guide</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="../../">Everything Skills</a>
+    <a class="text-link" href="../../zh/guides/create-pptx/" lang="zh-CN">简体中文</a>
+  </header>
+  <main id="guide" class="task-guide wrap">
+    <div class="guide-intro">
+      <h1>Choose a skill for an editable PowerPoint deck</h1>
+      <p>Start with the file you need to deliver: an editable <code>.pptx</code>, an existing deck to revise, or a reusable Python generator. Then choose the skill and the tools that can produce and check that output.</p>
+      <a class="button primary" href="../../?kind=tasks&amp;q=create-pptx#catalog-results">Compare the PPTX skills</a>
+    </div>
+    <section aria-labelledby="choose">
+      <h2 id="choose">Which skill should I use?</h2>
+      <ol>
+        <li><strong>First choice for a PPTX file:</strong> <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/01-documents/pptx-document-processing/SKILL.md">pptx-document-processing</a>. It covers creation, template editing, structural checks and page-by-page visual review. Confirm the available editing and rendering tools before starting.</li>
+        <li><strong>Alternative when the script is the deliverable:</strong> <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/01-documents/python-pptx-deck-generator/SKILL.md">python-pptx-deck-generator</a>. It produces a reusable Python script for a simple new deck. It does not cover editing an existing presentation or detailed visual validation.</li>
+      </ol>
+      <p>The <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/data/skill-rankings.json">same-task recommendation</a> was reviewed on <time datetime="2026-11-15">November 15, 2026</time>. An HTML slideshow is a different deliverable; select <a class="text-link" href="../../?q=html-animated-slides#catalog-results">HTML slides</a> when the final presentation belongs in a browser.</p>
+    </section>
+    <section aria-labelledby="inputs">
+      <h2 id="inputs">Prepare the brief and environment</h2>
+      <ul>
+        <li>Supply the audience, purpose, language, slide count, aspect ratio and confirmed source material. For an edit, include the original PPTX and identify the pages that may change.</li>
+        <li>Choose an available editor: PowerPoint, PptxGenJS or Python with <code>python-pptx</code>. These are external dependencies, not included with the skill.</li>
+        <li>Use PowerPoint or LibreOffice to open and render the result. If no renderer is available, mark visual review as pending.</li>
+      </ul>
+      <p>The first-choice skill includes the instructions but no <code>html2pptx.js</code>, OOXML helper scripts or slide templates. Its <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/01-documents/pptx-document-processing/RESOURCES.md">resource notes</a> explain that boundary.</p>
+    </section>
+    <section id="practice" aria-labelledby="practice-title">
+      <h2 id="practice-title">Try a fictional project update</h2>
+      <p>After installing the skill, give your agent this bounded practice brief. This guide provides a prompt and acceptance criteria; it does not claim that a finished deck has already been generated or visually checked.</p>
+      <pre><code>Use pptx-document-processing. First check the available editor and renderer;
+report missing dependencies before trying to create the file.
+Create a six-slide, 16:9 English project update for a fictional team:
+1. Project Atlas — prototype update
+2. Goal: make an internal document search tool easy to try
+3. Completed: search prototype and initial documentation
+4. In progress: accessibility review and feedback collection
+5. Risks: unclear source ownership and incomplete test coverage
+6. Next steps: resolve those risks, then run a small user trial
+Use these supplied facts only; invent no users, metrics or customer quotes.
+Deliver project-update.pptx with editable text and shapes, plus a preview
+if rendering is available. Save to a new path and preserve any input files.
+Report structural checks, visual checks and anything still unverified.</code></pre>
+    </section>
+    <section aria-labelledby="checks">
+      <h2 id="checks">Check the result before sharing it</h2>
+      <ol>
+        <li>Reopen the saved PPTX. Confirm six slides, the intended order, required text and working relationships to media.</li>
+        <li>Edit a title and a shape in the presentation application to check that the requested elements are editable. A full-slide screenshot does not meet that requirement.</li>
+        <li>Inspect every rendered page for clipping, overlap, small type, substituted fonts and distorted images. Re-render changed pages.</li>
+        <li>Deliver the new PPTX, any available preview and a short verification note. A Python script or a ZIP structure check alone does not establish a visually checked presentation.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="install-title">
+      <h2 id="install-title">Install the first-choice skill</h2>
+      <h3>Codex</h3>
+      <p>With Node.js 22.20 or later, run this from the project where you want the skill. Installing its instructions does not install a presentation editor or renderer.</p>
+      <pre><code>npx skills@1.7.4 add findscripter/everything-skills --skill pptx-document-processing --agent codex --copy</code></pre>
+      <h3>Claude Code</h3>
+      <p>Run these commands inside Claude Code to install the documents volume.</p>
+      <pre><code>/plugin marketplace add findscripter/everything-skills
+/plugin install 01-documents@everything-skills</code></pre>
+      <p><a class="text-link" href="../repository-onboarding/">Next: take over an unfamiliar repository →</a></p>
+    </section>
+  </main>
+</body>
+</html>

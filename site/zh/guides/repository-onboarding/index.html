@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用两个聚焦的 Agent Skill 接手陌生仓库。复跑小型 Node.js 工作区，检查依赖图，并核对上手报告中的命令、文件证据与验证范围。">
+  <title>用 Agent Skills 接手陌生仓库 | Everything Skills</title>
+  <link rel="canonical" href="https://findscripter.github.io/everything-skills/zh/guides/repository-onboarding/">
+  <link rel="alternate" hreflang="en" href="https://findscripter.github.io/everything-skills/guides/repository-onboarding/">
+  <link rel="alternate" hreflang="zh-CN" href="https://findscripter.github.io/everything-skills/zh/guides/repository-onboarding/">
+  <link rel="icon" href="../../../logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#guide">跳到指南</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="../../../?lang=zh">Everything Skills</a>
+    <a class="text-link" href="../../../guides/repository-onboarding/" lang="en">English</a>
+  </header>
+  <main id="guide" class="task-guide wrap">
+    <div class="guide-intro">
+      <h1>用 Agent Skills 接手陌生仓库</h1>
+      <p>让 Agent 交付一份有文件证据的上手报告：项目做什么、程序从哪里开始、包之间怎样依赖，以及哪些启动命令已经实际检查。</p>
+      <a class="button primary" href="#example">复跑 7 文件教学案例</a>
+    </div>
+    <section aria-labelledby="choose">
+      <h2 id="choose">先写上手报告，再按需分析工作区</h2>
+      <ol>
+        <li><strong>先用</strong> <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/07-productivity/codebase-onboarding-doc/SKILL.md">codebase-onboarding-doc</a>，为新维护者整理上手指南。提供目标仓库、读者和允许执行的命令范围。</li>
+        <li><strong>存在共享包时再加</strong> <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/02-engineering/monorepo-navigator/SKILL.md">monorepo-navigator</a>，核对依赖边界与修改影响。没有共享包的单应用无需这一步。</li>
+      </ol>
+      <p>这是<a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/data/workflows.json">已记录工作流</a>中的互补步骤，不是两个可互换技能的排名。<a class="text-link" href="../../../?q=codebase-onboarding-doc&amp;lang=zh#catalog-results">在目录中查看起始技能</a>。</p>
+      <p>两个技能都引用了未随目录提供的 Python 分析器。下面的教学案例明确用自身的 Node.js 复现脚本替代，并限定于该 fixture；它不验证缺失的分析器，也不代表在任意仓库中完整运行了这两个技能。</p>
+    </section>
+    <section id="example" aria-labelledby="example-title">
+      <h2 id="example-title">复跑 7 文件教学案例</h2>
+      <p>原创合成工作区包含 CLI 和共享 core。已保存的报告记录了 3 项测试，以及 CLI 返回的 3 条笔记、合计 60 分钟。需要 Git 与 Node.js 22 或更新版本；案例不安装额外依赖。</p>
+      <p>在新目录中克隆本库，运行独立的 fixture 检查器：</p>
+      <pre><code>git clone https://github.com/findscripter/everything-skills.git
+cd everything-skills
+node examples/repository-onboarding/reproduce.mjs</code></pre>
+      <p>检查器会把输入复制到干净临时目录，执行测试和 CLI，并对照已保存的机器事实。它不会生成叙述报告，也不会把技能安装到 Agent 客户端。</p>
+      <div class="case-links">
+        <a class="text-link" href="https://github.com/findscripter/everything-skills/tree/main/examples/repository-onboarding/input/mini-repo">检查输入仓库</a>
+        <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/examples/repository-onboarding/output/onboarding.md">查看上手报告和依赖图</a>
+        <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/examples/repository-onboarding/output/facts.json">核对机器事实与输入哈希</a>
+        <a class="text-link" href="https://github.com/findscripter/everything-skills/blob/main/examples/repository-onboarding/README.zh.md">查看完整案例范围</a>
+      </div>
+    </section>
+    <section aria-labelledby="prompt-title">
+      <h2 id="prompt-title">让 Agent 跟随这条组合流程</h2>
+      <p>在本库根目录先查看组合计划：</p>
+      <pre><code>node bin/everything-skills.mjs compose repository-onboarding --json</code></pre>
+      <p><code>compose</code> 只返回计划，不执行技能。针对这个教学案例，可以把以下任务交给 Agent：</p>
+      <pre><code>先读 codebase-onboarding-doc，再读 monorepo-navigator，作为方法参考。
+只使用 examples/repository-onboarding/input/mini-repo 和案例的 reproduce.mjs，
+不执行缺失的 Python 分析器。
+保持输入不变，写一份新维护者指南：项目用途、Node 前提、运行命令、
+关键文件、依赖图和修改影响。
+运行复现脚本，为每项重要结论列出对应文件和运行结果。
+区分已观察事实、已执行检查和未解决问题。
+不要添加构建工具，不要将 fixture 描述为已部署服务。</code></pre>
+    </section>
+    <section aria-labelledby="checks">
+      <h2 id="checks">一份可用的上手报告应该证明什么？</h2>
+      <ul>
+        <li>每个入口和依赖关系都有源码依据。本例的 <code>@trail/cli → @trail/core</code> 同时对应包声明和实际 import。</li>
+        <li>运行步骤写明工作目录、依赖版本和观察结果。没有实际运行的命令明确标为未验证。</li>
+        <li>修改影响符合依赖方向：修改 core，需要同时跑 core 测试与 CLI 冒烟检查。</li>
+        <li>报告区分这个小型 fixture 与生产环境、安全审计、远端部署和大型仓库性能。</li>
+      </ul>
+      <p>用于自己的仓库时，先约定可读取文件和可执行命令。必要分析器缺失时，记录缺项，明确替代方法与范围后再执行。</p>
+    </section>
+    <section aria-labelledby="install-title">
+      <h2 id="install-title">为后续任务安装技能指令</h2>
+      <h3>Codex</h3>
+      <p>使用 Node.js 22.20 或更新版本，在目标项目中运行。没有共享工作区包时，可省略第二个技能。</p>
+      <pre><code>npx skills@1.7.4 add findscripter/everything-skills --skill codebase-onboarding-doc --agent codex --copy
+npx skills@1.7.4 add findscripter/everything-skills --skill monorepo-navigator --agent codex --copy</code></pre>
+      <h3>Claude Code</h3>
+      <p>在 Claude Code 中运行以下命令。两个技能分别属于两个分卷。</p>
+      <pre><code>/plugin marketplace add findscripter/everything-skills
+/plugin install 07-productivity@everything-skills
+/plugin install 02-engineering@everything-skills</code></pre>
+      <p>安装提供技能文件，不会补齐缺失的 Python 分析器，也不能证明实际任务效果。</p>
+      <p><a class="text-link" href="../rest-api-review/">继续：评审 REST API 契约 →</a></p>
+    </section>
+  </main>
+</body>
+</html>

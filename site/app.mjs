@@ -20,7 +20,12 @@ const words = {
     heroTitle: 'Find the right agent skill',
     heroDescription: 'Search by task or skill name. Compare recommendations before you install.',
     activeSkills: 'current skills', repositories: 'indexed repositories',
-    navSearch: 'Search', navRankings: 'Rankings', navExamples: 'Examples',
+    navSearch: 'Search', navRankings: 'Rankings', navExamples: 'Guides',
+    guidesLabel: 'TRY A TASK', guidesTitle: 'Start with a clear deliverable.',
+    openGuide: 'Read the task guide →',
+    watchGuidesDemo: 'Watch the task-guide walkthrough',
+    guidesDemoScope: 'Recorded catalog and guide navigation, with on-screen captions. It does not show agent execution, skill installation or a generated PowerPoint. Follow the three guides above to inspect inputs and checks.',
+    pptGuideTitle: 'Make an editable PowerPoint', pptGuideBody: 'Compare PPTX, Python scripts and HTML slides. Choose the output you actually need.',
     navLabel: 'Main navigation', homeLabel: 'Everything Skills home', skipSearch: 'Skip to skill search', modeLabel: 'Catalog type',
     skillSearch: 'Search by task or skill ID', repoSearch: 'Search repositories by name or description',
     skillPlaceholder: 'Try create PowerPoint, review code diff, or a skill ID',
@@ -49,7 +54,12 @@ const words = {
     heroTitle: '按任务找技能',
     heroDescription: '按任务或技能名搜索，比较同类技能，再选择如何安装。',
     activeSkills: '现行技能', repositories: '外部仓库记录',
-    navSearch: '检索', navRankings: '热榜', navExamples: '案例',
+    navSearch: '检索', navRankings: '榜单', navExamples: '任务指南',
+    guidesLabel: '从一个任务开始', guidesTitle: '先确定你要交付什么。',
+    openGuide: '阅读任务指南 →',
+    watchGuidesDemo: '观看任务指南操作演示',
+    guidesDemoScope: '真实录制的检索与指南浏览，附画面字幕；不包含 Agent 执行、技能安装或 PPT 生成。上方三篇指南提供输入、步骤和验收说明。',
+    pptGuideTitle: '做一份可编辑的 PPT', pptGuideBody: '分清 PPTX 文件、Python 脚本和 HTML 幻灯片，按交付物选择技能。',
     navLabel: '主导航', homeLabel: 'Everything Skills 首页', skipSearch: '跳到技能检索', modeLabel: '目录类型',
     skillSearch: '按任务或技能 ID 搜索', repoSearch: '按仓库名或描述搜索',
     skillPlaceholder: '试试做 PPT、静态代码评审，或输入技能 ID',
@@ -98,6 +108,10 @@ const link = (text, url) => {
 
 function catalogUrl({ query = '', kind = 'skills', filter = '', order = 'relevance', hash = '' } = {}) {
   const params = new URLSearchParams();
+  for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
+    const value = state.get(key);
+    if (value && /^[a-zA-Z0-9_-]{1,80}$/.test(value)) params.set(key, value);
+  }
   if (query.trim()) params.set('q', query.trim());
   if (kind !== 'skills') params.set('kind', kind);
   if (kind !== 'tasks' && filter) params.set('filter', filter);
@@ -160,8 +174,8 @@ function renderTaskShortcuts() {
 function installCoverage(count) {
   const date = catalog.installs_checked_at;
   return lang === 'zh'
-    ? `覆盖 ${number(count)} / ${number(catalog.stats.active)} 个技能 · ${date}`
-    : `${number(count)} of ${number(catalog.stats.active)} skills · ${date}`;
+    ? `样本覆盖 ${number(count)} / ${number(catalog.stats.active)} 个技能 · 采集于 ${date}，非实时；未出现不代表零安装。`
+    : `Sample: ${number(count)} of ${number(catalog.stats.active)} skills · collected ${date}, not live; missing does not mean zero installs.`;
 }
 
 function renderLeaderboard() {
@@ -225,6 +239,8 @@ function translate() {
   $('.wordmark').setAttribute('aria-label', w().homeLabel);
   $('.wordmark').href = catalogUrl();
   $('#api-review-guide').href = lang === 'zh' ? 'zh/guides/rest-api-review/' : 'guides/rest-api-review/';
+  $('#ppt-guide').href = lang === 'zh' ? 'zh/guides/create-pptx/' : 'guides/create-pptx/';
+  $('#onboarding-guide').href = lang === 'zh' ? 'zh/guides/repository-onboarding/' : 'guides/repository-onboarding/';
   $('#catalog-modes').setAttribute('aria-label', w().modeLabel);
   $('.dialog-close').setAttribute('aria-label', w().close);
   $('#volume-command').setAttribute('aria-label', w().installLabelAria);

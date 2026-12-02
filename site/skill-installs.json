@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-02",
   "installs": {
     "algorithmic-art": 1,
     "anti-reversing-techniques": 1,
@@ -8,6 +8,7 @@
     "auth-implementation-patterns": 1,
     "binary-analysis-patterns": 1,
     "codebase-onboarding-doc": 1,
+    "component-sourcing-search": 1,
     "financial-analysis-toolkit": 1,
     "flutter-expert": 1,
     "glassmorphism-ui-design": 1,
