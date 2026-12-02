@@ -1,6 +1,34 @@
 # Recorded demonstrations
 
-## Narrated task walkthrough — current edition
+## Caption-only native 1080p — current edition
+
+[Watch the clear captioned MP4](task-guides-captioned-1080p-20261202.mp4) · [Chinese captions](task-guides-captioned-1080p-20261202.zh.vtt) · [Media and timing evidence](task-guides-captioned-1080p-20261202.json)
+
+[![Native 1080p task walkthrough](task-guides-captioned-1080p-20261202-poster.png)](task-guides-captioned-1080p-20261202.mp4)
+
+Re-recorded on 2026-12-02 at a native **1920×1080** viewport, DPR 1, from a local site build based on `d7abbd4bb121ad014c66433c642994c497d8c8e7` with this update's player labels. This 92.84-second H.264 MP4 has **no audio stream**. It is a fresh high-resolution capture, not an upscale of either earlier 720p edition.
+
+The home page is shown at 150% page zoom; guide text and code use 200%, with 180% for the longer PPT brief. Native text is rendered larger before capture. The cursor and annotations use unscaled viewport coordinates so their tips, click rings and target outlines stay aligned. Product text and results are unchanged.
+
+PNG screencast frames are saved through a lossless RGB intermediate before delivery encoding. A still-source quality probe matched its original browser screenshot pixel for pixel; this is a source-capture check, not a claim that final H.264 delivery is lossless. The 17 Chinese explanation captions are burned in at 40 pixels on the 1080p canvas, with a 110-pixel bottom margin to avoid the native playback controls. A separate WebVTT is available. Caption-reading scenes retain their recorded speed; long caption-free navigation gaps are shortened to 1.5×. H.264 uses CRF 16 and a maximum 50-frame keyframe interval at 25 fps; the real-frame PNG poster is lossless. The video itself is compressed, not lossless.
+
+| Approximate time | Scene |
+| --- | --- |
+| 0–8 s | intro |
+| 7–20 s | search |
+| 19–27 s | compare |
+| 28–33 s | share |
+| 38–47 s | ppt-environment |
+| 47–57 s | ppt-practice |
+| 61–70 s | onboarding |
+| 75–85 s | api |
+| 84–93 s | close |
+
+Discovery and rehearsal checked native dimensions, enlarged text, pointer alignment and the visible targets. Final acceptance includes actual decoding, caption timing and a zero-audio-stream check; distribution tests separately compare source and published bytes. These checks do not certify every device or subjective viewing preference.
+
+The recording shows website search and guide navigation. It does not show agent execution, skill installation, PowerPoint generation or running the example checkers. Earlier editions below are historical and are not the homepage default.
+
+## Narrated task walkthrough — superseded
 
 [Watch the narrated MP4](task-guides-narrated-20261202.mp4) · [Chinese captions](task-guides-narrated-20261202.zh.vtt) · [Timing and media evidence](task-guides-narrated-20261202.json)
 
