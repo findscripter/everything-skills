@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-02",
+  "source_commit": "c149fb897a7940d8750a6ea7c6db59b2a56dafc8",
+  "kind": "Recorded website walkthrough with offline synthetic Chinese narration",
+  "format": {
+    "container": "MP4",
+    "video": "H.264",
+    "audio": "AAC stereo 48 kHz",
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 109.32
+  },
+  "voice": {
+    "name": "Microsoft Huihui Desktop",
+    "culture": "zh-CN",
+    "kind": "offline synthetic speech",
+    "rate": 1
+  },
+  "captions": [
+    {
+      "start": 0.2,
+      "end": 3.612,
+      "text": "找技能，先明确要交付什么。"
+    },
+    {
+      "start": 3.772,
+      "end": 9.194,
+      "text": "这里以制作可编辑的演示文稿为例，走一遍选择流程。"
+    },
+    {
+      "start": 9.729,
+      "end": 13.419,
+      "text": "输入“做PPT”，先看任务推荐。"
+    },
+    {
+      "start": 13.579,
+      "end": 18.671,
+      "text": "进入同类对比，就能集中查看同一交付物的候选。"
+    },
+    {
+      "start": 19.178,
+      "end": 22.98,
+      "text": "首选侧重可编辑文件和验收流程；"
+    },
+    {
+      "start": 23.14,
+      "end": 28.41,
+      "text": "备选侧重生成脚本。按你要交付的结果选择。"
+    },
+    {
+      "start": 31.116,
+      "end": 33.602,
+      "text": "点击复制搜索链接，"
+    },
+    {
+      "start": 33.762,
+      "end": 38.017,
+      "text": "就能把这组候选和比较理由分享给同事。"
+    },
+    {
+      "start": 43.381,
+      "end": 49.15,
+      "text": "打开任务指南，先核对素材、编辑工具和渲染环境。"
+    },
+    {
+      "start": 49.31,
+      "end": 53.525,
+      "text": "缺少工具时，先确认能完成到哪一步。"
+    },
+    {
+      "start": 55.319,
+      "end": 60.733,
+      "text": "再看示例简报：写清页数、受众和可编辑要求。"
+    },
+    {
+      "start": 60.893,
+      "end": 65.849,
+      "text": "最后逐页检查结果，不能只看文件保存成功。"
+    },
+    {
+      "start": 71.268,
+      "end": 74.445,
+      "text": "接手代码库也用同样的方法。"
+    },
+    {
+      "start": 74.605,
+      "end": 79.138,
+      "text": "这里提供输入仓库、上手报告和复跑步骤，"
+    },
+    {
+      "start": 79.298,
+      "end": 81.691,
+      "text": "让结论能对照源码。"
+    },
+    {
+      "start": 87.829,
+      "end": 92.682,
+      "text": "这里可以对照改动前后的接口说明和评审结果。"
+    },
+    {
+      "start": 92.842,
+      "end": 98.126,
+      "text": "示例检查只覆盖教学样例，真实服务仍需单独验证。"
+    },
+    {
+      "start": 98.652,
+      "end": 103.536,
+      "text": "先选任务，再核对条件，最后验证交付物。"
+    },
+    {
+      "start": 103.696,
+      "end": 108.666,
+      "text": "这段视频只演示网站操作，没有执行技能任务。"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "先确定交付物",
+      "voice_start": 0.2,
+      "voice_end": 9.194,
+      "text": "找技能，先明确要交付什么。这里以制作可编辑的演示文稿为例，走一遍选择流程。"
+    },
+    {
+      "id": "search",
+      "title": "按任务查找",
+      "voice_start": 9.729,
+      "voice_end": 18.671,
+      "text": "输入“做PPT”，先看任务推荐。进入同类对比，就能集中查看同一交付物的候选。"
+    },
+    {
+      "id": "compare",
+      "title": "比较首选与备选",
+      "voice_start": 19.178,
+      "voice_end": 28.41,
+      "text": "首选侧重可编辑文件和验收流程；备选侧重生成脚本。按你要交付的结果选择。"
+    },
+    {
+      "id": "share",
+      "title": "分享选择理由",
+      "voice_start": 31.116,
+      "voice_end": 38.017,
+      "text": "点击复制搜索链接，就能把这组候选和比较理由分享给同事。"
+    },
+    {
+      "id": "ppt-environment",
+      "title": "先核对运行条件",
+      "voice_start": 43.381,
+      "voice_end": 53.525,
+      "text": "打开任务指南，先核对素材、编辑工具和渲染环境。缺少工具时，先确认能完成到哪一步。"
+    },
+    {
+      "id": "ppt-practice",
+      "title": "给出明确简报",
+      "voice_start": 55.319,
+      "voice_end": 65.849,
+      "text": "再看示例简报：写清页数、受众和可编辑要求。最后逐页检查结果，不能只看文件保存成功。"
+    },
+    {
+      "id": "onboarding",
+      "title": "让结论有源码依据",
+      "voice_start": 71.268,
+      "voice_end": 81.691,
+      "text": "接手代码库也用同样的方法。这里提供输入仓库、上手报告和复跑步骤，让结论能对照源码。"
+    },
+    {
+      "id": "api",
+      "title": "区分示例与真实服务",
+      "voice_start": 87.829,
+      "voice_end": 98.126,
+      "text": "这里可以对照改动前后的接口说明和评审结果。示例检查只覆盖教学样例，真实服务仍需单独验证。"
+    },
+    {
+      "id": "close",
+      "title": "完成一次可检查的选择",
+      "voice_start": 98.652,
+      "voice_end": 108.666,
+      "text": "先选任务，再核对条件，最后验证交付物。这段视频只演示网站操作，没有执行技能任务。"
+    }
+  ],
+  "editing": {
+    "unvoiced_navigation_speed": 1.6,
+    "spoken_scenes_speed": 1,
+    "timeline_calibration": "Encoded-frame chapter marker, 25 fps; caption and narration use the same remapped timeline."
+  },
+  "audio_measurement": {
+    "integrated_lufs": -16.92,
+    "true_peak_dbtp": -4.21
+  },
+  "files": {
+    "task-guides-narrated-20261202.mp4": {
+      "bytes": 9633031,
+      "sha256": "f2e2297477c3b70c85016b48642b9214b029da56fcb510b271bc8e7eafcef96b"
+    },
+    "task-guides-narrated-20261202.zh.vtt": {
+      "bytes": 1638,
+      "sha256": "dcaa21a7b6ce567a79ce0ee75059c2b5dba5aa69dcf5fcf8f71c798eec2254f4"
+    },
+    "task-guides-narrated-20261202-poster.jpg": {
+      "bytes": 127383,
+      "sha256": "45ed1b03d52b2f709a671de7cfec2b21680a4180c5b26db8200eb1d3297dbf8d"
+    }
+  },
+  "limits": [
+    "Website navigation only; no agent execution, skill installation, example-checker execution or generated PowerPoint is shown.",
+    "Narration uses a stock offline system voice; no human voice was cloned.",
+    "Caption timings derive from the exact per-phrase PCM durations and the recorded scene timeline."
+  ]
+}

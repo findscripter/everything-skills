@@ -193,9 +193,20 @@ test('page links to the real outcome and teaching cases without HTML injection',
 test('task guide landing pages publish both languages, real skill links and sitemap entries', async () => {
   const build = spawnSync(process.execPath, ['scripts/build-site.mjs'], { cwd: new URL('..', import.meta.url), encoding: 'utf8', windowsHide: true });
   assert.equal(build.status, 0, build.stderr);
-  const demo = 'task-guides-walkthrough-20261202.webm';
-  assert.deepEqual(await readFile(new URL(`../_site/${demo}`, import.meta.url)),
-    await readFile(new URL(`../assets/demos/${demo}`, import.meta.url)));
+  for (const demo of ['task-guides-walkthrough-20261202.webm', 'task-guides-narrated-20261202.mp4', 'task-guides-narrated-20261202-poster.jpg', 'task-guides-narrated-20261202.zh.vtt', 'task-guides-narrated-20261202.json']) {
+    assert.deepEqual(await readFile(new URL(`../_site/${demo}`, import.meta.url)),
+      await readFile(new URL(`../assets/demos/${demo}`, import.meta.url)));
+  }
+  const narration = JSON.parse(await readFile(new URL('../_site/task-guides-narrated-20261202.json', import.meta.url), 'utf8'));
+  const captions = await readFile(new URL('../_site/task-guides-narrated-20261202.zh.vtt', import.meta.url), 'utf8');
+  assert.ok(captions.startsWith('WEBVTT\n'));
+  assert.ok(narration.captions.length > 0);
+  let lastEnd = 0;
+  for (const cue of narration.captions) {
+    assert.ok(cue.start >= lastEnd && cue.end > cue.start && cue.end <= narration.format.duration_seconds);
+    assert.ok(captions.includes(cue.text));
+    lastEnd = cue.end;
+  }
   const base = 'https://findscripter.github.io/everything-skills/';
   const sitemap = await readFile(new URL('../_site/sitemap.xml', import.meta.url), 'utf8');
   for (const [task, skill] of [['create-pptx', 'pptx-document-processing'], ['repository-onboarding', 'codebase-onboarding-doc']]) {
