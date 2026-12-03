@@ -3,9 +3,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
+import http from 'node:http';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { buildApiSnapshot, buildStaticApi } from '../scripts/build-api.mjs';
+import { createClient } from '../client/skills-client.mjs';
 
 const hash = value => createHash('sha256').update(value).digest('hex');
 const commit = 'a'.repeat(40);
@@ -65,6 +67,47 @@ test('API snapshot exports current instructions, declared resources and notices 
   assert.doesNotMatch(JSON.stringify(result), /MUST_NOT_LEAK|absolute_path|skill_dir|local_secret/);
   assert.ok(!JSON.stringify(result).includes(f.root));
   assert.deepEqual(await buildApiSnapshot(f.root, { sourceCommit: commit }), result);
+});
+
+test('API snapshot rejects executable frontmatter before parsing skill metadata', async t => {
+  for (const language of ['javascript', 'js']) await t.test(language, async t => {
+    const f = await fixture(t);
+    const marker = '__everythingSkillsApiFrontmatterTest';
+    t.after(() => { delete globalThis[marker]; });
+    const body = `---${language}\n(globalThis.${marker} = true, { name: 'beta', license: 'CC-BY-SA-4.0', status: 'stable' })\n---\n# beta\n`;
+    await f.write(f.rows[1].path, body);
+    f.provenance.skills[1].local_sha256 = hash(body);
+    await f.write('data/skill-provenance.json', f.provenance);
+    try { await assert.rejects(buildApiSnapshot(f.root), /plain YAML frontmatter/i); }
+    finally { assert.equal(globalThis[marker], undefined, 'Skill metadata must not execute JavaScript'); }
+  });
+});
+
+test('static API preserves BOM bytes through publication and SDK reads', async t => {
+  const f = await fixture(t);
+  const bytes = Buffer.concat([Buffer.from([0xef, 0xbb, 0xbf]), await fs.readFile(path.join(f.root, f.rows[1].path))]);
+  await f.write(f.rows[1].path, bytes);
+  f.provenance.skills[1].local_sha256 = hash(bytes);
+  await f.write('data/skill-provenance.json', f.provenance);
+  const output = path.join(f.root, '_site/api/v1');
+  await buildStaticApi(f.root, output);
+  const published = new Map(await Promise.all(['index.json', 'skills/beta.json', 'skills/beta.md'].map(async name => [name, await fs.readFile(path.join(output, name))])));
+  const server = http.createServer((request, response) => {
+    const name = new URL(request.url, 'http://localhost').pathname.slice('/api/v1/'.length);
+    if (!published.has(name)) { response.writeHead(404); response.end(); return; }
+    response.setHeader('content-type', name.endsWith('.json') ? 'application/json' : 'text/plain');
+    response.end(published.get(name));
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => { server.closeAllConnections(); server.close(resolve); }));
+  const client = createClient({ baseUrl: `http://127.0.0.1:${server.address().port}/api/v1/` });
+  const detail = await client.getSkill('beta');
+  const bundle = await client.bundle(['beta']);
+  assert.deepEqual(published.get('skills/beta.md'), bytes);
+  for (const row of [detail.data, bundle.data[0]]) {
+    assert.deepEqual(Buffer.from(row.content), bytes);
+    assert.equal(hash(row.content), row.sha256);
+  }
 });
 
 test('API snapshot rejects mismatched catalog identity, stale bytes and invalid source commits', async t => {
