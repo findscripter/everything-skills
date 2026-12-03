@@ -62,11 +62,11 @@ function text(bytes) {
   catch { throw error('invalid_json', 'Response contains invalid UTF-8.'); }
 }
 
-export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 15_000 } = {}) {
+export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 30_000 } = {}) {
   const base = normalizeApiBase(baseUrl);
   const fetcher = fetchImpl || globalThis.fetch?.bind(globalThis);
   requireValue(typeof fetcher === 'function', 'invalid_argument', 'A fetch implementation is required.');
-  number(timeoutMs, 15_000, 1, 60_000, 'timeoutMs');
+  number(timeoutMs, 30_000, 1, 60_000, 'timeoutMs');
   let indexCache, repositoryCache, pinnedMeta;
   const skillCache = new Map(), bodyCache = new Map(), resourceCache = new Map();
   const acceptRevision = meta => {

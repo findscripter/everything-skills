@@ -71,6 +71,8 @@ test('real library → static HTTP files → SDK and packed CLI works without a 
   const resource = await client.getResource(resourceSkill.name, resourceSkill.resources[0].path);
   assert.equal(hash(Buffer.from(resource.data.content, 'base64')), resourceSkill.resources[0].sha256);
   const packed = await buildRemoteCli(root, temporary); assert.ok(packed.bytes < 64 * 1024);
+  const history = JSON.parse(await readFile(path.join(root, 'cli/releases/manifest.json'), 'utf8'));
+  for (const release of history.releases) assert.equal(hash(await readFile(path.join(temporary, release.filename))), release.sha256);
   const consumer = path.join(temporary, 'consumer'); await mkdir(consumer);
   const args = ['exec', '--offline', '--yes', '--cache', path.join(temporary, 'cache'), '--package', path.join(temporary, packed.filename), '--', 'everything-skills', 'search', 'api-design-reviewer', '--api-base', base, '--json'];
   const npm = process.platform === 'win32' ? process.execPath : 'npm';

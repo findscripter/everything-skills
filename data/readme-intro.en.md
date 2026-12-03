@@ -121,7 +121,7 @@ node bin/everything-skills.mjs show api-design-reviewer --json
 
 ```bash
 curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills search "做PPT" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
 ```
 
 GitHub Actions builds static files for Pages. The SDK and small CLI search metadata and fetch only selected bodies at a fixed Git commit; `npx` caches the client, not the skill library. Instructions retain source licenses and resource links. Your agent handles execution in its own environment. [Contract and publishing notes](docs/online-api.md).
