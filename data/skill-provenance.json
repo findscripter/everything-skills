@@ -19235,7 +19235,7 @@
     {
       "name": "ui-design-system-builder",
       "local_path": "06-creative/ui-design-system-builder/SKILL.md",
-      "local_sha256": "8e812c884e631438958a6074db6a3c0f0d0176487d3049cbb9d03e6025e8c5b1",
+      "local_sha256": "d54320bd3f423ce7fce2b93d8540a62d0c73f2077154fea29db4c3c03dfc4556",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -27405,7 +27405,7 @@
     {
       "name": "eu-mdr-745-specialist",
       "local_path": "09-verticals/eu-mdr-745-specialist/SKILL.md",
-      "local_sha256": "fbe7c5a173b94490528dc55087328cb4c5312737e3731fa5727ff16521f7e9ba",
+      "local_sha256": "357254c86d643290ae55c7ed3a7e6974beece7d2baca76ffa0de89095405be1a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -36064,7 +36064,7 @@
     {
       "name": "azure-cloud-architect",
       "local_path": "10-platform/azure-cloud-architect/SKILL.md",
-      "local_sha256": "0c663725fb07f278da08cf0f03074756353732aeb473c9c304ec2d4e7e991b7c",
+      "local_sha256": "238fd43c110b38510bae92275453230297aca29707b48c2323070f6f1908dd34",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -36520,7 +36520,7 @@
     {
       "name": "gcp-cloud-architect",
       "local_path": "10-platform/gcp-cloud-architect/SKILL.md",
-      "local_sha256": "733f2cf8e0195248f92f64998106ecdc4cc47fac766be4d345a325e4ec13d0e9",
+      "local_sha256": "2e84e34ffe38044edf9eb492a7b82c22b147f12488f9994edeacc6725b16021b",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -37915,5 +37915,5 @@
       }
     }
   ],
-  "refreshed_at": "2026-12-03T14:14:11.070Z"
+  "refreshed_at": "2026-12-03T17:59:42.681Z"
 }

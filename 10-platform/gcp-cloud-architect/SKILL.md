@@ -8,7 +8,7 @@ tags: [gcp, google cloud, 云架构, cloud run, gke, bigquery, 成本优化, ter
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [gcloud, terraform, Cloud Build, BigQuery, scripts/architecture_designer.py, scripts/cost_optimizer.py, scripts/deployment_manager.py]
+tools: [gcloud, terraform, Read, Write]
 requires: []
 related: [aws-serverless-architect, azure-cloud-architect, gcp-cloud-run, multi-cloud-architecture]
 combines_with: [terraform-specialist, cloud-cost-optimization, github-actions-author]
@@ -18,135 +18,56 @@ source_license: MIT
 ---
 ## 何时使用
 
-需要为创业公司或企业设计可扩展、成本可控的 Google Cloud 架构，并产出基础设施即代码（IaC）时使用。典型场景：
-
-- 设计 Google Cloud 基础设施并选型服务栈
-- 部署到 Cloud Run / GKE，或配置 Cloud Functions、Cloud SQL、BigQuery
-- 搭建实时数据管道（Pub/Sub + Dataflow + BigQuery）或 ML 平台（Vertex AI）
-- 优化现有 GCP 账单、迁移上云
-
-**不该用边界：**
-- 目标云是 AWS 或 Azure（改用对应的 aws-solution-architect / azure-cloud-architect）
-- 纯本地/裸金属部署，不涉及 GCP 托管服务
-- 仅需广义 DevOps 流水线/监控/容器化（用 senior-devops）
+为 Google Cloud 工作负载交付需求约束、架构模式比较、Terraform/gcloud 变更提案、成本假设和验收清单。适合 Cloud Run/GKE、数据管道、迁移及现有资源优化；不用于其他云或应用业务代码。没有实际项目、权限或输入时，只产出明确标注待验证的方案。
 
 ## 步骤
 
-1. **收集需求**：应用类型（Web 应用/移动后端/数据管道/SaaS）、预期用户数与 RPS、月度预算、团队规模与 GCP 经验、合规要求（GDPR/HIPAA/SOC 2）、可用性 SLA 与 RPO/RTO。
-2. **设计架构**：跑设计器获取模式推荐，再对照运维成熟度与合规要求确认后进入下一步。
-3. **估算成本**：分析当前账单的右调（right-sizing）、承诺使用折扣、存储分层等节省机会。
-4. **生成 IaC**：为所选模式产出 Terraform HCL 与 gcloud CLI 脚本。
-5. **配置 CI/CD**：用 Cloud Build 或 GitHub Actions 实现自动构建与部署。
-6. **安全评审**：核对 IAM 最小权限、Workload Identity、Secret Manager、审计日志等清单；部署失败时按排错流程定位。
-
-**四种核心架构模式：**
-- **Serverless Web**：Cloud Storage + Cloud CDN + Cloud Run + Firestore（约 $15–40/月）
-- **GKE 微服务**：GKE Autopilot + Cloud SQL + Memorystore + Pub/Sub（约 $500–2000/月）
-- **Serverless 数据管道**：Pub/Sub + Dataflow + BigQuery + Looker
-- **ML 平台**：Vertex AI + Cloud Storage + BigQuery + Cloud Functions
+1. 保存 `requirements.json`：应用/数据类型、峰值请求与并发、数据量及保留期、区域与驻留约束、预算/币种、可用性和恢复目标、团队能力、当前资源、允许的读取/变更范围。未知项保留为未知，不用通用默认值冒充事实。
+2. 写 `architecture.md`：比较两个适用候选，例如 Cloud Run 托管服务与 GKE 集群，或 Pub/Sub + 数据处理 + BigQuery。逐项说明容量、状态、网络、身份、故障恢复、运维与成本依据，画出信任边界与数据流；不能仅按“创业/企业”标签给固定服务栈。
+3. 读取已授权的实际资源与 IAM，或使用用户提供的脱敏导出；保存读取时的项目/范围/日期，不能把资源清单当作完整账单。
+4. 在用户项目中编写 `infra/versions.tf`、变量、完整资源与输出。记录经过项目批准的 Terraform/provider 版本并提交 lock 文件；根据对应 [Google provider 文档](https://registry.terraform.io/providers/hashicorp/google/latest/docs)验证字段。先格式与语法/schema 验证，再在明确授权的环境中生成并审查真实 plan。
+5. 成本表按服务、区域、SKU、计量单位、用量、单价来源/日期与币种记录，通过 [Google Cloud 定价计算器](https://cloud.google.com/products/calculator)及用户账单核对。固定费、分层价格、网络出站与承诺折扣单列；缺价格/用量就留未知，不输出固定月费、默认优惠或自动节省比例。
+6. 交付 IaC、架构理由、plan/静态验证记录、成本假设、权限与网络负例、回滚和部署后验证计划。部署、开放公网、启用服务和权限授予必须绑定具体授权；实施后由有权限的操作者核对真实状态。
 
 ## 指令
 
-**步骤 2 架构设计：**
-```bash
-python scripts/architecture_designer.py --input requirements.json --output design.json
-```
-输出含 `recommended_pattern`、`service_stack`、`estimated_monthly_cost_usd`、`pros/cons`。
+以下命令使用 Bash/POSIX 变量写法；不要依赖未提供的本地设计器或部署管理脚本：
 
-**步骤 3 成本优化：**
 ```bash
-python scripts/cost_optimizer.py --resources current_setup.json --monthly-spend 2000
-```
-输出含按服务的成本拆分、右调建议、承诺使用折扣（CUD）、持续使用折扣（SUD）分析、潜在月度节省。详细估算用 [GCP 定价计算器](https://cloud.google.com/products/calculator)。
-
-**步骤 4 生成 IaC：**
-```bash
-python scripts/deployment_manager.py --app-name my-app --pattern serverless_web --region us-central1
+gcloud version
+gcloud config get-value project
+gcloud asset search-all-resources --scope="projects/$PROJECT_ID" --format=json > current-resources.json
+gcloud projects get-iam-policy "$PROJECT_ID" --format=json > current-iam.json
+terraform -chdir=infra fmt -check
+terraform -chdir=infra init -backend=false
+terraform -chdir=infra validate
 ```
 
-**步骤 6 安全核查：**
-```bash
-gcloud projects get-iam-policy $PROJECT_ID --format=json
-gcloud iam service-accounts list --project=$PROJECT_ID
-gcloud access-context-manager perimeters list --policy=$POLICY_ID
-```
+资源搜索需要目标 scope 上的权限；[官方命令说明](https://cloud.google.com/sdk/gcloud/reference/asset/search-all-resources)明确其权限要求。`init -backend=false` 仍可能下载模块/provider，仅对来源已审阅且获准使用的项目运行；`validate` 检查配置内部一致性，不能证明远端服务、权限、配额或部署成功。对于未信任的 IaC 先只读检查，不能把 init 当成无副作用的安全扫描。[Terraform validate 说明](https://developer.hashicorp.com/terraform/cli/commands/validate)。
 
-安全清单：IAM 遵循最小权限（优先预定义角色而非基础角色）；GKE 用 Workload Identity；敏感 API 配 VPC Service Controls；客户管理密钥用 Cloud KMS；为所有管理活动开启 Cloud Audit Logs；用组织策略限制公开访问；所有凭据走 Secret Manager。
+需要真实 plan 时，先核对项目/provider/后端/凭证范围，再在已有授权环境执行 `terraform -chdir=infra plan`；plan 可能读取远端状态及调用 provider。不要为获得绿色结果自动扩大 IAM、启用 API 或关闭网络限制。输出中的 provider、模块、镜像和脚本来源也须审阅。
 
-**部署失败排错：**
+排错先读取实际服务及日志，不把重新部署当作诊断：
+
 ```bash
-gcloud run services describe my-app-api --region us-central1
-gcloud logging read "resource.type=cloud_run_revision" --limit=20
-gcloud run deploy my-app-api --image gcr.io/$PROJECT_ID/my-app:latest --region us-central1
+gcloud run services describe "$SERVICE_NAME" --project="$PROJECT_ID" --region="$REGION" --format=json
+gcloud logging read 'resource.type="cloud_run_revision"' --project="$PROJECT_ID" --limit=20 --format=json
 ```
-常见原因：IAM 权限错误（核对服务账号角色与 `--allow-unauthenticated`）；配额超限（IAM & Admin > Quotas 申请提升）；容器启动失败（查容器日志与健康检查）；区域/API 未启用（`gcloud services enable`）。
 
 ## 示例
 
-**Cloud Run + Firestore 的 Terraform（节选）：**
-```hcl
-resource "google_cloud_run_v2_service" "api" {
-  name     = "${var.environment}-${var.app_name}-api"
-  location = var.region
-  template {
-    containers {
-      image = "gcr.io/${var.project_id}/${var.app_name}:latest"
-      resources { limits = { cpu = "1000m", memory = "512Mi" } }
-      env { name = "FIRESTORE_PROJECT", value = var.project_id }
-    }
-    scaling { min_instance_count = 0, max_instance_count = 10 }
-  }
-}
+输入“内部 HTTP 服务、峰值 20 RPS、无状态、只允许设计、预算尚未确认”时，先对比 Cloud Run 与 GKE 的管理责任与约束，在 `architecture.md` 解释为何需要或不需要集群。`requirements.json` 的预算保持 `null`，不得复制某个演示月费。IaC 中不默认添加 `allUsers`、不默认 `--allow-unauthenticated`，访问策略来自用户确认的需求。
 
-resource "google_firestore_database" "default" {
-  project     = var.project_id
-  name        = "(default)"
-  location_id = var.region
-  type        = "FIRESTORE_NATIVE"
-}
-```
-
-**gcloud CLI 部署：**
-```bash
-gcloud run deploy my-app-api \
-  --image gcr.io/$PROJECT_ID/my-app:latest \
-  --region us-central1 --platform managed --allow-unauthenticated \
-  --memory 512Mi --cpu 1 --min-instances 0 --max-instances 10
-
-gcloud firestore databases create --location=us-central1
-```
-
-**Cloud Build CI/CD（cloudbuild.yaml 节选）：** 用 `gcr.io/cloud-builders/docker` 构建并推送 `gcr.io/$PROJECT_ID/my-app:$COMMIT_SHA`，再用 cloud-sdk 执行 `gcloud run deploy`。创建触发器：
-```bash
-gcloud builds triggers create github \
-  --repo-name=my-app --repo-owner=my-org \
-  --branch-pattern="^main$" --build-config=cloudbuild.yaml
-```
+`costs.csv` 使用 `service,region,sku,monthly_units,unit,unit_price,currency,price_source,observed_at,estimated_cost,unknowns`；读取清单没有提供的使用量与账单信息必须列为缺口。交付报告列出本地已验证项，以及仍需云端 IAM、网络、实际部署和费用验收的责任人。
 
 ## 注意事项
 
-避免以下反模式：
-
-| 反模式 | 为何失败 | 更优做法 |
-|---|---|---|
-| 生产用默认 VPC | 无隔离、共享防火墙规则 | 自建带私有子网的 VPC |
-| 过度预置 GKE 节点池 | 闲置容量浪费成本 | 用 GKE Autopilot 或集群自动扩缩 |
-| 密钥存环境变量 | Console/日志可见 | Secret Manager + Workload Identity |
-| 忽略持续使用折扣 | 漏掉 20–30% 自动节省 | 按稳定基线右调 VM |
-| SaaS 单区域部署 | 单区故障即全停 | 多区域 + Cloud Load Balancing |
-| 重负载用 BigQuery 按需计费 | 规模化成本不可控 | 用 BigQuery slots（统一费率） |
-| 用 Cloud Functions 跑长任务 | 9 分钟超时、冷启动 | >60s 任务改用 Cloud Run |
-
-完整模式与最佳实践见 `references/architecture_patterns.md`、`references/service_selection.md`、`references/best_practices.md`。
+本页提供原生 CLI 与 Agent 设计流程，替代旧版缺失的架构设计、成本分析和部署包装脚本。工具/参考内容已在正文给出，不依赖未分发的 `references/`。本仓未登录 Google Cloud、执行 plan/apply、变更 IAM 或创建收费资源；不能把命令/文档核对写成云端部署验收通过。
 
 ## 互见
 
-- **aws-solution-architect**：AWS 对应版，同样的 6 步流程、不同服务。
-- **azure-cloud-architect**：Azure 对应版，凑齐三大云。
-- **senior-devops**：更广的 DevOps 范畴（流水线、监控、容器化）。
-- **terraform-patterns**：面向 GCP 的 Terraform 模块实现。
-- **ci-cd-pipeline-builder**：自动化 Cloud Build 与部署流水线。
+`terraform-specialist` 负责具体模块；`cloud-cost-optimization` 复核账单与假设；`gcp-cloud-run` 深入 Cloud Run；`github-actions-author` 处理受保护的交付流水线。
 
 ---
 
-采编自 alirezarezvani/claude-skills（MIT 许可）。
+原始采编来自 alirezarezvani/claude-skills（MIT）；本版重写为无缺失包装脚本的原生工具流程。

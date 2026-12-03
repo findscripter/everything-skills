@@ -1552,6 +1552,36 @@
       ]
     },
     {
+      "name": "ui-design-system-builder",
+      "skill_path": "06-creative/ui-design-system-builder",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "path": "product-team/skills/ui-design-system",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ui-design-system/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "06-creative/ui-design-system-builder/scripts/design_token_generator.py",
+          "sha256": "fbf3af6812c7a26a9583394721b5fa2634a55708b76b69f059113c4b41a3c8f2",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ui-design-system/scripts/design_token_generator.py",
+          "license": "MIT",
+          "license_path": "06-creative/ui-design-system-builder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "06-creative/ui-design-system-builder/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE",
+          "license": "MIT",
+          "license_path": "06-creative/ui-design-system-builder/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3 standard library"
+      ]
+    },
+    {
       "name": "ux-research-design-toolkit",
       "skill_path": "06-creative/ux-research-design-toolkit",
       "resolution": "bundle",
@@ -2083,6 +2113,17 @@
       ]
     },
     {
+      "name": "eu-mdr-745-specialist",
+      "skill_path": "09-verticals/eu-mdr-745-specialist",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Python 3 for the complete inline evidence organizer",
+        "Qualified regulatory and clinical reviewers with controlled source documents"
+      ]
+    },
+    {
       "name": "lbo-model-builder",
       "skill_path": "09-verticals/lbo-model-builder",
       "resolution": "inline",
@@ -2325,6 +2366,28 @@
           "audit_list": "command-resources-classified.json",
           "resolution": "bundled"
         }
+      ]
+    },
+    {
+      "name": "azure-cloud-architect",
+      "skill_path": "10-platform/azure-cloud-architect",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Azure CLI and Bicep",
+        "Authorized subscription and target-scope access for cloud validation"
+      ]
+    },
+    {
+      "name": "gcp-cloud-architect",
+      "skill_path": "10-platform/gcp-cloud-architect",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Google Cloud CLI and Terraform",
+        "Reviewed providers/modules and authorized project access"
       ]
     },
     {

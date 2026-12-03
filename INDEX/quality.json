@@ -2422,12 +2422,10 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
             "az",
             "bicep",
-            "scripts/architecture_designer.py",
-            "scripts/bicep_generator.py",
-            "scripts/cost_optimizer.py"
+            "Read",
+            "Write"
           ]
         },
         "capabilities": [],
@@ -8642,7 +8640,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "MDR Gap Analyzer (scripts/mdr_gap_analyzer.py)"
+            "python3",
+            "Read",
+            "Write"
           ]
         },
         "capabilities": [],
@@ -9722,11 +9722,8 @@
           "tools": [
             "gcloud",
             "terraform",
-            "Cloud Build",
-            "BigQuery",
-            "scripts/architecture_designer.py",
-            "scripts/cost_optimizer.py",
-            "scripts/deployment_manager.py"
+            "Read",
+            "Write"
           ]
         },
         "capabilities": [],
@@ -23945,8 +23942,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
+            "python3",
             "scripts/design_token_generator.py",
-            "Bash",
             "Read",
             "Write"
           ]
