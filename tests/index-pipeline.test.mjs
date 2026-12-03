@@ -60,6 +60,19 @@ async function json(root, relativePath) {
   return JSON.parse(await fs.readFile(path.join(root, relativePath), 'utf8'));
 }
 
+test('skill ID length boundary rejects incompatible sources before replacing indexes', async t => {
+  const root = await fixture(t);
+  await addSkill(root, 'a'.repeat(120));
+  const valid = generate(root);
+  assert.equal(valid.status, 0, valid.stderr);
+  const before = new Map(await Promise.all(GENERATED.map(async file => [file, await fs.readFile(path.join(root, file))])));
+  await addSkill(root, 'b'.repeat(121));
+  const invalid = generate(root);
+  assert.notEqual(invalid.status, 0, 'A source rejected by every online client must not publish.');
+  assert.match(invalid.stderr, /120/);
+  for (const [file, bytes] of before) assert.deepEqual(await fs.readFile(path.join(root, file)), bytes);
+});
+
 test('task rankings bind reviewed bodies and reject stale, ambiguous or unknown entries without writes', async t => {
   const root = await fixture(t);
   const filename = await addSkill(root, 'alpha');

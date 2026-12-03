@@ -62,6 +62,17 @@ test('DIST valid nested internal flags expose exactly the active source paths', 
   assert.deepEqual(result.manifestPaths, ['00-meta/active']);
 });
 
+test('DIST skill IDs share the online client length boundary', async t => {
+  const root = await fixture(t);
+  const maximum = 'a'.repeat(120), tooLong = 'b'.repeat(121);
+  await write(root, `00-meta/${maximum}/SKILL.md`, skill(maximum));
+  await manifest(root, ['./00-meta/active', `./00-meta/${maximum}`]);
+  assert.deepEqual((await checkDistribution(root)).errors, []);
+  await write(root, `00-meta/${tooLong}/SKILL.md`, skill(tooLong));
+  await manifest(root, ['./00-meta/active', `./00-meta/${maximum}`, `./00-meta/${tooLong}`]);
+  hasError(await checkDistribution(root), 'SKILL_ID', `00-meta/${tooLong}/SKILL.md`);
+});
+
 test('DIST rejects an unquoted @ value in a YAML flow array', async t => {
   const root = await fixture(t);
   await write(root, '00-meta/active/SKILL.md', skill('active', { tools: '[@playwright/test]' }));

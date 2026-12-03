@@ -1,6 +1,6 @@
 {
   "name": "@findscripter/everything-skills-remote",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Read Everything Skills on demand without cloning the library",
   "type": "module",
   "bin": {
