@@ -6,6 +6,7 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isRepositoryName } from './skill-ranking.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -89,6 +90,8 @@ export async function loadSkillRepos(root = ROOT) {
       }
       if (typeof obj.full_name !== 'string' || !obj.full_name.includes('/'))
         throw new Error(`${fileName}:${lineNo}: full_name 须为 owner/repo 字符串`);
+      if (obj.previous_names !== undefined && (!Array.isArray(obj.previous_names) || !obj.previous_names.every(isRepositoryName)))
+        throw new Error(`${fileName}:${lineNo}: previous_names 须为合法 owner/repo 字符串数组`);
       if (typeof obj.html_url !== 'string' || !/^https?:\/\/[^\s]+$/i.test(obj.html_url))
         throw new Error(`${fileName}:${lineNo}: html_url 须为有效 HTTP(S) URL`);
       if (typeof obj.summary !== 'string' || !obj.summary.trim())

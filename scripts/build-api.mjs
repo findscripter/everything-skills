@@ -153,7 +153,7 @@ export async function buildApiSnapshot(root = ROOT, { sourceCommit = null } = {}
   for (const filename of await fs.readdir(path.join(root, 'data'))) {
     if (/^skill-repos(?:\.part\d+)?\.jsonl$/.test(filename)) await read(`data/${filename}`, SNAPSHOT_LIMIT);
   }
-  const repositories = (await loadSkillRepos(root)).map(repo => ({ ...pick(repo, ['full_name', 'html_url', 'summary', 'summary_zh', 'section', 'license', 'license_scope', 'recommendation', 'repository_id']), upstream_state: repo.upstream_snapshot?.state ?? 'unknown' }));
+  const repositories = (await loadSkillRepos(root)).map(repo => ({ ...pick(repo, ['full_name', 'previous_names', 'html_url', 'summary', 'summary_zh', 'section', 'license', 'license_scope', 'recommendation', 'repository_id']), upstream_state: repo.upstream_snapshot?.state ?? 'unknown' }));
   const notices = { license: (await read('LICENSE', RESOURCE_LIMIT)).toString('utf8'), notice: (await read('NOTICE', RESOURCE_LIMIT)).toString('utf8') };
   const snapshot = { schema_version: 1, source_commit: sourceCommit, skills, graph: { edges }, workflows: publicWorkflows, repositories, notices };
   const encoded = JSON.stringify(snapshot);
