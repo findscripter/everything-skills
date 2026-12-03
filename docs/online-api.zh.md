@@ -23,16 +23,16 @@ HTTP API 提供静态文件。搜索、筛选和任意技能组合在网页、CL
 
 ```sh
 # 按任务搜索，只返回元数据
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills search "做PPT" --limit 3 --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills search "做PPT" --limit 3 --json
 
 # 读取一个技能的 Markdown 正文；添加 --json 可同时取得来源与资源元数据
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills show api-design-reviewer
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills show api-design-reviewer
 
 # 按 ID 获取所选正文，返回 JSON
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills bundle api-design-reviewer api-security-best-practices
 
 # 获取已有工作流的步骤、输入输出和检查点
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills compose api-review --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills compose api-review --json
 ```
 
 `npx` 只缓存轻量客户端程序。客户端把索引读入内存，再按需请求正文，结果写到标准输出；不会安装技能、克隆仓库或执行技能内的脚本。`bundle` 接受 1–10 个不重复的技能 ID，资源文件需另行按需读取。
@@ -89,7 +89,7 @@ console.log(found.data, skill.data.content, selected.data, plan.data);
 Node.js 项目可安装同一个小型 tarball，再从包导入 SDK：
 
 ```sh
-npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz
+npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz
 ```
 
 ```js
@@ -116,6 +116,16 @@ if (detail.data.resources.some(resource => resource.path === path)) {
 ## 组合、版本与使用边界
 
 检索沿用本地 CLI 的精确 ID 优先与任务内排名。`compose` 命中预定义工作流时返回有序步骤、交接输入输出和检查点；其他关系组合返回无序搭配建议。获取方案与正文后，调用方仍需核对技能前置条件、工具、权限和输入输出是否适用。
+
+组合方案用 `bundle_ids` 保留全部所选技能，并以 `bundle_batches` 返回每批最多十项的读取列表。CLI 为每批输出一条可执行的 `bundle` 命令；独立 CLI 调用各自返回 `meta`，合并结果前需比较版本，不一致时重新读取全部批次。网页提供逐批读取按钮和返回方案入口。SDK 应用同一个客户端顺序读取各批，以保持版本固定；任一批失败时不能把已取得的部分当作完整方案：
+
+```js
+const plan = await client.compose('docs-architect', { limit: 50 });
+const instructions = [];
+for (const ids of plan.data.bundle_batches) {
+  instructions.push(...(await client.bundle(ids)).data);
+}
+```
 
 同一个 SDK 实例固定首次读取的 `revision` 和 `source_commit`。任意 `bundle` 从该索引的固定 Git 提交读取正文并校验 SHA-256，避免部署时把旧元数据与新正文混在一起。其他读取若遇到版本不一致会报 `revision_mismatch`，应创建新客户端并重新发起整组读取。开发构建缺少干净源码提交时，使用静态正文并同样拒绝混用版本。
 
