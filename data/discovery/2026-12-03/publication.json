@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "status": "published",
+  "published_at": "2026-12-03T16:40:01.755587+08:00",
+  "baseline_rows": 6012,
+  "added_new_repository_ids": 96,
+  "final_catalog_rows": 6108,
+  "selected_unique_identities": 115,
+  "held_count": 13,
+  "excluded_count": 6,
+  "unreviewed_reserve_count": 2029,
+  "verified_reference_count": 357,
+  "unchanged_baseline_data_blobs": 122,
+  "source_data_equal_across_languages": true,
+  "publication": {
+    "main": {
+      "pr": 156,
+      "url": "https://github.com/findscripter/everything-skills/pull/156",
+      "data_commit": "4e13ed938e93a9ac1668f97a055f49aef4d99d54",
+      "merge_commit": "1f33c68b49cf644edf6a5167320b2d4187a1ce10",
+      "tree": "ab4e0a84eec1a64f9d2a950fa4377e66230361d8"
+    },
+    "zh": {
+      "pr": 157,
+      "url": "https://github.com/findscripter/everything-skills/pull/157",
+      "data_commit": "6f8d2f9d0a1e5111abb54c91558bf99320d35b39",
+      "merge_commit": "8e48977c7601ab9ff94983dcb2a7543aaeb9a598",
+      "tree": "9cc2e3a3219252adb88970e1b6474ba4bd46853d"
+    }
+  },
+  "validation": {
+    "local_windows_tests": {
+      "main": {
+        "tests": 134,
+        "pass": 133,
+        "fail": 0,
+        "skipped": 1
+      },
+      "zh": {
+        "tests": 134,
+        "pass": 133,
+        "fail": 0,
+        "skipped": 1
+      }
+    },
+    "linux_pr_tests": {
+      "main": {
+        "pr": 156,
+        "head_sha": "4e13ed938e93a9ac1668f97a055f49aef4d99d54",
+        "run_id": 47068092709,
+        "url": "https://github.com/findscripter/everything-skills/actions/runs/47068092709",
+        "counts": {
+          "tests": 134,
+          "pass": 134,
+          "fail": 0,
+          "skipped": 0
+        }
+      },
+      "zh": {
+        "pr": 157,
+        "head_sha": "6f8d2f9d0a1e5111abb54c91558bf99320d35b39",
+        "run_id": 47068107354,
+        "url": "https://github.com/findscripter/everything-skills/actions/runs/47068107354",
+        "counts": {
+          "tests": 134,
+          "pass": 134,
+          "fail": 0,
+          "skipped": 0
+        }
+      }
+    },
+    "checks": [
+      "provenance",
+      "packaged assets",
+      "standard YAML distribution",
+      "both language builds",
+      "examples",
+      "site build",
+      "staged Git bytes/coverage/privacy",
+      "post-commit read-only generation"
+    ],
+    "windows_skip": "Arch staging requires Linux and its declared system interpreter; Linux PR CI passed all 134 tests."
+  },
+  "required_ci": [
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "4e13ed938e93a9ac1668f97a055f49aef4d99d54",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/47068092709",
+      "run_id": 47068092709,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "4e13ed938e93a9ac1668f97a055f49aef4d99d54",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/47068092717",
+      "run_id": 47068092717,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "1f33c68b49cf644edf6a5167320b2d4187a1ce10",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/47068279718",
+      "run_id": 47068279718,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "publish-site",
+      "head_sha": "1f33c68b49cf644edf6a5167320b2d4187a1ce10",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/47068279566",
+      "run_id": 47068279566,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "6f8d2f9d0a1e5111abb54c91558bf99320d35b39",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/47068107354",
+      "run_id": 47068107354,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "6f8d2f9d0a1e5111abb54c91558bf99320d35b39",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/47068107216",
+      "run_id": 47068107216,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "8e48977c7601ab9ff94983dcb2a7543aaeb9a598",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/47068303509",
+      "run_id": 47068303509,
+      "conclusion": "success"
+    }
+  ],
+  "remote_branch_cleanup": {
+    "main": {
+      "pr": 156,
+      "branch": "findscripter/discovery-20261203",
+      "verified_merged_head": "4e13ed938e93a9ac1668f97a055f49aef4d99d54",
+      "merge_commit": "1f33c68b49cf644edf6a5167320b2d4187a1ce10",
+      "target_verified_at": "1f33c68b49cf644edf6a5167320b2d4187a1ce10",
+      "deleted": true,
+      "open_dependency_check": true,
+      "protected": false
+    },
+    "zh": {
+      "pr": 157,
+      "branch": "findscripter/discovery-20261203-zh",
+      "verified_merged_head": "6f8d2f9d0a1e5111abb54c91558bf99320d35b39",
+      "merge_commit": "8e48977c7601ab9ff94983dcb2a7543aaeb9a598",
+      "target_verified_at": "8e48977c7601ab9ff94983dcb2a7543aaeb9a598",
+      "deleted": true,
+      "open_dependency_check": true,
+      "protected": false
+    }
+  },
+  "live_catalog": {
+    "url": "https://findscripter.github.io/everything-skills/catalog.json",
+    "published_repository_count": 6108,
+    "published_repository_rows": 6108,
+    "published_bundled_skill_count": 1115,
+    "verified_new_repositories": 96,
+    "verified_sample": [
+      "AddisonHoff/sendsets",
+      "AndreySukhanov/skilldx",
+      "BasileChretien/manuscript-guard",
+      "Bhala-Srinivash/agent-tutor-skill"
+    ],
+    "method": "Read the deployed public catalog and checked all admitted canonical names after the main merge deployment."
+  },
+  "limitations": [
+    "Repository metadata only: no skill bodies copied and no bundled-skill or ranking change.",
+    "Complete dispositions cover the selected identities, not the unreviewed search reserve or all upstream bodies.",
+    "No candidate installation/execution, external message or paid service call; no runtime, scientific, financial, accessibility, privacy or media-rights certification.",
+    "Restricted/proprietary and mixed-license repositories retain explicit scopes and source links."
+  ]
+}
