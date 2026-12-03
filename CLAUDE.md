@@ -12,6 +12,13 @@ Before collection, auditing, fixes, or publication, read [sop.md](sop.md) and ap
 - Machine-readable recall: `INDEX/search.json` (name/description/triggers/domain for two-stage retrieval).
 - Reviewed overlapping tasks expose `task_rankings`; CLI/site searches show the matched task's recommendation and reason. Exact skill IDs remain first. See `docs/skill-ranking.md` for scope.
 
+## Online access without a repository clone
+- [API / CLI / SDK reference](docs/online-api.md) and [online selector](https://findscripter.github.io/everything-skills/#online).
+- Search through the lightweight CLI or SDK, select exact IDs, then read one skill with `show` / `getSkill` or up to ten with `bundle`. Fetch declared resources only when needed.
+- `compose` returns a plan; retrieve its skill bodies separately and check their inputs, dependencies and source licenses before use.
+- GitHub Actions builds static files for Pages. The [manifest](https://findscripter.github.io/everything-skills/api/v1/manifest.json) links the current index, skills and workflows. Search and custom combinations run in the client; HTTP query parameters do not trigger server-side search.
+- The online API publishes current bundled skills. Archived/internal entries are excluded; external repositories provide metadata and source links only. Your agent performs execution in its own environment.
+
 ## Using a skill
 Open its folder and follow the `SKILL.md` instructions. Skills include their instructions and declared packaged helpers; check each skill's explicit runtime dependencies before use. Missing required tools or inputs must stop that workflow.
 
