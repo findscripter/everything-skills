@@ -91,6 +91,21 @@ test('declared helper paths cannot escape their skill', async t => {
   assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_DECLARATION'));
 });
 
+test('Windows relative tool spellings are detected and rejected rather than ignored', async t => {
+  for (const tool of [String.raw`.\scripts\absent.py`, String.raw`..\scripts\absent.py`, String.raw`Helper (.\scripts\absent.py)`]) {
+    const f = await fixture(t, `tools: ${JSON.stringify([tool])}`);
+    await f.write('data/skill-resources.json', { schema_version: 1, skills: [] });
+    assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_DECLARATION'), tool);
+  }
+});
+
+test('script-directory spelling cannot bypass exact manifest path matching', async t => {
+  for (const tool of ['Scripts/helper.py', 'Helper (SCRIPTS/helper.py)']) {
+    const f = await fixture(t, `tools: ${JSON.stringify([tool])}`);
+    assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_UNDECLARED'), tool);
+  }
+});
+
 test('declared helper names retain exact case for case-sensitive distributions', async t => {
   const f = await fixture(t, 'tools: [scripts/Helper.py]');
   assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_UNDECLARED'));
