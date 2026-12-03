@@ -238,7 +238,7 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
         const item = node('li');
         try {
           safeOnlineUrl(resource.url, clientBase);
-          item.append(button(resource.path, () => openRequest('resource', { id: row.name, path: resource.path }), 'online-read'));
+          item.append(button(resource.path, () => openRequest('resource', { id: row.name, path: resource.path }, request.returnTo), 'online-read'));
         } catch { item.textContent = `${resource.path || resource.name || ''} · ${w().invalid_link}`; }
         list.append(item);
       }
@@ -264,7 +264,7 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
       result.append(node('h3', '', payload.data.path));
       if (preview.text !== null) result.append(node('pre', 'online-body', preview.text));
       else result.append(node('p', '', w().binaryResource));
-      result.append(node('pre', '', JSON.stringify(preview.metadata, null, 2)), button(w().backSkill, () => openRequest('skill', request.value.id)));
+      result.append(node('pre', '', JSON.stringify(preview.metadata, null, 2)), button(w().backSkill, () => openRequest('skill', request.value.id, request.returnTo)));
     } else {
       const plan = payload.data;
       const ordered = plan.kind === 'workflow';

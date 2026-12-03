@@ -10,3 +10,7 @@ Baseline: `8f6302afceca415a4e708e6678424dbfc5aa99fd`.
 - Browser check: a local HTTP fixture with 11 required skills exposes two batch buttons. Reading the first ten, returning to the plan and reading the remaining two succeeds, with no console errors.
 
 The browser fixture and HTTP checks do not execute skill helpers. They verify retrieval, completeness and the unchanged per-request bound. Separate CLI calls expose separate `meta` values; consumers must compare revisions before combining them. A single SDK client pins the revision across all batches.
+
+## Resource navigation follow-up
+
+A controls regression executes the actual submit/click handlers against deterministic JSON responses: compose a 12-skill plan, read batch one, open its resource, return to its skill, then return to the plan and read batch two. Before the follow-up fix, the parent composition route disappeared after the resource read. Propagating the existing `returnTo` context through both transitions restores the route without changing retrieval or selection limits.
