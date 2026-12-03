@@ -65,6 +65,25 @@ test('Workspace output helper processes real input and never replaces an empty r
   const fromFile = run(script, ['--input', 'drive-results.json', '--select', 'id,name', '--format', 'table']);
   assert.equal(fromFile.status, 0, fromFile.stderr);
   assert.match(fromFile.stdout, /file-1\s+Quarterly report/);
+  const mixed = JSON.stringify({ files: [{ id: 'large', size: '1024' }, { id: 'folder' }, { id: 'small', size: 12 }] });
+  for (const [options, expected] of [[[], ['small', 'large', 'folder']], [['--reverse'], ['large', 'small', 'folder']]]) {
+    const sorted = run(script, ['--sort', 'size', ...options], mixed);
+    assert.equal(sorted.status, 0, sorted.stderr);
+    assert.deepEqual(JSON.parse(sorted.stdout).map(row => row.id), expected);
+  }
+  const uneven = JSON.stringify([{ id: 'one' }, { id: 'two', name: 'Report' }]);
+  const csv = run(script, ['--format', 'csv'], uneven);
+  assert.equal(csv.status, 0, csv.stderr);
+  assert.equal(csv.stdout.replaceAll('\r\n', '\n').trim(), 'id,name\none,\ntwo,Report');
+  const table = run(script, ['--format', 'table'], uneven);
+  assert.equal(table.status, 0, table.stderr);
+  assert.match(table.stdout, /id\s+name/);
+  assert.match(table.stdout, /two\s+Report/);
+  for (const filter of ['invalid', '=value', 'name=', 'name..nested=value']) {
+    const invalid = run(script, ['--filter', filter], uneven);
+    assert.notEqual(invalid.status, 0, `Malformed filter must fail: ${filter}`);
+    assert.equal(invalid.stdout, '');
+  }
   for (const input of ['', 'not json', '{"files":[]}\nbroken']) {
     const invalid = run(script, [], input);
     assert.notEqual(invalid.status, 0, 'Missing or malformed input must fail');
