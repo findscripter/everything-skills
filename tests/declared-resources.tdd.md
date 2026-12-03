@@ -64,10 +64,11 @@ authority-dependent acceptance steps remain explicit in the skill instructions.
 
 Additional RED coverage reproduces quoted `tools` keys hiding a required file,
 unsupported YAML alias/merge and multiline forms being ignored, and Windows
-stdout changing a CRLF embedded in an evidence reference into CRCRLF. Direct
-plain/single-quoted/JSON-quoted keys now participate in the same coverage check;
-unsupported declaration syntax is rejected with a path-specific error. The
-contract deliberately does not implement full YAML alias/merge semantics.
+stdout changing a CRLF embedded in an evidence reference into CRCRLF. Declaration
+keys now follow the index generator's plain-key contract; quoted/escaped keys
+and unsupported syntax are rejected with a path-specific error rather than
+being interpreted differently by the checker and index generator. The contract
+deliberately does not implement full YAML alias/merge semantics.
 The inline matrix program explicitly emits UTF-8 with newline translation off.
 A real Python `csv.reader` round-trip verifies quoted references containing
 commas and CRLF, alongside the existing review-state and duplicate-ID checks.

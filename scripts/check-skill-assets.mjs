@@ -105,10 +105,10 @@ function declaredScripts(raw) {
       current.block.push(line);
       continue;
     }
-    const field = line.match(/^([A-Za-z_][A-Za-z0-9_-]*|"(?:\\.|[^"\\])*"|'(?:[^']|'')*')\s*:\s*(.*)$/);
-    if (!field) throw new Error('frontmatter requires direct keys; YAML merges and complex keys are not supported');
-    const key = scalar(field[1]);
-    if (key === '<<' || fields.has(key)) throw new Error('YAML merges and duplicate declaration keys are not supported');
+    const field = line.match(/^([A-Za-z_][A-Za-z0-9_-]*)\s*:\s*(.*)$/);
+    if (!field) throw new Error('frontmatter requires plain unquoted keys; quoted keys, YAML merges and complex keys are not supported');
+    const key = field[1];
+    if (fields.has(key)) throw new Error('duplicate declaration keys are not supported');
     current = { value: field[2].trim(), block: [] };
     fields.set(key, current);
   }

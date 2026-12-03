@@ -50,12 +50,12 @@ test('every explicit helper needs its own resource declaration even when the fil
   assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_UNDECLARED' && error.message.includes('scripts/second.py')));
 });
 
-test('quoted tools keys cannot bypass local resource coverage', async t => {
+test('quoted tools keys fail closed rather than bypassing local resource coverage', async t => {
   for (const key of ['"tools"', "'tools'", String.raw`"\u0074ools"`]) await t.test(key, async t => {
     const f = await fixture(t, `${key}: [scripts/helper.py]`);
-    assert.deepEqual(checkSkillAssets(f.root).errors, []);
+    assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_DECLARATION'));
     await f.write('data/skill-resources.json', { schema_version: 1, skills: [] });
-    assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_UNDECLARED'));
+    assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_DECLARATION'));
   });
 });
 
