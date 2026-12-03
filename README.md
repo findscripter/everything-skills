@@ -24,7 +24,9 @@
 
 先看能检查的交付物：根因报告、审阅过的补丁或有依据的文档。用聚焦的 Agent 技能处理自己的任务，输入、证据与限制都公开。
 
-**[在线搜索技能](https://findscripter.github.io/everything-skills/)** · **[跟着示例做一遍](examples/README.zh.md)** · [完整目录](INDEX/catalog.md) · [技能关系](INDEX/graph.md)
+**[在线搜索技能](https://findscripter.github.io/everything-skills/?lang=zh)** · **[API / CLI / SDK](docs/online-api.zh.md)** · **[跟着示例做一遍](examples/README.zh.md)** · [完整目录](INDEX/catalog.md) · [技能关系](INDEX/graph.md)
+
+直接通过 GitHub 使用技能库：在网页、CLI 或 JavaScript SDK 中按任务检索，只读取选中的技能，获取组合方案，无需克隆整库或部署外部服务器。
 
 ## 先看一次真实修复
 
@@ -71,7 +73,22 @@ node bin/everything-skills.mjs compose skill-distribution-audit --json
 
 打开技能的 `SKILL.md` 查看范围、输入和依赖。[工作流示例](examples/README.zh.md) 提供首句提示词、预期产物和检查方法；需要更多覆盖时，再沿着 `requires`、`related`、`combines_with` 查找前置与搭配技能。
 
-## 2. 安装并试一个任务
+## 2. 在线使用，或为 Agent 安装
+
+### 从 GitHub 按需获取技能
+
+在[浏览器中选择技能](https://findscripter.github.io/everything-skills/?lang=zh#online)，或准备 **Node.js 22+ 和 npm**，调用轻量 CLI：
+
+```sh
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "评审 REST API" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+```
+
+搜索返回元数据和命中的技能 ID；`bundle` 读取选中的正文（最多 10 项），以 JSON 输出到标准输出。单项正文用 `show <id>`，组合方案用 `compose api-review --json`。`npx` 只缓存小客户端；你的 Agent 读取指令、核对依赖后，在自己的环境中处理任务。
+
+直接调用 HTTP 时，可读取[单项技能](https://findscripter.github.io/everything-skills/api/v1/skills/api-design-reviewer.json)或[预定义工作流技能包](https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json)。Actions 构建静态文件，Pages 提供访问；任务搜索和自选组合由 SDK/CLI 在客户端计算，Pages 不处理搜索查询参数。外部仓库目录只提供元数据和来源链接。
+
+[完整 API / CLI / SDK 文档](docs/online-api.zh.md) · [交互式接入指南](https://findscripter.github.io/everything-skills/developers/?lang=zh) · [当前发布清单](https://findscripter.github.io/everything-skills/api/v1/manifest.json)
 
 ### Claude Code
 
@@ -131,17 +148,6 @@ node bin/everything-skills.mjs show api-design-reviewer --json
 ```
 
 `compose` 返回有序的已登记案例配方或无序搭配建议，不执行步骤；`show` 返回正文、绝对路径和资源目录。[目录导航技能](00-meta/everything-skills-catalog/SKILL.md) 说明如何按阶段使用。可选系统包、客户端接入、依赖与限制见 [Arch/Omarchy 接入说明](docs/omarchy.md)；该包尚未进入 Omarchy 软件仓库。
-
-### GitHub 托管的 API 与轻量 CLI
-
-在[网页上按需使用技能](https://findscripter.github.io/everything-skills/?lang=zh#online)，或查看 [API / CLI 接入指南](https://findscripter.github.io/everything-skills/developers/?lang=zh)。按任务检索、读取所选技能和组合方案，无需克隆整库。
-
-```bash
-curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
-```
-
-Actions 生成静态文件并发布到 Pages。SDK 和轻量 CLI 在客户端检索元数据，从固定 Git 提交按需获取正文；`npx` 只缓存小客户端，不下载技能整库。每项保留来源许可与资源链接，由你的 Agent 在自己的环境中使用。无需外部服务器。[接口与发布说明](docs/online-api.md)；外部仓库仍只提供元数据和来源链接。
 
 ## 3. 按领域继续探索
 

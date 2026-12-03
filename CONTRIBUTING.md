@@ -31,6 +31,14 @@ The local search CLI and index builders remain dependency-free. `npm ci` install
 - [ ] Body is for agent execution, not encyclopedia padding
 - [ ] Local `build-index.mjs` is clean
 
+## Maintain online access documentation
+
+- Edit `data/readme-intro.en.md` and `.zh.md`, then generate the target language with `npm run build` or `npm run build:zh`. Root `AGENTS.md`, `CLAUDE.md` and `GEMINI.md` come from `scripts/build-index.mjs`.
+- Keep [English](docs/online-api.md) and [Chinese](docs/online-api.zh.md) API examples aligned with `cli/everything-skills.mjs` and `client/skills-client.mjs`. Pages serves static files; search and custom combinations run in the client.
+- Run `npm run build:site` to inspect `_site/api/v1/`, the SDK and CLI package. The Pages workflow publishes from `main`; `_site/` is generated and must not be committed.
+- Preserve published CLI tarball URLs and bytes. `cli/README.md` is inside the release package: changing it requires a new package version and retaining the previous archive, just like a code change. General usage updates belong in `docs/online-api*.md`.
+- After committing generated files, run the target language's `npm run check` or `npm run check:zh`. Use the checks relevant to the changed behavior; a successful build alone does not establish that public HTTP or CLI calls work.
+
 ---
 
 <details>
@@ -66,6 +74,14 @@ The local search CLI and index builders remain dependency-free. `npm ci` install
 - [ ] 正文或来源声明变更后，显式运行 `npm run provenance:refresh`；这只更新本地文件元数据，不认证历史来源或自动升级参考证据
 - [ ] 必需脚本、模板和许可证均随技能发布并登记在 `data/skill-resources.json`，或正文提供完整内联流程；外部工具与输入明确声明，不能把无入口的库伪称 CLI
 - [ ] 本地跑过对应语言的 `build-all.mjs --lang=en|zh`，零报错；生成物已提交
+
+## 维护在线接入文档
+
+- README 前言修改 `data/readme-intro.en.md` 和 `.zh.md`，再运行对应语言构建。根部 `AGENTS.md`、`CLAUDE.md`、`GEMINI.md` 的来源是 `scripts/build-index.mjs`。
+- [英文](docs/online-api.md)与[中文](docs/online-api.zh.md)示例须对照 CLI/SDK 源码；Pages 提供静态文件，搜索和自选组合在客户端完成。
+- `npm run build:site` 生成 `_site/api/v1/`、SDK 与 CLI 包，Pages 工作流从 `main` 发布；不提交 `_site/`。
+- 已发布 CLI 下载地址和字节必须保留。`cli/README.md` 属于发布包，修改它也需要新版本并保留旧包；一般用法更新放在 `docs/online-api*.md`。
+- 提交生成物后运行 `npm run check` 或 `npm run check:zh`；按变更范围验证，构建成功不能替代公网 HTTP/CLI 调用证据。
 
 ## 互见怎么连（避免孤岛）
 
