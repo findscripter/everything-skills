@@ -92,6 +92,92 @@ test('Workspace output helper processes real input and never replaces an empty r
   }
 });
 
+test('Workspace output helper flattens NDJSON pages without losing ordinary records or hiding bad pages', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const records = [{ id: 'one', name: 'A' }, { id: 'two', name: 'B' }, { id: 'three', name: 'C' }];
+  const pages = [{ files: records.slice(0, 2), nextPageToken: 'next' }, { files: records.slice(2) }];
+  const ndjson = pages.map(page => JSON.stringify(page)).join('\n');
+  const counted = run(script, ['--count'], ndjson);
+  assert.equal(counted.status, 0, counted.stderr);
+  assert.deepEqual(JSON.parse(counted.stdout), { count: 3 });
+  const selected = run(script, ['--select', 'id,name'], ndjson);
+  assert.equal(selected.status, 0, selected.stderr);
+  assert.deepEqual(JSON.parse(selected.stdout), records);
+  fs.writeFileSync(path.join(run.sandbox, 'pages.ndjson'), ndjson);
+  assert.deepEqual(JSON.parse(run(script, ['--input', 'pages.ndjson', '--count']).stdout), { count: 3 });
+  for (const input of ['{"files":[]}\n{"files":[]}', '[]\n[]']) {
+    const empty = run(script, ['--count'], input);
+    assert.equal(empty.status, 0, empty.stderr);
+    assert.deepEqual(JSON.parse(empty.stdout), { count: 0 });
+  }
+  const direct = { id: 'direct', name: 'D', error: 'ordinary record field' };
+  for (const input of [records.map(row => JSON.stringify(row)).join('\n'), JSON.stringify(records), JSON.stringify({ files: records })]) {
+    const response = run(script, ['--select', 'id,name'], input);
+    assert.equal(response.status, 0, response.stderr);
+    assert.deepEqual(JSON.parse(response.stdout), records);
+  }
+  const mixed = run(script, [], `{"files":[]}\n${ndjson}\n${JSON.stringify(direct)}`);
+  assert.equal(mixed.status, 0, mixed.stderr);
+  assert.deepEqual(JSON.parse(mixed.stdout), [...records, direct]);
+  for (const badPage of ['broken', 'null', '[]\n1', '{"files":null}', '{"files":[1]}', '{"files":[],"users":[]}', '{"error":{"code":403,"message":"denied"}}']) {
+    const invalid = run(script, ['--count'], `${JSON.stringify(pages[0])}\n${badPage}`);
+    assert.notEqual(invalid.status, 0, `Invalid page must reject the entire input: ${badPage}`);
+    assert.equal(invalid.stdout, '');
+  }
+});
+
+test('Workspace grouped CSV round-trips commas, quotes and embedded newlines', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const labels = ['Sales, EMEA', 'Sales, EMEA', 'R&D "Platform"', 'Operations\nNight', 'Support\r\nDesk'];
+  const response = run(script, ['--group-by', 'department', '--format', 'csv'], JSON.stringify(labels.map(department => ({ department }))));
+  assert.equal(response.status, 0, response.stderr);
+  assert.equal(response.stdout, 'department,count\n"Sales, EMEA",2\n"R&D ""Platform""",1\n"Operations\nNight",1\n"Support\r\nDesk",1\n');
+  assert.doesNotMatch(response.stdout, /\r\r\n/);
+  const header = run(script, ['--group-by', 'field,name', '--format', 'csv'], '[{"field,name":"A"}]');
+  assert.equal(header.status, 0, header.stderr);
+  assert.equal(header.stdout, '"field,name",count\nA,1\n');
+  const empty = run(script, ['--group-by', 'department', '--format', 'csv'], '[]');
+  assert.equal(empty.status, 0, empty.stderr);
+  assert.equal(empty.stdout, 'department,count\n');
+});
+
+test('Workspace nested records retain parent fields instead of being mistaken for result pages', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const records = [
+    { id: 'one', items: [{ sku: 'x' }] },
+    { id: 'two', items: [{ sku: 'y' }] },
+    { label: 'team', groups: [{ name: 'A' }] },
+    { summary: 'order', items: [{ sku: 'z' }] },
+    { kind: 'order', items: [{ sku: 'kind-record' }] },
+    { label: 'mixed', items: [{ sku: 'z' }], groups: [{ name: 'A' }] },
+  ];
+  for (const input of [JSON.stringify(records), records.map(record => JSON.stringify(record)).join('\n')]) {
+    const response = run(script, [], input);
+    assert.equal(response.status, 0, response.stderr);
+    assert.deepEqual(JSON.parse(response.stdout), records);
+  }
+  for (const record of records) {
+    const response = run(script, [], JSON.stringify(record));
+    assert.equal(response.status, 0, response.stderr);
+    assert.deepEqual(JSON.parse(response.stdout), [record]);
+  }
+  const selected = run(script, ['--select', 'id'], records.slice(0, 2).map(record => JSON.stringify(record)).join('\n'));
+  assert.equal(selected.status, 0, selected.stderr);
+  assert.deepEqual(JSON.parse(selected.stdout), [{ id: 'one' }, { id: 'two' }]);
+  const drive = { kind: 'drive#fileList', files: [{ id: 'drive-file' }], incompleteSearch: false };
+  const calendar = { kind: 'calendar#events', summary: 'Team calendar', timeZone: 'UTC', items: [{ id: 'event' }], nextSyncToken: 'sync' };
+  const gmail = { messages: [{ id: 'message' }], resultSizeEstimate: 1 };
+  const mixed = run(script, [], [drive, records[2], calendar, gmail].map(value => JSON.stringify(value)).join('\n'));
+  assert.equal(mixed.status, 0, mixed.stderr);
+  assert.deepEqual(JSON.parse(mixed.stdout), [{ id: 'drive-file' }, records[2], { id: 'event' }, { id: 'message' }]);
+  const invalid = run(script, [], '{"kind":"drive#fileList","items":[]}');
+  assert.notEqual(invalid.status, 0);
+  assert.equal(invalid.stdout, '');
+});
+
 test('persona helper uses supplied research data rather than an implicit bundled sample', t => {
   const run = pythonHarness(t);
   const script = '06-creative/ux-research-design-toolkit/scripts/persona_generator.py';
@@ -151,6 +237,29 @@ test('buyer persona helper is independently packaged and reads actual customer o
   assert.deepEqual(persona.observed_pain_points, [{ pain_point: 'approval delays', users: 2, sample_size: 2 }]);
   assert.notEqual(run(script, ['--input', '-', 'json'], '[{"user_id":"only-id"}]').status, 0);
   assert.notEqual(run(script).status, 0);
+});
+
+test('persona interaction style uses all distinct observed features before display truncation', t => {
+  const run = pythonHarness(t);
+  const scripts = ['06-creative/ux-research-design-toolkit/scripts/persona_generator.py', '05-business/buyer-persona-builder/scripts/persona_generator.py'];
+  const distinct = count => Array.from({ length: count }, (_, index) => `feature-${index}`);
+  for (const script of scripts) {
+    for (const [features, expected] of [
+      [distinct(10), 'Focused - uses core features'],
+      [distinct(11), 'Exploratory - uses many features'],
+      [distinct(12), 'Exploratory - uses many features'],
+      [[...distinct(5), ...distinct(5), ...distinct(5)], 'Focused - uses core features'],
+    ]) {
+      const users = [{ user_id: 'observed-user', usage_frequency: 'daily', features_used: features, primary_device: 'desktop', usage_context: 'personal' }];
+      const response = run(script, ['--input', '-', 'json'], JSON.stringify(users));
+      assert.equal(response.status, 0, response.stderr);
+      const persona = JSON.parse(response.stdout);
+      assert.equal(persona.behaviors.interaction_style, expected, `${script}: ${new Set(features).size} distinct features`);
+      assert.equal(persona.behaviors.feature_preferences.length, 5);
+      assert.equal(persona.data_points.sample_size, 1);
+    }
+  }
+  assert.deepEqual(...scripts.map(script => fs.readFileSync(path.resolve(import.meta.dirname, '..', script))));
 });
 
 test('documented persona example excerpts match their explicit input records', t => {

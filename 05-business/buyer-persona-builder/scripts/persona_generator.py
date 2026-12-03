@@ -330,7 +330,7 @@ class PersonaGenerator:
         behaviors['feature_preferences'] = [feat for feat, count in feature_counter.most_common(5)]
         
         # Interaction style
-        if len(behaviors['feature_preferences']) > 10:
+        if len(feature_counter) > 10:
             behaviors['interaction_style'] = 'Exploratory - uses many features'
         else:
             behaviors['interaction_style'] = 'Focused - uses core features'
