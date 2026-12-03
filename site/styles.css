@@ -194,6 +194,48 @@ p { margin-block: 0 1em; }
 .site-footer p { margin: 0; }
 .site-footer > div { display: flex; gap: 16px; }
 
+.online-section { padding-block: 34px 40px; border-top: 1px solid var(--line); }
+.online-intro { max-width: 760px; color: var(--muted); font-size: 14px; }
+.online-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.online-panel { min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); }
+.online-panel label, .online-command-heading label { display: block; font-size: 14px; font-weight: 650; }
+.online-panel input { display: block; width: 100%; min-width: 0; min-height: 46px; margin-block: 9px 13px; padding: 10px 12px; border: 1px solid #9db19e; border-radius: 7px; color: var(--ink); background: var(--paper); }
+.online-panel input::placeholder { color: var(--muted); opacity: 1; }
+.online-actions, .online-card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 12px; }
+.online-note { margin: 12px 0 0; color: var(--muted); font-size: 12px; }
+.online-selection-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.online-selection-heading h3 { margin: 0; font-size: 15px; }
+#online-selection-count { white-space: nowrap; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.online-selection { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 13px 0; list-style: none; }
+.online-selection li { display: inline-flex; align-items: center; gap: 7px; max-width: 100%; padding: 3px 4px 3px 10px; border: 1px solid #b7c9ae; border-radius: 7px; background: var(--soft); }
+.online-selection li span { min-width: 0; overflow-wrap: anywhere; font: 12px/1.5 ui-monospace, Consolas, monospace; }
+.online-remove { flex: 0 0 30px; min-height: 30px; padding: 1px 5px; border: 0; border-radius: 5px; color: var(--ink); background: transparent; font-size: 20px; }
+.online-remove:hover { background: #d7e4c9; }
+.online-read, .online-select { min-height: 36px; padding: 5px 8px; border: 1px solid #b4c6b0; border-radius: 5px; background: var(--white); color: var(--ink); font-size: 12px; font-weight: 600; }
+.online-read { border-color: transparent; padding-inline: 0; text-decoration: underline; text-underline-offset: 4px; }
+.online-select[aria-pressed="true"] { background: var(--lime); border-color: #93aa6f; }
+.online-section button:disabled, .online-dialog button:disabled, .online-select:disabled { cursor: default; opacity: .6; }
+.online-card-actions { margin-top: 8px; }
+.online-command-panel { margin-top: 18px; padding: 19px 22px; border-radius: 12px; color: #eef6ea; background: var(--ink); }
+.online-command-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 15px; margin-bottom: 12px; }
+.online-command-heading select { min-height: 38px; padding: 4px 9px; border: 1px solid #b4c6b0; border-radius: 6px; color: var(--ink); background: var(--white); }
+.online-command-heading .button { margin-left: auto; }
+.online-command-panel :focus-visible { outline-color: var(--lime); }
+.online-command-panel textarea { display: block; width: 100%; min-width: 0; min-height: 90px; padding: 11px 12px; border: 1px solid #8da78f; border-radius: 7px; background: #f7f8f2; color: var(--ink); resize: vertical; font: 12px/1.8 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+.online-command-panel .online-note { color: #d0e1ca; }
+.online-dialog { width: min(940px, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow: auto; }
+.online-dialog h3 { margin-block: 16px 8px; font-size: 16px; overflow-wrap: anywhere; }
+.online-dialog h4 { margin-block: 15px 7px; font-size: 13px; }
+.online-dialog pre { max-height: 55vh; margin-block: 12px; padding: 14px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--line); border-radius: 7px; color: var(--ink); background: var(--white); font: 12px/1.8 ui-monospace, Consolas, monospace; }
+.online-dialog .online-error { color: #952e2a; }
+.online-search-result, .online-skill { padding-block: 10px 18px; border-bottom: 1px solid var(--line); }
+.online-metadata { margin-top: 16px; }
+.online-metadata summary { cursor: pointer; font-size: 13px; font-weight: 650; }
+.online-resources { padding-left: 20px; overflow-wrap: anywhere; }
+.online-resources li + li { margin-top: 5px; }
+.online-plan { padding-inline-start: 24px; }
+.online-plan li { padding-block: 4px 16px; border-bottom: 1px solid var(--line); }
+
 .skip-link { position: absolute; top: -100px; left: 12px; z-index: 1; padding: 8px 12px; background: var(--ink); color: var(--white); }
 .skip-link:focus { top: 8px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -216,6 +258,7 @@ dialog textarea { width: 100%; resize: vertical; padding: 10px; margin-bottom: 1
   .site-header nav { gap: 10px; font-size: 12px; }
   .site-header nav a[href="#explore"] { display: none; }
   .example-cards, .install-section { grid-template-columns: minmax(0, 1fr); }
+  .online-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 480px) {
   .wrap { width: calc(100% - 28px); }
@@ -232,4 +275,17 @@ dialog textarea { width: 100%; resize: vertical; padding: 10px; margin-bottom: 1
   .catalog-stats { gap: 2px 12px; }
   .text-button { margin-left: 0; }
   .results { grid-template-columns: minmax(0, 1fr); }
+  .online-panel, .online-command-panel { padding: 16px; }
+  .online-command-heading .button { margin-left: 0; }
+  .online-actions .button { white-space: normal; }
+  .site-header nav a[href="#rankings"] { display: none; }
 }
+.developer-guide { max-width: 920px; margin: 36px auto 70px; line-height: 1.7; }
+.developer-guide h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; }
+.developer-guide h2 { margin-top: 40px; }
+.developer-guide pre { padding: 20px; border: 1px solid #d6ded7; border-radius: 12px; background: #f0f3ed; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; }
+.developer-guide li { margin-block: 10px; }
+.developer-table { max-width: 100%; overflow-x: auto; }
+.developer-table table { width: 100%; border-collapse: collapse; }
+.developer-table th, .developer-table td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid #d6ded7; }
+.developer-table code { overflow-wrap: anywhere; }

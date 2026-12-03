@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Everything Skills API & CLI</title>
+  <meta name="description" content="Search agent skills online, retrieve selected instructions and resources, and compose workflows through a public API or lightweight CLI.">
+  <link rel="canonical" href="https://findscripter.github.io/everything-skills/developers/">
+  <link rel="icon" href="../logo.svg"><link rel="stylesheet" href="../styles.css">
+  <script type="module" src="developers.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#developer-main">Skip to API documentation</a>
+  <header class="site-header wrap"><a class="wordmark" href="../"><img src="../logo.svg" width="36" height="36" alt=""><span>everything<span class="wordmark-light">skills</span><span class="wordmark-dot">.</span></span></a><nav aria-label="Documentation"><a href="../#online" data-text="try">Try online</a><a href="https://github.com/findscripter/everything-skills">GitHub ↗</a><button type="button" class="language-button" id="developer-language">中文</button></nav></header>
+  <main class="wrap" id="developer-main">
+    <article class="developer-guide">
+      <p class="eyebrow">API / CLI · v1</p><h1 data-text="title">Give your agent the skills it needs.</h1>
+      <p class="hero-description" data-text="intro">Search online, then read one skill, a selected set, or a composition plan. No repository clone is needed.</p>
+      <p data-text="scope">Current library skills return instructions, source licenses and individual resource links. External repositories return discovery metadata and upstream links. Skills are not executed by this service.</p>
+      <p><a class="text-link" href="https://findscripter.github.io/everything-skills/api/v1/openapi.json" data-text="openapi">OpenAPI specification ↗</a> · <a class="text-link" href="https://findscripter.github.io/everything-skills/api/v1/manifest.json" data-text="health">Published data version ↗</a></p>
+      <h2 data-text="first">Make your first request</h2>
+      <p data-text="public">All files are hosted on GitHub Pages. Read a skill directly over HTTP; use the SDK or CLI to search metadata and form arbitrary combinations. No external server or API key is needed.</p>
+      <pre><code>curl --fail 'https://findscripter.github.io/everything-skills/api/v1/skills/api-design-reviewer.json'
+
+curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
+
+curl --fail 'https://findscripter.github.io/everything-skills/api/v1/workflows/api-review.json'</code></pre>
+      <h2 data-text="cli">Use the lightweight CLI</h2><p data-text="cache">Node.js 22+ is required. npx caches only the small client; requested results stay in memory and go to stdout. It does not install skills or keep a local catalog.</p>
+      <pre><code>npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills search "做PPT" --json
+
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills compose api-review --json</code></pre>
+      <p data-text="existing">Already have the repository CLI? Add --remote to use the online service:</p>
+      <pre><code>node bin/everything-skills.mjs show api-design-reviewer --remote
+node bin/everything-skills.mjs bundle api-design-reviewer api-security-best-practices --remote --json</code></pre>
+      <h2 data-text="routes">Available endpoints</h2>
+      <div class="developer-table"><table><thead><tr><th>GET</th><th data-text="purpose">Purpose</th></tr></thead><tbody>
+        <tr><td><code>manifest.json</code></td><td data-text="discover">Capabilities, limits, counts and license notices</td></tr>
+        <tr><td><code>index.json</code></td><td data-text="search">Metadata for client-side ranked search and composition; no skill bodies</td></tr>
+        <tr><td><code>skills/{id}.json</code></td><td data-text="one">Skill instructions, source and resource metadata</td></tr>
+        <tr><td><code>skills/{id}.md</code></td><td data-text="content">Original Markdown as plain text</td></tr>
+        <tr><td><code>skills/{id}/files/{path}.json</code></td><td data-text="file">One declared resource as base64 JSON with its hash and license</td></tr>
+        <tr><td><code>bundles/{workflow-id}.json</code></td><td data-text="bundle">A prebuilt bundle for a defined workflow; arbitrary selections use the SDK</td></tr>
+        <tr><td><code>workflows/{workflow-id}.json</code></td><td data-text="compose">One defined workflow with ordered handoffs and a static bundle link</td></tr>
+        <tr><td><code>repositories.json</code></td><td data-text="repos">External repository metadata and source links</td></tr>
+      </tbody></table></div>
+      <p data-text="relative">All paths above are static files relative to the API base ending in /api/v1/. GitHub Pages does not run search query parameters; search and custom bundles are SDK/CLI operations.</p>
+      <h2 data-text="agent">Connect an agent or application</h2>
+      <pre><code>import { createClient } from 'https://findscripter.github.io/everything-skills/api/v1/client.mjs';
+const client = createClient();
+const matches = await client.search('做PPT', { limit: 3 });
+const pair = await client.bundle(['api-design-reviewer', 'api-security-best-practices']);
+const plan = await client.compose('api-review');
+console.log(matches.data, pair.data, plan.data);</code></pre>
+      <p data-text="nodeSdk">The example above is a browser ES module. Node.js projects can install the same small tarball and import createClient from @findscripter/everything-skills-remote.</p>
+      <p data-text="plans">Named workflows include ordered handoffs and checks. Graph-based combinations are suggestions with ordered: false. Read each skill's tools and inputs before applying it in your agent.</p>
+      <h2 data-text="limitsTitle">Versions, limits and errors</h2>
+      <ul>
+        <li data-text="version">JSON responses use {data, meta}. Actions publishes them with the website. Custom bundles use one index and fetch the selected bodies at its fixed Git commit, checking each SHA-256.</li>
+        <li data-text="limits">The client bounds query length, result pages, downloads and timeouts. Select up to 10 skill IDs. Only metadata and selected bodies are fetched; resources are requested individually and never run automatically.</li>
+        <li data-text="errors">Unknown files return GitHub’s 404. The SDK rejects invalid IDs, HTML masquerading as JSON, oversized payloads, checksum failures and mixed revisions instead of returning a partial bundle.</li>
+        <li data-text="license">Source licenses and attribution remain applicable. A skill's dependencies, quality status and review limitations are not replaced by API availability. The API does not proxy arbitrary upstream URLs or provide a hosted execution environment.</li>
+      </ul>
+      <p><a href="https://github.com/findscripter/everything-skills/blob/main/docs/online-api.md" data-text="operations">GitHub publishing and source notes ↗</a></p>
+    </article>
+  </main>
+  <footer class="wrap site-footer"><p>Everything Skills · API / CLI</p><a href="../" data-text="back">Back to the catalog</a></footer>
+</body>
+</html>

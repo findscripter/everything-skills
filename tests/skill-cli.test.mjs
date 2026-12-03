@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { execFileSync, spawnSync } from 'node:child_process';
+import { execFileSync, spawnSync, execFile } from 'node:child_process';
+import http from 'node:http';
 import path from 'node:path';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -165,7 +166,7 @@ test('compose rejects a workflow source outside the installed catalog', t => {
   assert.match(result.stderr, /越界|outside/i);
 });
 
-test('Arch package staging preserves runtime queries, source licenses and resources', { skip: process.platform !== 'linux' || !fs.existsSync('/usr/bin/node') ? 'Arch staging needs Linux with its declared system interpreter' : false }, t => {
+test('Arch package staging preserves runtime queries, source licenses and resources', { skip: process.platform !== 'linux' || !fs.existsSync('/usr/bin/node') ? 'Arch staging needs Linux with its declared system interpreter' : false }, async t => {
   const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'everything-skills-package-'));
   t.after(() => {
     assert.equal(path.dirname(stage), fs.realpathSync(os.tmpdir()));
@@ -192,6 +193,16 @@ test('Arch package staging preserves runtime queries, source licenses and resour
   const ranked = JSON.parse(execFileSync(process.execPath, [entry, 'search', '做PPT', '--limit', '1', '--json'], {cwd:os.tmpdir(), encoding:'utf8'}));
   assert.equal(ranked[0].name, 'pptx-document-processing');
   assert.equal(ranked[0].recommendation.rank, 1);
+  const remote = http.createServer((request, response) => {
+    response.setHeader('content-type', 'application/json');
+    response.end(JSON.stringify({ data: { skills: [{ name: 'package-remote-fixture', title: 'Package remote fixture', description: 'package-remote-fixture', status: 'stable', vol: '00-meta', path: '00-meta/package-remote-fixture/SKILL.md', tags: [], triggers: [], sha256: 'b'.repeat(64), resources: [] }], graph: { edges: [] }, workflows: [] }, meta: { revision: 'a'.repeat(64), source_commit: null } }));
+  });
+  await new Promise(resolve => remote.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => remote.close(resolve)));
+  const online = await new Promise((resolve, reject) => execFile(process.execPath,
+    [entry, 'search', 'package-remote-fixture', '--remote', '--api-base', `http://127.0.0.1:${remote.address().port}/api/v1`, '--json'],
+    { cwd: os.tmpdir(), encoding: 'utf8' }, (error, stdout) => error ? reject(error) : resolve(stdout)));
+  assert.equal(JSON.parse(online).data[0].name, 'package-remote-fixture');
   for (const file of ['INDEX/task-rankings.md','data/skill-rankings.json','data/skill-ranking-review.json'])
     assert.deepEqual(fs.readFileSync(path.join(installed, file)), fs.readFileSync(path.join(root, file)));
   assert.equal(fs.readlinkSync(path.join(stage, 'package/usr/bin/everything-skills')), '/usr/share/everything-skills/bin/everything-skills.mjs');

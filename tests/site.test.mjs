@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { search, githubPath, commands, popularRepositories, popularSkills, taskComparisons, searchComparisons } from '../site/search.mjs';
 import { searchRows } from '../scripts/everything-skills.mjs';
 import { loadSkillRepos } from '../scripts/load-skill-repos.mjs';
+import { API_BASE, MAX_SELECTED_SKILLS, selectedSkillIds, toggleSkillSelection, readSavedSelection, onlineUrl, safeOnlineUrl, selectionCommands, planSkillIds, fetchOnline, resourcePreview } from '../site/online.mjs';
 
 const rows = JSON.parse(await readFile(new URL('../INDEX/search.json', import.meta.url), 'utf8'));
 
@@ -168,11 +169,132 @@ test('published catalog preserves upstream status and keeps historical/unavailab
   const app = await readFile(new URL('../_site/app.mjs', import.meta.url), 'utf8');
   // Every cached dependency URL must identify the bytes served by this build.
   const searchSource = await readFile(new URL('../_site/search.mjs', import.meta.url), 'utf8');
-  for (const [parent, filename] of [[html, 'app.mjs'], [html, 'styles.css'], [app, 'search.mjs'], [app, 'catalog.json'], [searchSource, 'skill-ranking.mjs']]) {
+  const onlineSource = await readFile(new URL('../_site/online.mjs', import.meta.url), 'utf8');
+  const clientSource = await readFile(new URL('../_site/api/v1/client.mjs', import.meta.url), 'utf8');
+  const querySource = await readFile(new URL('../_site/api/v1/skill-query.mjs', import.meta.url), 'utf8');
+  for (const [parent, filename, reference = filename] of [[html, 'app.mjs'], [html, 'styles.css'], [app, 'search.mjs'], [app, 'online.mjs'], [app, 'catalog.json'], [searchSource, 'skill-ranking.mjs'],
+    [onlineSource, 'api/v1/client.mjs'], [clientSource, 'api/v1/skill-query.mjs', 'skill-query.mjs'], [querySource, 'api/v1/skill-ranking.mjs', 'skill-ranking.mjs']]) {
     const bytes = await readFile(new URL(`../_site/${filename}`, import.meta.url));
     const fingerprint = createHash('sha256').update(bytes).digest('hex').slice(0, 12);
-    assert.ok(parent.includes(`${filename}?v=${fingerprint}`), `Unversioned or stale ${filename}`);
+    assert.ok(parent.includes(`${reference}?v=${fingerprint}`), `Unversioned or stale ${filename}`);
   }
+});
+
+test('online selection persists independently of search results and has a removable ten-skill limit', () => {
+  let selected = [];
+  const firstSearch = ['alpha', 'beta'];
+  selected = toggleSkillSelection(selected, firstSearch[0]);
+  const previous = selected;
+  selected = toggleSkillSelection(selected, 'gamma');
+  assert.deepEqual(previous, ['alpha']);
+  assert.deepEqual(selected, ['alpha', 'gamma']);
+  for (let index = 0; index < 8; index++) selected = toggleSkillSelection(selected, `skill-${index}`);
+  assert.equal(selected.length, MAX_SELECTED_SKILLS);
+  assert.throws(() => toggleSkillSelection(selected, 'eleventh'), { code: 'selection' });
+  selected = toggleSkillSelection(selected, 'alpha');
+  assert.ok(!selected.includes('alpha'));
+  assert.equal(toggleSkillSelection(selected, 'replacement').length, MAX_SELECTED_SKILLS);
+  assert.deepEqual(selectedSkillIds(['alpha', 'alpha']), ['alpha']);
+});
+
+test('online commands expose static per-skill files and a single client-side bundle command', () => {
+  const ids = ['api-design-reviewer', 'api-security-best-practices'];
+  const commands = selectionCommands(ids);
+  const urls = ids.map(id => new URL(`skills/${id}.json`, API_BASE).href);
+  assert.deepEqual(commands.api.split('\n'), urls);
+  assert.equal(commands.curl, urls.map(url => `curl --fail --silent --show-error '${url}'`).join('\n'));
+  assert.ok(urls.every(url => !new URL(url).search));
+  assert.ok(commands.cli.endsWith(`everything-skills bundle ${ids.join(' ')}`));
+  assert.match(commands.cli, /--package=https:\/\/findscripter\.github\.io\/everything-skills\/everything-skills-remote-0\.1\.0\.tgz/);
+  for (const bad of ['a\n', 'x;curl', '../private', '-help', '$(whoami)', 'a/b', 'a b', '']) {
+    assert.throws(() => selectionCommands([bad]));
+    assert.throws(() => onlineUrl('skill', bad));
+  }
+  assert.throws(() => selectionCommands([]));
+  assert.throws(() => onlineUrl('skill', 'a'.repeat(121)), { code: 'invalid_id' });
+  assert.equal(onlineUrl('workflow', 'api-review'), new URL('workflows/api-review.json', API_BASE).href);
+  assert.equal(onlineUrl('bundle', 'api-review'), new URL('bundles/api-review.json', API_BASE).href);
+  assert.throws(() => onlineUrl('search', '评审 API'), { code: 'request' });
+  assert.throws(() => onlineUrl('bundle', ids));
+});
+
+test('online selection survives same-tab search navigation without trusting malformed browser storage', () => {
+  const saved = ['api-design-reviewer', 'api-security-best-practices'];
+  assert.deepEqual(readSavedSelection({ getItem: () => JSON.stringify(saved) }), saved);
+  assert.deepEqual(readSavedSelection({ getItem: () => '["alpha","alpha"]' }), ['alpha']);
+  for (const raw of ['not json', '{}', '["../private"]', JSON.stringify(Array.from({ length: 11 }, (_, i) => `skill-${i}`))]) assert.deepEqual(readSavedSelection({ getItem: () => raw }), []);
+  assert.deepEqual(readSavedSelection({ getItem: () => { throw new Error('Storage disabled'); } }), []);
+  assert.deepEqual(readSavedSelection(undefined), []);
+});
+
+test('online resource URLs stay under Pages and resource previews are plain decoded text or metadata', () => {
+  const base = new URL(API_BASE);
+  const relative = `${base.pathname}skills/alpha/files/readme.md.json`;
+  assert.equal(safeOnlineUrl(relative), base.origin + relative);
+  assert.equal(safeOnlineUrl('skills/alpha/files/readme.md.json'), base.origin + relative);
+  assert.equal(safeOnlineUrl('skills/alpha/files/readme.md.json', 'http://127.0.0.1:8123/api/v1/'), 'http://127.0.0.1:8123/api/v1/skills/alpha/files/readme.md.json');
+  assert.throws(() => safeOnlineUrl('https://elsewhere.example/api/v1/a.json', 'http://127.0.0.1:8123/api/v1/'), { code: 'invalid_link' });
+  for (const bad of ['javascript:alert(1)', '//elsewhere.example/x', `${API_BASE}/../../private`, `${API_BASE.replace(/\/$/, '')}-other/x`, `https://user:pass@${base.host}${relative}`]) {
+    assert.throws(() => safeOnlineUrl(bad), { code: 'invalid_link' });
+  }
+  const body = '<script>throw new Error("must remain text")</script>\n资源正文';
+  const bytes = Buffer.from(body);
+  const resource = { path: 'example.html', content: bytes.toString('base64'), encoding: 'base64', bytes: bytes.length, license: 'MIT' };
+  const preview = resourcePreview(resource);
+  assert.equal(preview.text, body);
+  assert.equal(preview.metadata.license, 'MIT');
+  assert.ok(!Object.hasOwn(preview.metadata, 'content'));
+  assert.equal(resourcePreview({ ...resource, path: 'example.png' }).text, null);
+  assert.throws(() => resourcePreview({ ...resource, bytes: 1 }), { code: 'invalid_response' });
+});
+
+test('online SDK calls preserve cancellation and client-side queries while rejecting invalid response shapes', async () => {
+  const signal = new AbortController().signal;
+  const skill = { name: 'alpha', content: '# Alpha\nUseful instructions', source: {}, resources: [] };
+  const payload = { data: skill, meta: { snapshot: 'fixture' } };
+  const calls = [];
+  const plan = { data: { kind: 'suggestions', execution: 'plan-only', bundle_ids: ['alpha'], main: skill, prerequisites: [], combinations: [] }, meta: {} };
+  const resource = { data: { path: 'readme.md', encoding: 'base64', content: '', bytes: 0 }, meta: {} };
+  const client = {
+    getSkill: async (...args) => { calls.push(['skill', ...args]); return payload; },
+    bundle: async (...args) => { calls.push(['bundle', ...args]); return { data: [skill], meta: {} }; },
+    search: async (...args) => { calls.push(['search', ...args]); return { data: [], meta: {} }; },
+    compose: async (...args) => { calls.push(['compose', ...args]); return plan; },
+    getResource: async (...args) => { calls.push(['resource', ...args]); return resource; },
+  };
+  const result = await fetchOnline('skill', 'alpha', { signal, client });
+  assert.deepEqual(result, payload);
+  await fetchOnline('bundle', ['alpha'], { signal, client });
+  const query = '评审 API & "release"';
+  await fetchOnline('search', query, { signal, client });
+  assert.deepEqual(await fetchOnline('compose', query, { signal, client }), plan);
+  assert.deepEqual(planSkillIds(plan.data), ['alpha']);
+  assert.deepEqual(planSkillIds({ kind: 'workflow', steps: [{ skill }, { skill }] }), ['alpha']);
+  assert.throws(() => planSkillIds({ kind: 'workflow', steps: [{ skill: { name: '../bad' } }] }));
+  assert.deepEqual(await fetchOnline('resource', { id: 'alpha', path: 'readme.md' }, { signal, client }), resource);
+  assert.deepEqual(calls.map(call => call[0]), ['skill', 'bundle', 'search', 'compose', 'resource']);
+  assert.ok(calls.every(call => call.at(-1).signal === signal));
+  assert.equal(calls[2][1], query);
+  assert.deepEqual(calls[2][2], { limit: 5, offset: 0, signal });
+  for (const data of [{ data: { ...skill, name: 'different' }, meta: {} }, { data: skill, meta: null }]) {
+    await assert.rejects(fetchOnline('skill', 'alpha', { client: { getSkill: async () => data } }), { code: 'invalid_response' });
+  }
+  await assert.rejects(fetchOnline('compose', 'review', { client: { compose: async () => ({ data: { kind: 'workflow', execution: 'run' }, meta: {} }) } }), { code: 'invalid_response' });
+  await assert.rejects(fetchOnline('search', 'x'.repeat(257), { client }), { code: 'query' });
+  await assert.rejects(fetchOnline('search', 'task\nother', { client }), { code: 'query' });
+  const error = Object.assign(new Error('Invalid static file'), { code: 'invalid_response' });
+  await assert.rejects(fetchOnline('skill', 'alpha', { client: { getSkill: async () => { throw error; } } }), error);
+});
+
+test('online access has labelled native controls and renders API text without HTML execution', async () => {
+  const html = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
+  const online = await readFile(new URL('../site/online.mjs', import.meta.url), 'utf8');
+  assert.match(html, /<dialog id="online-dialog"[^>]+aria-labelledby="online-dialog-title"/);
+  assert.match(html, /<label id="online-task-label" for="online-query"/);
+  assert.match(html, /<textarea id="online-command"[^>]+readonly/);
+  assert.ok(!online.includes('.innerHTML') && !online.includes('eval('));
+  assert.ok(online.includes('clipboard.writeText'));
+  assert.ok(online.includes('复制失败'));
 });
 test('links and install commands reject traversal and command injection', () => {
   assert.equal(githubPath('02-engineering/api-design-reviewer/SKILL.md'), 'https://github.com/findscripter/everything-skills/blob/main/02-engineering/api-design-reviewer/SKILL.md');

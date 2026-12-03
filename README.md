@@ -132,6 +132,17 @@ node bin/everything-skills.mjs show api-design-reviewer --json
 
 `compose` returns an ordered, documented example recipe or unordered combination suggestions; it executes nothing. `show` returns the skill body, absolute path and resource directory. The [catalog navigation skill](00-meta/everything-skills-catalog/SKILL.md) explains staged use. See [Arch/Omarchy integration](docs/omarchy.md) for the optional system package, client setup, dependencies and limits; the package is not yet in Omarchy's repositories.
 
+### GitHub-hosted API and lightweight CLI
+
+[Use skills online](https://findscripter.github.io/everything-skills/#online) or read the [API / CLI guide](https://findscripter.github.io/everything-skills/developers/). Search by task, retrieve selected skills and request composition plans without cloning the library.
+
+```bash
+curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills search "做PPT" --json
+```
+
+GitHub Actions builds static files for Pages. The SDK and small CLI search metadata and fetch only selected bodies at a fixed Git commit; `npx` caches the client, not the skill library. Instructions retain source licenses and resource links. Your agent handles execution in its own environment. [Contract and publishing notes](docs/online-api.md).
+
 ## 3. Explore by domain
 
 | Volume | Tasks |
