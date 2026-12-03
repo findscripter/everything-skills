@@ -1,0 +1,559 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "scope": "Independent full-text review of seven selected repositories; not a second full-body audit of every accepted source. All accepted fixed objects are separately re-fetched and verified.",
+    "checked": [
+      {
+        "full_name": "cadbuildr/cadbuildr-hydraulics",
+        "repository_id": 1476116027,
+        "commit": "91734f0a1d12da1274c402131d444ef0bd1b4373",
+        "tree": "c183e9402e7585aa65c3dfbd551e12c33cf1d883",
+        "read_paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "README, complete SKILL and MIT read. Concrete hydraulic ports, tube, cylinder and manifold APIs differ from unrelated CAD domains; check separate package identity and implementation before acceptance. Upstream explicitly lists geometric simplifications, so metadata must not claim engineering certification."
+      },
+      {
+        "full_name": "FastComments/fastcomments-python",
+        "repository_id": 946800494,
+        "commit": "d94354afb62181100062736a8efa6e50678ec5a8",
+        "tree": "6d53e67b46d8c9b1a79e079a1c03bfb6f1999781",
+        "read_paths": [
+          "README.md",
+          "LICENSE"
+        ],
+        "conclusion": "Complete README and MIT read; frozen tree contains no SKILL.md. README points to fastcomments/skills, which is the separate skill source. Exclude SDK-only referral from new skill-source count."
+      },
+      {
+        "full_name": "Nebutra/tool-registry",
+        "repository_id": 1257475804,
+        "commit": "12be77fad7d4979a2cd948b1f4df4d1ea3160f25",
+        "tree": "b1e3cfa41e73a804daff115922ee105410a6c1db",
+        "read_paths": [
+          "README.md",
+          "LICENSE"
+        ],
+        "conclusion": "Complete README and Apache-2.0 read. README explicitly identifies an automatically generated mirror of Nebutra-Sailor/packages/ai/tool-registry with releases from the monorepo. Exclude mirror from independent new admissions."
+      },
+      {
+        "full_name": "Wealth-Reader/wealthreader-skills",
+        "repository_id": 1358205700,
+        "commit": "3f19e4590717cbb8d17812c0e4ad8a09ad4f1f01",
+        "tree": "9b54493cdefcff557ede757db4f1d0368f6231d6",
+        "read_paths": [
+          "README.md",
+          "skills/wealthreader-integration/SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Complete README, representative and MIT read. One public integration skill with installation and reference routing. Keep financial API access, provider onboarding and unverified live banking connectivity separate from instruction licensing."
+      },
+      {
+        "full_name": "atomara-io/atomara-skill",
+        "repository_id": 1410342254,
+        "commit": "f140a9c3bff37afe9e66aa25e1caaf5d55ee419b",
+        "tree": "990e934824c445fec352642357218bf738b8f684",
+        "read_paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Complete README, representative and MIT read. One public PDF-analysis API skill; reports file signals rather than proving issuer identity. Metadata must retain document upload, credentials, quotas/charges and unverified provider data-retention claims. No files uploaded or API calls executed."
+      },
+      {
+        "full_name": "Intopia/intopia-web-accessibility-skill",
+        "repository_id": 1174118835,
+        "commit": "f74a1bd1e126790623c127cd064687f0df4aa7c3",
+        "tree": "29dde900557ec313bff9e543771b8010904cf5a8",
+        "read_paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Complete README, representative and license notice read. One public accessibility workflow with component references and contrast helpers. License is CC-BY-NC-SA-4.0, not MIT. Experimental tool is not a guarantee of WCAG conformance; runtime not executed."
+      },
+      {
+        "full_name": "bstellato/ai-teaching-skills",
+        "repository_id": 1354171211,
+        "commit": "6d3f85726e7b0fedacc8a078e174161293777044",
+        "tree": "63365b7ccb4f81bb3bca9786a77153d7e9f7925d",
+        "read_paths": [
+          "README.md",
+          "ai-novice/SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Complete README, representative ai-novice and MIT read. Three public, distinct learning modes align with tree and install instructions. Count the three folders, not the README examples; no claim of validated learning outcomes."
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "FastComments/fastcomments-python",
+        "blocking": true,
+        "reason": "SDK links to a separate skill repository; no packaged skills in its own frozen tree."
+      },
+      {
+        "full_name": "Nebutra/tool-registry",
+        "blocking": true,
+        "reason": "Explicit generated monorepo mirror; not a new independent maintenance identity."
+      }
+    ],
+    "corrections": [],
+    "limitations": [
+      "No candidate was installed or executed.",
+      "Provider API, legal/compliance, learning efficacy and engineering accuracy claims were not runtime-validated."
+    ]
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "checked": [
+      {
+        "full_name": "ppwa-io/sustainability-skills-library",
+        "commit": "8ec8f2e1d46853868e56d4da92de4b891dc317c1",
+        "tree": "6425a670303d107263e2884fcbcbca979f4bd0c6",
+        "paths": [
+          "README.md",
+          "LICENSE",
+          "field-inspection-prep/SKILL.md"
+        ],
+        "conclusion": "PASS: complete representative has a concrete locate/extract/reinspect/checklist/print/post-visit procedure. Three canonical SKILL.md entries match the count; four differently named guides are disclosed rather than counted. MIT notice retention correctly takes priority over README no-attribution wording.",
+        "evidence_rechecked": "Fixed cached bytes independently matched SHA-256, Git blob, size, complete tree path and immutable URL. No re-download, candidate installation or execution."
+      },
+      {
+        "full_name": "chunyifish/soil-teaching-slides",
+        "commit": "166823c6f1e0c7f1edb2b368a9e608ae67ce87eb",
+        "tree": "3eda821f4a07ccb851a72adcd8e507ebacaf03d4",
+        "paths": [
+          "README.md",
+          "LICENSE",
+          "soil-teaching-slides/SKILL.md",
+          "LICENSE-CONTENT.md",
+          "NOTICE.md"
+        ],
+        "conclusion": "PASS: one substantive teaching-deck skill with three output modes, not three skills or an empty template. README, full representative and content license/NOTICE agree that instructional material is CC-BY-NC-SA-4.0 while executable assets are MIT. Runtime and commercial-use limits are disclosed.",
+        "evidence_rechecked": "Fixed cached bytes independently matched SHA-256, Git blob, size, complete tree path and immutable URL. No re-download, candidate installation or execution."
+      },
+      {
+        "full_name": "phuongbv00/get-fsa-training-done",
+        "commit": "c65b7f4fee79bb55549559988b6958878c63fdf8",
+        "tree": "66f6e6d78e8fa9bb637c639767fc0c54255bfbb0",
+        "paths": [
+          "README.md",
+          "LICENSE",
+          "src/get_fsa_training_done/payload/get-fsa-training-done/SKILL.md",
+          "src/get_fsa_training_done/features/common/render/fonts/LICENSE-DejaVu.txt",
+          "src/get_fsa_training_done/features/common/render/fonts/LICENSE-RobotoMono.txt"
+        ],
+        "conclusion": "PASS: one canonical installable payload routes program/material/assessment; task/reference subfiles and per-client symlinks are not extra skills. The complete representative and installer README show actual consumer use, version-coupled CLI prerequisites and explicit inputs. Root MIT and DejaVu/RobotoMono exceptions are correctly separated.",
+        "evidence_rechecked": "Fixed cached bytes independently matched SHA-256, Git blob, size, complete tree path and immutable URL. No re-download, candidate installation or execution."
+      },
+      {
+        "full_name": "Fully-Powered-AI/nonprofit-workflow-templates",
+        "commit": "1d5123281c76af050666d8d07582245e5573a78a",
+        "tree": "62e1642eb32aac7f558f771aa649f63435cc5e30",
+        "paths": [
+          "README.md",
+          "LICENSE",
+          "board-minutes-draft/SKILL.md",
+          "board-minutes-draft/LICENSE",
+          "board-minutes-draft/SOURCES.md",
+          "index.json"
+        ],
+        "conclusion": "PASS: seven substantive workflow packages, each with a concrete task, input schema and output format. Generated SKILL.md and TEMPLATE.md are two representations of the same workflow and are counted once. All seven folder license blobs equal the root MIT blob. Representative drafts rather than sends/approves or decides quorum.",
+        "evidence_rechecked": "Fixed cached bytes independently matched SHA-256, Git blob, size, complete tree path and immutable URL. No re-download, candidate installation or execution."
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "Fully-Powered-AI/nonprofit-workflow-templates",
+        "field_updates": {
+          "license_scope": "Root and all seven folder LICENSE blobs are identical MIT notices for FullyPowered AI. Representative SOURCES.md states that the text was written from the publisher’s own work map with no third-party text. Organization records and supplied inputs retain their own rights."
+        }
+      }
+    ]
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "checked": [
+      {
+        "full_name": "Insightwithhari/rbai-cli",
+        "commit": "598927277847847e5f1263e2e0b2a7544ce55ee0",
+        "paths": [
+          "README.md",
+          "skills/rbai/SKILL.md",
+          "LICENSE.md",
+          "LICENSE-KIT.txt",
+          "LICENSE-CLI.txt"
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "adfc342555faa964abd23e399b064fa64be5a47d",
+            "sha256": "b72893945a56a2d285efba43122ba51a6fa9288e114c4d83337d88b80eaed809",
+            "url": "https://github.com/Insightwithhari/rbai-cli/blob/598927277847847e5f1263e2e0b2a7544ce55ee0/README.md",
+            "bytes": 17972
+          },
+          {
+            "path": "skills/rbai/SKILL.md",
+            "blob_sha": "5cbe3cd1d5fea5e07755803b789bc0bf8094d522",
+            "sha256": "91c41060164a17f1b63f8d8f126958ff34bc0938b06786c35342172e87479890",
+            "url": "https://github.com/Insightwithhari/rbai-cli/blob/598927277847847e5f1263e2e0b2a7544ce55ee0/skills/rbai/SKILL.md",
+            "bytes": 27223
+          },
+          {
+            "path": "LICENSE.md",
+            "blob_sha": "30050503e21a424227dbde8aada580b01a046889",
+            "sha256": "79b888d9eed1d2f5650151b6235c738fbbd4529a6f331a2b7000626ce6b70c58",
+            "url": "https://github.com/Insightwithhari/rbai-cli/blob/598927277847847e5f1263e2e0b2a7544ce55ee0/LICENSE.md",
+            "bytes": 1995
+          },
+          {
+            "path": "LICENSE-KIT.txt",
+            "blob_sha": "bb7153db54b607e1e9364eab5d27dfd7bbff06b1",
+            "sha256": "7ea72b1fe714b1bcead22dae5c23cc9b63f7d780420b6e10961f445fd41993a1",
+            "url": "https://github.com/Insightwithhari/rbai-cli/blob/598927277847847e5f1263e2e0b2a7544ce55ee0/LICENSE-KIT.txt",
+            "bytes": 610
+          },
+          {
+            "path": "LICENSE-CLI.txt",
+            "blob_sha": "d1a23901f21eb590c7f80c82f5ad37091d54b86e",
+            "sha256": "c98b7b86620bed6d36323b612f1eb687e0026c43da27bc336c29f6e79cb4a410",
+            "url": "https://github.com/Insightwithhari/rbai-cli/blob/598927277847847e5f1263e2e0b2a7544ce55ee0/LICENSE-CLI.txt",
+            "bytes": 1795
+          }
+        ],
+        "conclusion": "PASS for metadata-only indexing. One consumer skill is distinct from hosted expert skills. The custom kit license explicitly permits own-tool/project copies solely for RBAi, excludes sale/other-product bundling/other-service use; CLI remains proprietary. No biomedical efficacy or local-data privacy guarantee is inferred.",
+        "scope": "Complete listed source files read independently; raw Git blob and SHA-256 recomputed from cached UTF-8 bytes. No install or runtime execution."
+      },
+      {
+        "full_name": "RESTGroup/rstsr-agents",
+        "commit": "52c06106db181ba9ad4191cfd5ebbcf7dcc40170",
+        "paths": [
+          "README.md",
+          "skills/agent-setup/SKILL.md",
+          "LICENSE"
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "7c9d60829c9ffa59a047b983b76eae2746c9b5df",
+            "sha256": "9322c597569f2b0d52b2e67ba824b874406d1a0290447df37b69214019b26c4d",
+            "url": "https://github.com/RESTGroup/rstsr-agents/blob/52c06106db181ba9ad4191cfd5ebbcf7dcc40170/README.md",
+            "bytes": 7577
+          },
+          {
+            "path": "skills/agent-setup/SKILL.md",
+            "blob_sha": "622d16ced26d355cb290cbf9c6df0f0b44b1d289",
+            "sha256": "838ec433eafd5b0f54758f6db99a327fb7b85e4de0ce2fe8bd2ca18848eb14fa",
+            "url": "https://github.com/RESTGroup/rstsr-agents/blob/52c06106db181ba9ad4191cfd5ebbcf7dcc40170/skills/agent-setup/SKILL.md",
+            "bytes": 2255
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "70f859c172515215485e62617824f5b9ead66806",
+            "sha256": "130ac422fe23a1e2b2f20dbb79041e8a0cda979bd37c7efcf6120310faba3ad2",
+            "url": "https://github.com/RESTGroup/rstsr-agents/blob/52c06106db181ba9ad4191cfd5ebbcf7dcc40170/LICENSE",
+            "bytes": 11348
+          }
+        ],
+        "conclusion": "PASS with contributor scope retained. This dedicated shared-workflow repository explicitly distributes operational skills to sibling RSTSR repositories by cloning/symlinks. It is not incidental private maintenance content in an unrelated codebase. Sixteen file entries exist; not a generic numerical-analysis skill collection.",
+        "scope": "Complete listed source files read independently; raw Git blob and SHA-256 recomputed from cached UTF-8 bytes. No install or runtime execution."
+      },
+      {
+        "full_name": "ahmadibrahim4geo/SIRAG",
+        "commit": "38300b5d991e0b9016914ec71d35b1cf58fcae8e",
+        "paths": [
+          "README.md",
+          "skills/geospatial-data-inspection/SKILL.md",
+          "LICENSE",
+          "NOTICE.md"
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "068df3ab69756df312ed84b857a0636d4d11644c",
+            "sha256": "d05ec1e3d4f5baba4e7507f220bc93c15808a4be8ae7d583348e31c76e910c26",
+            "url": "https://github.com/ahmadibrahim4geo/SIRAG/blob/38300b5d991e0b9016914ec71d35b1cf58fcae8e/README.md",
+            "bytes": 15749
+          },
+          {
+            "path": "skills/geospatial-data-inspection/SKILL.md",
+            "blob_sha": "3bfdeb96067c4c0b6a9f8405741a1413bee38a65",
+            "sha256": "5377af885865d5cf040e809b869c873bc135af7e6cf910d84a341986e4fad560",
+            "url": "https://github.com/ahmadibrahim4geo/SIRAG/blob/38300b5d991e0b9016914ec71d35b1cf58fcae8e/skills/geospatial-data-inspection/SKILL.md",
+            "bytes": 3122
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "af420a064c6d4439382a379eb07c5acbe4f4486a",
+            "sha256": "f9eb1eeac6fd79c15cf0f7c8641ddb17e1349a98f5a13177a11913b3dc025b34",
+            "url": "https://github.com/ahmadibrahim4geo/SIRAG/blob/38300b5d991e0b9016914ec71d35b1cf58fcae8e/LICENSE",
+            "bytes": 1070
+          },
+          {
+            "path": "NOTICE.md",
+            "blob_sha": "b862795c8bdb3b951d66dbf414145e896c9b8cdc",
+            "sha256": "287cef4d4c70033ce8cc6701ced686670640ac069d725a4d5d153b058c1f8422",
+            "url": "https://github.com/ahmadibrahim4geo/SIRAG/blob/38300b5d991e0b9016914ec71d35b1cf58fcae8e/NOTICE.md",
+            "bytes": 813
+          }
+        ],
+        "conclusion": "PASS. Frozen tree contains exactly 60 skills/*/SKILL.md paths plus 4 root/standalone/client routing or compatibility entries. README explicitly distributes the specialist workflows. Representative data/CRS inspection has concrete scope, outputs and missing-capability behavior. Counts are entries, not 60 fully audited bodies or scientifically certified workflows.",
+        "scope": "Complete listed source files read independently; raw Git blob and SHA-256 recomputed from cached UTF-8 bytes. No install or runtime execution."
+      },
+      {
+        "full_name": "cadbuildr/cadbuildr-hydraulics",
+        "commit": "91734f0a1d12da1274c402131d444ef0bd1b4373",
+        "paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE",
+          "pyproject.toml",
+          "cadbuildr/hydraulics/__init__.py"
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "7af33701178ddba9952bcd407e1931fa940dbdda",
+            "sha256": "8a5f391de7b79bac6ccf864d594787f8c7efd39bf3c7fb1f89ffe77a95c6eb9c",
+            "url": "https://github.com/cadbuildr/cadbuildr-hydraulics/blob/91734f0a1d12da1274c402131d444ef0bd1b4373/README.md",
+            "bytes": 5496
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "e18fb4ca91b822eaac5034e6e402c7ac1080d4ef",
+            "sha256": "7cdd091c51a8ffcca0f1af0ac07a2b3ce5ec56089ed16012a9237f16da6aa647",
+            "url": "https://github.com/cadbuildr/cadbuildr-hydraulics/blob/91734f0a1d12da1274c402131d444ef0bd1b4373/SKILL.md",
+            "bytes": 4312
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "0c8bdec2d5f2cd66358a70385f1ca101b228d3ed",
+            "sha256": "71d110c65f5adddafdc5c258407b0e74dd87d867e34263ab6c5d8ac762e58dc2",
+            "url": "https://github.com/cadbuildr/cadbuildr-hydraulics/blob/91734f0a1d12da1274c402131d444ef0bd1b4373/LICENSE",
+            "bytes": 1066
+          },
+          {
+            "path": "pyproject.toml",
+            "blob_sha": "647c3a9a2b1c721e052b10934a31ed31843defad",
+            "sha256": "90c5b6ab031523dd7747ac2aaee0bcd06349e4de1d6e5f9522d5bfff164687a6",
+            "url": "https://github.com/cadbuildr/cadbuildr-hydraulics/blob/91734f0a1d12da1274c402131d444ef0bd1b4373/pyproject.toml",
+            "bytes": 1036
+          },
+          {
+            "path": "cadbuildr/hydraulics/__init__.py",
+            "blob_sha": "bddeae0f6c6c18ba9a31993801c943f34cea9dc5",
+            "sha256": "f8a4e8d4ca0a8661beb359b4145d87e76f8abb033ffe2e318a4793421bf0a806",
+            "url": "https://github.com/cadbuildr/cadbuildr-hydraulics/blob/91734f0a1d12da1274c402131d444ef0bd1b4373/cadbuildr/hydraulics/__init__.py",
+            "bytes": 7243
+          }
+        ],
+        "conclusion": "PASS. Dedicated cadbuildr-hydraulics project, cadbuildr.libraries hydraulics entry point and hydraulic-only source exports establish distinct consumer/API distribution. Root skill recipes cover fluid-power typed interfaces. The external threepointo mirror is not an extra skill. No pressure-system certification inferred.",
+        "scope": "Complete listed source files read independently; raw Git blob and SHA-256 recomputed from cached UTF-8 bytes. No install or runtime execution."
+      },
+      {
+        "full_name": "cadbuildr/cadbuildr-labware",
+        "commit": "20f86a3ad5e32c53eb4f866dc1b917d80b8114ff",
+        "paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE",
+          "pyproject.toml",
+          "cadbuildr/labware/__init__.py"
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "6c87f22b3ccb727ce33f0a7c3252becc9d5ee177",
+            "sha256": "bc5a9ff34103b8661bcc9c101b70a8e2e8d3a16f9624123a627511521aabf108",
+            "url": "https://github.com/cadbuildr/cadbuildr-labware/blob/20f86a3ad5e32c53eb4f866dc1b917d80b8114ff/README.md",
+            "bytes": 4575
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "fcabd56da0683e44e7159cca2545203800206496",
+            "sha256": "dd7dec9abf644a04c42fbcef79dd06eee68882bc4b414495819f97c2c13619a8",
+            "url": "https://github.com/cadbuildr/cadbuildr-labware/blob/20f86a3ad5e32c53eb4f866dc1b917d80b8114ff/SKILL.md",
+            "bytes": 5603
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "0c8bdec2d5f2cd66358a70385f1ca101b228d3ed",
+            "sha256": "71d110c65f5adddafdc5c258407b0e74dd87d867e34263ab6c5d8ac762e58dc2",
+            "url": "https://github.com/cadbuildr/cadbuildr-labware/blob/20f86a3ad5e32c53eb4f866dc1b917d80b8114ff/LICENSE",
+            "bytes": 1066
+          },
+          {
+            "path": "pyproject.toml",
+            "blob_sha": "36ee7267c5beb5d018a33fe50868fd937b0a3369",
+            "sha256": "f6f48a0a2b6e1f37dc7b86839fcc6d303775d5ff0c986befd1756c5fec1524c1",
+            "url": "https://github.com/cadbuildr/cadbuildr-labware/blob/20f86a3ad5e32c53eb4f866dc1b917d80b8114ff/pyproject.toml",
+            "bytes": 930
+          },
+          {
+            "path": "cadbuildr/labware/__init__.py",
+            "blob_sha": "ccf38d633f35cba9fb62be02a17c0a774a8b91b0",
+            "sha256": "6bfff4b1af29a6afabdb3d3f968d40246a49d8083ea8b32e2e649dc79320576d",
+            "url": "https://github.com/cadbuildr/cadbuildr-labware/blob/20f86a3ad5e32c53eb4f866dc1b917d80b8114ff/cadbuildr/labware/__init__.py",
+            "bytes": 5756
+          }
+        ],
+        "conclusion": "PASS. Dedicated cadbuildr-labware project, labware discovery entry and lab-specific source exports establish distinct consumer/API distribution from hydraulics. Root skill describes plates/tubes/fixtures and fit checks; external mirror not counted. No laboratory/fabrication safety certification inferred.",
+        "scope": "Complete listed source files read independently; raw Git blob and SHA-256 recomputed from cached UTF-8 bytes. No install or runtime execution."
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "Insightwithhari/rbai-cli",
+        "field_updates": {
+          "license_scope": "Proprietary custom LICENSE-KIT permits download, installation in own AI tools and copies into own projects solely to use RBAi; it forbids resale, offering the kit as part of another product or other-service use. CLI is separately proprietary under LICENSE-CLI; docs permit reading/linking/short attributed quotation. Only metadata and source links are indexed."
+        },
+        "reason": "Use the actual own-tools/projects wording; personal alone could incorrectly imply a noncommercial-only restriction not present in the kit license."
+      }
+    ],
+    "limits": [
+      "Independent semantic review covers these five selected admissions and listed source files only.",
+      "Product and scientific runtime, security, CAD correctness and hosted API claims were not executed or certified."
+    ]
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "checked": [
+      {
+        "full_name": "Parag08/money-coach",
+        "commit": "229990a458d493833f7b1bbd3db5282eea98fc94",
+        "paths": [
+          "README.md",
+          "skills/money-coach/SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Admission metadata is accurate with its retained limitations: one skill, MIT, concrete local-ledger workflow. The upstream no-data-leaves-machine claim is not certified; parent metadata correctly distinguishes local storage from hosted model processing, and does not repeat benchmark scores as evidence."
+      },
+      {
+        "full_name": "rch618/editorial-light-style",
+        "commit": "5a3903674885b2ef3661b44c5afbd7ee2bf7e685",
+        "paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE",
+          "NOTICE"
+        ],
+        "conclusion": "Full README, representative, CC-BY-NC-SA-4.0 text and NOTICE support the restricted license scope and single workflow count. The record preserves noncommercial/share-alike and separate provider/photo rights; no image generation or commercial permission is claimed."
+      },
+      {
+        "full_name": "AndreySukhanov/skilldx",
+        "commit": "85280899d705ccdb1159ffb0a30c0bdb3b15bd0e",
+        "paths": [
+          "README.md",
+          "skilldx/engine.py",
+          "LICENSE",
+          "examples/public-skills/SOURCES.md",
+          "examples/public-skills/anthropic/LICENSE-Apache-2.0.txt",
+          "examples/public-skills/superpowers/LICENSE-MIT"
+        ],
+        "conclusion": "Full README, engine implementation, custom license and third-party SOURCES establish skill-evaluation infrastructure. Thirty example entries include 28 routing stubs rather than new authored leaf skills. Custom license is noncommercial source-available, not open-source. Completed-spend checks in concurrent execute() do not reserve budget before a network call; the current limitations already avoid a hard-cap guarantee. Added fixed refs for both included third-party license texts."
+      },
+      {
+        "full_name": "vorlaxen-labs/skills-hub",
+        "commit": "7fca8eb1e91442005315f1a64d2839bbbae7f945",
+        "paths": [
+          "README.md",
+          "skills/bar-js/SKILL.md",
+          "LICENSE",
+          "agent-skills.hub.json"
+        ],
+        "conclusion": "Full README, bar-js representative, MIT and agent-skills.hub.json support exactly two public library instruction packs. CLI installation and runtime library behavior remain unverified; metadata correctly separates the hub from the separate loader repository."
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "AndreySukhanov/skilldx",
+        "field_updates": {
+          "extra_evidence": [
+            {
+              "path": "examples/public-skills/SOURCES.md",
+              "blob_sha": "0287b416fb134230c0ddddd2d430b3032f0b14b0",
+              "sha256": "359fc5172866cf300eb80c5b0f78dfcc33dcfd98eb9b1d94e281e941f622e460",
+              "url": "https://github.com/AndreySukhanov/skilldx/blob/85280899d705ccdb1159ffb0a30c0bdb3b15bd0e/examples/public-skills/SOURCES.md",
+              "bytes": 1227
+            },
+            {
+              "path": "examples/public-skills/anthropic/LICENSE-Apache-2.0.txt",
+              "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+              "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+              "url": "https://github.com/AndreySukhanov/skilldx/blob/85280899d705ccdb1159ffb0a30c0bdb3b15bd0e/examples/public-skills/anthropic/LICENSE-Apache-2.0.txt",
+              "bytes": 11345
+            },
+            {
+              "path": "examples/public-skills/superpowers/LICENSE-MIT",
+              "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+              "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+              "url": "https://github.com/AndreySukhanov/skilldx/blob/85280899d705ccdb1159ffb0a30c0bdb3b15bd0e/examples/public-skills/superpowers/LICENSE-MIT",
+              "bytes": 1070
+            }
+          ]
+        },
+        "reason": "Retain direct immutable evidence for the Apache-2.0 and MIT license texts whose scope is already described in SOURCES.md."
+      }
+    ],
+    "scope": "Independent static admission review of four records; complete listed texts read, existing Git-verified caches reused, two supplemental license blobs fetched and Git blob/SHA-256 checked. No candidate installation, execution, paid API, financial advice, image generation or external message."
+  },
+  "integration_application": [
+    {
+      "full_name": "Fully-Powered-AI/nonprofit-workflow-templates",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "license_scope": "Root and all seven folder LICENSE blobs are identical MIT notices for FullyPowered AI. Representative SOURCES.md states that the text was written from the publisher’s own work map with no third-party text. Organization records and supplied inputs retain their own rights."
+      }
+    },
+    {
+      "full_name": "Insightwithhari/rbai-cli",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "license_scope": "Proprietary custom LICENSE-KIT permits download, installation in own AI tools and copies into own projects solely to use RBAi; it forbids resale, offering the kit as part of another product or other-service use. CLI is separately proprietary under LICENSE-CLI; docs permit reading/linking/short attributed quotation. Only metadata and source links are indexed."
+      }
+    },
+    {
+      "full_name": "AndreySukhanov/skilldx",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "extra_evidence": [
+          {
+            "path": "examples/public-skills/SOURCES.md",
+            "blob_sha": "0287b416fb134230c0ddddd2d430b3032f0b14b0",
+            "sha256": "359fc5172866cf300eb80c5b0f78dfcc33dcfd98eb9b1d94e281e941f622e460",
+            "url": "https://github.com/AndreySukhanov/skilldx/blob/85280899d705ccdb1159ffb0a30c0bdb3b15bd0e/examples/public-skills/SOURCES.md",
+            "bytes": 1227
+          },
+          {
+            "path": "examples/public-skills/SOURCES.md",
+            "blob_sha": "0287b416fb134230c0ddddd2d430b3032f0b14b0",
+            "sha256": "359fc5172866cf300eb80c5b0f78dfcc33dcfd98eb9b1d94e281e941f622e460",
+            "url": "https://github.com/AndreySukhanov/skilldx/blob/85280899d705ccdb1159ffb0a30c0bdb3b15bd0e/examples/public-skills/SOURCES.md",
+            "bytes": 1227
+          },
+          {
+            "path": "examples/public-skills/anthropic/LICENSE-Apache-2.0.txt",
+            "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+            "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+            "url": "https://github.com/AndreySukhanov/skilldx/blob/85280899d705ccdb1159ffb0a30c0bdb3b15bd0e/examples/public-skills/anthropic/LICENSE-Apache-2.0.txt",
+            "bytes": 11345
+          },
+          {
+            "path": "examples/public-skills/superpowers/LICENSE-MIT",
+            "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+            "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+            "url": "https://github.com/AndreySukhanov/skilldx/blob/85280899d705ccdb1159ffb0a30c0bdb3b15bd0e/examples/public-skills/superpowers/LICENSE-MIT",
+            "bytes": 1070
+          }
+        ]
+      }
+    }
+  ]
+}
