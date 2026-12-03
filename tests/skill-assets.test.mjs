@@ -143,6 +143,37 @@ test('Workspace grouped CSV round-trips commas, quotes and embedded newlines', t
   assert.equal(empty.stdout, 'department,count\n');
 });
 
+test('Workspace nested records retain parent fields instead of being mistaken for result pages', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const records = [
+    { id: 'one', items: [{ sku: 'x' }] },
+    { id: 'two', items: [{ sku: 'y' }] },
+    { label: 'team', groups: [{ name: 'A' }] },
+    { summary: 'order', items: [{ sku: 'z' }] },
+    { label: 'mixed', items: [{ sku: 'z' }], groups: [{ name: 'A' }] },
+  ];
+  for (const input of [JSON.stringify(records), records.map(record => JSON.stringify(record)).join('\n')]) {
+    const response = run(script, [], input);
+    assert.equal(response.status, 0, response.stderr);
+    assert.deepEqual(JSON.parse(response.stdout), records);
+  }
+  for (const record of records) {
+    const response = run(script, [], JSON.stringify(record));
+    assert.equal(response.status, 0, response.stderr);
+    assert.deepEqual(JSON.parse(response.stdout), [record]);
+  }
+  const selected = run(script, ['--select', 'id'], records.slice(0, 2).map(record => JSON.stringify(record)).join('\n'));
+  assert.equal(selected.status, 0, selected.stderr);
+  assert.deepEqual(JSON.parse(selected.stdout), [{ id: 'one' }, { id: 'two' }]);
+  const drive = { kind: 'drive#fileList', files: [{ id: 'drive-file' }], incompleteSearch: false };
+  const calendar = { kind: 'calendar#events', summary: 'Team calendar', timeZone: 'UTC', items: [{ id: 'event' }], nextSyncToken: 'sync' };
+  const gmail = { messages: [{ id: 'message' }], resultSizeEstimate: 1 };
+  const mixed = run(script, [], [drive, records[2], calendar, gmail].map(value => JSON.stringify(value)).join('\n'));
+  assert.equal(mixed.status, 0, mixed.stderr);
+  assert.deepEqual(JSON.parse(mixed.stdout), [{ id: 'drive-file' }, records[2], { id: 'event' }, { id: 'message' }]);
+});
+
 test('persona helper uses supplied research data rather than an implicit bundled sample', t => {
   const run = pythonHarness(t);
   const script = '06-creative/ux-research-design-toolkit/scripts/persona_generator.py';
