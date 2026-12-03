@@ -1,7 +1,7 @@
 # Unreleased integration snapshot; update the immutable pin for each package.
 pkgname=everything-skills
-_commit=b20b9ee71af43ef0eea38d0168912989be506e21
-pkgver=0.0.0.r20261203.gb20b9ee
+_commit=16ab7b8fe3c6f13ade51f3d2fe24fed51f174e95
+pkgver=0.0.0.r20261203.g16ab7b8
 pkgrel=1
 pkgdesc='Local agent skill discovery, composition plans and complete skill resources'
 arch=('any')
