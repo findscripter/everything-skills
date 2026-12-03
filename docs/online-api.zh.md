@@ -39,6 +39,8 @@ npx --yes --package=https://findscripter.github.io/everything-skills/everything-
 
 `search` 支持 `--vol`、`--tag`、`--limit` 和 `--offset`；每页最多 50 项。`repo <关键词> --json` 检索外部仓库目录，只返回元数据和来源链接，不提供这些外部仓库的技能正文。
 
+组合输出的后续命令会保留实际使用的 `--api-base`（包括来自 `EVERYTHING_SKILLS_API_URL` 的地址）；网页复制命令也使用当前页面正在读取的接口。生成命令在 Windows 上使用 PowerShell 引用规则，其他平台使用 POSIX shell 规则，不针对 Windows 的 `cmd.exe`。
+
 已使用仓库内 CLI 的用户可添加 `--remote`：
 
 ```sh

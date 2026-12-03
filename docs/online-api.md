@@ -106,6 +106,11 @@ Available methods are `search`,
 `{data, meta}` envelope. Override `baseUrl` for a local static preview; no server
 implementation is required. The CLI equivalent is `--api-base`.
 
+CLI composition follow-ups retain the effective `--api-base`, including when it
+came from `EVERYTHING_SKILLS_API_URL`. Website copy commands use the same API base
+as the page. Generated shell arguments target PowerShell on Windows and POSIX
+shells elsewhere; Windows Command Prompt (`cmd.exe`) is not the quoting target.
+
 Search/composition shares the local CLI's exact-ID priority and task rankings.
 Defined workflows preserve their explicit handoffs; graph combinations remain
 unordered suggestions. They do not prove tool availability or step compatibility.
