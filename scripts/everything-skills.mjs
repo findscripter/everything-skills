@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadSkillRepos } from './load-skill-repos.mjs';
 import { searchRows, composePlan } from './skill-query.mjs';
+import { repositoryIdentityMatch } from './skill-ranking.mjs';
 export { searchRows } from './skill-query.mjs';
 
 const BOOLEAN_OPTIONS = new Set(['json', 'include-deprecated', 'help', 'remote']);
@@ -120,8 +121,8 @@ function printRows(results, json, { showScore = true } = {}) {
 
 function findRepo(repos, query) {
   const q = String(query).toLowerCase();
-  return repos.find(repo => String(repo.full_name || '').toLowerCase() === q)
-    || repos.find(repo => Array.isArray(repo.previous_names) && repo.previous_names.some(name => String(name).toLowerCase() === q))
+  return repos.find(repo => repositoryIdentityMatch(repo, query) === 2)
+    || repos.find(repo => repositoryIdentityMatch(repo, query) === 1)
     || repos.find(repo => String(repo.full_name || '').toLowerCase().includes(q));
 }
 

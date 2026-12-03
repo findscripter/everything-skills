@@ -124,6 +124,21 @@ test('repository Stars sorting keeps query and category filters and puts unknown
     ['unrelated/repo', 'example/alpha', 'example/zeta']);
 });
 
+test('repository aliases rank behind exact current names and preserve explicit Stars sorting', () => {
+  const fixtures = [
+    { full_name: 'example/related', summary: 'old/papers', section: 'vertical', stars: 10 },
+    { full_name: 'example/renamed', previous_names: ['old/papers'], section: 'vertical', stars: 5 },
+    { full_name: 'old/papers', section: 'infra', stars: 1 },
+    { full_name: 'example/history', previous_names: ['old/papers'], recommendation: 'historical-only', stars: 30 },
+    { full_name: 'example/missing', previous_names: ['old/papers'], upstream_state: 'unavailable', stars: 40 },
+  ];
+  assert.deepEqual(search(fixtures, ' OLD/PAPERS ', { mode: 'repos' }).map(row => row.full_name),
+    ['old/papers', 'example/renamed', 'example/related']);
+  assert.equal(search(fixtures, 'old/papers', { mode: 'repos', category: 'vertical' })[0].full_name, 'example/renamed');
+  assert.deepEqual(search(fixtures, 'old/papers', { mode: 'repos', sort: 'stars' }).map(row => row.full_name),
+    ['example/related', 'example/renamed', 'old/papers']);
+});
+
 test('skill install rankings show only measured current skills and respect search and volume filters', () => {
   const fixtures = [
     { name: 'archive', installs: 50, status: 'deprecated' },

@@ -200,6 +200,18 @@ test('repository aliases preserve exact identity precedence, filtering and pagin
   assert.deepEqual(api.received, ['/api/v1/repositories.json']);
 });
 
+test('malformed repository aliases are rejected before metadata is cached', async t => {
+  const api = await serve(t);
+  const row = api.files.get('repositories.json').data[0];
+  for (const previousNames of ['old/name', ['invalid/name/extra'], [123]]) {
+    row.previous_names = previousNames;
+    await assert.rejects(api.client.repositories('old/name'), { code: 'invalid_json' });
+  }
+  row.previous_names = ['old/name'];
+  assert.equal((await api.client.repositories('old/name')).data[0].repository_id, 101);
+  assert.equal(api.received.length, 4);
+});
+
 test('invalid inputs and cross-origin or traversal resource URLs fail without unsafe fetches', async t => {
   assert.equal(API_BASE, 'https://findscripter.github.io/everything-skills/api/v1/');
   for (const value of ['https://user:secret@example.com/api/', 'http://example.com/api/', 'file:///tmp/api/', 'https://example.com/api/?q=a', 'https://example.com/api/#x', 'https://example.com/api/?', 'https://example.com/api/#', 'https://example.com/api/../other/']) assert.throws(() => normalizeApiBase(value));

@@ -1,5 +1,5 @@
 // Shared skill retrieval and composition. No filesystem, network or skill execution.
-import { rankedResult, compareResults } from './skill-ranking.mjs';
+import { rankedResult, compareResults, repositoryIdentityMatch } from './skill-ranking.mjs';
 
 function tokenize(value) {
   // Keep contiguous CJK phrases and their bigrams so short user wording
@@ -50,6 +50,13 @@ export function searchRows(rows, query, limit = 10, { includeDeprecated = false 
     .filter(item => item.score > 0 || item.recommendation)
     .sort(compareResults)
     .slice(0, limit);
+}
+
+export function searchRepositories(rows, query) {
+  return searchRows(rows.map(row => ({ name: row.full_name,
+    description: [row.summary, row.summary_zh, ...(row.previous_names || [])].filter(Boolean).join(' '), original: row })), query, rows.length)
+    .sort((a, b) => repositoryIdentityMatch(b.row.original, query) - repositoryIdentityMatch(a.row.original, query))
+    .map(({ row }) => row.original);
 }
 
 export function composePlan(catalog, query, limit = 3) {

@@ -88,6 +88,12 @@ test('real library → static HTTP files → SDK and packed CLI works without a 
   if (process.platform === 'win32') args.unshift(process.env.npm_execpath || path.join(path.dirname(process.execPath), 'node_modules/npm/bin/npm-cli.js'));
   const result = await exec(npm, args, { cwd: consumer, timeout: 60000 });
   assert.equal(JSON.parse(result.stdout).data[0].name, 'api-design-reviewer');
+  const repositoryArgs = [...args];
+  repositoryArgs.splice(repositoryArgs.indexOf('search'), 2, 'repo', 'oila-gmbh/skill-bill');
+  const repositoryResult = await exec(npm, repositoryArgs, { cwd: consumer, timeout: 60000 });
+  const repositoryMatch = JSON.parse(repositoryResult.stdout).data[0];
+  assert.equal(repositoryMatch.full_name, 'Sermilion/SkillBill');
+  assert.equal(repositoryMatch.repository_id, 1183084383);
   assert.deepEqual(await readdir(consumer), []);
   assert.ok(received.every(url => !url.includes('?')), 'No pretend dynamic query API');
 });
