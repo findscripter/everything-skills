@@ -19,6 +19,7 @@ import argparse
 import csv
 import io
 import json
+import math
 import sys
 from dataclasses import dataclass
 from typing import List, Dict, Any, Optional
@@ -100,8 +101,11 @@ def get_nested(obj: Dict, path: str) -> Any:
 def apply_filter(records: List[Dict], filter_expr: str) -> List[Dict]:
     """Filter records by field=value expression."""
     if "=" not in filter_expr:
-        return records
+        raise ValueError("Filter must use field=value")
     field_path, value = filter_expr.split("=", 1)
+    field_path, value = field_path.strip(), value.strip()
+    if not value or any(not part for part in field_path.split(".")):
+        raise ValueError("Filter needs a nonempty field path and value")
     result = []
     for rec in records:
         rec_val = get_nested(rec, field_path)
@@ -126,18 +130,24 @@ def apply_select(records: List[Dict], fields: str) -> List[Dict]:
 
 
 def apply_sort(records: List[Dict], sort_field: str, reverse: bool = False) -> List[Dict]:
-    """Sort records by a field."""
-    def sort_key(rec):
+    """Sort numbers, then text; absent/null values always remain last."""
+    numeric, textual, missing = [], [], []
+    for rec in records:
         val = get_nested(rec, sort_field)
         if val is None:
-            return ""
-        if isinstance(val, (int, float)):
-            return val
+            missing.append(rec)
+            continue
         try:
-            return float(val)
+            number = float(val)
         except (ValueError, TypeError):
-            return str(val).lower()
-    return sorted(records, key=sort_key, reverse=reverse)
+            number = None
+        if number is not None and math.isfinite(number) and not isinstance(val, bool):
+            numeric.append((number, rec))
+        else:
+            textual.append((str(val).lower(), rec))
+    return ([rec for _, rec in sorted(numeric, key=lambda pair: pair[0], reverse=reverse)]
+            + [rec for _, rec in sorted(textual, key=lambda pair: pair[0], reverse=reverse)]
+            + missing)
 
 
 def apply_group_by(records: List[Dict], field: str) -> Dict[str, int]:
@@ -177,7 +187,7 @@ def format_table(records: List[Dict]) -> str:
     if not records:
         return "(no records)"
 
-    headers = list(records[0].keys())
+    headers = list(dict.fromkeys(key for rec in records for key in rec))
     # Calculate column widths
     widths = {h: len(h) for h in headers}
     for rec in records:
@@ -210,7 +220,7 @@ def format_csv_output(records: List[Dict]) -> str:
     if not records:
         return ""
     output = io.StringIO()
-    writer = csv.DictWriter(output, fieldnames=records[0].keys())
+    writer = csv.DictWriter(output, fieldnames=list(dict.fromkeys(key for rec in records for key in rec)), lineterminator="\n")
     writer.writeheader()
     writer.writerows(records)
     return output.getvalue()
@@ -260,7 +270,10 @@ Examples:
 
     # Apply operations in order
     if args.filter:
-        records = apply_filter(records, args.filter)
+        try:
+            records = apply_filter(records, args.filter)
+        except ValueError as error:
+            parser.error(str(error))
 
     if args.sort:
         records = apply_sort(records, args.sort, args.reverse)

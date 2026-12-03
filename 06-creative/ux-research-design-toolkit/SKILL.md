@@ -62,7 +62,7 @@ python3 scripts/persona_generator.py --input users.json
 python3 scripts/persona_generator.py --input users.json json
 ```
 
-演示必须显式运行 `python3 scripts/persona_generator.py --sample json`；无输入、空数组、损坏 JSON 或字段类型错误会停止。脚本将姓名、原型、心理动机、目标、情境和设计启示列入 `inferred_fields`，它们是待验证的启发式建议；`quote` 在没有真实访谈时为 `null`，痛点只来自输入。`confidence_level` 仅按样本量分档，不是统计置信度。
+演示必须显式运行 `python3 scripts/persona_generator.py --sample json`；无输入、空数组、损坏 JSON、字段类型错误，或缺少使用频率/功能列表/设备/使用场景时会停止，不以默认行为替代观察。脚本将姓名、原型、心理动机、目标、情境和设计启示列入 `inferred_fields`，它们是待验证的启发式建议；`quote` 在没有真实访谈时为 `null`，痛点只来自输入。`confidence_level` 仅按样本量分档，不是统计置信度。
 
 3. 逐项校验生成结果：原型是否匹配数据模式 / 人口属性是否源自真实数据 / 目标是否具体可执行 / 挫败点是否带频次计数 / 设计启示是否能让设计师直接落地。
 4. 验证画像：拿给 3-5 名真实用户问"这像你吗？"；与客服工单交叉核对；与分析数据复核。

@@ -549,6 +549,9 @@ def validate_user_data(data):
     for index, row in enumerate(data):
         if not isinstance(row, dict) or not isinstance(row.get("user_id"), str) or not row["user_id"].strip():
             raise ValueError(f"Record {index} needs a nonempty user_id")
+        for key in ["usage_frequency", "features_used", "primary_device", "usage_context"]:
+            if key not in row:
+                raise ValueError(f"Record {index} needs observed {key}; missing research cannot be replaced with defaults")
         if row["user_id"] in ids:
             raise ValueError(f"Duplicate user_id: {row['user_id']}")
         ids.add(row["user_id"])
