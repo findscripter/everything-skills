@@ -72,3 +72,7 @@ deliberately does not implement full YAML alias/merge semantics.
 The inline matrix program explicitly emits UTF-8 with newline translation off.
 A real Python `csv.reader` round-trip verifies quoted references containing
 commas and CRLF, alongside the existing review-state and duplicate-ID checks.
+
+## Published regression checkpoints
+
+The release history retains `73d4651` (whole-entry resource omission), `7839efb` (missing UI program), `328240f` (hidden declarations and CSV reference preservation), and `2b4856b` (Windows relative paths and case-varied script directory spellings). These commit IDs belong to the published release branch and remain reachable after merge. Each corresponds to the targeted failure described above; the final suite validates the repaired behavior.
