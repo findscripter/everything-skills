@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { apiBase } from '../cli/everything-skills.mjs';
 import { createClient } from '../client/skills-client.mjs';
+import { selectionCommands } from '../site/online.mjs';
 
 const exec = promisify(execFile);
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -20,6 +21,50 @@ function skill(name, content) {
   return { name, title: name, description: name, status: 'stable', vol: '00-meta', path: `00-meta/${name}/SKILL.md`, tags: [], triggers: [], content,
     sha256: createHash('sha256').update(content).digest('hex'), resources: [], source: { declared_license: 'MIT' } };
 }
+
+async function runFollowup(command, options) {
+  assert.ok(command.startsWith('everything-skills '));
+  const powershell = process.platform === 'win32';
+  const quote = value => `'${value.replace(/'/g, powershell ? "''" : "'\\''")}'`;
+  const invocation = `${quote(process.execPath)} ${quote(client)} ${command.slice('everything-skills '.length)}`;
+  return powershell
+    ? exec('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', `& ${invocation}; exit $LASTEXITCODE`], { windowsHide: true, ...options })
+    : exec('/bin/sh', ['-c', `exec ${invocation}`], options);
+}
+
+test('compose and copied website commands keep the selected API base through the real shell', async t => {
+  const prefixes = ['/default/api/v1/', '/chosen/api/v1/', "/quote'and$ES_COMMAND_LITERAL;scope(api)/api/v1/"];
+  const received = [];
+  const server = http.createServer((request, response) => {
+    received.push(request.url);
+    const pathname = new URL(request.url, 'http://localhost').pathname;
+    const prefix = prefixes.find(value => pathname.startsWith(value));
+    if (!prefix) { response.writeHead(404); response.end(); return; }
+    const row = skill('alpha', `# Instructions from ${prefix}\n`);
+    const data = pathname === `${prefix}index.json`
+      ? { skills: [(({ content, ...value }) => value)(row)], graph: { edges: [] }, workflows: [] }
+      : pathname === `${prefix}skills/alpha.json` ? row : null;
+    if (!data) { response.writeHead(404); response.end(); return; }
+    response.setHeader('content-type', 'application/json'); response.end(JSON.stringify(envelope(data)));
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => { server.closeAllConnections(); server.close(resolve); }));
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const env = { ...process.env, EVERYTHING_SKILLS_API_URL: origin + prefixes[0], ES_COMMAND_LITERAL: 'MUST_NOT_EXPAND' };
+  for (const prefix of prefixes.slice(1)) {
+    const base = origin + prefix;
+    const { stdout } = await exec(process.execPath, [client, 'compose', 'alpha', '--api-base', base], { env });
+    const followup = stdout.match(/^Read selected skills: (everything-skills .+)$/m)?.[1];
+    assert.ok(followup);
+    const result = JSON.parse((await runFollowup(followup, { env })).stdout);
+    assert.equal(result.data[0].content, `# Instructions from ${prefix}\n`);
+    const copied = selectionCommands(['alpha'], base, process.platform === 'win32' ? 'powershell' : 'posix');
+    assert.equal((await (await fetch(copied.api)).json()).data.content, result.data[0].content);
+    const copiedInvocation = copied.cli.slice(copied.cli.indexOf('everything-skills '));
+    assert.equal(JSON.parse((await runFollowup(copiedInvocation, { env })).stdout).data[0].content, result.data[0].content);
+  }
+  assert.ok(received.every(url => !url.startsWith(prefixes[0]) && !url.includes('MUST_NOT_EXPAND')));
+});
 
 test('standalone and existing CLI use only static files from an empty consumer directory', async t => {
   const received = [];
@@ -103,21 +148,21 @@ test('large composition follow-up commands read every skill within the bundle li
   t.after(() => { assert.equal(path.dirname(cwd), path.resolve(os.tmpdir())); return rm(cwd, { recursive: true, force: true }); });
   const env = { ...process.env, EVERYTHING_SKILLS_API_URL: baseUrl };
   const composed = await exec(process.execPath, [client, 'compose', ids[0], '--limit', '50'], { cwd, env });
-  const commands = [...composed.stdout.matchAll(/^Read selected skills: everything-skills (bundle .+)$/gm)].map(match => match[1].trim().split(' '));
+  const commands = [...composed.stdout.matchAll(/^Read selected skills: (everything-skills .+)$/gm)].map(match => match[1]);
   assert.ok(commands.length, 'The CLI must print follow-up retrieval commands.');
   const read = [];
   for (const command of commands) {
     // Execute the suggested command rather than merely counting IDs in its text.
-    const { stdout } = await exec(process.execPath, [client, ...command], { cwd, env });
+    const { stdout } = await runFollowup(command, { cwd, env });
     const result = JSON.parse(stdout);
     assert.deepEqual(result.meta, meta);
+    assert.ok(result.data.length >= 1 && result.data.length <= 10);
     for (const row of result.data) {
       assert.equal(row.content, rows.find(original => original.name === row.name).content);
       read.push(row.name);
     }
   }
   assert.deepEqual(read, ids);
-  assert.ok(commands.every(command => command.length > 1 && command.length <= 11));
   assert.deepEqual(await readdir(cwd), []);
 
   const sdk = createClient({ baseUrl });
