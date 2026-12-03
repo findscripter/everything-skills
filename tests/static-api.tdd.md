@@ -59,3 +59,14 @@ A directory-link invocation reproduced the same empty output locally before the
 fix. Entry-point detection now compares real paths. The linked invocation and
 packed-client integration pass locally; the Linux npm execution remains a
 required check on the new PR head. The Arch source pin must include this fix.
+
+## Cold GitHub metadata request
+
+Public validation measured one successful gzip index request at 16.214 seconds,
+while the published client's 15-second deadline aborted its first search. A
+real local HTTP fixture delaying a valid metadata response for 16.1 seconds
+reproduces that timeout. The default is now 30 seconds; explicit shorter limits
+and cancellation still have their original negative tests. The 0.1.1 client
+uses the revised default, and the original 0.1.0 download is retained byte for
+byte with a recorded checksum. This is a bounded network allowance, not a
+guarantee of GitHub or client-network availability.
