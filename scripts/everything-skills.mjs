@@ -4,9 +4,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadSkillRepos } from './load-skill-repos.mjs';
-import { rankedResult, compareResults } from './skill-ranking.mjs';
+import { searchRows, composePlan } from './skill-query.mjs';
+export { searchRows } from './skill-query.mjs';
 
-const BOOLEAN_OPTIONS = new Set(['json', 'include-deprecated', 'help']);
+const BOOLEAN_OPTIONS = new Set(['json', 'include-deprecated', 'help', 'remote']);
 
 function parseArgs(argv) {
   const out = { _: [] };
@@ -95,87 +96,14 @@ function loadWorkflows(root, rows) {
 }
 
 function compose(root, query, limit) {
-  if (!query.trim()) throw new Error('compose 需要任务、技能名或工作流 id');
   const index = loadIndex(root);
-  const rows = index.filter(row => row.status !== 'deprecated');
-  const recipes = loadWorkflows(root, rows);
-  const normalized = query.trim().toLocaleLowerCase();
-  let recipe = recipes.find(item => item.id === normalized || item.triggers.some(trigger => trigger.toLocaleLowerCase() === normalized));
-  const main = rows.find(row => row.name === query) || searchRows(rows, query, 1)[0]?.row;
-  recipe ||= recipes.find(item => item.steps[0].skill === main?.name);
-  if (recipe) {
-    const { steps, ...metadata } = recipe;
-    return { kind: 'workflow', execution: 'plan-only', ordered: true, query, root: fs.realpathSync(root), recipe: metadata,
-      steps: steps.map(step => ({ ...step, skill: skillLocation(root, rows.find(row => row.name === step.skill)) })) };
-  }
-  if (!main) throw new Error(`没有匹配的主技能: ${query}`);
-  const graph = readJson(path.join(root, 'INDEX', 'graph.json'));
-  if (!Array.isArray(graph.edges)) throw new Error('graph.edges 须为数组');
-  const neighbors = type => {
-    const names = new Set(graph.edges.filter(edge => edge.type === type && (edge.from === main.name || (type === 'combines_with' && edge.to === main.name)))
-      .map(edge => edge.from === main.name ? edge.to : edge.from).filter(name => name !== main.name));
-    for (const name of names) if (!index.some(row => row.name === name)) throw new Error(`图谱引用未知技能: ${name}`);
-    const matches = rows.filter(row => names.has(row.name)).sort((a, b) => a.name.localeCompare(b.name));
-    return (type === 'combines_with' ? matches.slice(0, limit) : matches).map(row => skillLocation(root, row));
-  };
-  return { kind: 'suggestions', execution: 'plan-only', ordered: false, query, root: fs.realpathSync(root), main: skillLocation(root, main),
-    prerequisites: neighbors('requires'), combinations: neighbors('combines_with'),
-    limits: ['组合边是搭配建议，不声明执行顺序或输入输出兼容性。', 'requires 是前置技能声明，不是系统软件包依赖。', '执行前阅读技能正文、工具依赖与质量状态；本命令不执行步骤。'] };
-}
-
-function tokenize(value) {
-  // Keep contiguous CJK phrases and their bigrams so short user wording
-  // still matches a skill that uses a nearby synonym or inflection.
-  const tokens = [];
-  for (const part of String(value || '').toLocaleLowerCase().match(/[a-z0-9][a-z0-9_+.#-]*|[\u3400-\u9fff]+/g) || []) {
-    tokens.push(part);
-    if (/^[\u3400-\u9fff]+$/.test(part)) {
-      for (let i = 0; i + 1 < part.length; i += 1) tokens.push(part.slice(i, i + 2));
-    }
-  }
-  return tokens;
-}
-
-function fields(row) {
-  return [row.name, row.title, row.domain, row.vol, ...(row.tags || []), ...(row.triggers || []), row.description].filter(Boolean).join(' ');
-}
-
-function score(row, queryTokens) {
-  const name = tokenize(row.name).join(' ');
-  const title = tokenize(row.title).join(' ');
-  const domain = tokenize(row.domain).join(' ');
-  const tags = tokenize((row.tags || []).join(' ')).join(' ');
-  const triggers = tokenize((row.triggers || []).join(' ')).join(' ');
-  const desc = tokenize(row.description).join(' ');
-  let value = 0;
-  for (const token of queryTokens) {
-    if (name.includes(token)) value += 10;
-    if (title.includes(token)) value += 8;
-    if (domain.includes(token)) value += 6;
-    if (tags.includes(token)) value += 4;
-    // Explicit triggers are the strongest signal: they represent phrases
-    // written for retrieval, while names/titles often contain broad terms.
-    if (triggers.includes(token)) value += 12;
-    if (desc.includes(token)) value += 2;
-  }
-  return value;
-}
-
-export function searchRows(rows, query, limit = 10, { includeDeprecated = false } = {}) {
-  const queryTokens = tokenize(query);
-  if (!queryTokens.length) return [];
-  const normalizedQuery = String(query).trim().toLocaleLowerCase();
-  return rows.filter(row => includeDeprecated || row.status !== 'deprecated').map(row => {
-    let value = score(row, queryTokens);
-    // An authored trigger phrase is stronger evidence than a broad token
-    // match (for example, "React" in ReactFlow). Give exact trigger phrases
-    // a small deterministic boost for task-oriented queries.
-    if ((row.triggers || []).some(trigger => String(trigger).trim().toLocaleLowerCase() === normalizedQuery)) value += 24;
-    return rankedResult(row, value, query);
-  })
-    .filter(item => item.score > 0 || item.recommendation)
-    .sort(compareResults)
-    .slice(0, limit);
+  const plan = composePlan({ rows: index, workflows: loadWorkflows(root, index.filter(row => row.status !== 'deprecated')),
+    get graph() { return readJson(path.join(root, 'INDEX', 'graph.json')); } }, query, limit);
+  if (plan.kind === 'workflow') return { ...plan, root: fs.realpathSync(root),
+    steps: plan.steps.map(step => ({ ...step, skill: skillLocation(root, step.skill) })) };
+  return { ...plan, root: fs.realpathSync(root), main: skillLocation(root, plan.main),
+    prerequisites: plan.prerequisites.map(row => skillLocation(root, row)),
+    combinations: plan.combinations.map(row => skillLocation(root, row)) };
 }
 
 function printRows(results, json, { showScore = true } = {}) {
@@ -208,6 +136,7 @@ function commandHelp() {
   console.log('  repo <owner/name> [--json]              查看仓库索引');
   console.log('  eval [文件] [--top-k N] [--json]        运行检索评测集');
   console.log('  --root <目录> 指定索引根目录；系统入口默认使用自身安装目录。');
+  console.log('  --remote 使用在线 API；支持 --api-base <HTTPS地址>，不读取或安装本地技能库。');
   console.log('  search / list / show 默认排除 deprecated；--include-deprecated 显式查看历史技能。');
 }
 
@@ -230,6 +159,11 @@ function runEval(root, file, topK = 5) {
 export async function main(argv = process.argv.slice(2)) {
   const args = parseArgs(argv);
   const command = args._[0];
+  if (args.remote !== undefined && args.remote !== true) throw new Error('--remote 是无参数开关');
+  if (args.remote) {
+    const remoteArgs = argv.filter((arg, index) => arg !== '--remote' && !arg.startsWith('--remote=') && arg !== '--root' && !arg.startsWith('--root=') && argv[index - 1] !== '--root');
+    return (await import('../cli/everything-skills.mjs')).mainRemote(remoteArgs);
+  }
   const root = rootFrom(args);
   if (!command || command === 'help' || command === '--help') { commandHelp(); return 0; }
   const json = Boolean(args.json);

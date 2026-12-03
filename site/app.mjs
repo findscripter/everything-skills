@@ -1,8 +1,10 @@
 import { search, taskComparisons, searchComparisons, popularSkills, popularRepositories, githubPath, commands } from './search.mjs';
+import { createOnlineControls } from './online.mjs';
 
 const $ = selector => document.querySelector(selector);
 const state = new URLSearchParams(location.search);
 let lang = state.get('lang') === 'zh' ? 'zh' : 'en';
+const online = createOnlineControls();
 const modes = ['skills', 'tasks', 'repos'];
 let mode = modes.includes(state.get('kind')) ? state.get('kind') : 'skills';
 let category = mode === 'tasks' ? '' : state.get('filter') || '';
@@ -18,7 +20,7 @@ const words = {
   en: {
     pageTitle: 'Everything Skills — Find agent skills',
     heroTitle: 'Find the right agent skill',
-    heroDescription: 'Search by task or skill name. Compare recommendations before you install.',
+    heroDescription: 'Search by task or skill name. Compare recommendations and read selected skills online.',
     activeSkills: 'current skills', repositories: 'indexed repositories',
     navSearch: 'Search', navRankings: 'Rankings', navExamples: 'Guides',
     guidesLabel: 'TRY A TASK', guidesTitle: 'Start with a clear deliverable.',
@@ -53,7 +55,7 @@ const words = {
   zh: {
     pageTitle: 'Everything Skills · 技能检索',
     heroTitle: '按任务找技能',
-    heroDescription: '按任务或技能名搜索，比较同类技能，再选择如何安装。',
+    heroDescription: '按任务或技能名搜索，比较同类技能，再按需在线读取。',
     activeSkills: '现行技能', repositories: '外部仓库记录',
     navSearch: '检索', navRankings: '榜单', navExamples: '任务指南',
     guidesLabel: '从一个任务开始', guidesTitle: '先确定你要交付什么。',
@@ -229,6 +231,7 @@ function renderLeaderboard() {
 }
 
 function translate() {
+  online.setLanguage(lang);
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   document.title = w().pageTitle;
   for (const el of document.querySelectorAll('[data-i18n]')) {
@@ -317,6 +320,7 @@ function card(row) {
       $('#install-dialog').showModal();
     });
     actions.append(install);
+    online.addSkillActions(actions, row);
   }
   article.append(actions);
   return article;
@@ -336,6 +340,9 @@ function comparisonCard(group) {
     heading.append(element('span', entry.rank === 1 ? 'volume-pill first-choice' : 'volume-pill',
       entry.rank === 1 ? w().firstChoice : w().alternative), link(entry.name, githubPath(entry.path)));
     item.append(heading, element('p', '', lang === 'zh' ? entry.reason : entry.reason_en));
+    const actions = element('div', 'online-card-actions');
+    online.addSkillActions(actions, entry);
+    item.append(actions);
     entries.append(item);
   }
   const title = element('h3');

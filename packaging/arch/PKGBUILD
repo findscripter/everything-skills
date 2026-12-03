@@ -1,7 +1,7 @@
 # Unreleased integration snapshot; update the immutable pin for each package.
 pkgname=everything-skills
-_commit=71aed2643e414ba0533103a978164fd2ceed3fda
-pkgver=0.0.0.r20261112.g71aed26
+_commit=b20b9ee71af43ef0eea38d0168912989be506e21
+pkgver=0.0.0.r20261203.gb20b9ee
 pkgrel=1
 pkgdesc='Local agent skill discovery, composition plans and complete skill resources'
 arch=('any')
@@ -20,11 +20,13 @@ check() {
 package() {
   cd "$srcdir/everything-skills"
   local runtime="$pkgdir/usr/share/everything-skills"
-  install -d "$runtime" "$runtime/scripts" "$runtime/INDEX" "$runtime/data" "$pkgdir/usr/bin"
+  install -d "$runtime" "$runtime/scripts" "$runtime/cli" "$runtime/client" "$runtime/INDEX" "$runtime/data" "$pkgdir/usr/bin"
   install -Dm755 bin/everything-skills.mjs "$runtime/bin/everything-skills.mjs"
   # Use the declared system runtime, not a project's unrelated mise Node.
   sed -i '1c#!/usr/bin/node' "$runtime/bin/everything-skills.mjs"
-  install -m644 scripts/everything-skills.mjs scripts/load-skill-repos.mjs scripts/skill-ranking.mjs "$runtime/scripts/"
+  install -m644 scripts/everything-skills.mjs scripts/skill-query.mjs scripts/load-skill-repos.mjs scripts/skill-ranking.mjs "$runtime/scripts/"
+  install -m644 cli/everything-skills.mjs cli/LICENSE "$runtime/cli/"
+  install -m644 client/skills-client.mjs "$runtime/client/"
   install -m644 INDEX/search.json INDEX/graph.json INDEX/quality.json INDEX/sources.md INDEX/task-rankings.md "$runtime/INDEX/"
   install -m644 data/skill-repos*.jsonl data/workflows.json data/search-eval.json data/skill-provenance.json data/skill-resources.json data/skill-rankings.json data/skill-ranking-review.json "$runtime/data/"
   local directory

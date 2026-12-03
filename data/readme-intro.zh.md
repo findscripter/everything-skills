@@ -115,6 +115,17 @@ node bin/everything-skills.mjs show api-design-reviewer --json
 
 `compose` 返回有序的已登记案例配方或无序搭配建议，不执行步骤；`show` 返回正文、绝对路径和资源目录。[目录导航技能](00-meta/everything-skills-catalog/SKILL.md) 说明如何按阶段使用。可选系统包、客户端接入、依赖与限制见 [Arch/Omarchy 接入说明](docs/omarchy.md)；该包尚未进入 Omarchy 软件仓库。
 
+### GitHub 托管的 API 与轻量 CLI
+
+在[网页上按需使用技能](https://findscripter.github.io/everything-skills/?lang=zh#online)，或查看 [API / CLI 接入指南](https://findscripter.github.io/everything-skills/developers/?lang=zh)。按任务检索、读取所选技能和组合方案，无需克隆整库。
+
+```bash
+curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills search "做PPT" --json
+```
+
+Actions 生成静态文件并发布到 Pages。SDK 和轻量 CLI 在客户端检索元数据，从固定 Git 提交按需获取正文；`npx` 只缓存小客户端，不下载技能整库。每项保留来源许可与资源链接，由你的 Agent 在自己的环境中使用。无需外部服务器。[接口与发布说明](docs/online-api.md)；外部仓库仍只提供元数据和来源链接。
+
 ## 3. 按领域继续探索
 
 | 卷 | 适用任务 |
