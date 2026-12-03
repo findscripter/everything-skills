@@ -15,6 +15,7 @@ const sha256 = value => createHash('sha256').update(value).digest('hex');
 const requiredHelpers = {
   '10-platform/google-workspace-cli-admin': ['scripts/output_analyzer.py'],
   '06-creative/ux-research-design-toolkit': ['scripts/persona_generator.py'],
+  '05-business/buyer-persona-builder': ['scripts/persona_generator.py'],
 };
 
 function assertRequiredHelpers(manifest) {
@@ -105,6 +106,7 @@ test('persona helper uses supplied research data rather than an implicit bundled
   assert.equal(persona.archetype, 'mobile_first');
   assert.equal(persona.demographics.age_range, '45+');
   assert.deepEqual(persona.frustrations, ['missed calls']);
+  assert.deepEqual(persona.observed_pain_points, [{ pain_point: 'missed calls', users: 2, sample_size: 2 }]);
   assert.equal(persona.quote, null);
   assert.equal(persona.data_points.demo_mode, false);
   fs.writeFileSync(path.join(run.sandbox, 'users.json'), JSON.stringify(rows));
@@ -122,6 +124,27 @@ test('persona helper uses supplied research data rather than an implicit bundled
     assert.equal(invalid.stdout, '');
   }
   assert.notEqual(run(script).status, 0, 'No-input invocation must request research data');
+});
+
+test('buyer persona helper is independently packaged and reads actual customer observations', t => {
+  const run = pythonHarness(t);
+  const script = '05-business/buyer-persona-builder/scripts/persona_generator.py';
+  const rows = [
+    { user_id: 'buyer-1', age: 32, usage_frequency: 'daily', features_used: ['reports'], primary_device: 'desktop', usage_context: 'work', tech_proficiency: 7, pain_points: ['approval delays', 'approval delays'] },
+    { user_id: 'buyer-2', age: 36, usage_frequency: 'daily', features_used: ['reports'], primary_device: 'desktop', usage_context: 'work', tech_proficiency: 6, pain_points: ['approval delays'] },
+  ];
+  fs.writeFileSync(path.join(run.sandbox, 'customers.json'), JSON.stringify(rows));
+  const response = run(script, ['--input', 'customers.json', 'json']);
+  assert.equal(response.status, 0, response.stderr);
+  const persona = JSON.parse(response.stdout);
+  assert.equal(persona.data_points.sample_size, 2);
+  assert.equal(persona.data_points.confidence_level, 'Low');
+  assert.equal(persona.data_points.demo_mode, false);
+  assert.equal(persona.archetype, 'business_user');
+  assert.equal(persona.quote, null);
+  assert.deepEqual(persona.observed_pain_points, [{ pain_point: 'approval delays', users: 2, sample_size: 2 }]);
+  assert.notEqual(run(script, ['--input', '-', 'json'], '[{"user_id":"only-id"}]').status, 0);
+  assert.notEqual(run(script).status, 0);
 });
 
 function fixture(t) {
