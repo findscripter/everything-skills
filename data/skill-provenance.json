@@ -14073,7 +14073,7 @@
     {
       "name": "buyer-persona-builder",
       "local_path": "05-business/buyer-persona-builder/SKILL.md",
-      "local_sha256": "9c321a240a62ce5feaf937b1b24d8693fef2d1701729c9051cbbd44bf32a023c",
+      "local_sha256": "f9e8a65d73b0d07db24013713d791112f5503f4dad3dd0b14ae866c29c473526",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -19380,7 +19380,7 @@
     {
       "name": "ux-research-design-toolkit",
       "local_path": "06-creative/ux-research-design-toolkit/SKILL.md",
-      "local_sha256": "0b350513badb343dcdf834134c3dce787da007a0bd658fc4d06885a1a3d38644",
+      "local_sha256": "e86d309c4c4c94f08c1487af0f4eaa315a566853fb8fdd37a9e848042ef8989b",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -36686,7 +36686,7 @@
     {
       "name": "google-workspace-cli-admin",
       "local_path": "10-platform/google-workspace-cli-admin/SKILL.md",
-      "local_sha256": "8443760cadf685ebfda1b19f0daf57540ff2efa7c1941b44075124ca32e4bc0d",
+      "local_sha256": "f2d8e67f010e96c09bfc49eeb5da1ffb1bea6c79dfb2d41bdeca0f830be92090",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -37915,5 +37915,5 @@
       }
     }
   ],
-  "refreshed_at": "2026-11-15T04:57:26.919Z"
+  "refreshed_at": "2026-12-03T14:14:11.070Z"
 }

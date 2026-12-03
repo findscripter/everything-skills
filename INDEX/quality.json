@@ -3525,9 +3525,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "persona_generator.py",
-            "Read",
-            "Bash"
+            "python3",
+            "scripts/persona_generator.py",
+            "Read"
           ]
         },
         "capabilities": [],
@@ -10394,11 +10394,7 @@
           "tools": [
             "gws",
             "python3",
-            "scripts/gws_doctor.py",
-            "scripts/auth_setup_guide.py",
-            "scripts/workspace_audit.py",
-            "scripts/output_analyzer.py",
-            "scripts/gws_recipe_runner.py"
+            "scripts/output_analyzer.py"
           ]
         },
         "capabilities": [],
@@ -24215,8 +24211,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "persona_generator.py"
+            "python3",
+            "scripts/persona_generator.py"
           ]
         },
         "capabilities": [],
