@@ -9,6 +9,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { apiBase } from '../cli/everything-skills.mjs';
+import { createClient } from '../client/skills-client.mjs';
 
 const exec = promisify(execFile);
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -76,4 +77,68 @@ test('CLI rejects credentials, nonlocal HTTP and malformed or irrelevant options
   for (const value of ['https://user:secret@example.com/api', 'http://example.com/api', 'https://example.com/api?key=x', 'file:///etc/passwd']) assert.throws(() => apiBase(value));
   for (const args of [['show', '../private'], ['bundle', 'a', 'a'], ['show', 'a', '--offset', '2'], ['search', 'a', '--api-base'], ['search', 'a', '--json', '--json']])
     await assert.rejects(exec(process.execPath, [client, ...args]), error => error.code === 1);
+});
+
+
+test('large composition follow-up commands read every skill within the bundle limit', async t => {
+  const ids = ['doc-main', 'doc-required', ...Array.from({ length: 10 }, (_, i) => `doc-companion-${i}`)];
+  const rows = ids.map(name => skill(name, `# ${name}\nInstructions for ${name}.\n`));
+  const graph = { edges: [{ from: ids[0], to: ids[1], type: 'requires' },
+    ...ids.slice(2).map(to => ({ from: ids[0], to, type: 'combines_with' }))] };
+  let publishedMeta = { ...meta };
+  const received = [];
+  const server = http.createServer((req, res) => {
+    received.push(req.url);
+    res.setHeader('content-type', 'application/json');
+    const data = req.url === '/api/v1/index.json'
+      ? { skills: rows.map(({ content, ...row }) => row), graph, workflows: [] }
+      : rows.find(row => req.url === `/api/v1/skills/${row.name}.json`);
+    if (!data) { res.writeHead(404); res.end('{}'); return; }
+    res.end(JSON.stringify({ data, meta: publishedMeta }));
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => { server.close(resolve); server.closeAllConnections(); }));
+  const baseUrl = `http://127.0.0.1:${server.address().port}/api/v1/`;
+  const cwd = await mkdtemp(path.join(os.tmpdir(), 'es-compose-batches-'));
+  t.after(() => { assert.equal(path.dirname(cwd), path.resolve(os.tmpdir())); return rm(cwd, { recursive: true, force: true }); });
+  const env = { ...process.env, EVERYTHING_SKILLS_API_URL: baseUrl };
+  const composed = await exec(process.execPath, [client, 'compose', ids[0], '--limit', '50'], { cwd, env });
+  const commands = [...composed.stdout.matchAll(/^Read selected skills: everything-skills (bundle .+)$/gm)].map(match => match[1].trim().split(' '));
+  assert.ok(commands.length, 'The CLI must print follow-up retrieval commands.');
+  const read = [];
+  for (const command of commands) {
+    // Execute the suggested command rather than merely counting IDs in its text.
+    const { stdout } = await exec(process.execPath, [client, ...command], { cwd, env });
+    const result = JSON.parse(stdout);
+    assert.deepEqual(result.meta, meta);
+    for (const row of result.data) {
+      assert.equal(row.content, rows.find(original => original.name === row.name).content);
+      read.push(row.name);
+    }
+  }
+  assert.deepEqual(read, ids);
+  assert.ok(commands.every(command => command.length > 1 && command.length <= 11));
+  assert.deepEqual(await readdir(cwd), []);
+
+  const sdk = createClient({ baseUrl });
+  const plan = await sdk.compose(ids[0], { limit: 50 });
+  assert.deepEqual(plan.data.bundle_ids, ids);
+  assert.deepEqual(plan.data.bundle_batches.map(batch => batch.length), [10, 2]);
+  const bodies = [];
+  for (const batch of plan.data.bundle_batches) bodies.push(...(await sdk.bundle(batch)).data);
+  assert.deepEqual(bodies.map(row => row.name), ids);
+  await assert.rejects(sdk.bundle(ids), cause => cause.code === 'invalid_argument');
+  const defaultPlan = await sdk.compose(ids[0]);
+  assert.deepEqual(defaultPlan.data.bundle_batches.flat(), defaultPlan.data.bundle_ids);
+  assert.equal(defaultPlan.data.bundle_batches.length, 1);
+  const controller = new AbortController(); controller.abort();
+  await assert.rejects(sdk.bundle(plan.data.bundle_batches[1], { signal: controller.signal }), cause => cause.code === 'aborted');
+
+  // A deployment between batches must not silently combine different revisions.
+  const pinned = createClient({ baseUrl });
+  const before = await pinned.compose(ids[0], { limit: 50 });
+  await pinned.bundle(before.data.bundle_batches[0]);
+  publishedMeta = { ...meta, revision: 'b'.repeat(64) };
+  await assert.rejects(pinned.bundle(before.data.bundle_batches[1]), cause => cause.code === 'revision_mismatch');
+  assert.ok(received.every(url => !url.includes('?')));
 });
