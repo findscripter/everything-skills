@@ -2,7 +2,7 @@
 
 ## 目标
 
-本项目是一个以 `SKILL.md` 为最小发布单元的 Agent 技能目录。它没有运行时服务，核心质量来自数据契约、索引生成和多语言分支之间的一致性。
+本项目是一个以 `SKILL.md` 为最小发布单元的 Agent 技能目录，同时提供本地检索、插件安装和在线按需读取。GitHub Actions 构建，GitHub Pages 与仓库固定版本文件分发内容；搜索和组合计算在客户端完成，无需外部服务器。核心质量来自数据契约、索引生成和多语言分支之间的一致性。
 
 ## 数据流
 
@@ -63,6 +63,30 @@ data/skill-repos*.jsonl + data/skill-repos.meta.md
 
 案例配方与无向 `combines_with` 声明分别保存顺序契约与搭配关系；`requires` 仍是前置技能声明。配方保留来源、输入输出、验收与教学范围限制，不把示例当全库运行认证。Arch/Omarchy 的安装布局、参数及客户端边界见 [系统接入说明](docs/omarchy.md)。
 
+## GitHub 在线分发
+
+```text
+技能索引 + 现行 SKILL.md + provenance / resource 清单 + workflows.json
+        └── scripts/build-api.mjs → _site/api/v1/
+              ├── manifest.json / index.json / openapi.json
+              ├── skills/<id>.json / .md + 单项资源 JSON
+              ├── workflows/<id>.json / bundles/<id>.json
+              └── repositories.json（外部仓库元数据）
+
+client/skills-client.mjs + scripts/skill-query.mjs / skill-ranking.mjs
+        ├── site/online.mjs → 浏览器按需读取
+        └── cli/everything-skills.mjs → 轻量远程 CLI
+
+scripts/build-site.mjs → API + 网页 + SDK + CLI 压缩包
+        └── GitHub Actions → GitHub Pages
+```
+
+`index.json` 提供元数据、排名、关系图与组合配方，不含技能正文。SDK/CLI 先检索索引，再读取选中的单项或最多十项正文；资源通过各自的 JSON 地址按需获取。预定义配方同时提供方案与正文包，任意任务组合则由共享查询代码计算。静态 HTTP 路径和完整用法见[中文接入文档](docs/online-api.zh.md)与[英文接入文档](docs/online-api.md)。
+
+SDK 将同一客户端实例固定到一个 `revision` / `source_commit`。自选技能包从该索引的固定 Git 提交读取正文并校验 SHA-256，避免部署切换时混用元数据和正文。资源内容以 base64 包装在 JSON 中，不自动执行。API 不发布归档或内部条目；外部目录只分发元数据，不能作为已获得上游正文的证据。
+
+轻量 CLI 由 Pages 分发，`npx` 只缓存程序，检索数据在内存处理，结果写到标准输出。已有本地 CLI 可加 `--remote` 使用相同接口。发布沿用 `.github/workflows/pages.yml`；无需服务器、数据库、SSH 或新增秘密。可用性受 GitHub 网络、缓存与平台限制影响，任务执行仍由调用方 Agent 负责。
+
 ## 常用命令
 
 ```bash
@@ -78,6 +102,9 @@ npm run check:zh
 npm ci
 npm run check:distribution
 npm test
+
+# 生成在线 API、SDK、CLI 包和站点（输出 _site/，不提交）
+npm run build:site
 ```
 
 如果检查失败，先查看输出的生成文件列表，再提交对应的生成物。不要直接编辑 `INDEX/`、`AGENTS.md`、`CLAUDE.md` 或 `GEMINI.md` 来绕过检查。

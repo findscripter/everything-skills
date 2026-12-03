@@ -1,5 +1,7 @@
 # GitHub-hosted skill API, SDK and CLI
 
+**English** · [简体中文](online-api.zh.md)
+
 Everything is built by GitHub Actions and served by GitHub Pages or immutable
 files in this GitHub repository. There is no external server, database, account,
 API key or hosted skill execution.
@@ -33,7 +35,9 @@ curl --fail 'https://findscripter.github.io/everything-skills/api/v1/skills/api-
 curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
 ```
 
-JSON uses `{data, meta}`; `meta` identifies the revision and source commit.
+Data JSON uses `{data, meta}`; `meta` identifies the revision and source commit.
+The OpenAPI document follows the OpenAPI structure. On Windows PowerShell, use
+`curl.exe` if `curl` resolves to the older PowerShell alias.
 Unknown paths return GitHub's normal 404. There are no dynamic `/search?q=...`
 or `/bundles?ids=...` server routes. Use the SDK or CLI for those computations.
 Resources use JSON containers so a browser does not execute an HTML, SVG or
@@ -41,12 +45,22 @@ script helper merely by opening its API URL.
 
 ## Lightweight CLI
 
-Node.js 22+:
+Node.js 22+ and npm; run from any project directory:
 
 ```sh
 npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills show api-design-reviewer --json
 npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills compose api-review --json
 ```
+
+Use `search` to select exact skill IDs, then `show` or `bundle` to read their
+instructions. `compose` returns a plan; retrieve its selected skills separately
+using `bundle` or the returned `bundle_url`. Hand the instructions and your own
+task inputs to your agent, which checks dependencies before execution.
+
+`search` supports `--vol`, `--tag`, `--limit` and `--offset` (up to 50 results per
+page). `repo <query> --json` searches external repository metadata and source links.
 
 The tarball contains only the client, shared query code, package metadata and
 license/docs. `npx` caches that small program, not the library. It reads metadata
@@ -74,7 +88,20 @@ console.log(found.data, selected.data, plan.data);
 ```
 
 Node projects can install the same small tarball and import `createClient` from
-`@findscripter/everything-skills-remote`. Available methods are `search`,
+`@findscripter/everything-skills-remote`:
+
+```sh
+npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz
+```
+
+```js
+import { createClient } from '@findscripter/everything-skills-remote';
+const client = createClient();
+const result = await client.getSkill('api-design-reviewer');
+console.log(result.data.content);
+```
+
+Available methods are `search`,
 `getSkill`, `bundle`, `compose`, `repositories` and `getResource`. All return the
 `{data, meta}` envelope. Override `baseUrl` for a local static preview; no server
 implementation is required. The CLI equivalent is `--api-base`.
@@ -83,6 +110,23 @@ Search/composition shares the local CLI's exact-ID priority and task rankings.
 Defined workflows preserve their explicit handoffs; graph combinations remain
 unordered suggestions. They do not prove tool availability or step compatibility.
 A selection is limited to ten IDs; fetch only the resources you need afterwards.
+
+Inspect the skill's `resources` before choosing a declared relative path. For
+example, read this reference document without running a helper:
+
+```js
+const detail = await client.getSkill('entity-research-dossier');
+const path = 'references/conversation_hook_quality.md';
+if (detail.data.resources.some(resource => resource.path === path)) {
+  const resource = await client.getResource(detail.data.name, path);
+  const bytes = Uint8Array.from(atob(resource.data.content), char => char.charCodeAt(0));
+  console.log(new TextDecoder().decode(bytes));
+}
+```
+
+`getResource` validates the path, size, hash and revision, returning base64 in
+`data.content`. Handle binary files and scripts according to their declared use.
+Browser imports require an HTTPS page with Fetch and Web Crypto available.
 
 ## Versions and validation
 
@@ -98,6 +142,9 @@ HTML pretending to be JSON, validates file hashes and limits source URLs to
 this repository or the selected static base. It never follows arbitrary upstream
 URLs from an external repository entry. Metadata may be cached only in memory
 for a client instance; create a new client to refresh to the newest index.
+If a read fails with `revision_mismatch` during deployment, create a new client
+and repeat the entire group of reads. Each method accepts an optional `signal`
+for cancellation. A network timeout is not an empty search result.
 
 `buildApiSnapshot` verifies active entries against provenance paths/hashes and
 standard YAML declarations. Internal/archived entries are excluded. Resource
@@ -125,9 +172,5 @@ Pages workflow tests and publishes the resulting site on main updates; daily
 catalog additions reach these files through that same workflow. No SSH keys,
 external host, polling timer, service daemon or additional secret is needed.
 GitHub's normal caching, availability and platform limits apply.
-
-中文版：这是纯 GitHub 的静态技能接口。HTTP 可直接读取单项技能、资源与已定义组合；
-任意任务检索、自选多个技能和关系组合由网页、轻量 CLI 或 SDK 在客户端完成。
-客户端只读取元数据与所选正文，不需要下载整个技能仓库，也不会在云端执行工具。
 
 Published older client tarball URLs are preserved with checksum-verified bytes.

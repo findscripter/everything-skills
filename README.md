@@ -24,7 +24,9 @@
 
 Start with a deliverable you can inspect: a diagnosis, a reviewed patch, or a checked report. Use focused agent skills, with inputs, evidence and limits visible.
 
-**[Search skills online](https://findscripter.github.io/everything-skills/)** · **[Try a worked example](examples/README.md)** · [Full catalog](INDEX/catalog.md) · [Relationships](INDEX/graph.md)
+**[Search skills online](https://findscripter.github.io/everything-skills/)** · **[API / CLI / SDK](docs/online-api.md)** · **[Try a worked example](examples/README.md)** · [Full catalog](INDEX/catalog.md) · [Relationships](INDEX/graph.md)
+
+Use the library directly from GitHub: search by task, retrieve only the skills you select, and get composition plans through the website, CLI or JavaScript SDK. No repository clone or external server is required.
 
 ## Start with a real result
 
@@ -71,7 +73,22 @@ The command returns a plan. Give your agent the repository, failure and allowed 
 
 Open the skill's `SKILL.md` for its scope, inputs, and required tools. [Worked examples](examples/README.md) include prompts, expected outputs, and verification steps. Follow `requires`, `related`, and `combines_with` for more options.
 
-## 2. Install and try a task
+## 2. Use online or install for your agent
+
+### Read skills on demand from GitHub
+
+[Select skills in the browser](https://findscripter.github.io/everything-skills/#online), or use the lightweight CLI with **Node.js 22+ and npm**:
+
+```sh
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "review a REST API" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+```
+
+Search returns metadata and matching skill IDs. `bundle` retrieves the selected instructions (up to 10 skills) as JSON on stdout; use `show <id>` for one body or `compose api-review --json` for a plan. `npx` caches only the small client. Your agent reads the instructions, checks their requirements and runs the task in its own environment.
+
+For direct HTTP access, read a [single skill](https://findscripter.github.io/everything-skills/api/v1/skills/api-design-reviewer.json) or a [predefined workflow bundle](https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json). GitHub Actions builds these static files and Pages serves them. Task search and custom combinations run in the SDK/CLI; Pages does not process search query parameters. External repository entries expose metadata and source links only.
+
+[Full API / CLI / SDK reference](docs/online-api.md) · [Interactive integration guide](https://findscripter.github.io/everything-skills/developers/) · [Published manifest](https://findscripter.github.io/everything-skills/api/v1/manifest.json)
 
 ### Claude Code
 
@@ -131,17 +148,6 @@ node bin/everything-skills.mjs show api-design-reviewer --json
 ```
 
 `compose` returns an ordered, documented example recipe or unordered combination suggestions; it executes nothing. `show` returns the skill body, absolute path and resource directory. The [catalog navigation skill](00-meta/everything-skills-catalog/SKILL.md) explains staged use. See [Arch/Omarchy integration](docs/omarchy.md) for the optional system package, client setup, dependencies and limits; the package is not yet in Omarchy's repositories.
-
-### GitHub-hosted API and lightweight CLI
-
-[Use skills online](https://findscripter.github.io/everything-skills/#online) or read the [API / CLI guide](https://findscripter.github.io/everything-skills/developers/). Search by task, retrieve selected skills and request composition plans without cloning the library.
-
-```bash
-curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
-```
-
-GitHub Actions builds static files for Pages. The SDK and small CLI search metadata and fetch only selected bodies at a fixed Git commit; `npx` caches the client, not the skill library. Instructions retain source licenses and resource links. Your agent handles execution in its own environment. [Contract and publishing notes](docs/online-api.md).
 
 ## 3. Explore by domain
 
