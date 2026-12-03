@@ -150,10 +150,17 @@ Browser imports require an HTTPS page with Fetch and Web Crypto available.
 A bundle takes its metadata from one index and retrieves bodies from that
 index's fixed Git commit on `raw.githubusercontent.com`. Each body is checked
 against its SHA-256. This avoids mixing old metadata with new instructions while
-Pages is deploying. Development builds without a clean source commit use local
+Pages is deploying. If that raw-file request fails with a network error or times
+out, the client makes one recovery request for the skill's Pages JSON. Recovery
+must match the original index's revision, source commit and body hash; a newer
+deployment is rejected. Hash failures, HTTP errors and caller cancellation do
+not trigger recovery. Development builds without a clean source commit use local
 static files and reject mismatched revisions rather than silently mixing them.
 
-The SDK uses a 30-second default request deadline (configurable up to 60 seconds).
+The SDK and lightweight CLI use a 60-second default deadline for each request.
+SDK callers can choose a shorter deadline with `timeoutMs`; the maximum remains
+60 seconds. A recovery request has its own deadline, so total bundle time can
+exceed one request's deadline.
 It bounds queries, pages and body/resource sizes, rejects
 HTML pretending to be JSON, validates file hashes and limits source URLs to
 this repository or the selected static base. It never follows arbitrary upstream
