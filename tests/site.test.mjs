@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { search, githubPath, commands, popularRepositories, popularSkills, taskComparisons, searchComparisons } from '../site/search.mjs';
 import { searchRows } from '../scripts/everything-skills.mjs';
 import { loadSkillRepos } from '../scripts/load-skill-repos.mjs';
+import * as onlineControls from '../site/online.mjs';
 import { API_BASE, MAX_SELECTED_SKILLS, selectedSkillIds, toggleSkillSelection, readSavedSelection, onlineUrl, safeOnlineUrl, selectionCommands, planSkillIds, fetchOnline, resourcePreview } from '../site/online.mjs';
 
 const rows = JSON.parse(await readFile(new URL('../INDEX/search.json', import.meta.url), 'utf8'));
@@ -400,4 +401,19 @@ test('REST API review guides and Search Console ownership file are published und
   }
   const proof = 'googlee4f871bd0d1a3014.html';
   assert.equal(await published(proof), await readFile(new URL(`../site/${proof}`, import.meta.url), 'utf8'));
+});
+
+
+test('online plans retain every skill and expose readable batches beyond ten IDs', () => {
+  const ids = ['main-skill', 'required-skill', ...Array.from({ length: 10 }, (_, index) => `companion-${index}`)];
+  const plan = { kind: 'suggestions', bundle_ids: ids };
+  assert.deepEqual(planSkillIds(plan), ids);
+  const batches = onlineControls.planSkillBatches(plan);
+  assert.deepEqual(batches.map(batch => batch.length), [10, 2]);
+  assert.deepEqual(batches.flat(), ids);
+  for (const batch of batches) assert.ok(selectionCommands(batch).cli.endsWith(`bundle ${batch.join(' ')}`));
+  const workflow = { kind: 'workflow', steps: ids.map(name => ({ skill: { name } })) };
+  assert.deepEqual(onlineControls.planSkillBatches(workflow), batches);
+  assert.throws(() => planSkillIds({ bundle_ids: ['../bad'] }));
+  assert.throws(() => selectedSkillIds(ids), { code: 'selection' }, 'Manual selections keep their ten-skill limit.');
 });
