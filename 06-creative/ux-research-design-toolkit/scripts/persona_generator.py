@@ -122,6 +122,7 @@ class PersonaGenerator:
         
         # Identify persona archetype
         archetype = self._identify_archetype(patterns)
+        pain_counts = Counter(point for user in user_data for point in dict.fromkeys(user.get('pain_points', [])))
         
         # Generate persona
         persona = {
@@ -133,6 +134,8 @@ class PersonaGenerator:
             'behaviors': self._analyze_behaviors(user_data),
             'needs_and_goals': self._identify_needs(patterns, interview_insights),
             'frustrations': self._extract_frustrations(patterns, interview_insights),
+            'observed_pain_points': [{'pain_point': point, 'users': count, 'sample_size': len(user_data)}
+                                     for point, count in pain_counts.most_common()],
             'scenarios': self._generate_scenarios(archetype, patterns),
             'quote': self._select_quote(interview_insights, archetype),
             'data_points': self._calculate_data_points(user_data),
@@ -506,8 +509,8 @@ class PersonaGenerator:
             output.append(f"  • {goal}")
         
         output.append("\n😤 Frustrations:")
-        for frustration in persona['frustrations'][:3]:
-            output.append(f"  • {frustration}")
+        for observed in persona['observed_pain_points'][:3]:
+            output.append(f"  • {observed['pain_point']} ({observed['users']}/{observed['sample_size']} observed users)")
         
         output.append("\n📊 Behaviors:")
         for pref in persona['behaviors'].get('feature_preferences', [])[:3]:

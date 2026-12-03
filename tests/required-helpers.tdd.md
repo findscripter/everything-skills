@@ -24,3 +24,9 @@ The Workspace command shapes were checked against `googleworkspace/cli` README a
 ## Cross-review follow-up
 
 Additional RED checkpoints `92c4016` and `e2c2c16` reproduce mixed-size sorting failure and missing-behavior persona inputs being accepted. Cross-review also reproduced heterogeneous CSV failure, dropped table fields and an invalid filter silently returning every row. The same real-process regression now verifies numeric/text sorting with missing values last, the union of output columns, malformed-filter rejection and required observed behavior fields. No live service tool is available in this test environment.
+
+## Persona group completion
+
+The same missing-helper defect was confirmed in `buyer-persona-builder`. RED checkpoint `a36afbf` adds this independent required resource and exercises its actual customer file input. The buyer skill now carries its own script and MIT license, without any neighbor-directory dependency. Both persona workflows count observed pain mentions by distinct input users and label heuristic fields. Their examples are generated excerpts from explicitly synthetic two-record inputs; the former fictional quotes and the incorrect 45-user/High example were removed. The 45-record regression verifies Medium and the explicit non-statistical qualifier.
+
+Final targeted suite: 21 passed, no skips. The documented JSON example excerpts are also checked by running their embedded input records through the actual packaged helpers. Asset inventory: 27 registered skills, 176 resources. These checks do not certify customer claims, marketing efficacy, user-study conclusions or external Google operations.

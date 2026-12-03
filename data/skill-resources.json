@@ -922,6 +922,44 @@
       ]
     },
     {
+      "name": "buyer-persona-builder",
+      "skill_path": "05-business/buyer-persona-builder",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "path": "product-team/skills/ux-researcher-designer",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "05-business/buyer-persona-builder/scripts/persona_generator.py",
+          "sha256": "649198547753d0b8acd06e4dc2cc63ae133d09cad289f2723bbf1fa226fd7169",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/scripts/persona_generator.py",
+          "upstream_sha256": "1bf61ff38178e605e5d553262b02e4942a52a18292c88eddb6326f82b57d2b70",
+          "license": "MIT",
+          "license_path": "05-business/buyer-persona-builder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/buyer-persona-builder/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE",
+          "upstream_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "license": "MIT",
+          "license_path": "05-business/buyer-persona-builder/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3 standard library"
+      ],
+      "notes": [
+        "Independent bundle for marketing/customer observation analysis; uses the same reviewed derivative as ux-research-design-toolkit, without cross-directory imports.",
+        "Requires explicit caller input or --sample, rejects missing observed behavior, counts each pain point once per input user and labels inferred fields.",
+        "The sample-size label does not certify buyer representativeness, permission to advertise, or research outcomes."
+      ]
+    },
+    {
       "name": "channel-economics-model",
       "skill_path": "05-business/channel-economics-model",
       "resolution": "bundle",
@@ -1527,7 +1565,7 @@
       "resources": [
         {
           "path": "06-creative/ux-research-design-toolkit/scripts/persona_generator.py",
-          "sha256": "aa05d026574b586f008ea999bd044e0df01b856c0579dd10bea95d894a85c0f7",
+          "sha256": "649198547753d0b8acd06e4dc2cc63ae133d09cad289f2723bbf1fa226fd7169",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/scripts/persona_generator.py",
           "upstream_sha256": "1bf61ff38178e605e5d553262b02e4942a52a18292c88eddb6326f82b57d2b70",
           "license": "MIT",

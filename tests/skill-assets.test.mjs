@@ -118,6 +118,10 @@ test('persona helper uses supplied research data rather than an implicit bundled
   assert.equal(other.status, 0, other.stderr);
   assert.equal(JSON.parse(other.stdout).data_points.sample_size, 1);
   assert.equal(JSON.parse(other.stdout).demographics.age_range, '18-24');
+  const larger = run(script, ['--input', '-', 'json'], JSON.stringify(Array.from({ length: 45 }, (_, index) => ({ ...rows[0], user_id: `sample-${index}` }))));
+  assert.equal(larger.status, 0, larger.stderr);
+  assert.equal(JSON.parse(larger.stdout).data_points.confidence_level, 'Medium');
+  assert.match(JSON.parse(larger.stdout).data_points.confidence_basis, /not statistical confidence/);
   for (const input of ['[]', 'not json', '[{"age":"forty"}]', '[{"user_id":"only-id"}]']) {
     const invalid = run(script, ['--input', '-', 'json'], input);
     assert.notEqual(invalid.status, 0);
@@ -128,7 +132,9 @@ test('persona helper uses supplied research data rather than an implicit bundled
 
 test('buyer persona helper is independently packaged and reads actual customer observations', t => {
   const run = pythonHarness(t);
-  const script = '05-business/buyer-persona-builder/scripts/persona_generator.py';
+  const installed = path.join(run.sandbox, 'buyer-installed');
+  fs.cpSync(path.resolve(import.meta.dirname, '../05-business/buyer-persona-builder'), installed, { recursive: true });
+  const script = path.join(installed, 'scripts/persona_generator.py');
   const rows = [
     { user_id: 'buyer-1', age: 32, usage_frequency: 'daily', features_used: ['reports'], primary_device: 'desktop', usage_context: 'work', tech_proficiency: 7, pain_points: ['approval delays', 'approval delays'] },
     { user_id: 'buyer-2', age: 36, usage_frequency: 'daily', features_used: ['reports'], primary_device: 'desktop', usage_context: 'work', tech_proficiency: 6, pain_points: ['approval delays'] },
@@ -145,6 +151,19 @@ test('buyer persona helper is independently packaged and reads actual customer o
   assert.deepEqual(persona.observed_pain_points, [{ pain_point: 'approval delays', users: 2, sample_size: 2 }]);
   assert.notEqual(run(script, ['--input', '-', 'json'], '[{"user_id":"only-id"}]').status, 0);
   assert.notEqual(run(script).status, 0);
+});
+
+test('documented persona example excerpts match their explicit input records', t => {
+  const run = pythonHarness(t);
+  for (const directory of ['06-creative/ux-research-design-toolkit', '05-business/buyer-persona-builder']) {
+    const body = fs.readFileSync(path.resolve(import.meta.dirname, '..', directory, 'SKILL.md'), 'utf8');
+    const section = body.split('## 示例\n')[1].split('## 注意事项\n')[0];
+    const [input, excerpt] = [...section.matchAll(/```json\n([\s\S]*?)\n```/g)].map(match => JSON.parse(match[1]));
+    const response = run(`${directory}/scripts/persona_generator.py`, ['--input', '-', 'json'], JSON.stringify(input));
+    assert.equal(response.status, 0, response.stderr);
+    const actual = JSON.parse(response.stdout);
+    for (const key of Object.keys(excerpt)) assert.deepEqual(actual[key], excerpt[key], `${directory}: ${key}`);
+  }
 });
 
 function fixture(t) {
