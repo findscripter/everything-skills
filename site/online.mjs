@@ -1,6 +1,6 @@
 import { createClient, API_BASE } from '../client/skills-client.mjs';
 export { API_BASE };
-export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz';
+export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz';
 export const MAX_SELECTED_SKILLS = 10;
 const SELECTION_KEY = 'everything-skills:selected-v1';
 
@@ -54,7 +54,13 @@ export function selectionCommands(ids) {
 
 export function planSkillIds(plan) {
   const ids = plan?.bundle_ids || (plan?.kind === 'workflow' && Array.isArray(plan.steps) ? plan.steps.map(step => step.skill?.name) : []);
-  return selectedSkillIds([...new Set(ids)]);
+  if (!Array.isArray(ids) || !ids.length || !ids.every(skillId)) fail('invalid_id');
+  return [...new Set(ids)];
+}
+
+export function planSkillBatches(plan) {
+  const ids = planSkillIds(plan);
+  return Array.from({ length: Math.ceil(ids.length / MAX_SELECTED_SKILLS) }, (_, index) => ids.slice(index * MAX_SELECTED_SKILLS, (index + 1) * MAX_SELECTED_SKILLS));
 }
 
 export async function fetchOnline(kind, value, { fetchImpl = globalThis.fetch, signal, client = createClient({ fetchImpl }) } = {}) {
@@ -105,7 +111,7 @@ const words = {
     read: 'Read online', add: 'Add to selection', selected: 'Selected', remove: 'Remove', close: 'Close', retry: 'Retry request', copyResponse: 'Copy JSON response',
     copied: 'Copied.', copyFailed: 'Copy failed. Select and copy the displayed text manually.', loading: 'Reading GitHub Pages files…', ready: 'Read from GitHub Pages. No scripts or tools were executed.',
     response: 'Online response', skill: 'Skill instructions', bundle: 'Selected skill instructions', searchTitle: 'Online search results', composeTitle: 'Skill combination', resource: 'Skill resource', backSkill: 'Back to the skill', binaryResource: 'This resource has no UTF-8 text preview. Its metadata and base64 JSON remain available below.',
-    source: 'Source, license and resource metadata', resources: 'Read a resource', json: 'Full JSON response', planRead: 'Read this plan’s skills', noMatches: 'No matches. Try a shorter task or an exact skill ID.',
+    source: 'Source, license and resource metadata', resources: 'Read a resource', json: 'Full JSON response', planRead: 'Read this plan’s skills', planReadBatch: (index, total) => `Read plan skills · batch ${index} of ${total}`, backPlan: 'Back to the plan', noMatches: 'No matches. Try a shorter task or an exact skill ID.',
     ordered: 'A workflow with an explicit order and handoffs.', unordered: 'Related skills to consider. Their order and compatibility are not guaranteed.', main: 'Main skill', prerequisite: 'Prerequisite', combination: 'Suggested companion', inputs: 'Inputs', outputs: 'Outputs', check: 'Check',
     selection: 'Select between 1 and 10 skills.', query: 'Enter a task of up to 256 characters.', invalid_id: 'This skill ID is not supported.', invalid_link: 'The API returned an unsupported link.',
     invalid_response: 'Published data did not match the static API format.', timeout: 'The request timed out. Please retry.', network: 'Could not read the Pages files. Check your connection and retry.',
@@ -123,7 +129,7 @@ const words = {
     read: '在线读取', add: '加入已选', selected: '已加入', remove: '移除', close: '关闭', retry: '重试请求', copyResponse: '复制 JSON 响应',
     copied: '已复制。', copyFailed: '复制失败，请选中显示的文本后手动复制。', loading: '正在读取 GitHub Pages 文件…', ready: '已从 GitHub Pages 读取，没有运行脚本或工具。',
     response: '在线响应', skill: '技能指令', bundle: '已选技能指令', searchTitle: '在线搜索结果', composeTitle: '技能组合方案', resource: '技能资源', backSkill: '返回技能正文', binaryResource: '这个资源没有 UTF-8 文本预览。可在下方查看元数据和 base64 JSON。',
-    source: '来源、许可与资源说明', resources: '单独读取资源', json: '完整 JSON 响应', planRead: '读取方案中的技能', noMatches: '没有找到匹配项，请缩短任务描述或输入准确的技能 ID。',
+    source: '来源、许可与资源说明', resources: '单独读取资源', json: '完整 JSON 响应', planRead: '读取方案中的技能', planReadBatch: (index, total) => `读取方案技能 · 第 ${index} / ${total} 批`, backPlan: '返回组合方案', noMatches: '没有找到匹配项，请缩短任务描述或输入准确的技能 ID。',
     ordered: '已定义执行顺序和步骤交接的工作流。', unordered: '以下是关联技能建议，不代表已有执行顺序或兼容性保证。', main: '主技能', prerequisite: '前置技能', combination: '搭配建议', inputs: '输入', outputs: '输出', check: '验收',
     selection: '请选择 1 至 10 个技能。', query: '请输入不超过 256 个字符的任务。', invalid_id: '暂不支持这个技能 ID。', invalid_link: '接口返回了不受支持的链接。',
     invalid_response: '发布数据不符合静态接口格式。', timeout: '请求超时，请重试。', network: '无法读取 Pages 文件，请检查网络后重试。',
@@ -232,7 +238,7 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
         const item = node('li');
         try {
           safeOnlineUrl(resource.url, clientBase);
-          item.append(button(resource.path, () => openRequest('resource', { id: row.name, path: resource.path }), 'online-read'));
+          item.append(button(resource.path, () => openRequest('resource', { id: row.name, path: resource.path }, request.returnTo), 'online-read'));
         } catch { item.textContent = `${resource.path || resource.name || ''} · ${w().invalid_link}`; }
         list.append(item);
       }
@@ -258,7 +264,7 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
       result.append(node('h3', '', payload.data.path));
       if (preview.text !== null) result.append(node('pre', 'online-body', preview.text));
       else result.append(node('p', '', w().binaryResource));
-      result.append(node('pre', '', JSON.stringify(preview.metadata, null, 2)), button(w().backSkill, () => openRequest('skill', request.value.id)));
+      result.append(node('pre', '', JSON.stringify(preview.metadata, null, 2)), button(w().backSkill, () => openRequest('skill', request.value.id, request.returnTo)));
     } else {
       const plan = payload.data;
       const ordered = plan.kind === 'workflow';
@@ -283,10 +289,15 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
       }
       result.append(list);
       try {
-        const ids = planSkillIds(payload.data);
-        result.append(button(w().planRead, () => openRequest('bundle', ids), 'button primary'));
+        const batches = planSkillBatches(payload.data);
+        const returnTo = { kind: request.kind, value: request.value };
+        for (const [index, ids] of batches.entries()) {
+          const label = batches.length === 1 ? w().planRead : w().planReadBatch(index + 1, batches.length);
+          result.append(button(label, () => openRequest('bundle', ids, batches.length > 1 ? returnTo : null), 'button primary'));
+        }
       } catch (error) { result.append(node('p', 'online-note', errorMessage(error))); }
     }
+    if (request.returnTo) result.append(button(w().backPlan, () => openRequest(request.returnTo.kind, request.returnTo.value)));
     const full = node('details', 'online-metadata');
     full.append(node('summary', '', w().json), node('pre', '', JSON.stringify(payload, null, 2))); result.append(full);
   }
@@ -296,11 +307,11 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
     catch { status.textContent = w().copyFailed; }
   }
 
-  async function openRequest(kind, value) {
+  async function openRequest(kind, value, returnTo = null) {
     controller?.abort();
     const current = ++requestNumber;
     const requestController = new AbortController(); controller = requestController;
-    request = { kind, value: Array.isArray(value) ? [...value] : value }; payload = null; requestError = null;
+    request = { kind, value: Array.isArray(value) ? [...value] : value, returnTo }; payload = null; requestError = null;
     $('#online-dialog-title').textContent = w()[{ skill: 'skill', bundle: 'bundle', search: 'searchTitle', compose: 'composeTitle', resource: 'resource' }[kind]] || w().response;
     $('#online-request-status').textContent = w().loading;
     $('#online-request-error').hidden = $('#online-retry').hidden = $('#online-copy-response').hidden = true;
@@ -346,7 +357,7 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
     if (!request) return;
     // A deployment may have changed the index while a skill file was loading.
     client = createClient({ baseUrl: clientBase, fetchImpl });
-    openRequest(request.kind, request.value);
+    openRequest(request.kind, request.value, request.returnTo);
   });
   dialog.addEventListener('close', () => { ++requestNumber; controller?.abort(); $('#online-response').setAttribute('aria-busy', 'false'); });
   setLanguage('en');

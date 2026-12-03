@@ -208,8 +208,10 @@ export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 30_000
       const result = await index(opts.signal); let plan;
       try { plan = composePlan({ rows: result.data.skills, graph: result.data.graph, workflows: result.data.workflows }, q, limit); }
       catch { throw error('not_found', 'No current skill or workflow matches the composition query.'); }
+      const plannedSkills = plan.kind === 'workflow' ? plan.steps.map(step => step.skill) : [plan.main, ...plan.prerequisites, ...plan.combinations];
+      plan.bundle_ids = [...new Set(plannedSkills.map(row => row.name))];
+      plan.bundle_batches = Array.from({ length: Math.ceil(plan.bundle_ids.length / 10) }, (_, index) => plan.bundle_ids.slice(index * 10, (index + 1) * 10));
       if (plan.kind === 'workflow') plan.bundle_url = localUrl(`bundles/${plan.recipe.id}.json`);
-      else plan.bundle_ids = [...new Set([plan.main, ...plan.prerequisites, ...plan.combinations].map(row => row.name))];
       return copy({ data: plan, meta: result.meta });
     },
     async repositories(q = '', opts = {}) {
