@@ -52,6 +52,23 @@ DEMO_DATA = [
 ]
 
 
+def unwrap_records(document: Any) -> List[Dict[str, Any]]:
+    """One JSON document is a record, a record array, or one result page."""
+    if isinstance(document, dict):
+        if "error" in document and set(document) <= {"error", "error_description", "error_uri"}:
+            raise ValueError("An API error response is not a record page")
+        collections = [key for key in ("files", "messages", "events", "items", "results", "findings",
+                                      "spreadsheets", "spaces", "tasks", "users", "groups") if key in document]
+        if len(collections) > 1:
+            raise ValueError("A result page must contain exactly one supported record collection")
+        if not collections:
+            return [document]
+        document = document[collections[0]]
+    if not isinstance(document, list) or any(not isinstance(row, dict) for row in document):
+        raise ValueError("Input must contain JSON objects, an array of objects or a supported result envelope")
+    return document
+
+
 def read_input(input_file: Optional[str]) -> List[Dict[str, Any]]:
     """Read caller-supplied records; empty results stay empty, bad input fails."""
     if input_file:
@@ -62,23 +79,14 @@ def read_input(input_file: Optional[str]) -> List[Dict[str, Any]]:
     if not text:
         raise ValueError("Provide JSON/NDJSON input or explicitly use --demo")
     try:
-        data = json.loads(text)
+        documents = [json.loads(text)]
     except json.JSONDecodeError:
         try:
-            data = [json.loads(line) for line in text.splitlines() if line.strip()]
+            documents = [json.loads(line) for line in text.splitlines() if line.strip()]
         except json.JSONDecodeError as error:
             raise ValueError("Malformed JSON/NDJSON input") from error
-    if isinstance(data, dict):
-        for key in ("files", "messages", "events", "items", "results", "findings",
-                    "spreadsheets", "spaces", "tasks", "users", "groups"):
-            if key in data and isinstance(data[key], list):
-                data = data[key]
-                break
-        else:
-            data = [data]
-    if not isinstance(data, list) or any(not isinstance(row, dict) for row in data):
-        raise ValueError("Input must contain JSON objects, an array of objects or a supported result envelope")
-    return data
+    # Validate every page before producing output, including empty and error pages.
+    return [record for document in documents for record in unwrap_records(document)]
 
 
 def get_nested(obj: Dict, path: str) -> Any:
