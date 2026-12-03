@@ -22,11 +22,11 @@ function skill(name, content) {
     sha256: createHash('sha256').update(content).digest('hex'), resources: [], source: { declared_license: 'MIT' } };
 }
 
-async function runFollowup(command, options) {
+async function runFollowup(command, options, entry = client) {
   assert.ok(command.startsWith('everything-skills '));
   const powershell = process.platform === 'win32';
   const quote = value => `'${value.replace(/'/g, powershell ? "''" : "'\\''")}'`;
-  const invocation = `${quote(process.execPath)} ${quote(client)} ${command.slice('everything-skills '.length)}`;
+  const invocation = `${quote(process.execPath)} ${quote(entry)} ${command.slice('everything-skills '.length)}`;
   return powershell
     ? exec('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', `& ${invocation}; exit $LASTEXITCODE`], { windowsHide: true, ...options })
     : exec('/bin/sh', ['-c', `exec ${invocation}`], options);
@@ -74,6 +74,35 @@ test('compose and copied website commands keep the selected API base through the
     await assert.rejects(exec(process.execPath, [client, 'compose', 'alpha', '--api-base', origin + suffix], { env }), cause => cause.code === 1 && /Invalid API base|normalized/.test(cause.stderr));
   assert.equal(received.length, readsBeforeInvalidBases, 'Unsupported base spellings fail before any request.');
   assert.ok(received.every(url => !url.startsWith(prefixes[0]) && !url.includes('MUST_NOT_EXPAND')));
+});
+
+test('repository and system entry follow-ups retain remote mode and the selected API', async t => {
+  const row = skill('remote-entry-only', '# Selected remote entry instructions\n');
+  const received = [];
+  const prefix = "/selected'catalog/api/v1/";
+  const server = http.createServer((request, response) => {
+    received.push(request.url);
+    const data = request.url === `${prefix}index.json`
+      ? { skills: [(({ content, ...value }) => value)(row)], graph: { edges: [] }, workflows: [] }
+      : request.url === `${prefix}skills/${row.name}.json` ? row : null;
+    if (!data) { response.writeHead(404); response.end(); return; }
+    response.setHeader('content-type', 'application/json'); response.end(JSON.stringify(envelope(data)));
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => { server.closeAllConnections(); server.close(resolve); }));
+  const base = `http://127.0.0.1:${server.address().port}${prefix}`;
+  const cwd = await mkdtemp(path.join(os.tmpdir(), 'es-system-followup-'));
+  t.after(() => { assert.equal(path.dirname(cwd), path.resolve(os.tmpdir())); return rm(cwd, { recursive: true, force: true }); });
+  const env = { ...process.env, EVERYTHING_SKILLS_API_URL: 'http://127.0.0.1:1/wrong/' };
+  for (const entry of [path.join(root, 'scripts/everything-skills.mjs'), path.join(root, 'bin/everything-skills.mjs')]) {
+    const composed = await exec(process.execPath, [entry, 'compose', row.name, '--remote', '--api-base', base], { cwd, env });
+    const command = composed.stdout.match(/^Read selected skills: (everything-skills .+)$/m)?.[1];
+    assert.ok(command);
+    const response = JSON.parse((await runFollowup(command, { cwd, env }, entry)).stdout);
+    assert.equal(response.data[0].content, row.content);
+  }
+  assert.deepEqual(await readdir(cwd), []);
+  assert.ok(received.every(url => url.startsWith(prefix)));
 });
 
 test('standalone and existing CLI use only static files from an empty consumer directory', async t => {
@@ -130,7 +159,7 @@ test('remote CLI rejects HTTP failures, HTML catch-alls, invalid JSON and oversi
 
 test('CLI rejects credentials, nonlocal HTTP and malformed or irrelevant options before reading skills', async () => {
   for (const value of ['https://user:secret@example.com/api', 'http://example.com/api', 'https://example.com/api?key=x', 'file:///etc/passwd']) assert.throws(() => apiBase(value));
-  for (const args of [['show', '../private'], ['bundle', 'a', 'a'], ['show', 'a', '--offset', '2'], ['search', 'a', '--api-base'], ['search', 'a', '--json', '--json']])
+  for (const args of [['show', '../private'], ['bundle', 'a', 'a'], ['show', 'a', '--offset', '2'], ['search', 'a', '--api-base'], ['search', 'a', '--json', '--json'], ['search', 'a', '--remote']])
     await assert.rejects(exec(process.execPath, [client, ...args]), error => error.code === 1);
 });
 
