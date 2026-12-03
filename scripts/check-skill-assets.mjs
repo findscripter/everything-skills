@@ -45,19 +45,51 @@ function withoutComment(line) {
   return line;
 }
 
+function scalar(text) {
+  text = text.trim();
+  if (text.startsWith('"')) { try { return JSON.parse(text); } catch { return null; } }
+  if (text.startsWith("'")) return text.endsWith("'") ? text.slice(1, -1).replaceAll("''", "'") : null;
+  return text;
+}
+
+function toolItems(value, block) {
+  if (!value.trim()) return block.filter(line => line.trim()).map(line => scalar(line.replace(/^\s*-\s+/, ''))).filter(item => typeof item === 'string');
+  if (!value.startsWith('[') || !value.endsWith(']')) return [];
+  const items = []; let part = '', quote = null;
+  const body = value.slice(1, -1);
+  for (let index = 0; index < body.length; index++) {
+    const character = body[index];
+    if (quote) {
+      part += character;
+      if (quote === '"' && character === '\\' && index + 1 < body.length) part += body[++index];
+      else if (character === quote) {
+        if (quote === "'" && body[index + 1] === "'") part += body[++index];
+        else quote = null;
+      }
+    } else if ((character === '"' || character === "'") && !part.trim()) { quote = character; part += character; }
+    else if (character === ',') { items.push(scalar(part)); part = ''; }
+    else part += character;
+  }
+  items.push(scalar(part));
+  return items.filter(item => typeof item === 'string');
+}
+
 // Inspect only explicit tools declarations, never prose examples or executable YAML engines.
 function declaredScripts(raw) {
   const header = raw.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)?.[1];
   if (!header) return []; // The distribution validator owns complete YAML validity.
   const lines = header.split(/\r?\n/).map(withoutComment);
-  if (lines.some(line => /^status:\s*['"]?deprecated['"]?\s*$/.test(line))) return [];
+  if (lines.some(line => line.startsWith('status:') && scalar(line.slice('status:'.length)) === 'deprecated')) return [];
   const paths = new Set();
   for (let index = 0; index < lines.length; index++) {
     const field = lines[index].match(/^tools:\s*(.*)$/);
     if (!field) continue;
-    let value = field[1];
-    while (index + 1 < lines.length && !/^[A-Za-z_]+:/.test(lines[index + 1])) value += '\n' + lines[++index];
-    for (const match of value.matchAll(/(?:^|[\s[({,:"'`])((?:\.\.?\/)*scripts\/[^\s,"'`(){}\[\]]+)/g)) paths.add(match[1]);
+    const block = [];
+    while (index + 1 < lines.length && !/^[A-Za-z_]+:/.test(lines[index + 1])) block.push(lines[++index]);
+    for (const tool of toolItems(field[1].trim(), block)) {
+      if (/^(?:\.\.?\/)*scripts[\\/]/.test(tool)) paths.add(tool);
+      else for (const match of tool.matchAll(/(?:^|[\s(])((?:\.\.?\/)*scripts\/[^)\r\n]+)(?=\)|$)/g)) paths.add(match[1].trim());
+    }
   }
   return [...paths];
 }
@@ -78,7 +110,7 @@ function checkDeclaredScripts(root, realRoot, declaredPaths, fail) {
         } else if (entry.isFile() && entry.name === 'SKILL.md') {
           for (const script of declaredScripts(fs.readFileSync(child, 'utf8'))) {
             if (!isRelativePath(script)) fail('ASSET_DECLARATION', `${childRelative}: invalid declared script path ${script}`);
-            else if (!declaredPaths.has(`${relative}/${script}`.toLowerCase()))
+            else if (!declaredPaths.has(`${relative}/${script}`))
               fail('ASSET_UNDECLARED', `${childRelative}: required tool ${script} is absent from the resource manifest`);
           }
         }
@@ -118,6 +150,7 @@ export function checkSkillAssets(root) {
   const names = new Set();
   const skillPaths = new Set();
   const resourcePaths = new Set();
+  const declaredPaths = new Set();
   let resourceCount = 0;
   for (const entry of manifest.skills) {
     if (!isObject(entry) || typeof entry.name !== 'string' || !slug.test(entry.name) ||
@@ -187,6 +220,7 @@ export function checkSkillAssets(root) {
       const key = resource.path.toLowerCase();
       if (resourcePaths.has(key)) fail('ASSET_DUPLICATE', `duplicate resource path: ${resource.path}`);
       resourcePaths.add(key);
+      declaredPaths.add(resource.path);
       if (!resource.path.startsWith(`${entry.skill_path}/`)) {
         fail('ASSET_SCOPE', `${resource.path}: resource must remain in its declared skill`);
         continue;
@@ -236,7 +270,7 @@ export function checkSkillAssets(root) {
       }
     }
   }
-  checkDeclaredScripts(root, realRoot, resourcePaths, fail);
+  checkDeclaredScripts(root, realRoot, declaredPaths, fail);
   return { errors, skillCount: manifest.skills.length, resourceCount };
 }
 

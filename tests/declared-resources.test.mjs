@@ -36,7 +36,7 @@ async function fixture(t, tools, status = 'stable') {
 }
 
 test('declared local helpers cannot disappear with their entire resource-manifest entry', async t => {
-  for (const tools of ['tools: [python3, scripts/helper.py]', 'tools:\n  - python3\n  - "Helper (scripts/helper.py)"']) await t.test(tools.split('\n')[0], async t => {
+  for (const tools of ['tools: [python3, scripts/helper.py]', 'tools:\n  - python3\n  - "Helper (scripts/helper.py)"', 'tools: ["Helper #1 (scripts/helper.py)"]', String.raw`tools: ["scripts\u002fhelper.py"]`]) await t.test(tools.split('\n')[0], async t => {
     const f = await fixture(t, tools);
     assert.deepEqual(checkSkillAssets(f.root).errors, []);
     await f.write('data/skill-resources.json', { schema_version: 1, skills: [] });
@@ -53,7 +53,7 @@ test('every explicit helper needs its own resource declaration even when the fil
 test('coverage ignores comments, body examples, upstream URLs and archived sources', async t => {
   const f = await fixture(t, 'tools: [python3, "https://example.test/scripts/external.py"] # scripts/comment.py');
   await f.write('data/skill-resources.json', { schema_version: 1, skills: [] });
-  await f.write('02-engineering/retired/SKILL.md', '---\nname: retired\nstatus: deprecated\ntools: [scripts/old.py]\n---\n# History\n');
+  await f.write('02-engineering/retired/SKILL.md', '---\nname: retired\nstatus: "\\u0064eprecated"\ntools: [scripts/old.py]\n---\n# History\n');
   await f.write('02-engineering/nested/.git', 'A nested checkout is not a distribution source.\n');
   await f.write('02-engineering/nested/SKILL.md', '---\nname: nested\ntools: [scripts/other.py]\n---\n# External\n');
   assert.deepEqual(checkSkillAssets(f.root).errors, []);
@@ -62,6 +62,51 @@ test('coverage ignores comments, body examples, upstream URLs and archived sourc
 test('declared helper paths cannot escape their skill', async t => {
   const f = await fixture(t, 'tools: [scripts/../private.py]');
   assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_DECLARATION'));
+});
+
+test('declared helper names retain exact case for case-sensitive distributions', async t => {
+  const f = await fixture(t, 'tools: [scripts/Helper.py]');
+  assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_UNDECLARED'));
+});
+
+test('a quoted local script path retains spaces and is checked as one exact path', async t => {
+  const f = await fixture(t, 'tools: ["scripts/helper file.py"]');
+  const resource = f.entry.resources[0];
+  const bytes = await fs.readFile(path.join(f.root, resource.path));
+  resource.path = `${f.directory}/scripts/helper file.py`;
+  await f.write(resource.path, bytes.toString());
+  await f.write('data/skill-resources.json', f.manifest);
+  assert.deepEqual(checkSkillAssets(f.root).errors, []);
+});
+
+test('the MDR inline workflow produces a review matrix without claiming compliance', async t => {
+  const command = process.platform === 'win32' ? 'python' : 'python3';
+  const locate = spawnSync(command, ['-c', 'import sys; print(sys.executable)'], { encoding: 'utf8' });
+  assert.equal(locate.status, 0);
+  const sandbox = await fs.mkdtemp(path.join(os.tmpdir(), 'everything-mdr-matrix-'));
+  t.after(() => {
+    assert.equal(path.dirname(sandbox), path.resolve(os.tmpdir()));
+    assert.ok(path.basename(sandbox).startsWith('everything-mdr-matrix-'));
+    return fs.rm(sandbox, { recursive: true, force: true });
+  });
+  const body = await fs.readFile(new URL('../09-verticals/eu-mdr-745-specialist/SKILL.md', import.meta.url), 'utf8');
+  const code = body.match(/```python\n([\s\S]*?)\n```/)[1];
+  const input = JSON.parse(body.match(/```json\n([\s\S]*?)\n```/)[1]);
+  await fs.writeFile(path.join(sandbox, 'matrix.py'), code);
+  await fs.writeFile(path.join(sandbox, 'input.json'), JSON.stringify(input));
+  const env = { PATH: sandbox, HOME: sandbox, USERPROFILE: sandbox, PYTHONNOUSERSITE: '1', PYTHONUTF8: '1',
+    ...(process.env.SystemRoot ? { SystemRoot: process.env.SystemRoot } : {}) };
+  const run = () => spawnSync(locate.stdout.trim(), ['matrix.py', 'input.json'], { cwd: sandbox, env, encoding: 'utf8', timeout: 5000 });
+  const result = run();
+  assert.equal(result.status, 0, result.stderr);
+  const lines = result.stdout.trim().split(/\r?\n/);
+  assert.equal(lines.length, 3);
+  assert.match(lines[1], /^REQ-001,.*needs-review$/);
+  assert.match(lines[2], /^REQ-002,.*missing-evidence$/);
+  await fs.writeFile(path.join(sandbox, 'input.json'), JSON.stringify([...input, input[0]]));
+  const invalid = run();
+  assert.notEqual(invalid.status, 0);
+  assert.equal(invalid.stdout, '');
 });
 
 test('the design-token skill runs from its own folder and exports the documented formats', async t => {

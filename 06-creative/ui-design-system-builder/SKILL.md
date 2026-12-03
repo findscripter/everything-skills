@@ -8,7 +8,7 @@ tags: [创意, design, 设计系统, design-token, 组件库, 响应式, 无障�
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [scripts/design_token_generator.py, Bash, Read, Write]
+tools: [python3, scripts/design_token_generator.py, Read, Write]
 requires: []
 related: [theme-factory, brand-guidelines, apple-hig-advisor, web-component-design]
 combines_with: [theme-factory, tailwind-css-patterns, frontend-design]
@@ -18,137 +18,60 @@ source_license: MIT
 ---
 ## 何时使用
 
-适用：
-
-- 有了品牌主色，需要一键派生**完整设计令牌系统**（色板、字阶、间距、圆角、阴影、动效、断点、z-index）。
-- 需要把令牌**导出**为 CSS 自定义属性 / SCSS 变量 / JSON，供 Figma（Tokens Studio）或前端框架消费。
-- 需要基于令牌搭建**组件体系**（原子设计分层、尺寸/颜色/状态变体）。
-- 需要计算**响应式断点、流体字号（clamp）、响应式间距**。
-- 需要做**研发交接**：导出令牌 + 框架接入示例 + 交接清单 + 无障碍校验。
-
-不该用（负边界）：
-
-- 单页视觉稿、海报、品牌 logo / VI 设计——这是具体视觉创作，不是令牌系统。
-- 前端业务逻辑、状态管理、接口联调——本技能只产出设计令牌与样式契约，不写应用代码。
-- 仅需取一个颜色的对比度，无需整套系统时，杀鸡用牛刀。
+从六位 hex 品牌色生成可检查的设计令牌提案，导出 JSON、CSS 或 SCSS，再完成组件状态、响应式和研发交接。适合已有品牌输入的产品界面；不代替品牌设计、应用业务代码或整页无障碍审计。
 
 ## 步骤
 
-### 1. 生成设计令牌
-
-确定品牌主色（hex）与风格：`modern` | `classic` | `playful`，然后运行脚本：
-
-```bash
-python scripts/design_token_generator.py "#0066CC" modern json
-```
-
-产出分类：colors（primary/secondary/neutral/semantic/surface）、typography、spacing（8pt 栅格 0-64）、borders、shadows（none~2xl）、animation、breakpoints、z-index。
-
-按目标格式导出：
+1. 确认品牌主色与 `modern` / `classic` / `playful` 风格。随包脚本只用 Python 3 标准库，在本技能目录运行；输出到标准输出，不联网、不安装字体、不改项目。
+2. 生成并保存下游需要的格式：
 
 ```bash
-# CSS 自定义属性
-python scripts/design_token_generator.py "#0066CC" modern css  > design-tokens.css
-# SCSS 变量
-python scripts/design_token_generator.py "#0066CC" modern scss > _design-tokens.scss
-# JSON（供 Figma / 工具链）
-python scripts/design_token_generator.py "#0066CC" modern json > design-tokens.json
+python scripts/design_token_generator.py "#0066CC" --style modern --format json > design-tokens.json
+python scripts/design_token_generator.py "#0066CC" --style modern --format css > design-tokens.css
+python scripts/design_token_generator.py "#0066CC" --style modern --format scss > _design-tokens.scss
 ```
 
-参数：`brand_color`（默认 #0066CC）、`style`（modern/classic/playful，默认 modern）、`format`（json/css/scss/summary，默认 json）。
-
-完成后校验：语义色须带 contrast 对比色；颜色须满足 WCAG AA（正文 4.5:1，大字 3:1）。
-
-### 2. 构建组件体系
-
-按原子设计分层：Atoms（Button/Input/Icon/Label/Badge）→ Molecules（FormField/SearchBar/Card/ListItem）→ Organisms（Header/Footer/DataTable/Modal）→ Templates（DashboardLayout/AuthLayout）。
-
-将令牌映射到组件，并定义变体：
-
-```text
-# 尺寸变体
-sm: 高 32px, paddingX 12px, fontSize 14px
-md: 高 40px, paddingX 16px, fontSize 16px
-lg: 高 48px, paddingX 20px, fontSize 18px
-
-# 颜色变体
-primary:   背景 primary-500,  文字 white
-secondary: 背景 neutral-100,  文字 neutral-900
-ghost:     背景 transparent,  文字 neutral-700
-```
-
-每个组件须文档化：Props 类型、变体选项、状态（hover/active/focus/disabled）、无障碍要求。组件**只引用令牌，禁止硬编码值**。
-
-### 3. 响应式
-
-断点：xs=0 / sm=480 / md=640 / lg=768 / xl=1024 / 2xl=1280（px）。
-
-流体字号公式 `clamp(min, preferred, max)`，预置：
-
-```css
---fluid-h1:   clamp(2rem,    1rem + 3.6vw, 4rem);
---fluid-h2:   clamp(1.75rem, 1rem + 2.3vw, 3rem);
---fluid-h3:   clamp(1.5rem,  1rem + 1.4vw, 2.25rem);
---fluid-body: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
-```
-
-响应式间距随移动/平板/桌面递增，例如 `--space-section`：48px → 80px → 120px。
-
-### 4. 研发交接
-
-导出对应格式后，提供框架接入示例：
-
-```javascript
-// Tailwind：复用令牌
-const tokens = require('./design-tokens.json');
-module.exports = { theme: { colors: tokens.colors, fontFamily: tokens.typography.fontFamily } };
-```
-
-```typescript
-// styled-components
-import tokens from './design-tokens.json';
-const Button = styled.button`
-  background: ${tokens.colors.primary['500']};
-  padding: ${tokens.spacing['2']} ${tokens.spacing['4']};
-`;
-```
-
-Figma 同步：安装 Tokens Studio 插件，导入 `design-tokens.json` 自动同步样式。
-
-交接清单：令牌文件入库 / 构建管线配置 / CSS 变量已引入 / 组件库对齐 / 文档已生成。
+3. 检查 `colors.primary.500` 与规范化品牌色相同；确认风格、字体回退和令牌类别。脚本提供 colors、typography、spacing、sizing、borders、shadows、animation、breakpoints、z-index。JSON 是本工具的普通数据结构，接入其他令牌插件前按该插件 schema 转换，不能直接宣称兼容任何 Figma 插件。
+4. 建立组件契约：至少列出 Button/Input/Card 的尺寸、状态、键盘行为和对应令牌路径。背景取 `colors.primary.500` 时，文字取 `colors.primary_text.contrast`；不要固定白字。交互状态、透明叠加、实际字体与页面背景必须重新验证。
+5. 根据内容而不是设备名称检查断点。默认 `xs=480 / sm=640 / md=768 / lg=1024 / xl=1280 / 2xl=1536`，仅为起点；允许根据项目内容调整。
+6. 交付令牌文件、组件映射表、应用片段和验证记录；未达要求的组合不标记为完成。
 
 ## 指令
 
-- 始终用 hex 提供品牌色；风格三选一，决定字体、默认圆角与阴影层次（modern: Inter+8px；classic: Helvetica+4px；playful: Poppins+16px）。
-- 色阶规则：50-400 固定明度 95% 仅调饱和度，500 为基色，600-900 逐级降明度（×0.8/0.6/0.4/0.2）升饱和度——用于背景、边框、悬停、文字、标题。
-- 字阶按 1.25 倍率：xs10 / sm13 / base16 / lg20 / xl25 / 2xl31 / 3xl39 / 4xl49 / 5xl61（px）。
-- 触控目标 ≥ 44×44px；焦点指示必须可见；优先语义化 HTML。
-- 大字定义：≥18pt 常规或 ≥14pt 加粗（对应 AA 3:1 / AAA 4.5:1）。
+- 输入格式为 `#RRGGBB`；不合法颜色、风格或导出格式会非零退出。`500` 保留品牌色，其余色阶以白/黑混色生成提案，不能当作感知均匀或品牌认可的色板。
+- spacing 的数字键是 8px 的倍数，含 `0.5=4px` 半步；例如 `spacing.2=16px`、`spacing.4=32px`。字体以 16px 为基准按 1.25 比例生成，实际字号仍需与产品内容一起评审。
+- `contrast_ratio` 是对列出的不透明纯色前景/背景计算的相对亮度比值。脚本选择黑/白中较高的一方；这不证明 hover、disabled、图像背景、焦点、布局或整页满足 WCAG。按 [W3C 对比度说明](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)核对实际使用情境。
+- CSS 导出用 `--colors-primary-500` 等完整路径；SCSS 导出用 `$colors-primary-500`。数字键的小数点在变量名中替换成 `-`，如 `--spacing-0-5`。
+- 字体只给出字体族名称和系统回退；获取字体文件及其许可属于项目接入步骤。
 
 ## 示例
 
-输入「我有品牌色 #8B4513，要 classic 风格的 CSS 令牌」：
-
 ```bash
-python scripts/design_token_generator.py "#8B4513" classic css > design-tokens.css
+python scripts/design_token_generator.py "#8B4513" --style classic --format summary
 ```
 
-随后输出色阶/字阶概览，提示语义色已附 contrast 值，并给出 React 引入：`import './design-tokens.css';` 配合 `<button class="btn btn-primary">`，最后附交接清单与 WCAG 校验结果。
+输出包含 `Brand: #8b4513` 与 `Style: classic`。导出 CSS 后，可在项目样式中引用：
 
-快速预览可用 summary 格式：`python scripts/design_token_generator.py "#FF6B6B" playful summary`。
+```css
+.button-primary {
+  color: var(--colors-primary_text-contrast);
+  background: var(--colors-primary-500);
+  padding: var(--spacing-1) var(--spacing-2);
+  border-radius: var(--borders-radius-DEFAULT);
+  min-height: var(--sizing-control-minTarget);
+}
+```
+
+该片段仍需项目提供 HTML 语义、焦点和交互状态；不能把令牌生成通过等同组件验收通过。
 
 ## 注意事项
 
-- 脚本依赖 `scripts/design_token_generator.py` 与 `references/` 下的参考文档（token-generation / component-architecture / responsive-calculations / developer-handoff），适配落地时需一并迁移。
-- 令牌是单一事实源：组件与代码只能引用令牌，避免散落的魔法数值导致漂移。
-- 导出后务必跑无障碍校验，语义色缺 contrast、对比度不达 AA 都应阻断交付。
-- JSON 格式同时服务工具链与代码，CSS/SCSS 面向直接消费——按下游决定导出哪一种或全部导出。
+随包资源和完整 MIT 署名见 [RESOURCES.md](RESOURCES.md)。使用前确认 Python 3 可用。旧正文所称未提供的 `references/` 不是执行前提；所需令牌规则、命令、结构和验证步骤已在本页给出。程序回归覆盖三种风格、四种导出、非法输入、品牌色与对比度计算，未验证实际 Figma 接入或完整页面效果。
 
 ## 互见
 
-- 参考文档（源仓库 `references/`）：色彩算法/HSV/对比度（token-generation）、原子设计与命名（component-architecture）、断点与流体排版（responsive-calculations）、导出与 Figma 同步（developer-handoff）。
-- 与「创意/design」域内的视觉稿、组件实现类技能配合：本技能负责令牌与样式契约，下游负责具体视觉与前端落地。
+本技能提供令牌与样式契约；与 `frontend-design`、`web-component-design` 和 `accessibility-wcag-audit` 协作完成实际组件与页面。
 
 ---
 
-采编自 alirezarezvani/claude-skills（MIT 许可证）。
+采编自 alirezarezvani/claude-skills（MIT）。本版恢复并缩减派生工具，修正输入、SCSS、品牌色与对比度行为；固定来源与修改范围见 RESOURCES.md。

@@ -144,3 +144,7 @@ Agent 发现技能靠 `description` 语义匹配，不浏览目录。规模化�
 3. **`description` 单行**：不要用多行 `>`/`|`，保证零依赖解析器稳定。
 4. **token 精简**：正文为执行服务，不堆背景知识。
 5. **跑校验**：按目标分支选择统一入口 `node scripts/build-all.mjs --lang=en`（main）或 `node scripts/build-all.mjs --lang=zh`（zh），确保无必填缺失、无悬空互见、无重名，并提交生成物。
+
+## Explicit local tool resources
+
+A `tools` entry containing a skill-relative `scripts/...` path (including a labelled entry such as `Helper (scripts/helper.py)`) declares a required packaged file. Spell that normalized POSIX path exactly, including case, and register it in the same skill's `data/skill-resources.json` entry with its license and fixed source. An entire omitted manifest entry must fail asset validation. Upstream URLs and commands that the workflow explicitly creates in the caller's project are not declarations of pre-existing packaged files. Full YAML validity is checked separately by the distribution validator; prose-only examples are not automatically treated as dependencies.
