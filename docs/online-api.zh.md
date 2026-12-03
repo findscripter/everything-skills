@@ -41,6 +41,8 @@ npx --yes --package=https://findscripter.github.io/everything-skills/everything-
 
 组合输出的后续命令会保留实际使用的 `--api-base`（包括来自 `EVERYTHING_SKILLS_API_URL` 的地址）；网页复制命令也使用当前页面正在读取的接口。生成命令在 Windows 上使用 PowerShell 引用规则，其他平台使用 POSIX shell 规则，不针对 Windows 的 `cmd.exe`；PowerShell 的复制命令使用 `curl.exe`，避免旧版同名别名。
 
+从仓库／系统入口调用时，后续命令也保留 `--remote`。请继续使用原启动前缀：例如将显示的 `everything-skills` 换为原来的 `node bin/everything-skills.mjs`，或完整的 `npx --yes --package=… everything-skills`。轻量独立客户端不接受仓库入口专用的 `--remote` 开关。
+
 已使用仓库内 CLI 的用户可添加 `--remote`：
 
 ```sh
