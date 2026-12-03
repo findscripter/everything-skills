@@ -93,7 +93,7 @@ export async function mainRemote(argv = process.argv.slice(2)) {
       console.log(`Combinations: ${plan.combinations.map(row => row.name).join(', ') || 'none'}`);
     }
     if (plan.bundle_url) console.log(`Read workflow skills: ${new URL(plan.bundle_url, base).href}`);
-    else if (plan.bundle_ids?.length) console.log(`Read selected skills: everything-skills bundle ${plan.bundle_ids.join(' ')}`);
+    else for (const batch of plan.bundle_batches) console.log(`Read selected skills: everything-skills bundle ${batch.join(' ')}`);
     console.log('Plan only. Read skill requirements before using them in your agent.');
   } else {
     if (!Array.isArray(response.data)) throw new Error('API search response is not a list.');

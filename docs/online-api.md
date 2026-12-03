@@ -48,10 +48,10 @@ script helper merely by opening its API URL.
 Node.js 22+ and npm; run from any project directory:
 
 ```sh
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills search "做PPT" --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills show api-design-reviewer --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills bundle api-design-reviewer api-security-best-practices
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills compose api-review --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills search "做PPT" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills show api-design-reviewer --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills compose api-review --json
 ```
 
 Use `search` to select exact skill IDs, then `show` or `bundle` to read their
@@ -91,7 +91,7 @@ Node projects can install the same small tarball and import `createClient` from
 `@findscripter/everything-skills-remote`:
 
 ```sh
-npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz
+npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz
 ```
 
 ```js
@@ -110,6 +110,23 @@ Search/composition shares the local CLI's exact-ID priority and task rankings.
 Defined workflows preserve their explicit handoffs; graph combinations remain
 unordered suggestions. They do not prove tool availability or step compatibility.
 A selection is limited to ten IDs; fetch only the resources you need afterwards.
+Composition plans retain every selected skill in `bundle_ids` and expose
+`bundle_batches` of at most ten IDs. The CLI prints one valid `bundle` command
+per batch. Separate CLI calls return their own `meta`; compare revisions before
+combining their results and repeat all batches if they differ. In the SDK, read
+each batch with the same client so the revision stays
+pinned; a failed batch must not be treated as a complete plan:
+
+```js
+const plan = await client.compose('docs-architect', { limit: 50 });
+const instructions = [];
+for (const ids of plan.data.bundle_batches) {
+  instructions.push(...(await client.bundle(ids)).data);
+}
+```
+
+The online page shows a read button for each batch and a return link to the plan.
+
 
 Inspect the skill's `resources` before choosing a declared relative path. For
 example, read this reference document without running a helper:
