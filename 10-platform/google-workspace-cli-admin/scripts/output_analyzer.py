@@ -59,10 +59,27 @@ def unwrap_records(document: Any) -> List[Dict[str, Any]]:
             raise ValueError("An API error response is not a record page")
         collections = [key for key in ("files", "messages", "events", "items", "results", "findings",
                                       "spreadsheets", "spaces", "tasks", "users", "groups") if key in document]
-        if len(collections) > 1:
-            raise ValueError("A result page must contain exactly one supported record collection")
         if not collections:
             return [document]
+        metadata = {"kind", "etag", "nextPageToken", "nextSyncToken", "resultSizeEstimate", "incompleteSearch"}
+        if document.get("kind") == "calendar#events":
+            metadata.update({"summary", "description", "updated", "timeZone", "accessRole", "defaultReminders"})
+        # Collection-named fields can belong to a record; never discard its other fields.
+        if set(document) - set(collections) - metadata:
+            return [document]
+        page_kinds = {
+            "drive#fileList": "files", "calendar#events": "items", "calendar#calendarList": "items",
+            "tasks#tasks": "items", "tasks#taskLists": "items",
+            "admin#directory#users": "users", "admin#directory#groups": "groups",
+        }
+        if "kind" in document:
+            kind = document["kind"]
+            if not isinstance(kind, str) or kind not in page_kinds:
+                return [document]
+            if page_kinds[kind] not in collections:
+                raise ValueError("The result collection does not match its page kind")
+        if len(collections) > 1:
+            raise ValueError("A result page must contain exactly one supported record collection")
         document = document[collections[0]]
     if not isinstance(document, list) or any(not isinstance(row, dict) for row in document):
         raise ValueError("Input must contain JSON objects, an array of objects or a supported result envelope")

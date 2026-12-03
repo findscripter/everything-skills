@@ -151,6 +151,7 @@ test('Workspace nested records retain parent fields instead of being mistaken fo
     { id: 'two', items: [{ sku: 'y' }] },
     { label: 'team', groups: [{ name: 'A' }] },
     { summary: 'order', items: [{ sku: 'z' }] },
+    { kind: 'order', items: [{ sku: 'kind-record' }] },
     { label: 'mixed', items: [{ sku: 'z' }], groups: [{ name: 'A' }] },
   ];
   for (const input of [JSON.stringify(records), records.map(record => JSON.stringify(record)).join('\n')]) {
@@ -172,6 +173,9 @@ test('Workspace nested records retain parent fields instead of being mistaken fo
   const mixed = run(script, [], [drive, records[2], calendar, gmail].map(value => JSON.stringify(value)).join('\n'));
   assert.equal(mixed.status, 0, mixed.stderr);
   assert.deepEqual(JSON.parse(mixed.stdout), [{ id: 'drive-file' }, records[2], { id: 'event' }, { id: 'message' }]);
+  const invalid = run(script, [], '{"kind":"drive#fileList","items":[]}');
+  assert.notEqual(invalid.status, 0);
+  assert.equal(invalid.stdout, '');
 });
 
 test('persona helper uses supplied research data rather than an implicit bundled sample', t => {
