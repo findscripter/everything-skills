@@ -42,6 +42,36 @@ async function fixture(t) {
   return { root, write, rows, resources, provenance, resourcePath };
 }
 
+test('static publication enforces the client ID boundary and preserves the last readable index', async t => {
+  const f = await fixture(t);
+  async function add(name) {
+    const row = { ...f.rows[1], name, title: name, path: `00-meta/${name}/SKILL.md` };
+    const body = `---\nname: ${name}\nlicense: CC-BY-SA-4.0\nstatus: stable\n---\n# Boundary fixture\n`;
+    f.rows.push(row);
+    f.provenance.skills.push({ ...f.provenance.skills[1], name, local_path: row.path, local_sha256: hash(body) });
+    await f.write(row.path, body); await f.write('INDEX/search.json', f.rows); await f.write('data/skill-provenance.json', f.provenance);
+  }
+  const maximum = 'a'.repeat(120), tooLong = 'b'.repeat(121);
+  await add(maximum);
+  const output = path.join(f.root, '_site/api/v1');
+  await buildStaticApi(f.root, output);
+  const files = new Map(await Promise.all(['index.json', `skills/${maximum}.json`].map(async name => [name, await fs.readFile(path.join(output, name))])));
+  const server = http.createServer((request, response) => {
+    const item = files.get(new URL(request.url, 'http://localhost').pathname.slice('/api/v1/'.length));
+    if (!item) { response.writeHead(404); response.end(); return; }
+    response.setHeader('content-type', 'application/json'); response.end(item);
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => { server.closeAllConnections(); server.close(resolve); }));
+  const client = createClient({ baseUrl: `http://127.0.0.1:${server.address().port}/api/v1/` });
+  assert.equal((await client.getSkill(maximum)).data.name, maximum);
+  assert.equal((await client.search('alpha')).data[0].name, 'alpha');
+  await add(tooLong);
+  await assert.rejects(buildStaticApi(f.root, output), /ID|120/i);
+  assert.deepEqual(await fs.readFile(path.join(output, 'index.json')), files.get('index.json'));
+  await assert.rejects(fs.access(path.join(output, `skills/${tooLong}.json`)));
+});
+
 test('API snapshot exports current instructions, declared resources and notices without executing code', async t => {
   const f = await fixture(t);
   await f.write('00-meta/alpha/.env', 'MUST_NOT_LEAK'); await f.write('00-meta/alpha/secret.txt', 'MUST_NOT_LEAK');
