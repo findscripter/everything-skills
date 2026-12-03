@@ -9,6 +9,29 @@ const commit = 'a'.repeat(40);
 const revision = 'b'.repeat(64);
 const meta = sourceCommit => ({ revision, source_commit: sourceCommit });
 
+test('default client accepts a slow but bounded metadata response', async t => {
+  const timers = new Set();
+  const data = fixture(null).files.get('index.json');
+  const server = http.createServer((request, response) => {
+    const timer = setTimeout(() => {
+      timers.delete(timer);
+      if (!response.destroyed) {
+        response.setHeader('content-type', 'application/json');
+        response.end(JSON.stringify(data));
+      }
+    }, 16_100);
+    timers.add(timer);
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => {
+    for (const timer of timers) clearTimeout(timer);
+    server.closeAllConnections();
+    return new Promise(resolve => server.close(resolve));
+  });
+  const client = createClient({ baseUrl: `http://127.0.0.1:${server.address().port}/api/v1/` });
+  assert.equal((await client.search('alpha', { limit: 1 })).data[0].name, 'alpha');
+});
+
 function fixture(sourceCommit = commit) {
   const contents = Object.fromEntries(['alpha', 'beta', 'gamma', 'retired'].map(name => [name, `# ${name}\n技能正文。\n`]));
   const bytes = Buffer.from('Reference bytes\n资源。\n');

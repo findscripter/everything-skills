@@ -205,7 +205,7 @@ test('online commands expose static per-skill files and a single client-side bun
   assert.equal(commands.curl, urls.map(url => `curl --fail --silent --show-error '${url}'`).join('\n'));
   assert.ok(urls.every(url => !new URL(url).search));
   assert.ok(commands.cli.endsWith(`everything-skills bundle ${ids.join(' ')}`));
-  assert.match(commands.cli, /--package=https:\/\/findscripter\.github\.io\/everything-skills\/everything-skills-remote-0\.1\.0\.tgz/);
+  assert.match(commands.cli, /--package=https:\/\/findscripter\.github\.io\/everything-skills\/everything-skills-remote-\d+\.\d+\.\d+\.tgz/);
   for (const bad of ['a\n', 'x;curl', '../private', '-help', '$(whoami)', 'a/b', 'a b', '']) {
     assert.throws(() => selectionCommands([bad]));
     assert.throws(() => onlineUrl('skill', bad));

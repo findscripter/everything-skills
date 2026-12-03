@@ -52,6 +52,21 @@ export async function buildRemoteCli(root, output) {
     if (path.basename(packed.filename) !== packed.filename) throw new Error('Invalid npm package filename');
     const filename = `everything-skills-remote-${manifest.version}.tgz`;
     await fs.copyFile(path.join(temporary, packed.filename), path.join(output, filename));
+    // Keep already published client URLs immutable when the default client advances.
+    const history = JSON.parse(await fs.readFile(path.join(sourceRoot, 'releases/manifest.json'), 'utf8'));
+    const versions = new Set([manifest.version]);
+    for (const release of history.releases) {
+      if (!/^\d+\.\d+\.\d+$/.test(release.version) || versions.has(release.version) ||
+          release.filename !== `everything-skills-remote-${release.version}.tgz` || !/^[a-f0-9]{64}$/.test(release.sha256))
+        throw new Error('Invalid archived client release.');
+      versions.add(release.version);
+      const source = path.join(sourceRoot, 'releases', release.filename);
+      const stat = await fs.lstat(source);
+      if (!stat.isFile() || stat.size > 64 * 1024) throw new Error('Archived client must be a small regular file.');
+      const bytes = await fs.readFile(source);
+      if (createHash('sha256').update(bytes).digest('hex') !== release.sha256) throw new Error('Archived client checksum mismatch.');
+      await fs.writeFile(path.join(output, release.filename), bytes);
+    }
     return { filename, bytes: packed.size, integrity: packed.integrity };
   } finally {
     const absolute = await fs.realpath(temporary);
