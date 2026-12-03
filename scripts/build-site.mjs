@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { loadSkillRepos } from './load-skill-repos.mjs';
 import { check as checkOutcome } from '../examples/nix-discovery/check.mjs';
+import { buildStaticApi } from './build-api.mjs';
+import { buildRemoteCli, buildBrowserClient } from './build-remote-cli.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, '_site');
@@ -13,7 +15,7 @@ const guideRoutes = ['rest-api-review', 'create-pptx', 'repository-onboarding']
   .flatMap(task => [`guides/${task}/`, `zh/guides/${task}/`]);
 // Output stays inside this checkout. Rebuilds overwrite known files; they never delete a tree.
 await fs.mkdir(OUT, { recursive: true });
-for (const filename of ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'googlee4f871bd0d1a3014.html']) await fs.copyFile(path.join(ROOT, 'site', filename), path.join(OUT, filename));
+for (const filename of ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'online.mjs', 'googlee4f871bd0d1a3014.html']) await fs.copyFile(path.join(ROOT, 'site', filename), path.join(OUT, filename));
 await fs.copyFile(path.join(ROOT, 'assets/brand/logo-static.svg'), path.join(OUT, 'logo.svg'));
 for (const filename of [
   'task-guides-captioned-1080p-20261202.mp4', 'task-guides-captioned-1080p-20261202-poster.png',
@@ -73,16 +75,29 @@ const catalog = {
 };
 const catalogJson = JSON.stringify(catalog) + '\n';
 await fs.writeFile(path.join(OUT, 'catalog.json'), catalogJson);
+// GitHub Pages serves static resources; query/composition code runs in the small client.
+await buildStaticApi(ROOT, path.join(OUT, 'api/v1'));
+const clientVersion = await buildBrowserClient(ROOT, path.join(OUT, 'api/v1'));
+await buildRemoteCli(ROOT, OUT);
 // Keep cached scripts, styles and data from mixing across a Pages deployment.
 const version = text => createHash('sha256').update(text).digest('hex').slice(0, 12);
 const searchSource = (await fs.readFile(path.join(OUT, 'search.mjs'), 'utf8')).replace("'../scripts/skill-ranking.mjs'", `'./skill-ranking.mjs?v=${version(rankingSource)}'`);
 await fs.writeFile(path.join(OUT, 'search.mjs'), searchSource);
 let appSource = await fs.readFile(path.join(OUT, 'app.mjs'), 'utf8');
-appSource = appSource.replace("'./search.mjs'", `'./search.mjs?v=${version(searchSource)}'`).replace("'./catalog.json'", `'./catalog.json?v=${version(catalogJson)}'`);
+const onlineSource = (await fs.readFile(path.join(OUT, 'online.mjs'), 'utf8'))
+  .replace("'../client/skills-client.mjs'", `'./api/v1/client.mjs?v=${clientVersion}'`);
+await fs.writeFile(path.join(OUT, 'online.mjs'), onlineSource);
+appSource = appSource.replace("'./search.mjs'", `'./search.mjs?v=${version(searchSource)}'`).replace("'./online.mjs'", `'./online.mjs?v=${version(onlineSource)}'`).replace("'./catalog.json'", `'./catalog.json?v=${version(catalogJson)}'`);
 await fs.writeFile(path.join(OUT, 'app.mjs'), appSource);
 const cssSource = await fs.readFile(path.join(OUT, 'styles.css'), 'utf8');
 const html = (await fs.readFile(path.join(OUT, 'index.html'), 'utf8')).replace('href="styles.css"', `href="styles.css?v=${version(cssSource)}"`).replace('src="app.mjs"', `src="app.mjs?v=${version(appSource)}"`);
 await fs.writeFile(path.join(OUT, 'index.html'), html);
+await fs.mkdir(path.join(OUT, 'developers'), { recursive: true });
+const developerScript = await fs.readFile(path.join(ROOT, 'site/developers/developers.mjs'), 'utf8');
+await fs.writeFile(path.join(OUT, 'developers/developers.mjs'), developerScript);
+const developerPage = (await fs.readFile(path.join(ROOT, 'site/developers/index.html'), 'utf8'))
+  .replace('../styles.css"', `../styles.css?v=${version(cssSource)}"`).replace('src="developers.mjs"', `src="developers.mjs?v=${version(developerScript)}"`);
+await fs.writeFile(path.join(OUT, 'developers/index.html'), developerPage);
 for (const route of guideRoutes) {
   const guide = await fs.readFile(path.join(ROOT, 'site', route, 'index.html'), 'utf8');
   await fs.mkdir(path.join(OUT, route), { recursive: true });
@@ -90,7 +105,7 @@ for (const route of guideRoutes) {
 }
 await fs.writeFile(path.join(OUT, '.nojekyll'), '');
 await fs.writeFile(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}sitemap.xml\n`);
-const sitemap = ['', ...guideRoutes].map(route => `  <url><loc>${siteUrl + route}</loc></url>`).join('\n');
+const sitemap = ['', 'developers/', ...guideRoutes].map(route => `  <url><loc>${siteUrl + route}</loc></url>`).join('\n');
 await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
 try { await fs.copyFile(path.join(ROOT, 'site/social-card.png'), path.join(OUT, 'social-card.png')); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }

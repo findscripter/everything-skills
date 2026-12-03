@@ -24,6 +24,7 @@
     <nav aria-label="Main navigation" id="main-nav">
       <a href="#explore" data-i18n="navSearch">Search</a>
       <a href="#rankings" data-i18n="navRankings">Rankings</a>
+      <a href="#online" data-online-i18n="nav">Online access</a>
       <a href="#examples" data-i18n="navExamples">Guides</a>
       <a href="https://github.com/findscripter/everything-skills" class="github-link">GitHub <span aria-hidden="true">↗</span></a>
       <button class="language-button" id="language" type="button" aria-label="Switch to Chinese">中文</button>
@@ -78,6 +79,33 @@
         <a id="full-ranking" class="text-link" href="?sort=installs#catalog-results" hidden>See all measured skills →</a>
       </aside>
     </section>
+    <section class="online-section wrap" id="online" aria-labelledby="online-title">
+      <div class="section-heading"><div><p class="eyebrow" data-online-i18n="eyebrow">FOR YOUR AGENT</p><h2 id="online-title" data-online-i18n="title">Fetch the skills you need.</h2></div><a id="online-docs" class="text-link" href="developers/" data-online-i18n="docs">API &amp; CLI guide →</a></div>
+      <p class="online-intro" data-online-i18n="intro">GitHub serves static files. Search and composition run in your browser or client; skill instructions are read only when requested.</p>
+      <div class="online-grid">
+        <div class="online-panel">
+          <form id="online-task-form" aria-labelledby="online-task-label">
+            <label id="online-task-label" for="online-query" data-online-i18n="taskLabel">Describe a task</label>
+            <input id="online-query" type="search" maxlength="256" required placeholder="Review an API before release" aria-describedby="online-task-note">
+            <div class="online-actions"><button class="button secondary" type="submit" name="action" value="search" data-online-i18n="search">Search the catalog</button><button class="button primary" type="submit" name="action" value="compose" data-online-i18n="compose">Get a skill combination</button></div>
+          </form>
+          <p class="online-note" id="online-task-note" data-online-i18n="taskNote">Your client matches a reviewed workflow or related skills from the published index. The result is a plan; no cloud tools are executed.</p>
+        </div>
+        <div class="online-panel">
+          <div class="online-selection-heading"><h3 data-online-i18n="selectionTitle">Your selected skills</h3><span id="online-selection-count">0 / 10</span></div>
+          <p class="online-note" id="online-selection-empty" data-online-i18n="selectionEmpty">Add skills from search results. Your selection stays while you change searches.</p>
+          <ul id="online-selection" class="online-selection" aria-label="Selected skills"></ul>
+          <div class="online-actions"><button class="button primary" id="online-fetch" type="button" disabled data-online-i18n="fetch">Read selected skills</button><button class="button secondary" id="online-clear" type="button" disabled data-online-i18n="clear">Clear selection</button></div>
+          <p class="online-note" id="online-selection-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="online-command-panel" id="online-command-panel" hidden>
+        <div class="online-command-heading"><label for="online-command-kind" data-online-i18n="commandLabel">Call it from your project</label><select id="online-command-kind"><option value="api">API URLs</option><option value="curl" selected>curl</option><option value="cli">CLI</option></select><button id="online-copy-command" class="button secondary" type="button" data-online-i18n="copyCommand">Copy command</button></div>
+        <textarea id="online-command" rows="3" readonly aria-label="API or CLI command"></textarea>
+        <p class="online-note" data-online-i18n="clientNote">Each API URL is a static JSON file; curl reads each selected skill separately. The npx command caches a small client and combines on-demand responses without downloading the repository.</p>
+      </div>
+      <p class="online-note" id="online-copy-status" role="status" aria-live="polite"></p>
+    </section>
     <section class="case-evidence wrap" id="case-evidence" aria-labelledby="case-title">
       <div class="section-heading"><div><p class="eyebrow" data-i18n="caseLabel">CHECK THE DELIVERABLE</p><h2 id="case-title" data-i18n="caseTitle">A result with a reproduction trail.</h2></div><a class="text-link" href="https://github.com/sudosubin/agents.nix/pull/137800" data-i18n="casePatch">Proposed upstream patch ↗</a></div>
       <p class="outcome-summary"><span data-i18n="previewTask">An empty Nix skill package.</span> <strong id="outcome-before">—</strong> <span aria-hidden="true">→</span> <strong id="outcome-after">—</strong> <span data-i18n="outcomeAfter">exported paths after</span><span id="outcome-breakdown"></span></p>
@@ -102,5 +130,14 @@ npx skills@1.7.4 add findscripter/everything-skills --skill code-reviewer --agen
   </main>
   <footer class="wrap site-footer"><p>Everything Skills <span>·</span> <span data-i18n="footer">A connected library, maintained in the open.</span></p><div><a href="https://github.com/findscripter/everything-skills/blob/main/CONTRIBUTING.md" data-i18n="contribute">Contribute</a><a href="https://github.com/findscripter/everything-skills/blob/main/INDEX/sources.md" data-i18n="sources">Sources & licenses</a></div></footer>
   <dialog id="install-dialog" aria-labelledby="install-dialog-title"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form><h2 id="install-dialog-title" data-i18n="volumeInstall">Install this volume</h2><p data-i18n="volumeInstallBody">Run these commands inside Claude Code. For other agents, open the linked SKILL.md and check its runtime requirements.</p><textarea id="volume-command" readonly aria-label="Claude Code install commands" rows="3"></textarea><button type="button" id="copy-volume" class="button primary" data-i18n="copyCommands">Copy commands</button></dialog>
+  <dialog id="online-dialog" class="online-dialog" aria-labelledby="online-dialog-title">
+    <form method="dialog"><button class="dialog-close" id="online-close" aria-label="Close">×</button></form>
+    <h2 id="online-dialog-title" tabindex="-1">Online response</h2>
+    <p id="online-request-status" role="status" aria-live="polite"></p>
+    <p id="online-request-error" class="online-error" role="alert" hidden></p>
+    <div class="online-actions"><button class="button secondary" id="online-retry" type="button" hidden data-online-i18n="retry">Retry request</button><button class="button secondary" id="online-copy-response" type="button" hidden data-online-i18n="copyResponse">Copy JSON response</button></div>
+    <p id="online-response-copy-status" class="online-note" role="status" aria-live="polite"></p>
+    <div id="online-response" aria-busy="false"></div>
+  </dialog>
 </body>
 </html>

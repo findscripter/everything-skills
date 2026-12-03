@@ -1,0 +1,27 @@
+{
+  "name": "@findscripter/everything-skills-remote",
+  "version": "0.1.0",
+  "description": "Read Everything Skills on demand without cloning the library",
+  "type": "module",
+  "bin": {
+    "everything-skills": "everything-skills.mjs"
+  },
+  "exports": "./client.mjs",
+  "files": [
+    "everything-skills.mjs",
+    "client.mjs",
+    "skill-query.mjs",
+    "skill-ranking.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "CC-BY-4.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/findscripter/everything-skills.git",
+    "directory": "cli"
+  }
+}
