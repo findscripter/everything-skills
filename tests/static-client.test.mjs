@@ -9,7 +9,7 @@ const commit = 'a'.repeat(40);
 const revision = 'b'.repeat(64);
 const meta = sourceCommit => ({ revision, source_commit: sourceCommit });
 
-test('default client accepts a slow but bounded metadata response', async t => {
+test('default client accepts a metadata response slower than thirty seconds', async t => {
   const timers = new Set();
   const data = fixture(null).files.get('index.json');
   const server = http.createServer((request, response) => {
@@ -19,7 +19,7 @@ test('default client accepts a slow but bounded metadata response', async t => {
         response.setHeader('content-type', 'application/json');
         response.end(JSON.stringify(data));
       }
-    }, 16_100);
+    }, 31_100);
     timers.add(timer);
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
@@ -68,6 +68,7 @@ async function serve(t, sourceCommit = commit) {
     if (url.search || !url.pathname.startsWith('/api/v1/')) { response.writeHead(404); response.end('Static files only'); return; }
     const item = data.files.get(url.pathname.slice('/api/v1/'.length));
     if (item === undefined) { response.writeHead(404); response.end('Missing static file'); return; }
+    if (item?.disconnect) { response.destroy(); return; }
     if (item?.hang) return;
     response.setHeader('content-type', item?.mime || (typeof item === 'string' ? 'text/plain' : 'application/json'));
     response.end(item?.raw ?? (typeof item === 'string' ? item : JSON.stringify(item)));
@@ -159,6 +160,65 @@ test('a selected bundle pins bodies to the same repository commit without downlo
   await assert.rejects(api.client.bundle(['alpha', 'alpha']));
   await assert.rejects(api.client.bundle(['alpha', 'missing']));
   await assert.rejects(api.client.bundle(Array(11).fill('alpha')));
+});
+
+test('raw network failure or timeout recovers only through the pinned Pages detail', async t => {
+  for (const failure of ['disconnect', 'hang']) await t.test(failure, async t => {
+    const api = await serve(t);
+    api.files.set(`raw/${commit}/00-meta/alpha/SKILL.md`, { [failure]: true });
+    const client = createClient({ baseUrl: api.baseUrl, fetchImpl: api.fetchImpl, timeoutMs: 200 });
+    const bundle = await client.bundle(['alpha']);
+    assert.deepEqual(bundle.meta, meta(commit));
+    assert.equal(bundle.data[0].content, api.contents.alpha);
+    assert.equal(bundle.data[0].sha256, digest(api.contents.alpha));
+    assert.deepEqual(api.received, ['/api/v1/index.json', `/api/v1/raw/${commit}/00-meta/alpha/SKILL.md`, '/api/v1/skills/alpha.json']);
+    assert.deepEqual(await client.bundle(['alpha']), bundle);
+    assert.equal(api.received.length, 3, 'Only the validated recovery body is cached.');
+  });
+});
+
+test('Pages recovery rejects changed revision, source commit and hashes without caching rejected content', async t => {
+  for (const failure of ['revision', 'commit', 'body-hash', 'index-hash']) await t.test(failure, async t => {
+    const api = await serve(t);
+    api.files.set(`raw/${commit}/00-meta/alpha/SKILL.md`, { disconnect: true });
+    const original = structuredClone(api.files.get('skills/alpha.json'));
+    const detail = api.files.get('skills/alpha.json');
+    if (failure === 'revision') detail.meta.revision = 'c'.repeat(64);
+    if (failure === 'commit') detail.meta.source_commit = 'd'.repeat(40);
+    if (failure.endsWith('hash')) detail.data.content += 'Changed content';
+    if (failure === 'index-hash') detail.data.sha256 = digest(detail.data.content);
+    const expected = ['revision', 'commit'].includes(failure) ? 'revision_mismatch' : 'hash_mismatch';
+    await assert.rejects(api.client.bundle(['alpha']), cause => cause.code === expected);
+    assert.ok(api.received.includes('/api/v1/skills/alpha.json'));
+    api.files.set('skills/alpha.json', original);
+    assert.equal((await api.client.bundle(['alpha'])).data[0].content, api.contents.alpha);
+  });
+});
+
+test('raw integrity and HTTP failures never fall back to Pages', async t => {
+  for (const failure of ['hash_mismatch', 'http_error', 'invalid_content_type']) await t.test(failure, async t => {
+    const api = await serve(t), raw = `raw/${commit}/00-meta/alpha/SKILL.md`;
+    if (failure === 'hash_mismatch') api.files.set(raw, 'Different raw bytes');
+    if (failure === 'http_error') api.files.delete(raw);
+    if (failure === 'invalid_content_type') api.files.set(raw, { mime: 'text/html', raw: '<h1>Not a skill</h1>' });
+    await assert.rejects(api.client.bundle(['alpha']), cause => cause.code === failure);
+    assert.ok(!api.received.includes('/api/v1/skills/alpha.json'));
+  });
+});
+
+test('cancelling an in-flight raw request never starts Pages recovery', async t => {
+  const api = await serve(t);
+  await api.client.search('alpha');
+  const raw = `/api/v1/raw/${commit}/00-meta/alpha/SKILL.md`;
+  api.files.set(raw.slice('/api/v1/'.length), { hang: true });
+  const controller = new AbortController();
+  const pending = api.client.bundle(['alpha'], { signal: controller.signal });
+  const rejected = assert.rejects(pending, cause => cause.code === 'aborted');
+  const timer = setTimeout(() => controller.abort(), 50);
+  t.after(() => clearTimeout(timer));
+  await rejected;
+  assert.ok(api.received.includes(raw));
+  assert.ok(!api.received.includes('/api/v1/skills/alpha.json'));
 });
 
 test('development bundles fail closed when detail or resource revision differs from the metadata', async t => {

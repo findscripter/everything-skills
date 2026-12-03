@@ -62,11 +62,11 @@ function text(bytes) {
   catch { throw error('invalid_json', 'Response contains invalid UTF-8.'); }
 }
 
-export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 30_000 } = {}) {
+export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 60_000 } = {}) {
   const base = normalizeApiBase(baseUrl);
   const fetcher = fetchImpl || globalThis.fetch?.bind(globalThis);
   requireValue(typeof fetcher === 'function', 'invalid_argument', 'A fetch implementation is required.');
-  number(timeoutMs, 30_000, 1, 60_000, 'timeoutMs');
+  number(timeoutMs, 60_000, 1, 60_000, 'timeoutMs');
   let indexCache, repositoryCache, pinnedMeta;
   const skillCache = new Map(), bodyCache = new Map(), resourceCache = new Map();
   const acceptRevision = meta => {
@@ -157,13 +157,19 @@ export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 30_000
     }
     acceptRevision(result.meta); indexCache = result; return result;
   }
-  async function getSkillInternal(skillId, signal) {
+  async function getSkillInternal(skillId, signal, expected) {
     id(skillId); if (signal?.aborted) throw error('aborted', 'Request aborted.');
-    if (skillCache.has(skillId)) { const cached = skillCache.get(skillId); acceptRevision(cached.meta); return cached; }
-    const result = await json(`skills/${skillId}.json`, 2 * MIB, signal); const row = skillMetadata(result.data, skillId);
-    requireValue(row.status !== 'deprecated', 'not_found', 'Skill is not in the current catalog.');
-    requireValue(typeof row.content === 'string', 'invalid_json', 'Skill content is missing.');
-    requireValue(await sha256(new TextEncoder().encode(row.content)) === row.sha256, 'hash_mismatch', 'Skill SHA-256 does not match its content.');
+    let result = skillCache.get(skillId);
+    if (!result) {
+      result = await json(`skills/${skillId}.json`, 2 * MIB, signal); const row = skillMetadata(result.data, skillId);
+      requireValue(row.status !== 'deprecated', 'not_found', 'Skill is not in the current catalog.');
+      requireValue(typeof row.content === 'string', 'invalid_json', 'Skill content is missing.');
+      requireValue(await sha256(new TextEncoder().encode(row.content)) === row.sha256, 'hash_mismatch', 'Skill SHA-256 does not match its content.');
+    }
+    if (expected) {
+      sameRevision(result.meta, expected.meta);
+      requireValue(result.data.sha256 === expected.sha256, 'hash_mismatch', 'Skill content hash differs from the metadata index.');
+    }
     acceptRevision(result.meta); skillCache.set(skillId, result); return result;
   }
   function paginate(rows, opts, meta) {
@@ -190,14 +196,22 @@ export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 30_000
       requireValue(selected.every(Boolean), 'not_found', 'A requested skill is absent from the current index.');
       const data = await Promise.all(selected.map(async row => {
         if (result.meta.source_commit === null) {
-          const detail = await getSkillInternal(row.name, opts.signal); sameRevision(detail.meta, result.meta);
-          requireValue(detail.data.sha256 === row.sha256, 'hash_mismatch', 'Skill content hash differs from the metadata index.'); return detail.data;
+          return (await getSkillInternal(row.name, opts.signal, { meta: result.meta, sha256: row.sha256 })).data;
         }
         const key = `${result.meta.revision}:${row.name}`; let content = bodyCache.get(key);
         if (content === undefined) {
-          const raw = await bytes(rawUrl(row, result.meta.source_commit), 2 * MIB, 'text', opts.signal);
-          requireValue(await sha256(raw) === row.sha256, 'hash_mismatch', 'Pinned skill SHA-256 does not match the metadata index.');
-          content = text(raw); bodyCache.set(key, content);
+          let raw;
+          try { raw = await bytes(rawUrl(row, result.meta.source_commit), 2 * MIB, 'text', opts.signal); }
+          catch (cause) {
+            if (!['network_error', 'timeout'].includes(cause?.code)) throw cause;
+            // Pages is a recovery source only while its detail still matches the pinned index.
+            content = (await getSkillInternal(row.name, opts.signal, { meta: result.meta, sha256: row.sha256 })).data.content;
+          }
+          if (raw !== undefined) {
+            requireValue(await sha256(raw) === row.sha256, 'hash_mismatch', 'Pinned skill SHA-256 does not match the metadata index.');
+            content = text(raw);
+          }
+          bodyCache.set(key, content);
         }
         return { ...row, content };
       }));
