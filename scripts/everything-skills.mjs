@@ -163,7 +163,7 @@ export async function main(argv = process.argv.slice(2)) {
   if (args.remote !== undefined && args.remote !== true) throw new Error('--remote 是无参数开关');
   if (args.remote) {
     const remoteArgs = argv.filter((arg, index) => arg !== '--remote' && !arg.startsWith('--remote=') && arg !== '--root' && !arg.startsWith('--root=') && argv[index - 1] !== '--root');
-    return (await import('../cli/everything-skills.mjs')).mainRemote(remoteArgs);
+    return (await import('../cli/everything-skills.mjs')).mainRemote(remoteArgs, { remoteEntry: true });
   }
   const root = rootFrom(args);
   if (!command || command === 'help' || command === '--help') { commandHelp(); return 0; }

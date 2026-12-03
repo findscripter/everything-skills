@@ -111,6 +111,11 @@ came from `EVERYTHING_SKILLS_API_URL`. Website copy commands use the same API ba
 as the page. Generated shell arguments target PowerShell on Windows and POSIX
 shells elsewhere; Windows Command Prompt (`cmd.exe`) is not the quoting target.
 PowerShell copy commands use `curl.exe` to avoid its legacy `curl` alias.
+Follow-ups from the repository/system entry also retain `--remote`. Continue
+using the same launch prefix: if you started with `node bin/everything-skills.mjs`
+or `npx --yes --package=… everything-skills`, use that prefix in place of the
+displayed `everything-skills` name. The small standalone client does not accept
+the repository-only `--remote` switch.
 
 Search/composition shares the local CLI's exact-ID priority and task rankings.
 Defined workflows preserve their explicit handoffs; graph combinations remain
