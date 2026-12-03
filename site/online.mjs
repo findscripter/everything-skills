@@ -1,6 +1,6 @@
-import { createClient, API_BASE } from '../client/skills-client.mjs';
+import { createClient, API_BASE, normalizeApiBase, quoteShellArgument } from '../client/skills-client.mjs';
 export { API_BASE };
-export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.4.tgz';
+export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.5.tgz';
 export const MAX_SELECTED_SKILLS = 10;
 const SELECTION_KEY = 'everything-skills:selected-v1';
 
@@ -27,10 +27,10 @@ export function readSavedSelection(storage) {
   } catch { return []; }
 }
 
-export function onlineUrl(kind, value) {
+export function onlineUrl(kind, value, baseUrl = API_BASE) {
   const directory = { skill: 'skills', workflow: 'workflows', bundle: 'bundles' }[kind];
   if (!directory) fail('request');
-  return new URL(`${directory}/${selectedSkillIds([value])[0]}.json`, API_BASE).href;
+  return new URL(`${directory}/${selectedSkillIds([value])[0]}.json`, normalizeApiBase(baseUrl)).href;
 }
 
 export function safeOnlineUrl(value, baseUrl = API_BASE) {
@@ -42,13 +42,14 @@ export function safeOnlineUrl(value, baseUrl = API_BASE) {
   return url.href;
 }
 
-export function selectionCommands(ids) {
+export function selectionCommands(ids, baseUrl = API_BASE, shell = /^Win/i.test(globalThis.navigator?.platform || '') ? 'powershell' : 'posix') {
   const selected = selectedSkillIds(ids);
-  const urls = selected.map(id => onlineUrl('skill', id));
+  const base = normalizeApiBase(baseUrl);
+  const urls = selected.map(id => onlineUrl('skill', id, base));
   return {
     api: urls.join('\n'),
-    curl: urls.map(url => `curl --fail --silent --show-error '${url}'`).join('\n'),
-    cli: `npx --yes --package=${CLI_PACKAGE} everything-skills bundle ${selected.join(' ')}`,
+    curl: urls.map(url => `${shell === 'powershell' ? 'curl.exe' : 'curl'} --fail --silent --show-error ${quoteShellArgument(url, shell)}`).join('\n'),
+    cli: `npx --yes --package=${CLI_PACKAGE} everything-skills --api-base ${quoteShellArgument(base, shell)} bundle ${selected.join(' ')}`,
   };
 }
 
@@ -172,7 +173,7 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
 
   function updateCommands() {
     $('#online-command-panel').hidden = !selected.length;
-    $('#online-command').value = selected.length ? selectionCommands(selected)[$('#online-command-kind').value] : '';
+    $('#online-command').value = selected.length ? selectionCommands(selected, clientBase)[$('#online-command-kind').value] : '';
     $('#online-copy-status').textContent = '';
   }
 

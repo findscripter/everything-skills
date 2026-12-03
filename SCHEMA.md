@@ -11,7 +11,7 @@
 
 | 字段 | 必填 | 类型 | 说明 |
 |---|---|---|---|
-| `name` | ✅ | string | 技能唯一 ID，**与文件夹同名**，ASCII kebab-case（如 `pdf-form-filler`） |
+| `name` | ✅ | string | 技能唯一 ID，**与文件夹同名**，最多 **120 字符**的 ASCII kebab-case（如 `pdf-form-filler`），与在线客户端限制一致 |
 | `title` | ✅ | string | 中文标题（如 `PDF 表单填写`） |
 | `description` | ✅ | string（单行） | **最关键字段**，Agent 靠它匹配。用结构化模板：`当〈场景〉时使用；做〈动作+产物〉；不适用于〈负边界〉；触发词：a、b、c`。单行 |
 | `triggers` |  | string[] | （推荐）显式触发词；缺省时生成器从 description 的「触发词：」自动解析入 search.json |

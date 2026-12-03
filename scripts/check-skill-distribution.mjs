@@ -116,6 +116,8 @@ export async function checkDistribution(root = DEFAULT_ROOT) {
     for (const field of ['name', 'description']) {
       if (typeof data[field] !== 'string' || data[field].trim() === '') fail('STRING_TYPE', relative, `${field} must be a nonempty string`);
     }
+    if (typeof data.name === 'string' && (data.name.length > 120 || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(data.name)))
+      fail('SKILL_ID', relative, 'name must be ASCII kebab-case with at most 120 characters');
     for (const field of ARRAY_FIELDS) {
       if (Object.hasOwn(data, field) && (!Array.isArray(data[field]) || data[field].some(value => typeof value !== 'string'))) {
         fail('ARRAY_TYPE', relative, `${field} must be string[]`);

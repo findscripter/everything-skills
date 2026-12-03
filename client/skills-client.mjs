@@ -53,6 +53,12 @@ export function normalizeApiBase(value = API_BASE) {
   return url.href;
 }
 
+export function quoteShellArgument(value, shell = 'posix') {
+  requireValue(typeof value === 'string' && !/[\u0000-\u001f\u007f]/.test(value), 'invalid_argument', 'Invalid command argument.');
+  requireValue(shell === 'posix' || shell === 'powershell', 'invalid_argument', 'Use POSIX shell or PowerShell quoting.');
+  return `'${value.replace(/'/g, shell === 'powershell' ? "''" : "'\\''")}'`;
+}
+
 async function sha256(bytes) {
   requireValue(globalThis.crypto?.subtle, 'crypto_unavailable', 'SHA-256 requires Web Crypto in a secure browser context or Node 22+.');
   return [...new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', bytes))].map(byte => byte.toString(16).padStart(2, '0')).join('');
