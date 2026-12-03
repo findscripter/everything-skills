@@ -4,7 +4,8 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 
-const volumes = '(?:00-meta|01-documents|02-engineering|03-data|04-ai|05-business|06-creative|07-productivity|08-security|09-verticals|10-platform)';
+const volumeNames = ['00-meta', '01-documents', '02-engineering', '03-data', '04-ai', '05-business', '06-creative', '07-productivity', '08-security', '09-verticals', '10-platform'];
+const volumes = `(?:${volumeNames.join('|')})`;
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const skillPathPattern = new RegExp(`^${volumes}/[a-z0-9]+(?:-[a-z0-9]+)*$`);
 const resolutions = new Set(['bundle', 'inline', 'native-rewrite']);
@@ -28,6 +29,67 @@ function isObject(value) {
 function isUpstreamPath(value) {
   // Encoded separators or dot segments can change what a server resolves.
   return isRelativePath(value) && !/[%\s]/.test(value);
+}
+
+function withoutComment(line) {
+  let quote = null;
+  for (let index = 0; index < line.length; index++) {
+    const character = line[index];
+    if (quote === '"' && character === '\\') { index++; continue; }
+    if (character === quote) {
+      if (quote === "'" && line[index + 1] === "'") { index++; continue; }
+      quote = null;
+    } else if (!quote && (character === '"' || character === "'")) quote = character;
+    else if (!quote && character === '#' && (index === 0 || /\s/.test(line[index - 1]))) return line.slice(0, index);
+  }
+  return line;
+}
+
+// Inspect only explicit tools declarations, never prose examples or executable YAML engines.
+function declaredScripts(raw) {
+  const header = raw.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)?.[1];
+  if (!header) return []; // The distribution validator owns complete YAML validity.
+  const lines = header.split(/\r?\n/).map(withoutComment);
+  if (lines.some(line => /^status:\s*['"]?deprecated['"]?\s*$/.test(line))) return [];
+  const paths = new Set();
+  for (let index = 0; index < lines.length; index++) {
+    const field = lines[index].match(/^tools:\s*(.*)$/);
+    if (!field) continue;
+    let value = field[1];
+    while (index + 1 < lines.length && !/^[A-Za-z_]+:/.test(lines[index + 1])) value += '\n' + lines[++index];
+    for (const match of value.matchAll(/(?:^|[\s[({,:"'`])((?:\.\.?\/)*scripts\/[^\s,"'`(){}\[\]]+)/g)) paths.add(match[1]);
+  }
+  return [...paths];
+}
+
+function checkDeclaredScripts(root, realRoot, declaredPaths, fail) {
+  const skip = new Set(['_template', 'INDEX', 'node_modules', 'scripts', 'assets', 'en']);
+  function walk(relative) {
+    const directory = path.join(root, relative);
+    try {
+      if (fs.lstatSync(directory).isSymbolicLink() || !isWithin(realRoot, fs.realpathSync(directory))) throw new Error('source directory escapes its volume');
+      for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+        if (entry.name.startsWith('.') || skip.has(entry.name)) continue;
+        const child = path.join(directory, entry.name);
+        const childRelative = `${relative}/${entry.name}`;
+        if (entry.isSymbolicLink()) { fail('ASSET_SCOPE', `${childRelative}: symbolic source path`); continue; }
+        if (entry.isDirectory()) {
+          if (!fs.existsSync(path.join(child, '.git'))) walk(childRelative);
+        } else if (entry.isFile() && entry.name === 'SKILL.md') {
+          for (const script of declaredScripts(fs.readFileSync(child, 'utf8'))) {
+            if (!isRelativePath(script)) fail('ASSET_DECLARATION', `${childRelative}: invalid declared script path ${script}`);
+            else if (!declaredPaths.has(`${relative}/${script}`.toLowerCase()))
+              fail('ASSET_UNDECLARED', `${childRelative}: required tool ${script} is absent from the resource manifest`);
+          }
+        }
+      }
+    } catch (error) { fail('ASSET_DISCOVERY', `${relative}: cannot inspect declared tools: ${error.message}`); }
+  }
+  for (const volume of volumeNames) {
+    try { fs.lstatSync(path.join(root, volume)); }
+    catch (error) { if (error.code === 'ENOENT') continue; fail('ASSET_DISCOVERY', `${volume}: ${error.message}`); continue; }
+    walk(volume);
+  }
 }
 
 /** Read metadata and hash resource bytes only. Never import or execute a skill. */
@@ -174,6 +236,7 @@ export function checkSkillAssets(root) {
       }
     }
   }
+  checkDeclaredScripts(root, realRoot, resourcePaths, fail);
   return { errors, skillCount: manifest.skills.length, resourceCount };
 }
 
