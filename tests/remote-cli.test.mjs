@@ -69,6 +69,10 @@ test('compose and copied website commands keep the selected API base through the
       assert.equal(JSON.parse(readWithCurl.stdout).data.content, result.data[0].content);
     }
   }
+  const readsBeforeInvalidBases = received.length;
+  for (const suffix of ['/space here/', '/"quoted"/', '/`quoted`/'])
+    await assert.rejects(exec(process.execPath, [client, 'compose', 'alpha', '--api-base', origin + suffix], { env }), cause => cause.code === 1 && /Invalid API base|normalized/.test(cause.stderr));
+  assert.equal(received.length, readsBeforeInvalidBases, 'Unsupported base spellings fail before any request.');
   assert.ok(received.every(url => !url.startsWith(prefixes[0]) && !url.includes('MUST_NOT_EXPAND')));
 });
 
