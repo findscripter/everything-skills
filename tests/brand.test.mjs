@@ -12,7 +12,7 @@ async function fixture(t) {
   t.after(() => fs.rm(dir, { recursive: true, force: true }));
   for (const folder of ['scripts', 'data', 'INDEX', '.claude-plugin', 'assets/brand'])
     await fs.mkdir(path.join(dir, folder), { recursive: true });
-  for (const file of ['scripts/build-brand.mjs', 'scripts/load-skill-repos.mjs', 'assets/brand/logo.svg', 'assets/brand/logo-static.svg'])
+  for (const file of ['scripts/build-brand.mjs', 'scripts/load-skill-repos.mjs', 'scripts/skill-ranking.mjs', 'assets/brand/logo.svg', 'assets/brand/logo-static.svg'])
     await fs.copyFile(path.join(ROOT, file), path.join(dir, file));
   const write = (name, value) => fs.writeFile(path.join(dir, name), JSON.stringify(value));
   await write('INDEX/search.json', [{ name: 'alpha' }, { name: 'beta' }]);
