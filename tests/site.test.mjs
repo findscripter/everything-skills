@@ -124,6 +124,21 @@ test('repository Stars sorting keeps query and category filters and puts unknown
     ['unrelated/repo', 'example/alpha', 'example/zeta']);
 });
 
+test('repository aliases rank behind exact current names and preserve explicit Stars sorting', () => {
+  const fixtures = [
+    { full_name: 'example/related', summary: 'old/papers', section: 'vertical', stars: 10 },
+    { full_name: 'example/renamed', previous_names: ['old/papers'], section: 'vertical', stars: 5 },
+    { full_name: 'old/papers', section: 'infra', stars: 1 },
+    { full_name: 'example/history', previous_names: ['old/papers'], recommendation: 'historical-only', stars: 30 },
+    { full_name: 'example/missing', previous_names: ['old/papers'], upstream_state: 'unavailable', stars: 40 },
+  ];
+  assert.deepEqual(search(fixtures, ' OLD/PAPERS ', { mode: 'repos' }).map(row => row.full_name),
+    ['old/papers', 'example/renamed', 'example/related']);
+  assert.equal(search(fixtures, 'old/papers', { mode: 'repos', category: 'vertical' })[0].full_name, 'example/renamed');
+  assert.deepEqual(search(fixtures, 'old/papers', { mode: 'repos', sort: 'stars' }).map(row => row.full_name),
+    ['example/related', 'example/renamed', 'old/papers']);
+});
+
 test('skill install rankings show only measured current skills and respect search and volume filters', () => {
   const fixtures = [
     { name: 'archive', installs: 50, status: 'deprecated' },
@@ -143,6 +158,11 @@ test('published catalog preserves upstream status and keeps historical/unavailab
   const build = spawnSync(process.execPath, ['scripts/build-site.mjs'], { cwd:new URL('..', import.meta.url), encoding:'utf8', windowsHide:true });
   assert.equal(build.status, 0, build.stderr);
   const published = JSON.parse(await readFile(new URL('../_site/catalog.json', import.meta.url), 'utf8'));
+  for (const [previous, canonical] of [['oila-gmbh/skill-bill', 'Sermilion/SkillBill'], ['microsoft/agent-skills', 'microsoft/skills']]) {
+    const match = search(published.repositories, previous, { mode: 'repos' })[0];
+    assert.equal(match?.full_name, canonical);
+    assert.ok(match.previous_names.includes(previous));
+  }
   const knownHistorical = published.repositories.find(row => row.full_name === 'KieranGao/general-readme-skill');
   assert.equal(knownHistorical.recommendation, 'historical-only');
   assert.equal(knownHistorical.upstream_state, 'unavailable');

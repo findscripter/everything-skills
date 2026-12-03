@@ -48,10 +48,10 @@ script helper merely by opening its API URL.
 Node.js 22+ and npm; run from any project directory:
 
 ```sh
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills show api-design-reviewer --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills bundle api-design-reviewer api-security-best-practices
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills compose api-review --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills search "做PPT" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills show api-design-reviewer --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills compose api-review --json
 ```
 
 Use `search` to select exact skill IDs, then `show` or `bundle` to read their
@@ -91,7 +91,7 @@ Node projects can install the same small tarball and import `createClient` from
 `@findscripter/everything-skills-remote`:
 
 ```sh
-npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz
+npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz
 ```
 
 ```js
