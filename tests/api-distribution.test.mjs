@@ -110,6 +110,23 @@ test('static API preserves BOM bytes through publication and SDK reads', async t
   }
 });
 
+test('invalid repository aliases fail static publication without replacing the last valid snapshot', async t => {
+  const f = await fixture(t);
+  const row = JSON.parse((await fs.readFile(path.join(f.root, 'data/skill-repos.jsonl'), 'utf8')).trim());
+  row.previous_names = ['old/alias'];
+  await f.write('data/skill-repos.jsonl', JSON.stringify(row) + '\n');
+  const output = path.join(f.root, '_site/api/v1');
+  await buildStaticApi(f.root, output);
+  const before = await fs.readFile(path.join(output, 'repositories.json'));
+  assert.deepEqual(JSON.parse(before).data[0].previous_names, ['old/alias']);
+  for (const previousNames of ['old/alias', null, 123, [''], [123], ['invalid/name/extra'], ['bad owner/repo'], ['../repo'], ['owner/..']]) {
+    row.previous_names = previousNames;
+    await f.write('data/skill-repos.jsonl', JSON.stringify(row) + '\n');
+    await assert.rejects(buildStaticApi(f.root, output), /previous_names/);
+    assert.deepEqual(await fs.readFile(path.join(output, 'repositories.json')), before);
+  }
+});
+
 test('API snapshot rejects mismatched catalog identity, stale bytes and invalid source commits', async t => {
   for (const scenario of ['outside', 'in-repository', 'body-hash', 'resource-hash', 'source-commit']) await t.test(scenario, async t => {
     const f = await fixture(t);

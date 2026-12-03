@@ -54,6 +54,15 @@ test('real library → static HTTP files → SDK and packed CLI works without a 
     return fetch(url, opts);
   };
   const client = createClient({ baseUrl: base, fetchImpl: localFetch });
+  for (const [previous, canonical, repositoryId] of [
+    ['oila-gmbh/skill-bill', 'Sermilion/SkillBill', 1183084383],
+    ['microsoft/agent-skills', 'microsoft/skills', undefined],
+  ]) {
+    const result = await client.repositories(previous, { limit: 1 });
+    assert.equal(result.data[0]?.full_name, canonical);
+    assert.ok(result.data[0].previous_names.includes(previous));
+    if (repositoryId) assert.equal(result.data[0].repository_id, repositoryId);
+  }
   const selected = ['api-design-reviewer', 'api-security-best-practices'];
   assert.equal((await client.search('做PPT', {limit:1})).data[0].name, 'pptx-document-processing');
   const bundle = await client.bundle(selected);
@@ -79,6 +88,12 @@ test('real library → static HTTP files → SDK and packed CLI works without a 
   if (process.platform === 'win32') args.unshift(process.env.npm_execpath || path.join(path.dirname(process.execPath), 'node_modules/npm/bin/npm-cli.js'));
   const result = await exec(npm, args, { cwd: consumer, timeout: 60000 });
   assert.equal(JSON.parse(result.stdout).data[0].name, 'api-design-reviewer');
+  const repositoryArgs = [...args];
+  repositoryArgs.splice(repositoryArgs.indexOf('search'), 2, 'repo', 'oila-gmbh/skill-bill');
+  const repositoryResult = await exec(npm, repositoryArgs, { cwd: consumer, timeout: 60000 });
+  const repositoryMatch = JSON.parse(repositoryResult.stdout).data[0];
+  assert.equal(repositoryMatch.full_name, 'Sermilion/SkillBill');
+  assert.equal(repositoryMatch.repository_id, 1183084383);
   assert.deepEqual(await readdir(consumer), []);
   assert.ok(received.every(url => !url.includes('?')), 'No pretend dynamic query API');
 });
