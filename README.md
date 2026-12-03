@@ -80,8 +80,8 @@ Open the skill's `SKILL.md` for its scope, inputs, and required tools. [Worked e
 [Select skills in the browser](https://findscripter.github.io/everything-skills/#online), or use the lightweight CLI with **Node.js 22+ and npm**:
 
 ```sh
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills search "review a REST API" --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills search "review a REST API" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills bundle api-design-reviewer api-security-best-practices
 ```
 
 Search returns metadata and matching skill IDs. `bundle` retrieves the selected instructions (up to 10 skills) as JSON on stdout; use `show <id>` for one body or `compose api-review --json` for a plan. `npx` caches only the small client. Your agent reads the instructions, checks their requirements and runs the task in its own environment.

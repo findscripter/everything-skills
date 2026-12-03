@@ -23,16 +23,16 @@ HTTP API 提供静态文件。搜索、筛选和任意技能组合在网页、CL
 
 ```sh
 # 按任务搜索，只返回元数据
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills search "做PPT" --limit 3 --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills search "做PPT" --limit 3 --json
 
 # 读取一个技能的 Markdown 正文；添加 --json 可同时取得来源与资源元数据
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills show api-design-reviewer
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills show api-design-reviewer
 
 # 按 ID 获取所选正文，返回 JSON
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills bundle api-design-reviewer api-security-best-practices
 
 # 获取已有工作流的步骤、输入输出和检查点
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills compose api-review --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills compose api-review --json
 ```
 
 `npx` 只缓存轻量客户端程序。客户端把索引读入内存，再按需请求正文，结果写到标准输出；不会安装技能、克隆仓库或执行技能内的脚本。`bundle` 接受 1–10 个不重复的技能 ID，资源文件需另行按需读取。
@@ -89,7 +89,7 @@ console.log(found.data, skill.data.content, selected.data, plan.data);
 Node.js 项目可安装同一个小型 tarball，再从包导入 SDK：
 
 ```sh
-npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz
+npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz
 ```
 
 ```js
