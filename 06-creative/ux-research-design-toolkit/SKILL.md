@@ -8,7 +8,7 @@ tags: [ux研究, 用户画像, 旅程地图, 可用性测试, 研究综合, 设�
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python, persona_generator.py]
+tools: [python3, scripts/persona_generator.py]
 requires: []
 related: [ux-ui-principles-audit, apple-hig-advisor, accessibility-wcag-audit, design-brainstorming]
 combines_with: [ux-ui-principles-audit, ui-design-system-builder]
@@ -52,15 +52,17 @@ source_license: MIT
 ]
 ```
 
-2. 运行画像生成器：
+2. 将经过授权和去标识化的数据保存为 `users.json`，在本技能目录运行随包画像生成器。在线取用时，另按资源清单获取脚本与许可证：
 
 ```bash
 # 人类可读输出
-python scripts/persona_generator.py
+python3 scripts/persona_generator.py --input users.json
 
 # 用于系统集成的 JSON 输出
-python scripts/persona_generator.py json
+python3 scripts/persona_generator.py --input users.json json
 ```
+
+演示必须显式运行 `python3 scripts/persona_generator.py --sample json`；无输入、空数组、损坏 JSON 或字段类型错误会停止。脚本将姓名、原型、心理动机、目标、情境和设计启示列入 `inferred_fields`，它们是待验证的启发式建议；`quote` 在没有真实访谈时为 `null`，痛点只来自输入。`confidence_level` 仅按样本量分档，不是统计置信度。
 
 3. 逐项校验生成结果：原型是否匹配数据模式 / 人口属性是否源自真实数据 / 目标是否具体可执行 / 挫败点是否带频次计数 / 设计启示是否能让设计师直接落地。
 4. 验证画像：拿给 3-5 名真实用户问"这像你吗？"；与客服工单交叉核对；与分析数据复核。
@@ -167,3 +169,5 @@ Data: Based on 45 users   Confidence: High
 ---
 
 采编自 alirezarezvani/claude-skills（MIT 许可）。原始技能为 product-team 下的 `ux-researcher-designer`，本条目为中文适配重写，保留其核心命令、数据结构与方法论约束。
+
+资源恢复说明：随包脚本基于固定 MIT 上游版本修订，支持调用方 JSON 输入且不再隐式使用演示数据；来源、许可和本地验证范围见 [RESOURCES.md](RESOURCES.md)。

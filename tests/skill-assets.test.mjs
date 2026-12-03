@@ -37,9 +37,11 @@ function pythonHarness(t) {
     TEMP: sandbox, TMP: sandbox,
     ...(process.env.SystemRoot ? { SystemRoot: process.env.SystemRoot } : {}),
   };
-  return (relative, args = [], input = '') => spawnSync(locate.stdout.trim(), [path.resolve(import.meta.dirname, '..', relative), ...args], {
+  const run = (relative, args = [], input = '') => spawnSync(locate.stdout.trim(), [path.resolve(import.meta.dirname, '..', relative), ...args], {
     cwd: sandbox, env, input, encoding: 'utf8', timeout: 10000,
   });
+  run.sandbox = sandbox;
+  return run;
 }
 
 test('required skill helpers remain declared even when an entire resource entry is removed', () => {
@@ -59,6 +61,10 @@ test('Workspace output helper processes real input and never replaces an empty r
   const empty = run(script, ['--count'], '{"files":[]}');
   assert.equal(empty.status, 0, empty.stderr);
   assert.deepEqual(JSON.parse(empty.stdout), { count: 0 });
+  fs.writeFileSync(path.join(run.sandbox, 'drive-results.json'), '{"files":[{"id":"file-1","name":"Quarterly report"}]}');
+  const fromFile = run(script, ['--input', 'drive-results.json', '--select', 'id,name', '--format', 'table']);
+  assert.equal(fromFile.status, 0, fromFile.stderr);
+  assert.match(fromFile.stdout, /file-1\s+Quarterly report/);
   for (const input of ['', 'not json', '{"files":[]}\nbroken']) {
     const invalid = run(script, [], input);
     assert.notEqual(invalid.status, 0, 'Missing or malformed input must fail');
@@ -82,6 +88,11 @@ test('persona helper uses supplied research data rather than an implicit bundled
   assert.deepEqual(persona.frustrations, ['missed calls']);
   assert.equal(persona.quote, null);
   assert.equal(persona.data_points.demo_mode, false);
+  fs.writeFileSync(path.join(run.sandbox, 'users.json'), JSON.stringify(rows));
+  const fromFile = run(script, ['--input', 'users.json']);
+  assert.equal(fromFile.status, 0, fromFile.stderr);
+  assert.match(fromFile.stdout, /Based on 2 users/);
+  assert.doesNotMatch(fromFile.stdout, /Quote:/);
   const other = run(script, ['--input', '-', 'json'], JSON.stringify([{ ...rows[0], age: 22, primary_device: 'desktop' }]));
   assert.equal(other.status, 0, other.stderr);
   assert.equal(JSON.parse(other.stdout).data_points.sample_size, 1);
