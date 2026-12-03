@@ -935,7 +935,7 @@
       "resources": [
         {
           "path": "05-business/buyer-persona-builder/scripts/persona_generator.py",
-          "sha256": "649198547753d0b8acd06e4dc2cc63ae133d09cad289f2723bbf1fa226fd7169",
+          "sha256": "318145959e6775523ebb5db07a26de05d43b7b459d116d33bc99e52ca3f0d914",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/scripts/persona_generator.py",
           "upstream_sha256": "1bf61ff38178e605e5d553262b02e4942a52a18292c88eddb6326f82b57d2b70",
           "license": "MIT",
@@ -1565,7 +1565,7 @@
       "resources": [
         {
           "path": "06-creative/ux-research-design-toolkit/scripts/persona_generator.py",
-          "sha256": "649198547753d0b8acd06e4dc2cc63ae133d09cad289f2723bbf1fa226fd7169",
+          "sha256": "318145959e6775523ebb5db07a26de05d43b7b459d116d33bc99e52ca3f0d914",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/scripts/persona_generator.py",
           "upstream_sha256": "1bf61ff38178e605e5d553262b02e4942a52a18292c88eddb6326f82b57d2b70",
           "license": "MIT",
@@ -2341,7 +2341,7 @@
       "resources": [
         {
           "path": "10-platform/google-workspace-cli-admin/scripts/output_analyzer.py",
-          "sha256": "6b588543ad11e391906d869c5b2a9820b62f58e23f14b0def92a742113283358",
+          "sha256": "5fc1fe4278755b96d0a52e521aa8b89c1691a31964c12ffff77ba60f90d0b5bf",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/output_analyzer.py",
           "upstream_sha256": "cc96c9b1346f7e9fbcc28e00bbc055681425a85a6c56b1dd8e8e637f0cdb8e66",
           "license": "MIT",
