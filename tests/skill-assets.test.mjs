@@ -116,7 +116,7 @@ test('persona helper uses supplied research data rather than an implicit bundled
   assert.equal(other.status, 0, other.stderr);
   assert.equal(JSON.parse(other.stdout).data_points.sample_size, 1);
   assert.equal(JSON.parse(other.stdout).demographics.age_range, '18-24');
-  for (const input of ['[]', 'not json', '[{"age":"forty"}]']) {
+  for (const input of ['[]', 'not json', '[{"age":"forty"}]', '[{"user_id":"only-id"}]']) {
     const invalid = run(script, ['--input', '-', 'json'], input);
     assert.notEqual(invalid.status, 0);
     assert.equal(invalid.stdout, '');
