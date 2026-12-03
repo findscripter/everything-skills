@@ -2,7 +2,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { realpathSync } from 'node:fs';
-import { API_BASE, createClient, normalizeApiBase } from '../client/skills-client.mjs';
+import { API_BASE, createClient, normalizeApiBase, quoteShellArgument } from '../client/skills-client.mjs';
 
 export const DEFAULT_API = API_BASE;
 export const apiBase = normalizeApiBase;
@@ -45,7 +45,7 @@ function parse(argv) {
   return args;
 }
 
-export async function mainRemote(argv = process.argv.slice(2)) {
+export async function mainRemote(argv = process.argv.slice(2), { remoteEntry = false } = {}) {
   const args = parse(argv);
   const [command, ...values] = args._;
   if (!command || command === 'help' || args.help) { process.stdout.write(help); return 0; }
@@ -93,7 +93,7 @@ export async function mainRemote(argv = process.argv.slice(2)) {
       console.log(`Combinations: ${plan.combinations.map(row => row.name).join(', ') || 'none'}`);
     }
     if (plan.bundle_url) console.log(`Read workflow skills: ${new URL(plan.bundle_url, base).href}`);
-    else for (const batch of plan.bundle_batches) console.log(`Read selected skills: everything-skills bundle ${batch.join(' ')}`);
+    else for (const batch of plan.bundle_batches) console.log(`Read selected skills: everything-skills${remoteEntry ? ' --remote' : ''} --api-base ${quoteShellArgument(base, process.platform === 'win32' ? 'powershell' : 'posix')} bundle ${batch.join(' ')}`);
     console.log('Plan only. Read skill requirements before using them in your agent.');
   } else {
     if (!Array.isArray(response.data)) throw new Error('API search response is not a list.');

@@ -99,9 +99,10 @@ export async function buildApiSnapshot(root = ROOT, { sourceCommit = null } = {}
   if (assetCheck.errors.length) throw new Error(`Invalid distribution resources: ${assetCheck.errors.map(error => error.code).join(', ')}`);
   const allIds = new Set(), skills = [];
   for (const row of index) {
+    if (typeof row?.name !== 'string' || row.name.length > 120 || !SLUG.test(row.name)) throw new Error('Skill ID must be ASCII kebab-case with at most 120 characters');
     const declared = byName.get(row.name);
     const pieces = typeof row.path === 'string' ? row.path.split('/') : [];
-    if (!SLUG.test(row.name) || allIds.has(row.name) || !declared || declared.local_path !== row.path || pieces.length !== 3 || !VOLUMES.has(pieces[0]) || pieces[1] !== row.name || pieces[2] !== 'SKILL.md') throw new Error('Catalog identity/path differs from controlled provenance');
+    if (allIds.has(row.name) || !declared || declared.local_path !== row.path || pieces.length !== 3 || !VOLUMES.has(pieces[0]) || pieces[1] !== row.name || pieces[2] !== 'SKILL.md') throw new Error('Catalog identity/path differs from controlled provenance');
     allIds.add(row.name);
     if (row.status === 'deprecated') continue;
     if (!['stable', 'draft'].includes(row.status)) throw new Error(`Invalid skill status: ${row.name}`);
@@ -220,6 +221,7 @@ async function managedOutput(output) {
 function staticOpenApi() {
   const json = summary => ({ summary, responses: { 200: { description: 'Existing static JSON artifact with data and revision metadata.' }, 404: { description: 'Artifact does not exist; GitHub Pages supplies the not-found response.' } } });
   const id = { name: 'id', in: 'path', required: true, schema: { type: 'string', pattern: '^[a-z0-9]+(?:-[a-z0-9]+)*$' } };
+  const skillId = { ...id, schema: { ...id.schema, maxLength: 120 } };
   return {
     openapi: '3.1.0', info: { title: 'Everything Skills static API', version: '1.0.0', description: 'GitHub Pages hosts fixed files. Search and arbitrary composition run in the SDK or CLI; there is no query-processing backend or skill execution.' }, servers: [{ url: './' }],
     paths: {
@@ -227,9 +229,9 @@ function staticOpenApi() {
       '/index.json': { get: json('Read skill metadata, graph and workflow recipes without skill bodies') },
       '/repositories.json': { get: json('Read external repository discovery metadata') },
       '/notices.json': { get: json('Read repository license and attribution notices') },
-      '/skills/{id}.json': { get: { ...json('Read one current skill and its resource URLs'), parameters: [id] } },
-      '/skills/{id}.md': { get: { summary: 'Read one current SKILL.md as unmodified UTF-8 text', parameters: [id], responses: { 200: { description: 'Plain skill instructions. Clean builds also publish a commit-pinned raw GitHub content_url.' }, 404: { description: 'Skill artifact does not exist.' } } } },
-      '/skills/{id}/files/{resourcePath}.json': { get: { ...json('Read an inert base64 resource envelope; use the URL supplied by skill metadata'), parameters: [id, { name: 'resourcePath', in: 'path', required: true, description: 'Resource path segments are individually URL encoded; copy its metadata URL.', schema: { type: 'string' } }] } },
+      '/skills/{id}.json': { get: { ...json('Read one current skill and its resource URLs'), parameters: [skillId] } },
+      '/skills/{id}.md': { get: { summary: 'Read one current SKILL.md as unmodified UTF-8 text', parameters: [skillId], responses: { 200: { description: 'Plain skill instructions. Clean builds also publish a commit-pinned raw GitHub content_url.' }, 404: { description: 'Skill artifact does not exist.' } } } },
+      '/skills/{id}/files/{resourcePath}.json': { get: { ...json('Read an inert base64 resource envelope; use the URL supplied by skill metadata'), parameters: [skillId, { name: 'resourcePath', in: 'path', required: true, description: 'Resource path segments are individually URL encoded; copy its metadata URL.', schema: { type: 'string' } }] } },
       '/workflows/{id}.json': { get: { ...json('Read an existing authored workflow plan'), parameters: [id] } },
       '/bundles/{id}.json': { get: { ...json('Read the skills in an existing authored workflow'), parameters: [id] } },
     },

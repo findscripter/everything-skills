@@ -220,12 +220,14 @@ test('online selection persists independently of search results and has a remova
 
 test('online commands expose static per-skill files and a single client-side bundle command', () => {
   const ids = ['api-design-reviewer', 'api-security-best-practices'];
-  const commands = selectionCommands(ids);
+  const commands = selectionCommands(ids, API_BASE, 'posix');
   const urls = ids.map(id => new URL(`skills/${id}.json`, API_BASE).href);
   assert.deepEqual(commands.api.split('\n'), urls);
   assert.equal(commands.curl, urls.map(url => `curl --fail --silent --show-error '${url}'`).join('\n'));
+  assert.ok(selectionCommands(ids, API_BASE, 'powershell').curl.startsWith('curl.exe --fail '));
   assert.ok(urls.every(url => !new URL(url).search));
-  assert.ok(commands.cli.endsWith(`everything-skills bundle ${ids.join(' ')}`));
+  assert.ok(commands.cli.endsWith(`bundle ${ids.join(' ')}`));
+  assert.ok(commands.cli.includes(`--api-base '${API_BASE}'`));
   assert.match(commands.cli, /--package=https:\/\/findscripter\.github\.io\/everything-skills\/everything-skills-remote-\d+\.\d+\.\d+\.tgz/);
   for (const bad of ['a\n', 'x;curl', '../private', '-help', '$(whoami)', 'a/b', 'a b', '']) {
     assert.throws(() => selectionCommands([bad]));
@@ -435,7 +437,7 @@ test('online resource round trips preserve the parent composition and its remain
     find(text) { return this.tag === 'button' && this.textContent === text ? this : this.children.map(child => child.find(text)).find(Boolean); }
   }
   const elements = new Map();
-  const doc = { baseURI: 'http://localhost/', createElement: tag => new Element(tag), querySelectorAll: () => [],
+  const doc = { baseURI: 'http://localhost/custom/', createElement: tag => new Element(tag), querySelectorAll: () => [],
     querySelector: selector => { if (!elements.has(selector)) elements.set(selector, new Element()); return elements.get(selector); } };
   const ids = ['fixture-main', ...Array.from({ length: 11 }, (_, i) => `fixture-required-${String(i).padStart(2, '0')}`)];
   const content = '# Fixture instructions\n'; const resourceContent = 'Reference only\n';
@@ -445,18 +447,21 @@ test('online resource round trips preserve the parent composition and its remain
   const meta = { revision: 'd'.repeat(64), source_commit: null };
   const index = { skills, graph: { edges: ids.slice(1).map(to => ({ from: ids[0], to, type: 'requires' })) }, workflows: [] };
   const fetchImpl = async url => {
-    const relative = new URL(url).pathname.slice('/api/v1/'.length);
+    const relative = new URL(url).pathname.slice('/custom/api/v1/'.length);
     const data = relative === 'index.json' ? index : relative === resource.url
       ? { ...resource, encoding: 'base64', content: Buffer.from(resourceContent).toString('base64') }
       : { ...skills.find(row => relative === `skills/${row.name}.json`), content };
     return new Response(JSON.stringify({ data, meta }), { headers: { 'content-type': 'application/json' } });
   };
+  doc.querySelector('#online-command-kind').value = 'cli';
   onlineControls.createOnlineControls({ document: doc, fetchImpl, storage: { getItem: () => null, setItem() {} } });
   doc.querySelector('#online-query').value = ids[0];
   await doc.querySelector('#online-task-form').fire('submit', { preventDefault() {}, submitter: { value: 'compose' } });
   const response = doc.querySelector('#online-response');
   for (let i = 0; i < 100 && !response.find('Read plan skills · batch 1 of 2'); i++) await new Promise(resolve => setImmediate(resolve));
   assert.ok(response.find('Read plan skills · batch 1 of 2'));
+  await response.find('Add to selection').fire('click');
+  assert.ok(doc.querySelector('#online-command').value.includes("--api-base 'http://localhost/custom/api/v1/'"));
   await response.find('Read plan skills · batch 1 of 2').fire('click');
   await response.find(resource.path).fire('click');
   await response.find('Back to the skill').fire('click');

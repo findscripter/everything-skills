@@ -245,7 +245,7 @@ function validate(s) {
     errors.push(`${relOf(file)}: 字段 "deprecate_reason" 须为非空字符串`);
   if (!DIR2VOL.has(vol)) { warnings.push(`${relOf(file)}: 顶层目录 "${vol}" 不在已知卷中`); }
   if (fm.name && fm.name !== folder) errors.push(`${relOf(file)}: name "${fm.name}" 与文件夹 "${folder}" 不一致`);
-  if (fm.name && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(fm.name)) errors.push(`${relOf(file)}: name "${fm.name}" 须 ASCII kebab-case`);
+  if (fm.name && (typeof fm.name !== 'string' || fm.name.length > 120 || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(fm.name))) errors.push(`${relOf(file)}: name "${fm.name}" 须为最多 120 字符的 ASCII kebab-case`);
   // domain↔卷目录一致（修复旧版只查 vol、不查 domain 的背离）
   if (fm.domain) {
     const segments = String(fm.domain).split('/').map(value => value.trim());
