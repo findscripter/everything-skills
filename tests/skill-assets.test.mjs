@@ -92,6 +92,41 @@ test('Workspace output helper processes real input and never replaces an empty r
   }
 });
 
+test('Workspace output helper flattens NDJSON pages without losing ordinary records or hiding bad pages', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const records = [{ id: 'one', name: 'A' }, { id: 'two', name: 'B' }, { id: 'three', name: 'C' }];
+  const pages = [{ files: records.slice(0, 2), nextPageToken: 'next' }, { files: records.slice(2) }];
+  const ndjson = pages.map(page => JSON.stringify(page)).join('\n');
+  const counted = run(script, ['--count'], ndjson);
+  assert.equal(counted.status, 0, counted.stderr);
+  assert.deepEqual(JSON.parse(counted.stdout), { count: 3 });
+  const selected = run(script, ['--select', 'id,name'], ndjson);
+  assert.equal(selected.status, 0, selected.stderr);
+  assert.deepEqual(JSON.parse(selected.stdout), records);
+  fs.writeFileSync(path.join(run.sandbox, 'pages.ndjson'), ndjson);
+  assert.deepEqual(JSON.parse(run(script, ['--input', 'pages.ndjson', '--count']).stdout), { count: 3 });
+  for (const input of ['{"files":[]}\n{"files":[]}', '[]\n[]']) {
+    const empty = run(script, ['--count'], input);
+    assert.equal(empty.status, 0, empty.stderr);
+    assert.deepEqual(JSON.parse(empty.stdout), { count: 0 });
+  }
+  const direct = { id: 'direct', name: 'D', error: 'ordinary record field' };
+  for (const input of [records.map(row => JSON.stringify(row)).join('\n'), JSON.stringify(records), JSON.stringify({ files: records })]) {
+    const response = run(script, ['--select', 'id,name'], input);
+    assert.equal(response.status, 0, response.stderr);
+    assert.deepEqual(JSON.parse(response.stdout), records);
+  }
+  const mixed = run(script, [], `{"files":[]}\n${ndjson}\n${JSON.stringify(direct)}`);
+  assert.equal(mixed.status, 0, mixed.stderr);
+  assert.deepEqual(JSON.parse(mixed.stdout), [...records, direct]);
+  for (const badPage of ['broken', 'null', '[]\n1', '{"files":null}', '{"files":[1]}', '{"files":[],"users":[]}', '{"error":{"code":403,"message":"denied"}}']) {
+    const invalid = run(script, ['--count'], `${JSON.stringify(pages[0])}\n${badPage}`);
+    assert.notEqual(invalid.status, 0, `Invalid page must reject the entire input: ${badPage}`);
+    assert.equal(invalid.stdout, '');
+  }
+});
+
 test('persona helper uses supplied research data rather than an implicit bundled sample', t => {
   const run = pythonHarness(t);
   const script = '06-creative/ux-research-design-toolkit/scripts/persona_generator.py';
