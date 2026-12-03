@@ -178,6 +178,36 @@ test('Workspace nested records retain parent fields instead of being mistaken fo
   assert.equal(invalid.stdout, '');
 });
 
+test('Workspace known page kinds reject incomplete and error responses before returning records', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const good = { kind: 'drive#fileList', files: [{ id: 'real' }] };
+  const empty = { kind: 'drive#fileList', files: [], incompleteSearch: false };
+  for (const [input, count] of [[JSON.stringify(empty), 0], [[good, empty].map(page => JSON.stringify(page)).join('\n'), 1]]) {
+    const response = run(script, ['--count'], input);
+    assert.equal(response.status, 0, response.stderr);
+    assert.deepEqual(JSON.parse(response.stdout), { count });
+  }
+  for (const page of [
+    { kind: 'drive#fileList', incompleteSearch: false },
+    { kind: 'drive#fileList', files: [], error: { code: 403 } },
+    { kind: 'drive#fileList', files: null },
+    { kind: 'drive#fileList', files: [1] },
+    { kind: 'drive#fileList', files: [], unexpected: 'unclassified payload' },
+    { files: [], error: { code: 403 } },
+  ]) {
+    for (const input of [JSON.stringify(page), [good, page].map(value => JSON.stringify(value)).join('\n')]) {
+      const invalid = run(script, ['--count'], input);
+      assert.notEqual(invalid.status, 0, `Incomplete/error pages must not become records: ${input}`);
+      assert.equal(invalid.stdout, '');
+    }
+  }
+  const record = { kind: 'order', items: [{ sku: 'A' }], error: { code: 'review-needed' } };
+  const ordinary = run(script, [], JSON.stringify(record));
+  assert.equal(ordinary.status, 0, ordinary.stderr);
+  assert.deepEqual(JSON.parse(ordinary.stdout), [record]);
+});
+
 test('persona helper uses supplied research data rather than an implicit bundled sample', t => {
   const run = pythonHarness(t);
   const script = '06-creative/ux-research-design-toolkit/scripts/persona_generator.py';
