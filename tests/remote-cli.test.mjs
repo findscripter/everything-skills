@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import http from 'node:http';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { mkdtemp, readdir, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, rm, symlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
@@ -35,12 +35,17 @@ test('standalone and existing CLI use only static files from an empty consumer d
   t.after(() => new Promise(resolve => server.close(resolve)));
   const cwd = await mkdtemp(path.join(os.tmpdir(), 'es-remote-cli-'));
   t.after(() => { assert.equal(path.dirname(cwd), path.resolve(os.tmpdir())); return rm(cwd, { recursive: true, force: true }); });
+  const alias = await mkdtemp(path.join(os.tmpdir(), 'es-cli-alias-'));
+  t.after(() => { assert.equal(path.dirname(alias), path.resolve(os.tmpdir())); return rm(alias, { recursive: true, force: true }); });
+  await symlink(path.dirname(client), path.join(alias, 'bin'), 'junction');
+  const linkedClient = path.join(alias, 'bin', 'everything-skills.mjs');
   const base = `http://127.0.0.1:${server.address().port}/prefix/api/v1/`;
-  for (const entry of [client, path.join(root, 'bin/everything-skills.mjs')]) {
-    const { stdout } = await exec(process.execPath, [entry, 'search', 'remote-only-skill', ...(entry === client ? [] : ['--remote']), '--api-base', base, '--json'], { cwd });
+  const installed = path.join(root, 'bin/everything-skills.mjs');
+  for (const entry of [client, installed, linkedClient]) {
+    const { stdout } = await exec(process.execPath, [entry, 'search', 'remote-only-skill', ...(entry === installed ? ['--remote'] : []), '--api-base', base, '--json'], { cwd });
     assert.equal(JSON.parse(stdout).data[0].name, 'remote-only-skill');
   }
-  assert.deepEqual(received, ['/prefix/api/v1/index.json', '/prefix/api/v1/index.json']);
+  assert.deepEqual(received, Array(3).fill('/prefix/api/v1/index.json'));
   const shown = await exec(process.execPath, [client, 'show', 'remote-only-skill', '--api-base', base], { cwd });
   assert.equal(shown.stdout, rows[0].content);
   const bundled = await exec(process.execPath, [client, 'bundle', 'remote-only-skill', 'second-skill', '--api-base', base], { cwd });
