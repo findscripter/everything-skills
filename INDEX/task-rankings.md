@@ -889,15 +889,15 @@ Plan a zero-downtime database schema migration · 2026-11-15
 
 ## 从用户数据构建研究画像 · evidence-based-user-persona
 
-Build a research persona from user data · 2026-11-15
+Build a research persona from user data · 2026-12-03
 
 检索任务：`数据驱动用户画像`、`客户证据画像`、`evidence based user persona`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
 | 1 | [`customer-research-synthesizer`](../05-business/customer-research-synthesizer/SKILL.md) | 逐素材原话、分段综合、置信度和完整画像模板均在正文，无必需生成脚本。 |
-| 2 | [`buyer-persona-builder`](../05-business/buyer-persona-builder/SKILL.md) | 营销买家画像备选，有同类数据与原型规则；必跑 persona_generator.py 缺失，须补齐并接真实数据。 |
-| 3 | [`ux-research-design-toolkit`](../06-creative/ux-research-design-toolkit/SKILL.md) | 同类画像可服务设计决策并接旅程与测试；必跑 scripts/persona_generator.py 缺失，须先补齐。 |
+| 2 | [`buyer-persona-builder`](../05-business/buyer-persona-builder/SKILL.md) | 偏营销与销售的备选；独立随包工具读取实际客户 JSON 并统计观察痛点，采购角色、ICP 与内容角度仍需来源证据及后续验证。 |
+| 3 | [`ux-research-design-toolkit`](../06-creative/ux-research-design-toolkit/SKILL.md) | 偏产品与体验设计的备选；随包工具读取观察 JSON，画像可衔接旅程地图与可用性测试；原型和设计建议为待验证启发式，样本量标签不替代研究验证。 |
 
 <a id="expression-grn-table"></a>
 
