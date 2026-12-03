@@ -31758,8 +31758,8 @@
       "dependencies": {
         "skills": [],
         "tools": [
+          "python3",
           "scripts/design_token_generator.py",
-          "Bash",
           "Read",
           "Write"
         ]
@@ -44641,7 +44641,7 @@
       "GSPR 通用安全与性能要求",
       "PSUR/PMS 上市后监督"
     ],
-    "description": "当为进入欧盟市场的医疗器械（含软件 SaMD）做 MDR 2017/745 合规时使用；做器械分类、技术文档、临床证据、上市后监督与 EUDAMED/UDI 注册并产出可提交公告机构的合规材料；不适用于美国 FDA、IVDR 体外诊断或非医疗器械产品。触发词：MDR、附录VIII分类、CER临床评价、PMCF、EUDAMED、UDI",
+    "description": "当为欧盟医疗器械 MDR 项目整理法规依据与合规工作底稿时使用；按受控版本建立器械事实、技术文档索引、证据矩阵及差距责任清单，供合格人员复核；不自动判定分类、符合性或上市资格，不适用于 FDA、IVDR 或患者诊疗。触发词：MDR、技术文档、证据矩阵、CER、PMCF、UDI",
     "path": "09-verticals/eu-mdr-745-specialist/SKILL.md",
     "quality": {
       "review_status": "unreviewed",
@@ -44652,7 +44652,9 @@
       "dependencies": {
         "skills": [],
         "tools": [
-          "MDR Gap Analyzer (scripts/mdr_gap_analyzer.py)"
+          "python3",
+          "Read",
+          "Write"
         ]
       },
       "capabilities": [],
@@ -57986,12 +57988,10 @@
       "dependencies": {
         "skills": [],
         "tools": [
-          "python",
           "az",
           "bicep",
-          "scripts/architecture_designer.py",
-          "scripts/bicep_generator.py",
-          "scripts/cost_optimizer.py"
+          "Read",
+          "Write"
         ]
       },
       "capabilities": [],
@@ -58888,11 +58888,8 @@
         "tools": [
           "gcloud",
           "terraform",
-          "Cloud Build",
-          "BigQuery",
-          "scripts/architecture_designer.py",
-          "scripts/cost_optimizer.py",
-          "scripts/deployment_manager.py"
+          "Read",
+          "Write"
         ]
       },
       "capabilities": [],
