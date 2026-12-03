@@ -417,3 +417,51 @@ test('online plans retain every skill and expose readable batches beyond ten IDs
   assert.throws(() => planSkillIds({ bundle_ids: ['../bad'] }));
   assert.throws(() => selectedSkillIds(ids), { code: 'selection' }, 'Manual selections keep their ten-skill limit.');
 });
+
+
+test('online resource round trips preserve the parent composition and its remaining batches', async () => {
+  // Minimal event/element surface for exercising the real controls; visual behavior is checked in a browser.
+  class Element {
+    constructor(tag = 'div') { this.tag = tag; this.children = []; this.events = new Map(); this.dataset = {}; this.value = ''; this.text = ''; }
+    set textContent(value) { this.text = value; this.children = []; }
+    get textContent() { return this.text + this.children.map(child => child.textContent).join(''); }
+    append(...children) { this.children.push(...children); }
+    replaceChildren(...children) { this.text = ''; this.children = children; }
+    setAttribute() {}
+    focus() {}
+    showModal() { this.open = true; }
+    addEventListener(name, callback) { this.events.set(name, callback); }
+    async fire(name, event = {}) { await this.events.get(name)?.(event); }
+    find(text) { return this.tag === 'button' && this.textContent === text ? this : this.children.map(child => child.find(text)).find(Boolean); }
+  }
+  const elements = new Map();
+  const doc = { baseURI: 'http://localhost/', createElement: tag => new Element(tag), querySelectorAll: () => [],
+    querySelector: selector => { if (!elements.has(selector)) elements.set(selector, new Element()); return elements.get(selector); } };
+  const ids = ['fixture-main', ...Array.from({ length: 11 }, (_, i) => `fixture-required-${String(i).padStart(2, '0')}`)];
+  const content = '# Fixture instructions\n'; const resourceContent = 'Reference only\n';
+  const resource = { path: 'references/note.txt', sha256: createHash('sha256').update(resourceContent).digest('hex'), bytes: Buffer.byteLength(resourceContent), license: 'MIT', url: 'skills/fixture-main/files/references/note.txt.json' };
+  const skills = ids.map(name => ({ name, title: name, description: 'fixture', status: 'stable', vol: '00-meta', path: `00-meta/${name}/SKILL.md`, tags: [], triggers: [],
+    sha256: createHash('sha256').update(content).digest('hex'), resources: name === ids[0] ? [resource] : [], source: { declared_license: 'MIT' } }));
+  const meta = { revision: 'd'.repeat(64), source_commit: null };
+  const index = { skills, graph: { edges: ids.slice(1).map(to => ({ from: ids[0], to, type: 'requires' })) }, workflows: [] };
+  const fetchImpl = async url => {
+    const relative = new URL(url).pathname.slice('/api/v1/'.length);
+    const data = relative === 'index.json' ? index : relative === resource.url
+      ? { ...resource, encoding: 'base64', content: Buffer.from(resourceContent).toString('base64') }
+      : { ...skills.find(row => relative === `skills/${row.name}.json`), content };
+    return new Response(JSON.stringify({ data, meta }), { headers: { 'content-type': 'application/json' } });
+  };
+  onlineControls.createOnlineControls({ document: doc, fetchImpl, storage: { getItem: () => null, setItem() {} } });
+  doc.querySelector('#online-query').value = ids[0];
+  await doc.querySelector('#online-task-form').fire('submit', { preventDefault() {}, submitter: { value: 'compose' } });
+  const response = doc.querySelector('#online-response');
+  for (let i = 0; i < 100 && !response.find('Read plan skills · batch 1 of 2'); i++) await new Promise(resolve => setImmediate(resolve));
+  assert.ok(response.find('Read plan skills · batch 1 of 2'));
+  await response.find('Read plan skills · batch 1 of 2').fire('click');
+  await response.find(resource.path).fire('click');
+  await response.find('Back to the skill').fire('click');
+  assert.ok(response.find('Back to the plan'), 'Reading a resource must not discard the composition route.');
+  await response.find('Back to the plan').fire('click');
+  await response.find('Read plan skills · batch 2 of 2').fire('click');
+  assert.ok(response.textContent.includes(ids.at(-1)), 'The remaining batch is still reachable.');
+});
