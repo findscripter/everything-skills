@@ -117,6 +117,16 @@ if (detail.data.resources.some(resource => resource.path === path)) {
 
 检索沿用本地 CLI 的精确 ID 优先与任务内排名。`compose` 命中预定义工作流时返回有序步骤、交接输入输出和检查点；其他关系组合返回无序搭配建议。获取方案与正文后，调用方仍需核对技能前置条件、工具、权限和输入输出是否适用。
 
+组合方案用 `bundle_ids` 保留全部所选技能，并以 `bundle_batches` 返回每批最多十项的读取列表。CLI 为每批输出一条可执行的 `bundle` 命令；独立 CLI 调用各自返回 `meta`，合并结果前需比较版本，不一致时重新读取全部批次。网页提供逐批读取按钮和返回方案入口。SDK 应用同一个客户端顺序读取各批，以保持版本固定；任一批失败时不能把已取得的部分当作完整方案：
+
+```js
+const plan = await client.compose('docs-architect', { limit: 50 });
+const instructions = [];
+for (const ids of plan.data.bundle_batches) {
+  instructions.push(...(await client.bundle(ids)).data);
+}
+```
+
 同一个 SDK 实例固定首次读取的 `revision` 和 `source_commit`。任意 `bundle` 从该索引的固定 Git 提交读取正文并校验 SHA-256，避免部署时把旧元数据与新正文混在一起。其他读取若遇到版本不一致会报 `revision_mismatch`，应创建新客户端并重新发起整组读取。开发构建缺少干净源码提交时，使用静态正文并同样拒绝混用版本。
 
 索引、正文与资源只在客户端实例的内存中缓存。需要刷新目录时创建新实例。默认每次请求超时为 30 秒，可通过 `createClient({ timeoutMs: 60000 })` 调整，最高 60 秒；各方法可传 `{ signal }` 取消请求。可用性和访问速度取决于 GitHub 网络、缓存与平台限制，超时不代表没有匹配项。

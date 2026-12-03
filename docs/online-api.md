@@ -110,6 +110,23 @@ Search/composition shares the local CLI's exact-ID priority and task rankings.
 Defined workflows preserve their explicit handoffs; graph combinations remain
 unordered suggestions. They do not prove tool availability or step compatibility.
 A selection is limited to ten IDs; fetch only the resources you need afterwards.
+Composition plans retain every selected skill in `bundle_ids` and expose
+`bundle_batches` of at most ten IDs. The CLI prints one valid `bundle` command
+per batch. Separate CLI calls return their own `meta`; compare revisions before
+combining their results and repeat all batches if they differ. In the SDK, read
+each batch with the same client so the revision stays
+pinned; a failed batch must not be treated as a complete plan:
+
+```js
+const plan = await client.compose('docs-architect', { limit: 50 });
+const instructions = [];
+for (const ids of plan.data.bundle_batches) {
+  instructions.push(...(await client.bundle(ids)).data);
+}
+```
+
+The online page shows a read button for each batch and a return link to the plan.
+
 
 Inspect the skill's `resources` before choosing a declared relative path. For
 example, read this reference document without running a helper:
