@@ -55,8 +55,23 @@ DEMO_DATA = [
 def unwrap_records(document: Any) -> List[Dict[str, Any]]:
     """One JSON document is a record, a record array, or one result page."""
     if isinstance(document, dict):
-        if "error" in document and set(document) <= {"error", "error_description", "error_uri"}:
+        error_fields = {"error", "error_description", "error_uri"}
+        if "error" in document and set(document) <= error_fields:
             raise ValueError("An API error response is not a record page")
+        page_kinds = {
+            "drive#fileList": "files", "calendar#events": "items", "calendar#calendarList": "items",
+            "tasks#tasks": "items", "tasks#taskLists": "items",
+            "admin#directory#users": "users", "admin#directory#groups": "groups",
+        }
+        kind = document.get("kind")
+        collection = page_kinds.get(kind) if isinstance(kind, str) else None
+        if collection:
+            if "error" in document:
+                raise ValueError("An API error response is not a record page")
+            if collection not in document:
+                raise ValueError("The result collection is missing or does not match its page kind")
+        elif "kind" in document:
+            return [document]
         collections = [key for key in ("files", "messages", "events", "items", "results", "findings",
                                       "spreadsheets", "spaces", "tasks", "users", "groups") if key in document]
         if not collections:
@@ -65,19 +80,13 @@ def unwrap_records(document: Any) -> List[Dict[str, Any]]:
         if document.get("kind") == "calendar#events":
             metadata.update({"summary", "description", "updated", "timeZone", "accessRole", "defaultReminders"})
         # Collection-named fields can belong to a record; never discard its other fields.
-        if set(document) - set(collections) - metadata:
+        other_fields = set(document) - set(collections) - metadata
+        if other_fields:
+            if collection:
+                raise ValueError("Known result pages contain unsupported payload fields")
+            if "error" in other_fields and other_fields <= error_fields:
+                raise ValueError("An API error response is not a record page")
             return [document]
-        page_kinds = {
-            "drive#fileList": "files", "calendar#events": "items", "calendar#calendarList": "items",
-            "tasks#tasks": "items", "tasks#taskLists": "items",
-            "admin#directory#users": "users", "admin#directory#groups": "groups",
-        }
-        if "kind" in document:
-            kind = document["kind"]
-            if not isinstance(kind, str) or kind not in page_kinds:
-                return [document]
-            if page_kinds[kind] not in collections:
-                raise ValueError("The result collection does not match its page kind")
         if len(collections) > 1:
             raise ValueError("A result page must contain exactly one supported record collection")
         document = document[collections[0]]
