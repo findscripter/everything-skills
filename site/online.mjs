@@ -1,6 +1,6 @@
 import { createClient, API_BASE } from '../client/skills-client.mjs';
 export { API_BASE };
-export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz';
+export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.4.tgz';
 export const MAX_SELECTED_SKILLS = 10;
 const SELECTION_KEY = 'everything-skills:selected-v1';
 

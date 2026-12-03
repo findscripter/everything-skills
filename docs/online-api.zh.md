@@ -23,16 +23,16 @@ HTTP API 提供静态文件。搜索、筛选和任意技能组合在网页、CL
 
 ```sh
 # 按任务搜索，只返回元数据
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills search "做PPT" --limit 3 --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.4.tgz everything-skills search "做PPT" --limit 3 --json
 
 # 读取一个技能的 Markdown 正文；添加 --json 可同时取得来源与资源元数据
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills show api-design-reviewer
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.4.tgz everything-skills show api-design-reviewer
 
 # 按 ID 获取所选正文，返回 JSON
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.4.tgz everything-skills bundle api-design-reviewer api-security-best-practices
 
 # 获取已有工作流的步骤、输入输出和检查点
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz everything-skills compose api-review --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.4.tgz everything-skills compose api-review --json
 ```
 
 `npx` 只缓存轻量客户端程序。客户端把索引读入内存，再按需请求正文，结果写到标准输出；不会安装技能、克隆仓库或执行技能内的脚本。`bundle` 接受 1–10 个不重复的技能 ID，资源文件需另行按需读取。
@@ -89,7 +89,7 @@ console.log(found.data, skill.data.content, selected.data, plan.data);
 Node.js 项目可安装同一个小型 tarball，再从包导入 SDK：
 
 ```sh
-npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.3.tgz
+npm install https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.4.tgz
 ```
 
 ```js
@@ -129,7 +129,9 @@ for (const ids of plan.data.bundle_batches) {
 
 同一个 SDK 实例固定首次读取的 `revision` 和 `source_commit`。任意 `bundle` 从该索引的固定 Git 提交读取正文并校验 SHA-256，避免部署时把旧元数据与新正文混在一起。其他读取若遇到版本不一致会报 `revision_mismatch`，应创建新客户端并重新发起整组读取。开发构建缺少干净源码提交时，使用静态正文并同样拒绝混用版本。
 
-索引、正文与资源只在客户端实例的内存中缓存。需要刷新目录时创建新实例。默认每次请求超时为 30 秒，可通过 `createClient({ timeoutMs: 60000 })` 调整，最高 60 秒；各方法可传 `{ signal }` 取消请求。可用性和访问速度取决于 GitHub 网络、缓存与平台限制，超时不代表没有匹配项。
+固定提交的原始正文请求遇到网络错误或超时时，客户端会尝试一次该技能的 Pages JSON。恢复响应必须与原索引的版本、源码提交和正文哈希一致；部署已切换时仍然拒绝。哈希错误、HTTP 错误或用户取消不会触发恢复读取。
+
+索引、正文与资源只在客户端实例的内存中缓存。需要刷新目录时创建新实例。SDK 与轻量 CLI 默认每次请求超时为 60 秒；SDK 可用 `timeoutMs` 设更短预算，上限仍为 60 秒。恢复请求拥有单独预算，因此整个技能包的读取时间可能超过一次请求的上限。各方法可传 `{ signal }` 取消请求。可用性和访问速度取决于 GitHub 网络、缓存与平台限制，超时不代表没有匹配项。
 
 线上正文只包括本库现行技能；归档、内部条目不进入公开正文接口。外部仓库目录保持元数据检索范围，SDK 不自动跟随其中链接下载第三方正文。每项技能和资源保留各自的来源、许可及署名要求；能获取内容不等于已验证其运行环境或任务效果。
 
