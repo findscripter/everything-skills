@@ -55,6 +55,8 @@ test('static publication enforces the client ID boundary and preserves the last 
   await add(maximum);
   const output = path.join(f.root, '_site/api/v1');
   await buildStaticApi(f.root, output);
+  const contract = JSON.parse(await fs.readFile(path.join(output, 'openapi.json'), 'utf8'));
+  assert.equal(contract.paths['/skills/{id}.json'].get.parameters[0].schema.maxLength, 120);
   const files = new Map(await Promise.all(['index.json', `skills/${maximum}.json`].map(async name => [name, await fs.readFile(path.join(output, name))])));
   const server = http.createServer((request, response) => {
     const item = files.get(new URL(request.url, 'http://localhost').pathname.slice('/api/v1/'.length));
