@@ -63,7 +63,9 @@ test('compose and copied website commands keep the selected API base through the
     const copiedInvocation = copied.cli.slice(copied.cli.indexOf('everything-skills '));
     assert.equal(JSON.parse((await runFollowup(copiedInvocation, { env })).stdout).data[0].content, result.data[0].content);
     if (process.platform === 'win32') {
-      const readWithCurl = await exec('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', `${copied.curl}; exit $LASTEXITCODE`], { env, windowsHide: true });
+      // Isolate curl configuration without changing the generated URL or shell quoting.
+      const curlCommand = copied.curl.replace(/^curl\.exe /, 'curl.exe --disable ');
+      const readWithCurl = await exec('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', `${curlCommand}; exit $LASTEXITCODE`], { env, windowsHide: true });
       assert.equal(JSON.parse(readWithCurl.stdout).data.content, result.data[0].content);
     }
   }
