@@ -11,6 +11,8 @@ python -m http.server 8765 --bind 127.0.0.1 --directory _site
 
 Open `http://127.0.0.1:8765/`. `_site/` is ignored build output. Edit `site/` and rebuild; generated counts follow the source indexes. `npm run build` regenerates those indexes after skill/source changes. `npm test` includes the public search regressions.
 
+Before writing, the build checks the existing `_site/` tree and rejects symbolic links, directory junctions, hard-linked files and non-regular output files. Use a regular checkout-local output directory; unrelated regular files are preserved.
+
 The homepage opens with skill and repository search. Visitors can filter by volume or category, switch between English and Chinese, copy an install command, or share a URL that restores the query, filters, language and sort order. Skill bodies keep their original language. The complete Markdown indexes retain archived skills and unavailable or historical-only repository entries. Search labels archived upstream repositories when they are still discoverable.
 
 The **Compare skills** view collects the [reviewed skill comparisons](../docs/skill-ranking.md) from the published skill index. Search by task title, alias, or skill ID, and open or share any task directly. Comparisons show the full ordered list with reasons, including groups spanning multiple volumes. In the separate skill search, the site and CLI share `scripts/skill-ranking.mjs`. Exact task aliases activate a group order, exact skill IDs stay first, and volume filters still apply.
