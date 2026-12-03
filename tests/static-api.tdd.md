@@ -47,3 +47,15 @@ Online Pages/CORS and immutable GitHub source availability require separate
 post-publication checks; local fixtures and CI alone do not prove them.
 
 No candidate skill, helper script or paid API was executed by these checks.
+
+## npm executable symlink regression
+
+The first Linux PR checks passed 174/175 tests and exposed an empty CLI result
+through the actual npm-installed executable. ESM resolved the file target while
+`process.argv[1]` retained npm's symlink; comparing the two paths textually skipped
+the entry point. Windows command shims did not expose that case before submission.
+
+A directory-link invocation reproduced the same empty output locally before the
+fix. Entry-point detection now compares real paths. The linked invocation and
+packed-client integration pass locally; the Linux npm execution remains a
+required check on the new PR head. The Arch source pin must include this fix.

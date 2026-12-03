@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { realpathSync } from 'node:fs';
 import { API_BASE, createClient, normalizeApiBase } from '../client/skills-client.mjs';
 
 export const DEFAULT_API = API_BASE;
@@ -102,7 +103,13 @@ export async function mainRemote(argv = process.argv.slice(2)) {
   return 0;
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+function invokedDirectly() {
+  // npm exposes POSIX executables through symlinks; argv keeps the link while ESM resolves its target.
+  try { return Boolean(process.argv[1]) && realpathSync(path.resolve(process.argv[1])) === realpathSync(fileURLToPath(import.meta.url)); }
+  catch { return false; }
+}
+
+if (invokedDirectly()) {
   try { process.exitCode = await mainRemote(); }
   catch (error) { console.error(`Error: ${error.message.replace(/[\x00-\x1f\x7f]/g, ' ')}`); process.exitCode = 1; }
 }
