@@ -52,6 +52,49 @@ DEMO_DATA = [
 ]
 
 
+def unwrap_records(document: Any) -> List[Dict[str, Any]]:
+    """One JSON document is a record, a record array, or one result page."""
+    if isinstance(document, dict):
+        error_fields = {"error", "error_description", "error_uri"}
+        if "error" in document and set(document) <= error_fields:
+            raise ValueError("An API error response is not a record page")
+        page_kinds = {
+            "drive#fileList": "files", "calendar#events": "items", "calendar#calendarList": "items",
+            "tasks#tasks": "items", "tasks#taskLists": "items",
+            "admin#directory#users": "users", "admin#directory#groups": "groups",
+        }
+        kind = document.get("kind")
+        collection = page_kinds.get(kind) if isinstance(kind, str) else None
+        if collection:
+            if "error" in document:
+                raise ValueError("An API error response is not a record page")
+            if collection not in document:
+                raise ValueError("The result collection is missing or does not match its page kind")
+        elif "kind" in document:
+            return [document]
+        collections = [key for key in ("files", "messages", "events", "items", "results", "findings",
+                                      "spreadsheets", "spaces", "tasks", "users", "groups") if key in document]
+        if not collections:
+            return [document]
+        metadata = {"kind", "etag", "nextPageToken", "nextSyncToken", "resultSizeEstimate", "incompleteSearch"}
+        if document.get("kind") == "calendar#events":
+            metadata.update({"summary", "description", "updated", "timeZone", "accessRole", "defaultReminders"})
+        # Collection-named fields can belong to a record; never discard its other fields.
+        other_fields = set(document) - set(collections) - metadata
+        if other_fields:
+            if collection:
+                raise ValueError("Known result pages contain unsupported payload fields")
+            if "error" in other_fields and other_fields <= error_fields:
+                raise ValueError("An API error response is not a record page")
+            return [document]
+        if len(collections) > 1:
+            raise ValueError("A result page must contain exactly one supported record collection")
+        document = document[collections[0]]
+    if not isinstance(document, list) or any(not isinstance(row, dict) for row in document):
+        raise ValueError("Input must contain JSON objects, an array of objects or a supported result envelope")
+    return document
+
+
 def read_input(input_file: Optional[str]) -> List[Dict[str, Any]]:
     """Read caller-supplied records; empty results stay empty, bad input fails."""
     if input_file:
@@ -62,23 +105,14 @@ def read_input(input_file: Optional[str]) -> List[Dict[str, Any]]:
     if not text:
         raise ValueError("Provide JSON/NDJSON input or explicitly use --demo")
     try:
-        data = json.loads(text)
+        documents = [json.loads(text)]
     except json.JSONDecodeError:
         try:
-            data = [json.loads(line) for line in text.splitlines() if line.strip()]
+            documents = [json.loads(line) for line in text.splitlines() if line.strip()]
         except json.JSONDecodeError as error:
             raise ValueError("Malformed JSON/NDJSON input") from error
-    if isinstance(data, dict):
-        for key in ("files", "messages", "events", "items", "results", "findings",
-                    "spreadsheets", "spaces", "tasks", "users", "groups"):
-            if key in data and isinstance(data[key], list):
-                data = data[key]
-                break
-        else:
-            data = [data]
-    if not isinstance(data, list) or any(not isinstance(row, dict) for row in data):
-        raise ValueError("Input must contain JSON objects, an array of objects or a supported result envelope")
-    return data
+    # Validate every page before producing output, including empty and error pages.
+    return [record for document in documents for record in unwrap_records(document)]
 
 
 def get_nested(obj: Dict, path: str) -> Any:
@@ -258,6 +292,9 @@ Examples:
 
     if args.json:
         args.format = "json"
+    if args.format == "csv":
+        # Preserve quoted field newlines instead of translating them on Windows.
+        sys.stdout.reconfigure(newline="")
 
     # Read input
     if args.demo:
@@ -292,9 +329,11 @@ Examples:
         if args.format == "json":
             print(json.dumps(groups, indent=2))
         elif args.format == "csv":
-            print(f"{args.group_by},count")
-            for k, v in groups.items():
-                print(f"{k},{v}")
+            output = io.StringIO()
+            writer = csv.writer(output, lineterminator="\n")
+            writer.writerow([args.group_by, "count"])
+            writer.writerows(groups.items())
+            print(output.getvalue(), end="")
         else:
             print(f"\n  Group by: {args.group_by}\n")
             for k, v in groups.items():
