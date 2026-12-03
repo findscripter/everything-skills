@@ -11,6 +11,12 @@
       "filename": "everything-skills-remote-0.1.1.tgz",
       "sha256": "6842ce695ff95cf1bb84a03a1cd12592786e97f631a0b8ef4cf87c7cab821de3",
       "source_commit": "6c99b78ba52edf9e6883e9046304588052856fb3"
+    },
+    {
+      "version": "0.1.2",
+      "filename": "everything-skills-remote-0.1.2.tgz",
+      "sha256": "cfca94c49634ffc36cce2bc02061fba1c6b0503f0607be481b80fa78be83111f",
+      "source_commit": "ac5ccfa4873d2c7acc121b08e982e9ea62a0eaa2"
     }
   ]
 }
