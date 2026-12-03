@@ -107,8 +107,10 @@ export async function buildApiSnapshot(root = ROOT, { sourceCommit = null } = {}
     if (!['stable', 'draft'].includes(row.status)) throw new Error(`Invalid skill status: ${row.name}`);
     const bytes = await read(row.path, BODY_LIMIT);
     if (hash(bytes) !== declared.local_sha256) throw new Error(`Skill provenance hash mismatch: ${row.name}`);
-    const content = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
-    const fm = matter(content).data;
+    const content = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes);
+    // Match the installer boundary: gray-matter also dispatches executable engines.
+    if (!/^\uFEFF?---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/.test(content)) throw new Error(`Expected plain YAML frontmatter: ${row.name}`);
+    const fm = matter(content, { language: 'yaml' }).data;
     if (fm.name !== row.name || (fm.license ?? null) !== declared.declared_license || (fm.source ?? null) !== (declared.source_repository ?? null) || (fm.source_license ?? null) !== (declared.declared_source_license ?? null)) throw new Error(`Skill declaration differs from provenance: ${row.name}`);
     if (fm.metadata !== undefined && (!fm.metadata || typeof fm.metadata !== 'object' || Array.isArray(fm.metadata))) throw new Error(`Invalid skill metadata: ${row.name}`);
     if (fm.metadata?.internal !== undefined && typeof fm.metadata.internal !== 'boolean') throw new Error(`metadata.internal must be a YAML boolean: ${row.name}`);
