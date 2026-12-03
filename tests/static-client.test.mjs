@@ -179,6 +179,27 @@ test('repositories load a separate metadata file and preserve stable IDs and pag
   assert.deepEqual(api.received, ['/api/v1/repositories.json']);
 });
 
+test('repository aliases preserve exact identity precedence, filtering and pagination', async t => {
+  const api = await serve(t);
+  const repositories = [
+    { full_name: 'example/related', repository_id: 1, summary: 'old/alias old alias' },
+    { full_name: 'example/renamed', repository_id: 2, previous_names: ['old/alias'] },
+    { full_name: 'old/alias', repository_id: 3 },
+    { full_name: 'example/history', previous_names: ['old/alias'], recommendation: 'historical-only' },
+    { full_name: 'example/unavailable', previous_names: ['old/alias'], upstream_state: 'unavailable' },
+    { full_name: 'example/deprecated', previous_names: ['old/alias'], status: 'deprecated' },
+  ];
+  api.files.get('repositories.json').data = repositories;
+  const found = await api.client.repositories(' OLD/ALIAS ');
+  assert.deepEqual(found.data.map(row => row.repository_id), [3, 2, 1]);
+  assert.equal(found.meta.total, 3);
+  const page = await api.client.repositories('old/alias', { limit: 1, offset: 1 });
+  assert.deepEqual(page.data.map(row => row.repository_id), [2]);
+  assert.equal(page.meta.total, 3);
+  assert.ok((await api.client.repositories('alias')).data.some(row => row.repository_id === 2));
+  assert.deepEqual(api.received, ['/api/v1/repositories.json']);
+});
+
 test('invalid inputs and cross-origin or traversal resource URLs fail without unsafe fetches', async t => {
   assert.equal(API_BASE, 'https://findscripter.github.io/everything-skills/api/v1/');
   for (const value of ['https://user:secret@example.com/api/', 'http://example.com/api/', 'file:///tmp/api/', 'https://example.com/api/?q=a', 'https://example.com/api/#x', 'https://example.com/api/?', 'https://example.com/api/#', 'https://example.com/api/../other/']) assert.throws(() => normalizeApiBase(value));

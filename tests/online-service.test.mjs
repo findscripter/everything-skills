@@ -54,6 +54,15 @@ test('real library → static HTTP files → SDK and packed CLI works without a 
     return fetch(url, opts);
   };
   const client = createClient({ baseUrl: base, fetchImpl: localFetch });
+  for (const [previous, canonical, repositoryId] of [
+    ['oila-gmbh/skill-bill', 'Sermilion/SkillBill', 1183084383],
+    ['microsoft/agent-skills', 'microsoft/skills', undefined],
+  ]) {
+    const result = await client.repositories(previous, { limit: 1 });
+    assert.equal(result.data[0]?.full_name, canonical);
+    assert.ok(result.data[0].previous_names.includes(previous));
+    if (repositoryId) assert.equal(result.data[0].repository_id, repositoryId);
+  }
   const selected = ['api-design-reviewer', 'api-security-best-practices'];
   assert.equal((await client.search('做PPT', {limit:1})).data[0].name, 'pptx-document-processing');
   const bundle = await client.bundle(selected);

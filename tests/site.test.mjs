@@ -143,6 +143,11 @@ test('published catalog preserves upstream status and keeps historical/unavailab
   const build = spawnSync(process.execPath, ['scripts/build-site.mjs'], { cwd:new URL('..', import.meta.url), encoding:'utf8', windowsHide:true });
   assert.equal(build.status, 0, build.stderr);
   const published = JSON.parse(await readFile(new URL('../_site/catalog.json', import.meta.url), 'utf8'));
+  for (const [previous, canonical] of [['oila-gmbh/skill-bill', 'Sermilion/SkillBill'], ['microsoft/agent-skills', 'microsoft/skills']]) {
+    const match = search(published.repositories, previous, { mode: 'repos' })[0];
+    assert.equal(match?.full_name, canonical);
+    assert.ok(match.previous_names.includes(previous));
+  }
   const knownHistorical = published.repositories.find(row => row.full_name === 'KieranGao/general-readme-skill');
   assert.equal(knownHistorical.recommendation, 'historical-only');
   assert.equal(knownHistorical.upstream_state, 'unavailable');
