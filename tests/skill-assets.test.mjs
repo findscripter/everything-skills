@@ -127,6 +127,22 @@ test('Workspace output helper flattens NDJSON pages without losing ordinary reco
   }
 });
 
+test('Workspace grouped CSV round-trips commas, quotes and embedded newlines', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const labels = ['Sales, EMEA', 'Sales, EMEA', 'R&D "Platform"', 'Operations\nNight', 'Support\r\nDesk'];
+  const response = run(script, ['--group-by', 'department', '--format', 'csv'], JSON.stringify(labels.map(department => ({ department }))));
+  assert.equal(response.status, 0, response.stderr);
+  assert.equal(response.stdout, 'department,count\n"Sales, EMEA",2\n"R&D ""Platform""",1\n"Operations\nNight",1\n"Support\r\nDesk",1\n');
+  assert.doesNotMatch(response.stdout, /\r\r\n/);
+  const header = run(script, ['--group-by', 'field,name', '--format', 'csv'], '[{"field,name":"A"}]');
+  assert.equal(header.status, 0, header.stderr);
+  assert.equal(header.stdout, '"field,name",count\nA,1\n');
+  const empty = run(script, ['--group-by', 'department', '--format', 'csv'], '[]');
+  assert.equal(empty.status, 0, empty.stderr);
+  assert.equal(empty.stdout, 'department,count\n');
+});
+
 test('persona helper uses supplied research data rather than an implicit bundled sample', t => {
   const run = pythonHarness(t);
   const script = '06-creative/ux-research-design-toolkit/scripts/persona_generator.py';
