@@ -1036,7 +1036,7 @@
     },
     {
       "name": "azure-cloud-architect",
-      "sha256": "0c663725fb07f278da08cf0f03074756353732aeb473c9c304ec2d4e7e991b7c",
+      "sha256": "238fd43c110b38510bae92275453230297aca29707b48c2323070f6f1908dd34",
       "task": "设计 Azure 架构、成本与 Bicep/ARM IaC",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -3692,11 +3692,11 @@
     },
     {
       "name": "eu-mdr-745-specialist",
-      "sha256": "fbe7c5a173b94490528dc55087328cb4c5312737e3731fa5727ff16521f7e9ba",
-      "task": "为进入欧盟市场的医疗器械（含软件 SaMD）做 MDR 2017/745 合规",
+      "sha256": "357254c86d643290ae55c7ed3a7e6974beece7d2baca76ffa0de89095405be1a",
+      "task": "整理欧盟 MDR 医疗器械法规证据与合规工作底稿",
       "decision": "distinct",
       "review_scope": "metadata",
-      "reason": "保留独立任务“欧盟 MDR 2017/745 医疗器械合规”：不适用于美国 FDA、IVDR 体外诊断或非医疗器械产品。",
+      "reason": "保留欧盟 MDR 证据整理的独立任务边界；不适用于 FDA、IVDR 或患者诊疗，分类、符合性与申报结论由合格人员复核。",
       "compared_with": []
     },
     {
@@ -4148,7 +4148,7 @@
     },
     {
       "name": "gcp-cloud-architect",
-      "sha256": "733f2cf8e0195248f92f64998106ecdc4cc47fac766be4d345a325e4ec13d0e9",
+      "sha256": "2e84e34ffe38044edf9eb492a7b82c22b147f12488f9994edeacc6725b16021b",
       "task": "设计 GCP 托管架构、服务选型与 IaC",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -10101,7 +10101,7 @@
     },
     {
       "name": "ui-design-system-builder",
-      "sha256": "8e812c884e631438958a6074db6a3c0f0d0176487d3049cbb9d03e6025e8c5b1",
+      "sha256": "d54320bd3f423ce7fce2b93d8540a62d0c73f2077154fea29db4c3c03dfc4556",
       "task": "生成 UI 设计令牌与组件样式契约",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",

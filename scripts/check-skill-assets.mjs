@@ -4,7 +4,8 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 
-const volumes = '(?:00-meta|01-documents|02-engineering|03-data|04-ai|05-business|06-creative|07-productivity|08-security|09-verticals|10-platform)';
+const volumeNames = ['00-meta', '01-documents', '02-engineering', '03-data', '04-ai', '05-business', '06-creative', '07-productivity', '08-security', '09-verticals', '10-platform'];
+const volumes = `(?:${volumeNames.join('|')})`;
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const skillPathPattern = new RegExp(`^${volumes}/[a-z0-9]+(?:-[a-z0-9]+)*$`);
 const resolutions = new Set(['bundle', 'inline', 'native-rewrite']);
@@ -28,6 +29,131 @@ function isObject(value) {
 function isUpstreamPath(value) {
   // Encoded separators or dot segments can change what a server resolves.
   return isRelativePath(value) && !/[%\s]/.test(value);
+}
+
+function withoutComment(line) {
+  let quote = null;
+  for (let index = 0; index < line.length; index++) {
+    const character = line[index];
+    if (quote === '"' && character === '\\') { index++; continue; }
+    if (character === quote) {
+      if (quote === "'" && line[index + 1] === "'") { index++; continue; }
+      quote = null;
+    } else if (!quote && (character === '"' || character === "'")) quote = character;
+    else if (!quote && character === '#' && (index === 0 || /\s/.test(line[index - 1]))) return line.slice(0, index);
+  }
+  return line;
+}
+
+function scalar(text) {
+  text = text.trim();
+  if (text.startsWith('"')) {
+    try { const value = JSON.parse(text); if (typeof value === 'string') return value; } catch { /* Rejected below. */ }
+    throw new Error('quoted declaration strings must use JSON-compatible escapes');
+  }
+  if (text.startsWith("'")) {
+    if (/^'(?:[^']|'')*'$/.test(text)) return text.slice(1, -1).replaceAll("''", "'");
+    throw new Error('invalid single-quoted declaration string');
+  }
+  if (!text || /^[*&!\[{]/.test(text) || /^(?:null|~|true|false)$/i.test(text) || /:\s/.test(text))
+    throw new Error('tool declarations require direct strings, without YAML aliases, anchors or tags');
+  return text;
+}
+
+function toolItems(value, block) {
+  if (!value.trim()) {
+    if (!block.length) throw new Error('tools must be a direct string array');
+    return block.map(line => {
+      const item = line.match(/^ +-\s+(.*)$/);
+      if (!item) throw new Error('tools block lists require one directly quoted or plain string per item');
+      return scalar(item[1]);
+    });
+  }
+  if (block.length || !value.startsWith('[') || !value.endsWith(']'))
+    throw new Error('tools must use a complete single-line flow array or an indented block list');
+  const items = []; let part = '', quote = null;
+  const body = value.slice(1, -1);
+  if (!body.trim()) return [];
+  for (let index = 0; index < body.length; index++) {
+    const character = body[index];
+    if (quote) {
+      part += character;
+      if (quote === '"' && character === '\\' && index + 1 < body.length) part += body[++index];
+      else if (character === quote) {
+        if (quote === "'" && body[index + 1] === "'") part += body[++index];
+        else quote = null;
+      }
+    } else if ((character === '"' || character === "'") && !part.trim()) { quote = character; part += character; }
+    else if (character === ',') { items.push(scalar(part)); part = ''; }
+    else part += character;
+  }
+  if (quote) throw new Error('unclosed quoted tool declaration');
+  items.push(scalar(part));
+  return items;
+}
+
+// Inspect only explicit tools declarations, never prose examples or executable YAML engines.
+function declaredScripts(raw) {
+  const header = raw.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)?.[1];
+  if (!header) return []; // The distribution validator owns complete YAML validity.
+  const lines = header.split(/\r?\n/).map(withoutComment);
+  const fields = new Map(); let current;
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    if (/^\s/.test(line)) {
+      if (!current) throw new Error('unsupported declaration indentation');
+      current.block.push(line);
+      continue;
+    }
+    const field = line.match(/^([A-Za-z_][A-Za-z0-9_-]*)\s*:\s*(.*)$/);
+    if (!field) throw new Error('frontmatter requires plain unquoted keys; quoted keys, YAML merges and complex keys are not supported');
+    const key = field[1];
+    if (fields.has(key)) throw new Error('duplicate declaration keys are not supported');
+    current = { value: field[2].trim(), block: [] };
+    fields.set(key, current);
+  }
+  if (fields.has('status') && scalar(fields.get('status').value) === 'deprecated') return [];
+  const tools = fields.get('tools');
+  if (!tools) return [];
+  const paths = new Set();
+  for (const tool of toolItems(tools.value, tools.block)) {
+    if (/^(?:\.\.?[\\/])*scripts[\\/]/i.test(tool)) paths.add(tool);
+    else for (const match of tool.matchAll(/(?:^|[\s(])((?:\.\.?[\\/])*scripts[\\/][^)\r\n]+)(?=\)|$)/gi)) paths.add(match[1].trim());
+  }
+  return [...paths];
+}
+
+function checkDeclaredScripts(root, realRoot, declaredPaths, fail) {
+  const skip = new Set(['_template', 'INDEX', 'node_modules', 'scripts', 'assets', 'en']);
+  function walk(relative) {
+    const directory = path.join(root, relative);
+    try {
+      if (fs.lstatSync(directory).isSymbolicLink() || !isWithin(realRoot, fs.realpathSync(directory))) throw new Error('source directory escapes its volume');
+      for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+        if (entry.name.startsWith('.') || skip.has(entry.name)) continue;
+        const child = path.join(directory, entry.name);
+        const childRelative = `${relative}/${entry.name}`;
+        if (entry.isSymbolicLink()) { fail('ASSET_SCOPE', `${childRelative}: symbolic source path`); continue; }
+        if (entry.isDirectory()) {
+          if (!fs.existsSync(path.join(child, '.git'))) walk(childRelative);
+        } else if (entry.isFile() && entry.name === 'SKILL.md') {
+          const raw = fs.readFileSync(child, 'utf8'); let scripts;
+          try { scripts = declaredScripts(raw); }
+          catch (error) { fail('ASSET_DECLARATION', `${childRelative}: ${error.message}`); continue; }
+          for (const script of scripts) {
+            if (!isRelativePath(script)) fail('ASSET_DECLARATION', `${childRelative}: invalid declared script path ${script}`);
+            else if (!declaredPaths.has(`${relative}/${script}`))
+              fail('ASSET_UNDECLARED', `${childRelative}: required tool ${script} is absent from the resource manifest`);
+          }
+        }
+      }
+    } catch (error) { fail('ASSET_DISCOVERY', `${relative}: cannot inspect declared tools: ${error.message}`); }
+  }
+  for (const volume of volumeNames) {
+    try { fs.lstatSync(path.join(root, volume)); }
+    catch (error) { if (error.code === 'ENOENT') continue; fail('ASSET_DISCOVERY', `${volume}: ${error.message}`); continue; }
+    walk(volume);
+  }
 }
 
 /** Read metadata and hash resource bytes only. Never import or execute a skill. */
@@ -56,6 +182,7 @@ export function checkSkillAssets(root) {
   const names = new Set();
   const skillPaths = new Set();
   const resourcePaths = new Set();
+  const declaredPaths = new Set();
   let resourceCount = 0;
   for (const entry of manifest.skills) {
     if (!isObject(entry) || typeof entry.name !== 'string' || !slug.test(entry.name) ||
@@ -125,6 +252,7 @@ export function checkSkillAssets(root) {
       const key = resource.path.toLowerCase();
       if (resourcePaths.has(key)) fail('ASSET_DUPLICATE', `duplicate resource path: ${resource.path}`);
       resourcePaths.add(key);
+      declaredPaths.add(resource.path);
       if (!resource.path.startsWith(`${entry.skill_path}/`)) {
         fail('ASSET_SCOPE', `${resource.path}: resource must remain in its declared skill`);
         continue;
@@ -174,6 +302,7 @@ export function checkSkillAssets(root) {
       }
     }
   }
+  checkDeclaredScripts(root, realRoot, declaredPaths, fail);
   return { errors, skillCount: manifest.skills.length, resourceCount };
 }
 
