@@ -204,6 +204,29 @@ test('buyer persona helper is independently packaged and reads actual customer o
   assert.notEqual(run(script).status, 0);
 });
 
+test('persona interaction style uses all distinct observed features before display truncation', t => {
+  const run = pythonHarness(t);
+  const scripts = ['06-creative/ux-research-design-toolkit/scripts/persona_generator.py', '05-business/buyer-persona-builder/scripts/persona_generator.py'];
+  const distinct = count => Array.from({ length: count }, (_, index) => `feature-${index}`);
+  for (const script of scripts) {
+    for (const [features, expected] of [
+      [distinct(10), 'Focused - uses core features'],
+      [distinct(11), 'Exploratory - uses many features'],
+      [distinct(12), 'Exploratory - uses many features'],
+      [[...distinct(5), ...distinct(5), ...distinct(5)], 'Focused - uses core features'],
+    ]) {
+      const users = [{ user_id: 'observed-user', usage_frequency: 'daily', features_used: features, primary_device: 'desktop', usage_context: 'personal' }];
+      const response = run(script, ['--input', '-', 'json'], JSON.stringify(users));
+      assert.equal(response.status, 0, response.stderr);
+      const persona = JSON.parse(response.stdout);
+      assert.equal(persona.behaviors.interaction_style, expected, `${script}: ${new Set(features).size} distinct features`);
+      assert.equal(persona.behaviors.feature_preferences.length, 5);
+      assert.equal(persona.data_points.sample_size, 1);
+    }
+  }
+  assert.deepEqual(...scripts.map(script => fs.readFileSync(path.resolve(import.meta.dirname, '..', script))));
+});
+
 test('documented persona example excerpts match their explicit input records', t => {
   const run = pythonHarness(t);
   for (const directory of ['06-creative/ux-research-design-toolkit', '05-business/buyer-persona-builder']) {
