@@ -13,6 +13,21 @@ const OUT = path.join(ROOT, '_site');
 const siteUrl = 'https://findscripter.github.io/everything-skills/';
 const guideRoutes = ['rest-api-review', 'create-pptx', 'repository-onboarding']
   .flatMap(task => [`guides/${task}/`, `zh/guides/${task}/`]);
+async function checkOutputDirectory(directory) {
+  let stat;
+  try { stat = await fs.lstat(directory); }
+  catch (error) { if (error.code === 'ENOENT') return; throw error; }
+  if (!stat.isDirectory() || stat.isSymbolicLink() || path.relative(directory, await fs.realpath(directory)) !== '')
+    throw new Error(`Site output must be a regular directory inside the checkout: ${directory}`);
+  for (const name of await fs.readdir(directory)) {
+    const target = path.join(directory, name), entry = await fs.lstat(target);
+    if (entry.isDirectory() && !entry.isSymbolicLink()) await checkOutputDirectory(target);
+    else if (!entry.isFile() || entry.isSymbolicLink() || entry.nlink > 1)
+      throw new Error(`Site output contains a linked or non-regular file: ${target}`);
+  }
+}
+// Validate the whole existing tree before any copy can follow a junction or shared file.
+await checkOutputDirectory(OUT);
 // Output stays inside this checkout. Rebuilds overwrite known files; they never delete a tree.
 await fs.mkdir(OUT, { recursive: true });
 for (const filename of ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'online.mjs', 'googlee4f871bd0d1a3014.html']) await fs.copyFile(path.join(ROOT, 'site', filename), path.join(OUT, filename));

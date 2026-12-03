@@ -26,7 +26,7 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Verify search and worked examples
         run: |
-          node --test tests/site.test.mjs
+          node --test tests/site.test.mjs tests/site-output.test.mjs
           npm run examples:check
       - name: Build static catalog
         run: npm run build:site
