@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
 import { createHash } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
 import { checkSkillAssets } from '../scripts/check-skill-assets.mjs';
 
 const hash = value => createHash('sha256').update(value).digest('hex');
@@ -61,4 +62,40 @@ test('coverage ignores comments, body examples, upstream URLs and archived sourc
 test('declared helper paths cannot escape their skill', async t => {
   const f = await fixture(t, 'tools: [scripts/../private.py]');
   assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_DECLARATION'));
+});
+
+test('the design-token skill runs from its own folder and exports the documented formats', async t => {
+  const command = process.platform === 'win32' ? 'python' : 'python3';
+  const locate = spawnSync(command, ['-c', 'import sys; print(sys.executable)'], { encoding: 'utf8' });
+  assert.equal(locate.status, 0, 'Python 3 is required for the packaged token workflow');
+  const sandbox = await fs.mkdtemp(path.join(os.tmpdir(), 'everything-token-workflow-'));
+  t.after(() => {
+    assert.equal(path.dirname(sandbox), path.resolve(os.tmpdir()));
+    assert.ok(path.basename(sandbox).startsWith('everything-token-workflow-'));
+    return fs.rm(sandbox, { recursive: true, force: true });
+  });
+  const source = path.resolve(import.meta.dirname, '../06-creative/ui-design-system-builder');
+  await fs.cp(source, path.join(sandbox, 'skill'), { recursive: true });
+  const env = { PATH: sandbox, HOME: sandbox, USERPROFILE: sandbox, PYTHONNOUSERSITE: '1', PYTHONUTF8: '1',
+    ...(process.env.SystemRoot ? { SystemRoot: process.env.SystemRoot } : {}) };
+  const run = args => spawnSync(locate.stdout.trim(), ['scripts/design_token_generator.py', ...args], { cwd: path.join(sandbox, 'skill'), env, encoding: 'utf8', timeout: 5000 });
+  for (const style of ['modern', 'classic', 'playful']) {
+    const result = run(['#0066CC', '--style', style, '--format', 'json']);
+    assert.equal(result.status, 0, result.stderr);
+    const tokens = JSON.parse(result.stdout);
+    assert.equal(tokens.colors.primary['500'], '#0066cc');
+    assert.equal(tokens.meta.style, style);
+    for (const category of ['typography', 'spacing', 'sizing', 'borders', 'shadows', 'animation', 'breakpoints', 'z-index']) assert.ok(tokens[category]);
+    for (const semantic of Object.values(tokens.colors.semantic)) assert.ok(semantic.contrast_ratio >= 4.5);
+  }
+  for (const [format, expected] of [['css', '--colors-primary-500: #0066cc;'], ['scss', '$colors-primary-500: #0066cc;'], ['summary', 'Brand: #0066cc']]) {
+    const result = run(['#0066CC', '--format', format]);
+    assert.equal(result.status, 0, result.stderr);
+    assert.ok(result.stdout.includes(expected));
+  }
+  for (const args of [['bad-color'], ['#fff'], ['#0066CC', '--style', 'unknown'], ['#0066CC', '--format', 'unknown']]) {
+    const result = run(args);
+    assert.notEqual(result.status, 0);
+    assert.equal(result.stdout, '');
+  }
 });
