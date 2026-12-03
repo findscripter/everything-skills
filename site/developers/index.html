@@ -25,9 +25,9 @@ curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api
 
 curl --fail 'https://findscripter.github.io/everything-skills/api/v1/workflows/api-review.json'</code></pre>
       <h2 data-text="cli">Use the lightweight CLI</h2><p data-text="cache">Node.js 22+ is required. npx caches only the small client; requested results stay in memory and go to stdout. It does not install skills or keep a local catalog.</p>
-      <pre><code>npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
+      <pre><code>npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills search "做PPT" --json
 
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills compose api-review --json</code></pre>
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.2.tgz everything-skills compose api-review --json</code></pre>
       <p data-text="existing">Already have the repository CLI? Add --remote to use the online service:</p>
       <pre><code>node bin/everything-skills.mjs show api-design-reviewer --remote
 node bin/everything-skills.mjs bundle api-design-reviewer api-security-best-practices --remote --json</code></pre>
