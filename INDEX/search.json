@@ -22544,7 +22544,7 @@
       "客户细分",
       "理想客户画像"
     ],
-    "description": "当你已有用户/客户数据（分析、调研、访谈、工单）并要为营销与销售产出可落地的数据驱动买家画像时使用；做\"原型归类→人口/行为/动机聚合→痛点带频次→营销含义→置信度评级\"并输出结构化画像（文本/JSON）；不适用于零数据的\"拍脑袋\"画像、纯 UX 界面设计实现、或单画像覆盖全部人群。触发词：买家画像、用户画像、客户原型、ICP 画像、persona",
+    "description": "当你已有用户/客户数据（分析、调研、访谈、工单）并要为营销与销售产出可落地的数据驱动买家画像时使用；做\"观察汇总→细分假设→痛点频次→营销验证计划\"并输出结构化画像（文本/JSON）；不适用于零数据的\"拍脑袋\"画像、纯 UX 界面设计实现、或单画像覆盖全部人群。触发词：买家画像、用户画像、客户原型、ICP 画像、persona",
     "path": "05-business/buyer-persona-builder/SKILL.md",
     "quality": {
       "review_status": "unreviewed",
@@ -22555,9 +22555,9 @@
       "dependencies": {
         "skills": [],
         "tools": [
-          "persona_generator.py",
-          "Read",
-          "Bash"
+          "python3",
+          "scripts/persona_generator.py",
+          "Read"
         ]
       },
       "capabilities": [],
@@ -22575,9 +22575,9 @@
           "evidence based user persona"
         ],
         "rank": 2,
-        "reason": "营销买家画像备选，有同类数据与原型规则；必跑 persona_generator.py 缺失，须补齐并接真实数据。",
-        "reason_en": "A marketing-persona alternative; its required persona generator is absent and must use real data.",
-        "reviewed_at": "2026-11-15"
+        "reason": "偏营销与销售的备选；独立随包工具读取实际客户 JSON 并统计观察痛点，采购角色、ICP 与内容角度仍需来源证据及后续验证。",
+        "reason_en": "A marketing and sales alternative with a self-contained tool for supplied customer JSON and observed pain-point counts; buying roles, ICP and messaging remain evidence-dependent hypotheses to validate.",
+        "reviewed_at": "2026-12-03"
       }
     ]
   },
@@ -23941,7 +23941,7 @@
         "rank": 1,
         "reason": "逐素材原话、分段综合、置信度和完整画像模板均在正文，无必需生成脚本。",
         "reason_en": "Includes source quotes, segmented synthesis, confidence and a complete inline persona template without a required generator.",
-        "reviewed_at": "2026-11-15"
+        "reviewed_at": "2026-12-03"
       }
     ]
   },
@@ -32013,8 +32013,8 @@
       "dependencies": {
         "skills": [],
         "tools": [
-          "python",
-          "persona_generator.py"
+          "python3",
+          "scripts/persona_generator.py"
         ]
       },
       "capabilities": [],
@@ -32032,9 +32032,9 @@
           "evidence based user persona"
         ],
         "rank": 3,
-        "reason": "同类画像可服务设计决策并接旅程与测试；必跑 scripts/persona_generator.py 缺失，须先补齐。",
-        "reason_en": "Its persona can support design decisions and follow-on journeys/tests; the required generator is absent.",
-        "reviewed_at": "2026-11-15"
+        "reason": "偏产品与体验设计的备选；随包工具读取观察 JSON，画像可衔接旅程地图与可用性测试；原型和设计建议为待验证启发式，样本量标签不替代研究验证。",
+        "reason_en": "A product and UX alternative with a bundled analyzer for observed JSON data and follow-on journey mapping or usability testing; archetypes and design suggestions remain heuristics, and sample-size labels are not research validation.",
+        "reviewed_at": "2026-12-03"
       }
     ]
   },
@@ -59210,8 +59210,8 @@
       "Calendar 排期与空闲时段",
       "Workspace 安全审计",
       "OAuth/服务账号鉴权",
-      "standup-report 配方",
-      "persona 角色包"
+      "standup-report 工作流",
+      "最小权限审计"
     ],
     "description": "当用 gws CLI 管理 Google Workspace（Gmail/Drive/Sheets/Calendar 等）并做批量自动化、安全审计或角色化配方时使用；做安装鉴权、服务命令编排、JSON 输出过滤与审计修复产物；不适用于飞书/Lark 或非 Google 套件、无 GCP 项目环境。触发词：gws、Google Workspace、Gmail 自动化",
     "path": "10-platform/google-workspace-cli-admin/SKILL.md",
@@ -59226,11 +59226,7 @@
         "tools": [
           "gws",
           "python3",
-          "scripts/gws_doctor.py",
-          "scripts/auth_setup_guide.py",
-          "scripts/workspace_audit.py",
-          "scripts/output_analyzer.py",
-          "scripts/gws_recipe_runner.py"
+          "scripts/output_analyzer.py"
         ]
       },
       "capabilities": [],
