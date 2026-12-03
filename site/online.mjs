@@ -1,6 +1,6 @@
 import { createClient, API_BASE } from '../client/skills-client.mjs';
 export { API_BASE };
-export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz';
+export const CLI_PACKAGE = 'https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz';
 export const MAX_SELECTED_SKILLS = 10;
 const SELECTION_KEY = 'everything-skills:selected-v1';
 
@@ -307,20 +307,18 @@ export function createOnlineControls({ document: doc = globalThis.document, fetc
     $('#online-response-copy-status').textContent = '';
     $('#online-response').replaceChildren(); $('#online-response').setAttribute('aria-busy', 'true');
     if (!dialog.open) { dialog.showModal(); $('#online-dialog-title').focus(); }
-    let timedOut = false;
-    const deadline = setTimeout(() => { timedOut = true; requestController.abort(); }, 20000);
+    // The SDK bounds each request; a bundle may need both the index and selected bodies.
     try {
       const result = await fetchOnline(kind, value, { client, signal: requestController.signal });
       if (current !== requestNumber) return;
       payload = result; renderResponse(); $('#online-request-status').textContent = w().ready; $('#online-copy-response').hidden = false;
     } catch (error) {
       if (current !== requestNumber) return;
-      requestError = timedOut ? { code: 'timeout' } : error;
+      requestError = error;
       $('#online-request-status').textContent = '';
       $('#online-request-error').textContent = errorMessage(requestError);
       $('#online-request-error').hidden = $('#online-retry').hidden = false;
     } finally {
-      clearTimeout(deadline);
       if (current === requestNumber) $('#online-response').setAttribute('aria-busy', 'false');
     }
   }

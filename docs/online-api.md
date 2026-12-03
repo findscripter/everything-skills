@@ -44,8 +44,8 @@ script helper merely by opening its API URL.
 Node.js 22+:
 
 ```sh
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills search "做PPT" --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills bundle api-design-reviewer api-security-best-practices
 ```
 
 The tarball contains only the client, shared query code, package metadata and
@@ -92,7 +92,8 @@ against its SHA-256. This avoids mixing old metadata with new instructions while
 Pages is deploying. Development builds without a clean source commit use local
 static files and reject mismatched revisions rather than silently mixing them.
 
-The SDK bounds queries, pages, body/resource sizes and request time, rejects
+The SDK uses a 30-second default request deadline (configurable up to 60 seconds).
+It bounds queries, pages and body/resource sizes, rejects
 HTML pretending to be JSON, validates file hashes and limits source URLs to
 this repository or the selected static base. It never follows arbitrary upstream
 URLs from an external repository entry. Metadata may be cached only in memory
@@ -128,3 +129,5 @@ GitHub's normal caching, availability and platform limits apply.
 中文版：这是纯 GitHub 的静态技能接口。HTTP 可直接读取单项技能、资源与已定义组合；
 任意任务检索、自选多个技能和关系组合由网页、轻量 CLI 或 SDK 在客户端完成。
 客户端只读取元数据与所选正文，不需要下载整个技能仓库，也不会在云端执行工具。
+
+Published older client tarball URLs are preserved with checksum-verified bytes.

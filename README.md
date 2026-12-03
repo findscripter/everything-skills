@@ -138,7 +138,7 @@ node bin/everything-skills.mjs show api-design-reviewer --json
 
 ```bash
 curl --fail 'https://findscripter.github.io/everything-skills/api/v1/bundles/api-review.json'
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills search "做PPT" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
 ```
 
 Actions 生成静态文件并发布到 Pages。SDK 和轻量 CLI 在客户端检索元数据，从固定 Git 提交按需获取正文；`npx` 只缓存小客户端，不下载技能整库。每项保留来源许可与资源链接，由你的 Agent 在自己的环境中使用。无需外部服务器。[接口与发布说明](docs/online-api.md)；外部仓库仍只提供元数据和来源链接。

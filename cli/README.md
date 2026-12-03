@@ -5,7 +5,7 @@ client searches metadata and retrieves only selected skill instructions or a com
 skills, clone a repository, execute helpers or persist a catalog.
 
 ```sh
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.0.tgz everything-skills search "做PPT" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.1.tgz everything-skills search "做PPT" --json
 ```
 
 `npx` caches this small client package, not the skill library. For environments
