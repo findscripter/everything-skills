@@ -117,8 +117,8 @@ function declaredScripts(raw) {
   if (!tools) return [];
   const paths = new Set();
   for (const tool of toolItems(tools.value, tools.block)) {
-    if (/^(?:\.\.?\/)*scripts[\\/]/.test(tool)) paths.add(tool);
-    else for (const match of tool.matchAll(/(?:^|[\s(])((?:\.\.?\/)*scripts\/[^)\r\n]+)(?=\)|$)/g)) paths.add(match[1].trim());
+    if (/^(?:\.\.?[\\/])*scripts[\\/]/i.test(tool)) paths.add(tool);
+    else for (const match of tool.matchAll(/(?:^|[\s(])((?:\.\.?[\\/])*scripts[\\/][^)\r\n]+)(?=\)|$)/gi)) paths.add(match[1].trim());
   }
   return [...paths];
 }
