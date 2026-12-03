@@ -50,6 +50,33 @@ test('every explicit helper needs its own resource declaration even when the fil
   assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_UNDECLARED' && error.message.includes('scripts/second.py')));
 });
 
+test('quoted tools keys cannot bypass local resource coverage', async t => {
+  for (const key of ['"tools"', "'tools'", String.raw`"\u0074ools"`]) await t.test(key, async t => {
+    const f = await fixture(t, `${key}: [scripts/helper.py]`);
+    assert.deepEqual(checkSkillAssets(f.root).errors, []);
+    await f.write('data/skill-resources.json', { schema_version: 1, skills: [] });
+    assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_UNDECLARED'));
+  });
+});
+
+test('unsupported YAML declaration forms fail closed instead of hiding local resources', async t => {
+  const declarations = [
+    'tools: [\n  scripts/helper.py\n]',
+    'tools: [\n  scripts/helper.py\n  ]',
+    'declared: &declared [scripts/helper.py]\ntools: *declared',
+    'helper: &helper scripts/helper.py\ntools: [*helper]',
+    'defaults: &defaults {tools: [scripts/helper.py]}\n<<: *defaults',
+    String.raw`"\x74ools": [scripts/helper.py]`,
+    String.raw`tools: ["scripts\x2fhelper.py"]`,
+    'tools: {helper: scripts/helper.py}',
+  ];
+  for (const declaration of declarations) await t.test(declaration.split('\n')[0], async t => {
+    const f = await fixture(t, declaration);
+    await f.write('data/skill-resources.json', { schema_version: 1, skills: [] });
+    assert.ok(checkSkillAssets(f.root).errors.some(error => error.code === 'ASSET_DECLARATION'));
+  });
+});
+
 test('coverage ignores comments, body examples, upstream URLs and archived sources', async t => {
   const f = await fixture(t, 'tools: [python3, "https://example.test/scripts/external.py"] # scripts/comment.py');
   await f.write('data/skill-resources.json', { schema_version: 1, skills: [] });
@@ -103,6 +130,18 @@ test('the MDR inline workflow produces a review matrix without claiming complian
   assert.equal(lines.length, 3);
   assert.match(lines[1], /^REQ-001,.*needs-review$/);
   assert.match(lines[2], /^REQ-002,.*missing-evidence$/);
+  input[0].source_reference = 'first line\r\n"quoted", section';
+  input[0].evidence_refs = ['document\r\n"reviewed", section'];
+  await fs.writeFile(path.join(sandbox, 'input.json'), JSON.stringify(input));
+  const roundTrip = run();
+  assert.equal(roundTrip.status, 0, roundTrip.stderr);
+  const parsed = spawnSync(locate.stdout.trim(), ['-c', 'import csv, io, json, sys; sys.stdin.reconfigure(newline=""); print(json.dumps(list(csv.reader(io.StringIO(sys.stdin.read(), newline="")))))'],
+    { cwd: sandbox, env, input: roundTrip.stdout, encoding: 'utf8', timeout: 5000 });
+  assert.equal(parsed.status, 0, parsed.stderr);
+  const parsedRows = JSON.parse(parsed.stdout);
+  assert.equal(parsedRows.length, 3);
+  assert.equal(parsedRows[1][1], input[0].source_reference);
+  assert.equal(parsedRows[1][3], input[0].evidence_refs[0]);
   await fs.writeFile(path.join(sandbox, 'input.json'), JSON.stringify([...input, input[0]]));
   const invalid = run();
   assert.notEqual(invalid.status, 0);
