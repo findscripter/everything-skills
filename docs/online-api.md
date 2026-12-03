@@ -110,6 +110,7 @@ CLI composition follow-ups retain the effective `--api-base`, including when it
 came from `EVERYTHING_SKILLS_API_URL`. Website copy commands use the same API base
 as the page. Generated shell arguments target PowerShell on Windows and POSIX
 shells elsewhere; Windows Command Prompt (`cmd.exe`) is not the quoting target.
+PowerShell copy commands use `curl.exe` to avoid its legacy `curl` alias.
 
 Search/composition shares the local CLI's exact-ID priority and task rankings.
 Defined workflows preserve their explicit handoffs; graph combinations remain

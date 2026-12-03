@@ -62,6 +62,10 @@ test('compose and copied website commands keep the selected API base through the
     assert.equal((await (await fetch(copied.api)).json()).data.content, result.data[0].content);
     const copiedInvocation = copied.cli.slice(copied.cli.indexOf('everything-skills '));
     assert.equal(JSON.parse((await runFollowup(copiedInvocation, { env })).stdout).data[0].content, result.data[0].content);
+    if (process.platform === 'win32') {
+      const readWithCurl = await exec('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', `${copied.curl}; exit $LASTEXITCODE`], { env, windowsHide: true });
+      assert.equal(JSON.parse(readWithCurl.stdout).data.content, result.data[0].content);
+    }
   }
   assert.ok(received.every(url => !url.startsWith(prefixes[0]) && !url.includes('MUST_NOT_EXPAND')));
 });

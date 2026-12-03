@@ -48,7 +48,7 @@ export function selectionCommands(ids, baseUrl = API_BASE, shell = /^Win/i.test(
   const urls = selected.map(id => onlineUrl('skill', id, base));
   return {
     api: urls.join('\n'),
-    curl: urls.map(url => `curl --fail --silent --show-error ${quoteShellArgument(url, shell)}`).join('\n'),
+    curl: urls.map(url => `${shell === 'powershell' ? 'curl.exe' : 'curl'} --fail --silent --show-error ${quoteShellArgument(url, shell)}`).join('\n'),
     cli: `npx --yes --package=${CLI_PACKAGE} everything-skills --api-base ${quoteShellArgument(base, shell)} bundle ${selected.join(' ')}`,
   };
 }

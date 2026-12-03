@@ -220,10 +220,11 @@ test('online selection persists independently of search results and has a remova
 
 test('online commands expose static per-skill files and a single client-side bundle command', () => {
   const ids = ['api-design-reviewer', 'api-security-best-practices'];
-  const commands = selectionCommands(ids);
+  const commands = selectionCommands(ids, API_BASE, 'posix');
   const urls = ids.map(id => new URL(`skills/${id}.json`, API_BASE).href);
   assert.deepEqual(commands.api.split('\n'), urls);
   assert.equal(commands.curl, urls.map(url => `curl --fail --silent --show-error '${url}'`).join('\n'));
+  assert.ok(selectionCommands(ids, API_BASE, 'powershell').curl.startsWith('curl.exe --fail '));
   assert.ok(urls.every(url => !new URL(url).search));
   assert.ok(commands.cli.endsWith(`bundle ${ids.join(' ')}`));
   assert.ok(commands.cli.includes(`--api-base '${API_BASE}'`));
