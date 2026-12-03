@@ -66,6 +66,7 @@ for row in rows:
         raise SystemExit("Invalid applicability")
     if not isinstance(row.get("evidence_refs"), list) or any(not isinstance(ref, str) or not ref.strip() for ref in row["evidence_refs"]):
         raise SystemExit("evidence_refs must be an array of nonempty references")
+sys.stdout.reconfigure(encoding="utf-8", newline="")
 writer = csv.writer(sys.stdout, lineterminator="\n")
 writer.writerow(["id", "source_reference", "applicability", "evidence_refs", "owner", "review_status"])
 for row in rows:

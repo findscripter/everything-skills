@@ -47,16 +47,33 @@ function withoutComment(line) {
 
 function scalar(text) {
   text = text.trim();
-  if (text.startsWith('"')) { try { return JSON.parse(text); } catch { return null; } }
-  if (text.startsWith("'")) return text.endsWith("'") ? text.slice(1, -1).replaceAll("''", "'") : null;
+  if (text.startsWith('"')) {
+    try { const value = JSON.parse(text); if (typeof value === 'string') return value; } catch { /* Rejected below. */ }
+    throw new Error('quoted declaration strings must use JSON-compatible escapes');
+  }
+  if (text.startsWith("'")) {
+    if (/^'(?:[^']|'')*'$/.test(text)) return text.slice(1, -1).replaceAll("''", "'");
+    throw new Error('invalid single-quoted declaration string');
+  }
+  if (!text || /^[*&!\[{]/.test(text) || /^(?:null|~|true|false)$/i.test(text) || /:\s/.test(text))
+    throw new Error('tool declarations require direct strings, without YAML aliases, anchors or tags');
   return text;
 }
 
 function toolItems(value, block) {
-  if (!value.trim()) return block.filter(line => line.trim()).map(line => scalar(line.replace(/^\s*-\s+/, ''))).filter(item => typeof item === 'string');
-  if (!value.startsWith('[') || !value.endsWith(']')) return [];
+  if (!value.trim()) {
+    if (!block.length) throw new Error('tools must be a direct string array');
+    return block.map(line => {
+      const item = line.match(/^ +-\s+(.*)$/);
+      if (!item) throw new Error('tools block lists require one directly quoted or plain string per item');
+      return scalar(item[1]);
+    });
+  }
+  if (block.length || !value.startsWith('[') || !value.endsWith(']'))
+    throw new Error('tools must use a complete single-line flow array or an indented block list');
   const items = []; let part = '', quote = null;
   const body = value.slice(1, -1);
+  if (!body.trim()) return [];
   for (let index = 0; index < body.length; index++) {
     const character = body[index];
     if (quote) {
@@ -70,8 +87,9 @@ function toolItems(value, block) {
     else if (character === ',') { items.push(scalar(part)); part = ''; }
     else part += character;
   }
+  if (quote) throw new Error('unclosed quoted tool declaration');
   items.push(scalar(part));
-  return items.filter(item => typeof item === 'string');
+  return items;
 }
 
 // Inspect only explicit tools declarations, never prose examples or executable YAML engines.
@@ -79,17 +97,28 @@ function declaredScripts(raw) {
   const header = raw.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)?.[1];
   if (!header) return []; // The distribution validator owns complete YAML validity.
   const lines = header.split(/\r?\n/).map(withoutComment);
-  if (lines.some(line => line.startsWith('status:') && scalar(line.slice('status:'.length)) === 'deprecated')) return [];
-  const paths = new Set();
-  for (let index = 0; index < lines.length; index++) {
-    const field = lines[index].match(/^tools:\s*(.*)$/);
-    if (!field) continue;
-    const block = [];
-    while (index + 1 < lines.length && !/^[A-Za-z_]+:/.test(lines[index + 1])) block.push(lines[++index]);
-    for (const tool of toolItems(field[1].trim(), block)) {
-      if (/^(?:\.\.?\/)*scripts[\\/]/.test(tool)) paths.add(tool);
-      else for (const match of tool.matchAll(/(?:^|[\s(])((?:\.\.?\/)*scripts\/[^)\r\n]+)(?=\)|$)/g)) paths.add(match[1].trim());
+  const fields = new Map(); let current;
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    if (/^\s/.test(line)) {
+      if (!current) throw new Error('unsupported declaration indentation');
+      current.block.push(line);
+      continue;
     }
+    const field = line.match(/^([A-Za-z_][A-Za-z0-9_-]*|"(?:\\.|[^"\\])*"|'(?:[^']|'')*')\s*:\s*(.*)$/);
+    if (!field) throw new Error('frontmatter requires direct keys; YAML merges and complex keys are not supported');
+    const key = scalar(field[1]);
+    if (key === '<<' || fields.has(key)) throw new Error('YAML merges and duplicate declaration keys are not supported');
+    current = { value: field[2].trim(), block: [] };
+    fields.set(key, current);
+  }
+  if (fields.has('status') && scalar(fields.get('status').value) === 'deprecated') return [];
+  const tools = fields.get('tools');
+  if (!tools) return [];
+  const paths = new Set();
+  for (const tool of toolItems(tools.value, tools.block)) {
+    if (/^(?:\.\.?\/)*scripts[\\/]/.test(tool)) paths.add(tool);
+    else for (const match of tool.matchAll(/(?:^|[\s(])((?:\.\.?\/)*scripts\/[^)\r\n]+)(?=\)|$)/g)) paths.add(match[1].trim());
   }
   return [...paths];
 }
@@ -108,7 +137,10 @@ function checkDeclaredScripts(root, realRoot, declaredPaths, fail) {
         if (entry.isDirectory()) {
           if (!fs.existsSync(path.join(child, '.git'))) walk(childRelative);
         } else if (entry.isFile() && entry.name === 'SKILL.md') {
-          for (const script of declaredScripts(fs.readFileSync(child, 'utf8'))) {
+          const raw = fs.readFileSync(child, 'utf8'); let scripts;
+          try { scripts = declaredScripts(raw); }
+          catch (error) { fail('ASSET_DECLARATION', `${childRelative}: ${error.message}`); continue; }
+          for (const script of scripts) {
             if (!isRelativePath(script)) fail('ASSET_DECLARATION', `${childRelative}: invalid declared script path ${script}`);
             else if (!declaredPaths.has(`${relative}/${script}`))
               fail('ASSET_UNDECLARED', `${childRelative}: required tool ${script} is absent from the resource manifest`);

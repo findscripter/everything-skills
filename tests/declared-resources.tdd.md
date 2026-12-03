@@ -59,3 +59,15 @@ changed skill hashes/recommendations and regenerate indexes before publishing.
 No Azure/GCP authentication, provider initialization, cloud validation/deployment,
 medical judgment or regulatory submission was performed. Those environment- and
 authority-dependent acceptance steps remain explicit in the skill instructions.
+
+## Declaration and CSV cross-review
+
+Additional RED coverage reproduces quoted `tools` keys hiding a required file,
+unsupported YAML alias/merge and multiline forms being ignored, and Windows
+stdout changing a CRLF embedded in an evidence reference into CRCRLF. Direct
+plain/single-quoted/JSON-quoted keys now participate in the same coverage check;
+unsupported declaration syntax is rejected with a path-specific error. The
+contract deliberately does not implement full YAML alias/merge semantics.
+The inline matrix program explicitly emits UTF-8 with newline translation off.
+A real Python `csv.reader` round-trip verifies quoted references containing
+commas and CRLF, alongside the existing review-state and duplicate-ID checks.
