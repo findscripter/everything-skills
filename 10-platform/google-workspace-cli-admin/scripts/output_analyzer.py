@@ -266,6 +266,9 @@ Examples:
 
     if args.json:
         args.format = "json"
+    if args.format == "csv":
+        # Preserve quoted field newlines instead of translating them on Windows.
+        sys.stdout.reconfigure(newline="")
 
     # Read input
     if args.demo:
@@ -300,9 +303,11 @@ Examples:
         if args.format == "json":
             print(json.dumps(groups, indent=2))
         elif args.format == "csv":
-            print(f"{args.group_by},count")
-            for k, v in groups.items():
-                print(f"{k},{v}")
+            output = io.StringIO()
+            writer = csv.writer(output, lineterminator="\n")
+            writer.writerow([args.group_by, "count"])
+            writer.writerows(groups.items())
+            print(output.getvalue(), end="")
         else:
             print(f"\n  Group by: {args.group_by}\n")
             for k, v in groups.items():
