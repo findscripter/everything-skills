@@ -8,7 +8,7 @@ tags: [ux研究, 用户画像, 旅程地图, 可用性测试, 研究综合, 设�
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python, persona_generator.py]
+tools: [python3, scripts/persona_generator.py]
 requires: []
 related: [ux-ui-principles-audit, apple-hig-advisor, accessibility-wcag-audit, design-brainstorming]
 combines_with: [ux-ui-principles-audit, ui-design-system-builder]
@@ -52,15 +52,17 @@ source_license: MIT
 ]
 ```
 
-2. 运行画像生成器：
+2. 将经过授权和去标识化的数据保存为 `users.json`，在本技能目录运行随包画像生成器。在线取用时，另按资源清单获取脚本与许可证：
 
 ```bash
 # 人类可读输出
-python scripts/persona_generator.py
+python3 scripts/persona_generator.py --input users.json
 
 # 用于系统集成的 JSON 输出
-python scripts/persona_generator.py json
+python3 scripts/persona_generator.py --input users.json json
 ```
+
+演示必须显式运行 `python3 scripts/persona_generator.py --sample json`；无输入、空数组、损坏 JSON、字段类型错误，或缺少使用频率/功能列表/设备/使用场景时会停止，不以默认行为替代观察。脚本将姓名、原型、心理动机、目标、情境和设计启示列入 `inferred_fields`，它们是待验证的启发式建议；`quote` 在没有真实访谈时为 `null`，痛点只来自输入。`confidence_level` 仅按样本量分档，不是统计置信度。
 
 3. 逐项校验生成结果：原型是否匹配数据模式 / 人口属性是否源自真实数据 / 目标是否具体可执行 / 挫败点是否带频次计数 / 设计启示是否能让设计师直接落地。
 4. 验证画像：拿给 3-5 名真实用户问"这像你吗？"；与客服工单交叉核对；与分析数据复核。
@@ -113,47 +115,77 @@ python scripts/persona_generator.py json
 ## 指令
 
 - 生成画像与旅程时，**只用真实数据，不要拍脑袋假设**；挫败点必须带频次计数（如"加载慢 14/20"）。
-- 画像置信度由样本量决定：5-10 人=低（探索性）、11-30 人=中（方向性）、31+ 人=高（生产级）；最低 20 人才可作为正式画像。
+- 脚本的 `confidence_level` 仅为样本量标签：≤20 为 Low，21–50 为 Medium，>50 为 High。它不是统计置信度，也不能自动批准生产用途；是否可推广还要检查抽样偏差、数据来源、场景覆盖和外部验证。
 - 至少需要 2 个数据源（定量 + 定性）。
 - 可用性问题严重度分级：4 严重（阻断完成→立即修）、3 重大（明显困难→发布前修）、2 轻微（造成迟疑→有空就修）、1 表面（不影响→低优先级）。
 - 研究方法按问题类型选：「用户做什么」用分析/观察（100+ 事件）、「为什么」用访谈（8-15 人）、「能做多好」用可用性测试（5-8 人）、「偏好什么」用问卷/AB（50+ 人）、「感受如何」用日记研究/访谈（10-15 人）。
 
 ## 示例
 
-`persona_generator.py` 的人类可读输出片段：
+以下为**合成的两条演示记录**，只用于复现本地输入/输出，不是真实用户或访谈证据。保存为 `users.json`：
 
+```json
+[
+  {
+    "user_id": "p1",
+    "age": 48,
+    "usage_frequency": "weekly",
+    "features_used": [
+      "calls"
+    ],
+    "primary_device": "mobile",
+    "usage_context": "personal",
+    "tech_proficiency": 2,
+    "pain_points": [
+      "missed calls"
+    ]
+  },
+  {
+    "user_id": "p2",
+    "age": 50,
+    "usage_frequency": "weekly",
+    "features_used": [
+      "calls"
+    ],
+    "primary_device": "mobile",
+    "usage_context": "personal",
+    "tech_proficiency": 2,
+    "pain_points": [
+      "missed calls"
+    ]
+  }
+]
 ```
-============================================================
-PERSONA: Alex the Power User
-============================================================
 
-A daily user who primarily uses the product for work purposes
+运行 `python3 scripts/persona_generator.py --input users.json json`，下面是实际输出中选取的字段：
 
-Archetype: Power User
-Quote: "I need tools that can keep up with my workflow"
-
-Demographics:
-  • Age Range: 25-34
-  • Tech Proficiency: Advanced
-
-Goals & Needs:
-  • Complete tasks efficiently
-  • Automate workflows
-
-Frustrations:
-  • Slow loading times (14/20 users)
-  • No keyboard shortcuts
-
-Design Implications:
-  → Optimize for speed and efficiency
-  → Expose API and automation capabilities
-
-Data: Based on 45 users   Confidence: High
+```json
+{
+  "archetype": "mobile_first",
+  "quote": null,
+  "observed_pain_points": [
+    {
+      "pain_point": "missed calls",
+      "users": 2,
+      "sample_size": 2
+    }
+  ],
+  "data_points": {
+    "sample_size": 2,
+    "confidence_level": "Low",
+    "last_updated": "Current",
+    "validation_method": "Supplied JSON observations; no interview verification",
+    "confidence_basis": "Sample-size heuristic, not statistical confidence",
+    "demo_mode": false
+  }
+}
 ```
+
+`demo_mode: false` 仅表示本次读取了调用方文件而非脚本内置 `--sample` 数据；不能据此认定输入是真实研究。`2/2` 表示输入记录中的两名不同用户，不是市场普遍比例。原型与营销/设计建议仍为待验证假设，没有访谈时 `quote` 为 `null`。
 
 ## 注意事项
 
-- **画像质量自检**：基于 20+ 用户、≥2 数据源、目标具体可执行、挫败点带频次、设计启示具体、置信度已标注。
+- **画像质量自检**：记录样本规模、来源、偏差与覆盖范围；用两个互补来源交叉核对。目标和痛点须可回溯，设计启示单列为假设；样本量标签不能代替验证。
 - **旅程地图自检**：范围（persona/目标/时间跨度）清晰、基于真实数据、各分层填满、每阶段标痛点、机会已排序。
 - **可用性测试自检**：研究问题可测、任务是真实场景而非指令、每方案 5+ 参与者、定义成功指标、发现带严重度评级。
 - **研究综合自检**：编码一致、模式基于 3+ 数据点、发现带证据、建议可执行、优先级有依据。
@@ -167,3 +199,5 @@ Data: Based on 45 users   Confidence: High
 ---
 
 采编自 alirezarezvani/claude-skills（MIT 许可）。原始技能为 product-team 下的 `ux-researcher-designer`，本条目为中文适配重写，保留其核心命令、数据结构与方法论约束。
+
+资源恢复说明：随包脚本基于固定 MIT 上游版本修订，支持调用方 JSON 输入且不再隐式使用演示数据；来源、许可和本地验证范围见 [RESOURCES.md](RESOURCES.md)。

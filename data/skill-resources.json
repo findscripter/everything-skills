@@ -922,6 +922,44 @@
       ]
     },
     {
+      "name": "buyer-persona-builder",
+      "skill_path": "05-business/buyer-persona-builder",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "path": "product-team/skills/ux-researcher-designer",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "05-business/buyer-persona-builder/scripts/persona_generator.py",
+          "sha256": "649198547753d0b8acd06e4dc2cc63ae133d09cad289f2723bbf1fa226fd7169",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/scripts/persona_generator.py",
+          "upstream_sha256": "1bf61ff38178e605e5d553262b02e4942a52a18292c88eddb6326f82b57d2b70",
+          "license": "MIT",
+          "license_path": "05-business/buyer-persona-builder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/buyer-persona-builder/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE",
+          "upstream_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "license": "MIT",
+          "license_path": "05-business/buyer-persona-builder/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3 standard library"
+      ],
+      "notes": [
+        "Independent bundle for marketing/customer observation analysis; uses the same reviewed derivative as ux-research-design-toolkit, without cross-directory imports.",
+        "Requires explicit caller input or --sample, rejects missing observed behavior, counts each pain point once per input user and labels inferred fields.",
+        "The sample-size label does not certify buyer representativeness, permission to advertise, or research outcomes."
+      ]
+    },
+    {
       "name": "channel-economics-model",
       "skill_path": "05-business/channel-economics-model",
       "resolution": "bundle",
@@ -1511,6 +1549,44 @@
           "audit_list": "missing-resources-classified.json",
           "resolution": "bundled"
         }
+      ]
+    },
+    {
+      "name": "ux-research-design-toolkit",
+      "skill_path": "06-creative/ux-research-design-toolkit",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "path": "product-team/skills/ux-researcher-designer",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "06-creative/ux-research-design-toolkit/scripts/persona_generator.py",
+          "sha256": "649198547753d0b8acd06e4dc2cc63ae133d09cad289f2723bbf1fa226fd7169",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/ux-researcher-designer/scripts/persona_generator.py",
+          "upstream_sha256": "1bf61ff38178e605e5d553262b02e4942a52a18292c88eddb6326f82b57d2b70",
+          "license": "MIT",
+          "license_path": "06-creative/ux-research-design-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "06-creative/ux-research-design-toolkit/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE",
+          "upstream_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "license": "MIT",
+          "license_path": "06-creative/ux-research-design-toolkit/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3 standard library"
+      ],
+      "notes": [
+        "画像生成器增加 --input（文件或标准输入）和输入校验，演示须显式 --sample；不捏造缺失访谈引用或补齐模板痛点，并标注启发式字段。",
+        "Modified derivative; upstream_sha256 records the reviewed source bytes; sha256 identifies distributed bytes.",
+        "Only the documented local input/output flow was executed; external service access and task outcomes remain separately verifiable."
       ]
     },
     {
@@ -2249,6 +2325,44 @@
           "audit_list": "command-resources-classified.json",
           "resolution": "bundled"
         }
+      ]
+    },
+    {
+      "name": "google-workspace-cli-admin",
+      "skill_path": "10-platform/google-workspace-cli-admin",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "path": "engineering-team/google-workspace-cli/skills/google-workspace-cli",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/google-workspace-cli/skills/google-workspace-cli/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "10-platform/google-workspace-cli-admin/scripts/output_analyzer.py",
+          "sha256": "6b588543ad11e391906d869c5b2a9820b62f58e23f14b0def92a742113283358",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/output_analyzer.py",
+          "upstream_sha256": "cc96c9b1346f7e9fbcc28e00bbc055681425a85a6c56b1dd8e8e637f0cdb8e66",
+          "license": "MIT",
+          "license_path": "10-platform/google-workspace-cli-admin/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/google-workspace-cli-admin/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE",
+          "upstream_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "license": "MIT",
+          "license_path": "10-platform/google-workspace-cli-admin/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3 standard library"
+      ],
+      "notes": [
+        "CLI 本体、认证、只读盘点与变更准备改用官方 gws 原生命令，仅随包保留本地 JSON/NDJSON 处理工具。处理器要求显式输入或 --demo，空结果保持为空，损坏输入失败。",
+        "Modified derivative; upstream_sha256 records the reviewed source bytes; sha256 identifies distributed bytes.",
+        "Only the documented local input/output flow was executed; external service access and task outcomes remain separately verifiable."
       ]
     },
     {
