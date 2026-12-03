@@ -12,6 +12,88 @@ const skillPath = '02-engineering/demo-skill';
 const sourceBase = `https://github.com/example/skills/blob/${commit}/`;
 const sha256 = value => createHash('sha256').update(value).digest('hex');
 
+const requiredHelpers = {
+  '10-platform/google-workspace-cli-admin': ['scripts/output_analyzer.py'],
+  '06-creative/ux-research-design-toolkit': ['scripts/persona_generator.py'],
+};
+
+function assertRequiredHelpers(manifest) {
+  for (const [directory, files] of Object.entries(requiredHelpers)) {
+    const entry = manifest.skills.find(skill => skill.skill_path === directory);
+    assert.ok(entry, `Required helper skill is absent from the resource manifest: ${directory}`);
+    for (const file of files) assert.ok(entry.resources.some(resource => resource.path === `${directory}/${file}`), `Undeclared required helper: ${directory}/${file}`);
+  }
+}
+
+function pythonHarness(t) {
+  const command = process.platform === 'win32' ? 'python' : 'python3';
+  const locate = spawnSync(command, ['-c', 'import sys; print(sys.executable)'], { encoding: 'utf8' });
+  assert.equal(locate.status, 0, 'Python 3 is required to verify packaged Python helpers');
+  const sandbox = fs.mkdtempSync(path.join(os.tmpdir(), 'everything-required-helpers-'));
+  t.after(() => fs.rmSync(sandbox, { recursive: true, force: true }));
+  const env = {
+    PATH: sandbox, HOME: sandbox, USERPROFILE: sandbox, APPDATA: sandbox, LOCALAPPDATA: sandbox,
+    GOOGLE_WORKSPACE_CLI_CONFIG_DIR: sandbox, PYTHONNOUSERSITE: '1', PYTHONUTF8: '1',
+    TEMP: sandbox, TMP: sandbox,
+    ...(process.env.SystemRoot ? { SystemRoot: process.env.SystemRoot } : {}),
+  };
+  return (relative, args = [], input = '') => spawnSync(locate.stdout.trim(), [path.resolve(import.meta.dirname, '..', relative), ...args], {
+    cwd: sandbox, env, input, encoding: 'utf8', timeout: 10000,
+  });
+}
+
+test('required skill helpers remain declared even when an entire resource entry is removed', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../data/skill-resources.json'), 'utf8'));
+  assertRequiredHelpers(manifest);
+  for (const directory of Object.keys(requiredHelpers)) {
+    assert.throws(() => assertRequiredHelpers({ skills: manifest.skills.filter(entry => entry.skill_path !== directory) }), /absent from the resource manifest/);
+  }
+});
+
+test('Workspace output helper processes real input and never replaces an empty result with demo data', t => {
+  const run = pythonHarness(t);
+  const script = '10-platform/google-workspace-cli-admin/scripts/output_analyzer.py';
+  const response = run(script, ['--select', 'id,name', '--format', 'json'], JSON.stringify({ files: [{ id: 'real-1', name: 'Report' }] }));
+  assert.equal(response.status, 0, response.stderr);
+  assert.deepEqual(JSON.parse(response.stdout), [{ id: 'real-1', name: 'Report' }]);
+  const empty = run(script, ['--count'], '{"files":[]}');
+  assert.equal(empty.status, 0, empty.stderr);
+  assert.deepEqual(JSON.parse(empty.stdout), { count: 0 });
+  for (const input of ['', 'not json', '{"files":[]}\nbroken']) {
+    const invalid = run(script, [], input);
+    assert.notEqual(invalid.status, 0, 'Missing or malformed input must fail');
+    assert.equal(invalid.stdout, '');
+  }
+});
+
+test('persona helper uses supplied research data rather than an implicit bundled sample', t => {
+  const run = pythonHarness(t);
+  const script = '06-creative/ux-research-design-toolkit/scripts/persona_generator.py';
+  const rows = [
+    { user_id: 'p1', age: 48, usage_frequency: 'weekly', features_used: ['calls'], primary_device: 'mobile', usage_context: 'personal', tech_proficiency: 2, pain_points: ['missed calls'] },
+    { user_id: 'p2', age: 50, usage_frequency: 'weekly', features_used: ['calls'], primary_device: 'mobile', usage_context: 'personal', tech_proficiency: 2, pain_points: ['missed calls'] },
+  ];
+  const response = run(script, ['--input', '-', 'json'], JSON.stringify(rows));
+  assert.equal(response.status, 0, response.stderr);
+  const persona = JSON.parse(response.stdout);
+  assert.equal(persona.data_points.sample_size, 2);
+  assert.equal(persona.archetype, 'mobile_first');
+  assert.equal(persona.demographics.age_range, '45+');
+  assert.deepEqual(persona.frustrations, ['missed calls']);
+  assert.equal(persona.quote, null);
+  assert.equal(persona.data_points.demo_mode, false);
+  const other = run(script, ['--input', '-', 'json'], JSON.stringify([{ ...rows[0], age: 22, primary_device: 'desktop' }]));
+  assert.equal(other.status, 0, other.stderr);
+  assert.equal(JSON.parse(other.stdout).data_points.sample_size, 1);
+  assert.equal(JSON.parse(other.stdout).demographics.age_range, '18-24');
+  for (const input of ['[]', 'not json', '[{"age":"forty"}]']) {
+    const invalid = run(script, ['--input', '-', 'json'], input);
+    assert.notEqual(invalid.status, 0);
+    assert.equal(invalid.stdout, '');
+  }
+  assert.notEqual(run(script).status, 0, 'No-input invocation must request research data');
+});
+
 function fixture(t) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'everything-skill-assets-'));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
