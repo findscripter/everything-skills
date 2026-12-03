@@ -1,5 +1,6 @@
 // Shared skill retrieval and composition. No filesystem, network or skill execution.
-import { rankedResult, compareResults, repositoryIdentityMatch } from './skill-ranking.mjs';
+import { rankedResult, compareResults, repositoryIdentityMatch, isRepositoryName } from './skill-ranking.mjs';
+export { isRepositoryName };
 
 function tokenize(value) {
   // Keep contiguous CJK phrases and their bigrams so short user wording

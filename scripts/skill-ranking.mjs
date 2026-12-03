@@ -2,6 +2,9 @@
 export const normalizeTask = value => String(value || '').trim().toLowerCase()
   .replace(/\s+/g, ' ').replace(/(?<=\p{Script=Han}) | (?=\p{Script=Han})/gu, '');
 
+export const isRepositoryName = value => typeof value === 'string' && /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(value)
+  && value.split('/').every(part => part !== '.' && part !== '..');
+
 export function repositoryIdentityMatch(row, query) {
   const normalized = String(query || '').trim().toLowerCase();
   if (!normalized) return 0;

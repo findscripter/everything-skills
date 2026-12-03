@@ -203,13 +203,13 @@ test('repository aliases preserve exact identity precedence, filtering and pagin
 test('malformed repository aliases are rejected before metadata is cached', async t => {
   const api = await serve(t);
   const row = api.files.get('repositories.json').data[0];
-  for (const previousNames of ['old/name', ['invalid/name/extra'], [123]]) {
+  for (const previousNames of ['old/name', ['invalid/name/extra'], [123], ['../outside'], ['owner/..']]) {
     row.previous_names = previousNames;
     await assert.rejects(api.client.repositories('old/name'), { code: 'invalid_json' });
   }
   row.previous_names = ['old/name'];
   assert.equal((await api.client.repositories('old/name')).data[0].repository_id, 101);
-  assert.equal(api.received.length, 4);
+  assert.equal(api.received.length, 6);
 });
 
 test('invalid inputs and cross-origin or traversal resource URLs fail without unsafe fetches', async t => {

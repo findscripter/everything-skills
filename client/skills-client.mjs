@@ -1,4 +1,4 @@
-import { searchRows, searchRepositories, composePlan } from '../scripts/skill-query.mjs';
+import { searchRows, searchRepositories, composePlan, isRepositoryName } from '../scripts/skill-query.mjs';
 
 export const API_BASE = 'https://findscripter.github.io/everything-skills/api/v1/';
 const MIB = 1024 * 1024;
@@ -219,7 +219,7 @@ export function createClient({ baseUrl = API_BASE, fetchImpl, timeoutMs = 30_000
         const result = await json('repositories.json', 16 * MIB, opts.signal); requireValue(Array.isArray(result.data), 'invalid_json', 'Invalid repository metadata.');
         for (const row of result.data) {
           const names = [row.full_name, ...(Array.isArray(row.previous_names) ? row.previous_names : [])];
-          requireValue((row.previous_names === undefined || Array.isArray(row.previous_names)) && names.every(name => typeof name === 'string' && /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(name)), 'invalid_json', 'Invalid repository identity.');
+          requireValue((row.previous_names === undefined || Array.isArray(row.previous_names)) && names.every(isRepositoryName), 'invalid_json', 'Invalid repository identity.');
         }
         acceptRevision(result.meta); repositoryCache = result;
       }
