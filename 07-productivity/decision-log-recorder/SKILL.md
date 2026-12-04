@@ -16,13 +16,18 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 把多人决策会（董事会 / 战略评审 / 跨团队拍板）的产出固化成**可被未来会议安全复用的记忆**，避免「过去争论里被否的方案」或「未达成的共识」在新讨论里被当成既定事实复活。
 
 核心机制是**两层记忆**：
 - **Layer 1 原始记录** —— 存全部内容（各方发言、批判、综合、被否论点）。仅供人查证，**永不自动加载**。
-- **Layer 2 已批准决策** —— 只存最终拍板者批准的决策、行动项与人工更正。**每次新会议开场自动加载这一层**；append-only，决策从不删除，只能被新决策 supersede。
+- **Layer 2 已批准决策** —— 只存最终拍板者批准的决策、行动项与人工更正。**每次新会议开场自动加载这一层**；决策正文与原始批准依据不删除。新增决策用 Supersedes 指向旧条目；经拍板者批准后，只在旧条目的 Superseded by 状态字段补新决策编号，保留版本历史。
 
 为什么分两层：未经批准的辩论内容若混入下一轮，会制造「幻觉式共识」。把「记的」和「准的」物理隔离即可根治。
 
@@ -39,7 +44,7 @@ source_license: MIT
 2. 写 Layer 1 原始记录 → `memory/meetings/YYYY-MM-DD-raw.md`。
 3. 对照 `decisions.md` 做冲突检测（见下三类）。
 4. 有冲突 → 浮出给拍板者裁决，**不要自行合并**。
-5. 把已批准条目 append 到 `decisions.md`（绝不改写历史条目）。
+5. 把已批准条目 append 到 `decisions.md`（保留历史决策正文；只更新经批准的状态字段）。
 6. 确认：决策已记、行动项已跟踪、被否方案已打 `DO_NOT_RESURFACE` 标记。
 
 冲突检测三类（落盘前必查）：
@@ -61,12 +66,14 @@ CLI 跟踪器（解析 `decisions.md`、查逾期、检冲突）：
 
 ```bash
 python scripts/decision_tracker.py --demo              # 示例输出
-python scripts/decision_tracker.py --summary           # 概览 + 逾期
-python scripts/decision_tracker.py --overdue           # 已过截止日的行动项
-python scripts/decision_tracker.py --conflicts         # 矛盾检测
-python scripts/decision_tracker.py --owner "CTO"       # 按负责人过滤
-python scripts/decision_tracker.py --search "pricing"  # 按关键词检索
+python scripts/decision_tracker.py --file memory/meetings/decisions.md --summary           # 概览 + 逾期
+python scripts/decision_tracker.py --file memory/meetings/decisions.md --overdue           # 已过截止日的行动项
+python scripts/decision_tracker.py --file memory/meetings/decisions.md --conflicts         # 矛盾检测
+python scripts/decision_tracker.py --file memory/meetings/decisions.md --owner "CTO"       # 按负责人过滤
+python scripts/decision_tracker.py --file memory/meetings/decisions.md --search "pricing"  # 按关键词检索
 ```
+
+解析器要求标题为 `## YYYY-MM-DD — 标题`（日期不加方括号）；有效决策的 `Superseded by` 字段留空。它的默认路径是 `memory/board-meetings/decisions.md`，因此本条所有真实输入命令显式传 `--file`。冲突检测是词汇启发式，不能代替逐条核对被否方案和主题矛盾。
 
 文件结构约定：
 
@@ -82,7 +89,7 @@ memory/meetings/
 单条决策的标准格式（写入 `decisions.md`）：
 
 ```markdown
-## [2026-06-02] — 定价模型切换为按席位计费
+## 2026-06-02 — 定价模型切换为按席位计费
 
 **Decision:** 自下季度起从用量计费切换为按席位订阅。
 **Owner:** CRO
@@ -99,7 +106,7 @@ memory/meetings/
 - [ ] 改造计费系统 — Owner: CTO — Due: 2026-08-15 — Review: 2026-08-20
 
 **Supersedes:** 2025-11-10（同主题旧决策）
-**Superseded by:** [若日后被推翻，回填]
+**Superseded by:**
 **Raw transcript:** memory/meetings/2026-06-02-raw.md
 ```
 
@@ -119,7 +126,7 @@ memory/meetings/
 
 ## 注意事项
 
-- **Layer 2 严格 append-only**：决策永不删除，只能被新决策 supersede；行动项完成也只勾选不删，历史即记录。
+- **Layer 2 保留历史**：决策正文不删除，替代关系及行动项完成状态可经批准更新，必须留版本差异；未批准的争论不得写入。
 - **Layer 1 绝不自动加载**：只在拍板者明确要求查证时才读，否则未批准的辩论会污染新讨论。
 - 落盘动作由「记录人 / Chief of Staff」角色完成，**不要让参与讨论的 agent 直接写 Layer 2**，否则记录与拍板的隔离失效。
 - 冲突一律浮出交人裁决，工具不自动合并或自动取代。

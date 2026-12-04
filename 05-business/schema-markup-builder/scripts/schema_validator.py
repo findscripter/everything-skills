@@ -215,12 +215,40 @@ def validate_block(raw_json: str, block_index: int) -> List[Dict]:
         }]
 
     # Handle @graph
-    objects = data.get("@graph", [data]) if isinstance(data, dict) else [data]
+    objects = data.get("@graph", [data]) if isinstance(data, dict) else data
+    if not isinstance(objects, list) or any(not isinstance(obj, dict) for obj in objects):
+        return [{"block": block_index, "type": "INVALID", "score": 0,
+                 "status": "invalid_structure",
+                 "notes": ["JSON-LD must be an object, an object array, or an @graph object array."]}]
 
     for obj in objects:
         if not isinstance(obj, dict):
             continue
-        schema_type = detect_type(obj)
+        raw_type = obj.get("@type")
+        invalid = None
+        if raw_type is not None and not (isinstance(raw_type, str) or isinstance(raw_type, list) and all(isinstance(t, str) for t in raw_type)):
+            invalid = "@type must be a string or an array of strings"
+        schema_type = None if invalid else detect_type(obj)
+        if schema_type == "FAQPage":
+            entities = obj.get("mainEntity", [])
+            if not isinstance(entities, list) or any(not isinstance(q, dict) or not isinstance(q.get("acceptedAnswer", {}), dict) for q in entities):
+                invalid = "FAQPage mainEntity must contain question objects with answer objects"
+        if schema_type == "BreadcrumbList":
+            items = obj.get("itemListElement", [])
+            if not isinstance(items, list) or any(not isinstance(item, dict) or type(item.get("position")) is not int for item in items):
+                invalid = "BreadcrumbList items must have integer positions"
+        if schema_type == "Product":
+            offers = obj.get("offers", {})
+            if isinstance(offers, dict) and not isinstance(offers.get("availability", ""), str):
+                invalid = "offers.availability must be a string"
+        if schema_type in ("Article", "BlogPosting", "NewsArticle"):
+            image = obj.get("image")
+            if isinstance(image, dict) and not isinstance(image.get("url", ""), str):
+                invalid = "image.url must be a string"
+        if invalid:
+            results.append({"block": block_index, "type": schema_type or "INVALID", "score": 0,
+                            "status": "invalid_structure", "notes": [invalid]})
+            continue
         if not schema_type:
             results.append({
                 "block": block_index,
@@ -272,6 +300,10 @@ def print_report(all_results: List[Dict], html_source: str) -> None:
 
         if r.get("status") == "parse_error":
             print(f"   ❌ Parse error: {r.get('error')}")
+            continue
+        if r.get("status") in ("invalid_structure", "no_type"):
+            for note in r.get("notes", []):
+                print(f"   ❌ {note}")
             continue
 
         if r.get("required_missing"):

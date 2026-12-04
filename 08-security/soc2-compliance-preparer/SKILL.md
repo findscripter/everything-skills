@@ -17,6 +17,10 @@ source: alirezarezvani/claude-skills
 source_license: MIT
 ---
 
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 # SOC 2 Compliance
 
 SOC 2 Type I and Type II compliance preparation for SaaS companies. Covers Trust Service Criteria mapping, control matrix generation, evidence collection, gap analysis, and audit readiness assessment.
@@ -377,7 +381,7 @@ When your SOC 2 report relies on controls at a subservice organization (e.g., AW
 
 ### Control Matrix Builder
 
-Generates a SOC 2 control matrix from selected TSC categories.
+Generates a starter control matrix from selected categories. The bundled mapping is a heuristic subset, not the authoritative AICPA criteria or an auditor opinion. Confirm criterion identifiers, coverage and current requirements against the licensed criteria and the engagement scope before use.
 
 ```bash
 # Generate full security matrix in markdown
@@ -426,6 +430,6 @@ python scripts/gap_analyzer.py --controls current_controls.json --type type2 --j
 
 ## Cross-References
 
-- **[gdpr-dsgvo-expert](../gdpr-dsgvo-expert/SKILL.md)** — SOC 2 Privacy criteria overlaps significantly with GDPR requirements; use together when processing EU personal data
-- **[information-security-manager-iso27001](../information-security-manager-iso27001/SKILL.md)** — ISO 27001 Annex A controls map closely to SOC 2 Security criteria; organizations pursuing both can share evidence
-- **[isms-audit-expert](../isms-audit-expert/SKILL.md)** — Audit methodology and finding management patterns transfer directly to SOC 2 audit preparation
+- **[gdpr-dsgvo-expert](../gdpr-data-handling/SKILL.md)** — SOC 2 Privacy criteria overlaps significantly with GDPR requirements; use together when processing EU personal data
+- **[information-security-manager-iso27001](../iso27001-isms-implementer/SKILL.md)** — ISO 27001 Annex A controls map closely to SOC 2 Security criteria; organizations pursuing both can share evidence
+- **[isms-audit-expert](../compliance-readiness-review/SKILL.md)** — Audit methodology and finding management patterns transfer directly to SOC 2 audit preparation

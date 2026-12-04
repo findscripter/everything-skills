@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 当你需要按 ISO 27001:2022 / ISO 27002 建立并运行信息安全管理体系（ISMS），尤其面向 HealthTech / MedTech 的患者数据、EHR、医疗器械场景时使用。典型场景：
@@ -67,11 +72,11 @@ source_license: MIT
 风险评估（遵循 ISO 27001 6.1.2）：
 ```bash
 # 全量评估
-python scripts/risk_assessment.py --scope "cloud-infrastructure" --output risks.json
+python scripts/risk_assessment.py --scope "cloud-infrastructure" --format json --output risks.json
 # 医疗专用模板
-python scripts/risk_assessment.py --scope "ehr-system" --template healthcare --output risks.json
+python scripts/risk_assessment.py --scope "ehr-system" --template healthcare --format json --output risks.json
 # 基于资产清单的快速评估
-python scripts/risk_assessment.py --assets assets.csv --output risks.json
+python scripts/risk_assessment.py --scope "asset-inventory" --assets assets.csv --format json --output risks.json
 ```
 参数：`--scope`（必填，评估范围）、`--template`（general/healthcare/cloud）、`--assets`（资产 CSV）、`--output`、`--format`（json/csv/markdown）。输出含资产分级、威胁/脆弱性映射、风险分（可能性×影响）、处置建议、残余风险。
 
@@ -82,7 +87,7 @@ python scripts/compliance_checker.py --standard iso27001
 # 差距分析含整改建议
 python scripts/compliance_checker.py --standard iso27001 --gap-analysis --output gaps.md
 # 检查指定控制域
-python scripts/compliance_checker.py --standard iso27001 --domains "access-control,cryptography"
+python scripts/compliance_checker.py --standard iso27001 --domains "organizational,technological"
 ```
 参数：`--standard`（必填，iso27001/iso27002/hipaa）、`--controls-file`（现状 CSV）、`--gap-analysis`、`--domains`、`--output`。
 
@@ -93,6 +98,8 @@ python scripts/compliance_checker.py --standard iso27001 --output monthly_$(date
 # 季度差距分析
 python scripts/compliance_checker.py --standard iso27001 --gap-analysis --output quarterly_gaps.md
 ```
+
+**输入与结论边界：** `risk_assessment.py` 不带 `--assets` 会生成样例资产，不能把它当作实际资产发现；带 `--assets` 时仍需 `--scope`。`compliance_checker.py` 只检查内置的控制子集和用户填写的 CSV 状态，不覆盖完整 ISO 标准，也不验证真实配置。导出 JSON 要显式加 `--format json`，扩展名不决定格式。
 
 参考文档（references/）：`iso27001-controls.md`（SoA 控制项选择、实施指引、证据要求、审核准备）、`risk-assessment-guide.md`（方法选择、资产分级、威胁建模、风险计算）、`incident-response.md`（响应程序、升级矩阵、沟通模板、恢复清单）。
 
@@ -118,7 +125,7 @@ python scripts/risk_assessment.py --scope "patient-data-system" --template healt
 
 第四步，验证落地：
 ```bash
-python scripts/compliance_checker.py --controls-file implemented_controls.csv
+python scripts/compliance_checker.py --standard iso27001 --controls-file implemented_controls.csv
 ```
 预期输出：加密 A.8.24 已实施（静态 AES-256 / 传输 TLS 1.3）；访问控制 A.8.5 已实施（MFA 启用、管理员 100% 覆盖）；应用安全 A.8.26 部分实施（输入校验已做、WAF 待部署）；整体合规度 87%。
 

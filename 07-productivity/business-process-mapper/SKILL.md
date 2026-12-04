@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 当一名运营负责人（BizOps/COO/流程改进 Owner）需要做以下事情时使用本技能：
@@ -37,7 +42,7 @@ source_license: MIT
 
 ## 步骤
 
-确定性五步流，三个脚本仅依赖 Python 标准库：
+确定性五步流，三个脚本仅依赖 Python 标准库。数据口径限制：脚本 `total_p50_minutes` / `total_p90_minutes` 实际是各阶段分位数相加，只能作为串行阶段估算，**不是**端到端观测分位数；各阶段相关性/并行/返工会改变总体分布。Little 定律要求同一稳态窗口的平均 WIP 与平均周期，脚本用 P50 和当前 WIP 算的 throughput 只是粗略代理，不得用于精确定编。需要真实端到端 P50/P90 时，按 case_id 对每个完成案例算 end−start，再从案例总时长求分位数。
 
 1. **录入（Intake）。** 把流程写成一个 JSON 文件，每个阶段一条记录，字段：`name`、`owner`、`type`（`value-add` | `wait` | `rework`）、`duration_minutes_p50`、`duration_minutes_p90`。顶层还需 `process_name` 与 `wip`（在制品数量，供 Little 定律用）。
 2. **绘制阶段图。** 运行 `process_documenter.py`，产出 ASCII 泳道图 + 规范化 JSON 工件。泳道按 owner 分行，跨职能交接一目了然。

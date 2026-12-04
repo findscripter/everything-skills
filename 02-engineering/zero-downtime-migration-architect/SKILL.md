@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 适用于任何"换不了就出大事"的高风险切换：
@@ -65,11 +70,11 @@ source_license: MIT
 
 **对账 delta 查询（核心 SQL，保留原约束）**：
 ```sql
-SELECT 'missing_in_target' AS issue_type, source_id
+SELECT 'missing_in_target' AS issue_type, s.id
 FROM source_table s
 WHERE NOT EXISTS (SELECT 1 FROM target_table t WHERE t.id = s.id)
 UNION ALL
-SELECT 'extra_in_target' AS issue_type, target_id
+SELECT 'extra_in_target' AS issue_type, t.id
 FROM target_table t
 WHERE NOT EXISTS (SELECT 1 FROM source_table s WHERE s.id = t.id);
 ```
@@ -86,7 +91,8 @@ class MigrationFeatureFlag:
         self.rollout_percentage = rollout_percentage
 
     def is_enabled_for_user(self, user_id):
-        hash_value = hash(f"{self.flag_name}:{user_id}")
+        import hashlib
+        hash_value = int.from_bytes(hashlib.sha256(f"{self.flag_name}:{user_id}".encode()).digest()[:8], "big")
         return (hash_value % 100) < self.rollout_percentage
 
     def gradual_rollout(self, target_percentage, step_size=10):
@@ -96,7 +102,7 @@ class MigrationFeatureFlag:
             yield self.rollout_percentage
 ```
 
-**熔断器——新系统降级时自动回退旧系统**：
+**熔断器设计示意（不完整程序）**：以下类未实现 should_attempt_reset/fallback_to_legacy/on_success/on_failure，也未注入 new_service，不能直接执行；项目必须实现并测试超时、幂等与半开探测。
 ```python
 class MigrationCircuitBreaker:
     def __init__(self, failure_threshold=5, timeout=60):
@@ -121,15 +127,16 @@ class MigrationCircuitBreaker:
             return self.fallback_to_legacy(request)
 ```
 
-**CI/CD 集成迁移校验阶段**：
+**CI/CD 集成迁移校验阶段**：输入 JSON 属于被迁移项目，须根据脚本 `--help` 与解析字段准备。`--validate` 只校验输入，不生成计划；下例显式生成两个工件。脚本是离线规划/结构比较，不能证明数据已迁移或回滚成功。
+
 ```yaml
 migration_validation:
   stage: test
   script:
-    - python scripts/compatibility_checker.py --before=old_schema.json --after=new_schema.json
-    - python scripts/migration_planner.py --config=migration_config.json --validate
+    - python scripts/compatibility_checker.py --before=old_schema.json --after=new_schema.json --format json --output compatibility_report.json
+    - python scripts/migration_planner.py --input=migration_config.json --format json --output migration_plan.json
   artifacts:
-    reports:
+    paths:
       - compatibility_report.json
       - migration_plan.json
 ```

@@ -8,7 +8,7 @@ tags: [frontend, react, typescript, vite, tailwind, shadcn-ui, parcel, artifact,
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [bash, pnpm, vite, parcel, tailwindcss, shadcn/ui, html-inline, react, typescript]
+tools: [Read, Write, Bash]
 requires: []
 related: [frontend-design, canvas-design, webapp-testing]
 combines_with: [frontend-design, webapp-testing]
@@ -16,90 +16,31 @@ license: Apache-2.0
 source: anthropics/skills
 source_license: Apache-2.0
 ---
+
 ## 何时使用
 
-用于为 claude.ai 构建**复杂、多组件**的 HTML 制品（artifact），尤其当制品需要：状态管理、客户端路由，或大量 shadcn/ui 组件时。技术栈固定为 React 18 + TypeScript + Vite + Tailwind CSS 3.4.1 + shadcn/ui，最终用 Parcel 打包并内联成单个自包含的 `bundle.html`，可直接作为 artifact 分享给用户。
+构建带状态、路由和多个组件的 React/TypeScript HTML 制品，并产出可直接分享的单个 HTML。简单静态页面直接手写即可；本条不负责发布网站。
 
-**不该用的边界：**
-- 简单的单文件 HTML/JSX 制品——直接手写即可，引入这套工程链反而增加成本。
-- 非 claude.ai artifact 场景的常规 Web 工程（不需要内联成单文件）。
-- 仅做静态视觉/设计稿，无组件交互逻辑——优先看「互见」中的设计类技能。
+## 工具与资源边界
 
-环境要求：Node.js ≥ 18（脚本会自动检测；Node 18 会把 Vite 固定到 5.4.11，Node 20+ 用 latest）；需要 `bash` 执行脚本，未装 `pnpm` 时脚本会自动 `npm install -g pnpm`。脚本目录需包含 `shadcn-components.tar.gz`（预置 40+ 组件）。
+本条使用项目本地 Vite 工具链和 `vite-plugin-singlefile`，替代未随包的 init/bundle shell 脚本及 shadcn 组件压缩包；没有预置 40+ 组件。所需运行时、React、TypeScript、Vite 和插件版本必须按官方兼容性选择并写入项目锁文件。使用项目已有包管理器，不自动全局安装 pnpm，不在技能目录建项目。
 
-## 步骤
+先检查目标目录不存在或为空，记录 Node/包管理器版本及现有锁文件。缺少依赖时先按当前任务已获授权范围安装；不要把未安装、未打包的状态报告为完成。
 
-1. **初始化工程**——运行脚手架，生成已配好的 React 工程。
-2. **开发制品**——编辑生成的源码（`src/`），用 `@/` 路径别名导入 shadcn 组件。
-3. **打包为单文件**——运行打包脚本，产出 `bundle.html`。
-4. **分享产物**——把 `bundle.html` 作为 artifact 发给用户查看。
-5. **（可选）测试/可视化**——仅在必要或用户要求时进行。
+## 原生工作流
 
-> 重要：通常**不要**前置测试，这会拖慢「请求 → 看到成品」的链路。先呈现制品，待用户要求或出现问题时再测。
+1. 已有 React+Vite 项目直接使用。新项目用已核实兼容版本的 `create-vite` 初始化 `react-ts` 模板（命令形态 `npm exec --package=create-vite@<已核实版本> -- create-vite <项目名> --template react-ts`；先替换版本和项目名）。检查生成文件再安装锁定依赖。
+2. 在项目中安装并锁定兼容的 `vite-plugin-singlefile`。按其[官方说明](https://github.com/richardtallent/vite-plugin-singlefile)配置；现有 Vite 插件与别名保留。例如在 `vite.config.ts` 中导入 `viteSingleFile`，将 `viteSingleFile()` 加到 `plugins` 数组，原有 `react()` 不删除。
+3. 编辑 `src/App.tsx` 和样式；需要 shadcn 时按项目批准的组件来源逐个加入，检查组件自身依赖和许可。没有组件文件时不能直接引用 `@/components/ui/...`。不强制引入整套组件或改写已有视觉设计。
+4. 单文件制品使用内联 SVG、data URL 或已确认会内联的导入资产；`public/` 资源、远程字体/API、动态路径和额外 JS chunk 都需单独检查。浏览器历史路由不适合直接 file 打开，使用内存路由或 hash 路由。
+5. 从项目根目录运行其类型检查与构建命令（通常为 `npm run build`）。成功后检查 `dist/index.html`：JS/CSS 应内联，必须的图像/字体也不能留下未携带的本地引用。将已验证的文件复制为输出目录 `bundle.html`，保留原源码与锁文件。
 
-指令：
+## 验收与交付
 
-```bash
-# 步骤 1：初始化（在 skill 的 scripts/ 上下文中执行）
-bash scripts/init-artifact.sh <project-name>
-cd <project-name>
+通过真实浏览器直接打开最终 `bundle.html`，断网验证首屏与关键按钮/表单/对话框/路由；检查控制台、资源加载错误、键盘操作和移动布局。需要联网数据的功能明确标注其外部依赖，不能称为完全离线自包含。
 
-# 该脚本完成：React+TS（Vite）、Tailwind 3.4.1 + shadcn 主题、
-#   @/ 路径别名、预置 40+ shadcn 组件、Radix UI 全量依赖、
-#   .parcelrc 打包配置、Node 18+ 兼容（自动锁定 Vite 版本）
+至少测试一次状态切换及路由刷新/返回；确认打包后的代码行为与开发预览一致。构建成功仅证明编译，不代替浏览器验收。缺少运行时或浏览器时交付可审阅源码并列出未完成检查，不能先声称成品可用。
 
-# 步骤 2：本地开发预览
-pnpm dev
+交付 `bundle.html`、运行说明、依赖/许可记录和验证结果；分享不等于发布，未经授权不上传用户资料。风格遵循用户产品背景，避免无意义的组件堆砌。
 
-# 步骤 3：打包为单文件 artifact（在项目根目录执行）
-bash scripts/bundle-artifact.sh
-# 产出 bundle.html —— 所有 JS/CSS/依赖均已内联
-```
-
-`bundle-artifact.sh` 内部：安装 `parcel @parcel/config-default parcel-resolver-tspaths html-inline` → 生成带路径别名解析的 `.parcelrc` → `parcel build index.html --no-source-maps` → 用 `html-inline` 把 `dist/index.html` 内联为 `bundle.html`。前提：项目根目录必须有 `index.html` 入口。
-
-## 设计与风格指令（务必遵守）
-
-为避免所谓「AI slop」（廉价 AI 既视感），**避免**：过度居中布局、紫色渐变、千篇一律的统一圆角、Inter 字体。追求有层次、有差异化的版式。
-
-## 示例
-
-```tsx
-// 用 @/ 别名导入预置 shadcn 组件
-import { Button } from '@/components/ui/button'
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card'
-import { Dialog, DialogContent, DialogTrigger } from '@/components/ui/dialog'
-
-export default function App() {
-  return (
-    <Card>
-      <CardHeader><CardTitle>仪表盘</CardTitle></CardHeader>
-      <CardContent>
-        <Dialog>
-          <DialogTrigger asChild><Button>打开</Button></DialogTrigger>
-          <DialogContent>内容</DialogContent>
-        </Dialog>
-      </CardContent>
-    </Card>
-  )
-}
-```
-
-预置组件（40+）涵盖：accordion、alert、avatar、badge、button、calendar、card、carousel、checkbox、command、context-menu、dialog、drawer、dropdown-menu、form、hover-card、input、label、menubar、navigation-menu、popover、progress、radio-group、resizable、scroll-area、select、separator、sheet、skeleton、slider、sonner、switch、table、tabs、textarea、toast、toggle、toggle-group、tooltip 等。
-
-## 注意事项
-
-- **入口约束**：打包脚本要求项目根目录存在 `index.html`，否则报错退出。
-- **Node 版本**：< 18 直接报错退出；18 ≤ 版本 < 20 时 Vite 锁定 5.4.11，20+ 用 latest。
-- **包管理器**：统一用 `pnpm`；缺失时脚本自动全局安装。
-- **路径别名**：`@/*` → `./src/*`，已在 `tsconfig.json`、`tsconfig.app.json`、`vite.config.ts` 三处配好；打包阶段由 `parcel-resolver-tspaths` 负责解析，勿擅自改动。
-- **主题系统**：基于 CSS 变量 + `darkMode: ["class"]`，含完整 light/dark 配色与 `--radius` 等令牌，新增样式应复用这些变量而非硬编码颜色。
-- **不要前置测试**：优先交付，按需再测，降低交付延迟。
-- 组件文档参考：https://ui.shadcn.com/docs/components
-- 许可：源技能为 Apache-2.0，本条目为忠实转写的中文适配版。
-
-## 互见
-
-- frontend-design：先确定视觉/交互设计方向，再用本技能落地为可交互制品。
-- canvas-design：偏静态/平面设计稿场景的替代选择。
-- webapp-testing：步骤 5 可选测试阶段，用其在浏览器中验证 `bundle.html` 行为。
+原条目源自 anthropics/skills（Apache-2.0）；本地资源修复采用上述独立编写的原生工具流程，不分发上游组件压缩包。

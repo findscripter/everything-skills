@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 当你扮演 COO 角色，需要把战略转化为可执行运营时使用，典型场景：
@@ -47,9 +52,11 @@ source_license: MIT
 运行内置脚本：
 
 ```bash
-python scripts/ops_efficiency_analyzer.py   # 映射流程、定位瓶颈、评成熟度分
-python scripts/okr_tracker.py               # 级联 OKR、跟踪进展、标记风险项
+python scripts/ops_efficiency_analyzer.py --input operations.json   # 真实流程数据
+python scripts/okr_tracker.py --input okrs.json --format json         # 真实 OKR 数据
 ```
+
+不带 `--input` 时两脚本只运行内置 AcmeSaaS 演示；不得以样例报告回答当前公司的问题。输入分别使用脚本末尾 `SAMPLE_DATA` 的结构：运营数据含 company/stage/metrics/processes，OKR 数据含 company_okrs 及部门/团队目标。先复制该结构到目标项目，替换每个指标并记录来源；缺失数据留待补齐。`--output` 是报告文件路径；OKR 的纯 JSON 需要同时传真实 `--input`，演示模式会先打印说明文字。
 
 **流程成熟度等级：**
 
