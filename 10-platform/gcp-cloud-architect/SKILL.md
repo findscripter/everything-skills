@@ -31,19 +31,28 @@ source_license: MIT
 
 ## 指令
 
-以下命令使用 Bash/POSIX 变量写法；不要依赖未提供的本地设计器或部署管理脚本：
+离线配置验证仅需要 Terraform 和已经准备好的受控 provider/module；不需要先登录 gcloud。下列 init 是依赖准备步骤，可能联网下载，不应被描述成离线或无副作用：
+
+```bash
+terraform -chdir=infra fmt -check
+terraform -chdir=infra init -backend=false -input=false
+terraform -chdir=infra validate -json
+```
+
+随包的 [Cloud Run 配置样例](examples/offline-cloud-run/main.tf)、[provider 锁文件](examples/offline-cloud-run/provider-lock.hcl) 和 [验收步骤](references/offline-validation.md) 给出可复跑的局部 schema 验证；它们不代表整个用户架构已验证。资源与许可见 [RESOURCES.md](RESOURCES.md)。
+
+`init -backend=false` 仅对来源已审阅且获准使用的项目运行；`validate` 检查配置内部一致性，不能证明远端服务、权限、配额或部署成功。对于未信任的 IaC 先只读检查，不能把 init 当成无副作用的安全扫描。[Terraform validate 说明](https://developer.hashicorp.com/terraform/cli/commands/validate)。
+
+以下账号内步骤使用 Bash/POSIX 变量写法，须先确认真实项目及读取权限；离线验收不执行：
 
 ```bash
 gcloud version
 gcloud config get-value project
 gcloud asset search-all-resources --scope="projects/$PROJECT_ID" --format=json > current-resources.json
 gcloud projects get-iam-policy "$PROJECT_ID" --format=json > current-iam.json
-terraform -chdir=infra fmt -check
-terraform -chdir=infra init -backend=false
-terraform -chdir=infra validate
 ```
 
-资源搜索需要目标 scope 上的权限；[官方命令说明](https://cloud.google.com/sdk/gcloud/reference/asset/search-all-resources)明确其权限要求。`init -backend=false` 仍可能下载模块/provider，仅对来源已审阅且获准使用的项目运行；`validate` 检查配置内部一致性，不能证明远端服务、权限、配额或部署成功。对于未信任的 IaC 先只读检查，不能把 init 当成无副作用的安全扫描。[Terraform validate 说明](https://developer.hashicorp.com/terraform/cli/commands/validate)。
+资源搜索需要目标 scope 上的权限；[官方命令说明](https://cloud.google.com/sdk/gcloud/reference/asset/search-all-resources)明确其权限要求。
 
 需要真实 plan 时，先核对项目/provider/后端/凭证范围，再在已有授权环境执行 `terraform -chdir=infra plan`；plan 可能读取远端状态及调用 provider。不要为获得绿色结果自动扩大 IAM、启用 API 或关闭网络限制。输出中的 provider、模块、镜像和脚本来源也须审阅。
 
