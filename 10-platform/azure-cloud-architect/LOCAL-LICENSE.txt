@@ -1,0 +1,15 @@
+Original validation materials — Everything Skills
+
+Copyright (c) 2026 Everything Skills contributors
+
+The independently authored files listed in RESOURCES.md are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0), following the
+repository's license for original material.
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Attribution: https://github.com/findscripter/everything-skills
+
+Retain attribution and the license link, and indicate your modifications.
+No warranties are provided. This notice does not relicense the adapted
+SKILL.md, external CLI/provider binaries or official regulatory documents.
+Those retain their separately stated licenses and attributions.
