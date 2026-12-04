@@ -1,0 +1,1468 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "scope": "Independent full-text review of six selected repositories, including rejection and safety boundaries. Not a second full-body audit of every source. All admissions undergo a separate immutable-object re-fetch.",
+    "checked": [
+      {
+        "full_name": "NVIDIA/fleet-intelligence-client",
+        "repository_id": 1277259669,
+        "commit": "5e1c1c501bf01d573007c567f28112786f005bf0",
+        "tree": "a8d0dfc354ffd25a42ef3f12006c933eb307caf4",
+        "read_paths": [
+          "README.md",
+          "skills/fleet-health-report/SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Read complete README, fleet-health-report instruction and Apache-2.0. README explicitly installs three bundled public skills. Preserve NGC profile/auth requirements, live-fleet data scope, bounded alert-page semantics and the absence of runtime validation."
+      },
+      {
+        "full_name": "wherobots/agent-skills",
+        "repository_id": 1204078902,
+        "commit": "7b7fe161ee671c333d36e539d3ee523734c3cfb6",
+        "tree": "9298dfd67af4599dea82aa88a79bd8cc3cf36875",
+        "read_paths": [
+          "README.md",
+          "powers/wherobots/skills/wherobots-area-weighted-interpolation/SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Read complete README, Kiro area-weighted-interpolation instruction and MIT. Fourteen files represent seven source skills plus seven Kiro copies; do not double-count adapters. Canonical .agents paths and manifests need collector evidence. No scientific validation is inferred from upstream interpolation/CRS guidance or its benchmark claims."
+      },
+      {
+        "full_name": "viktor-platform/aps-automation-sdk",
+        "repository_id": 1091128244,
+        "commit": "4f89407fd22b0aecace5c61c806f7d70c8b0c6dc",
+        "tree": "08a7595b4f6b7fd9e121e4ae827f98fdbd25c6d4",
+        "read_paths": [
+          "README.md",
+          ".agents/skills/aps-acc-public-activity-signing/SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Read complete README, signing instruction and MIT. Public installation is explicit, but signing changes app nickname/public-key configuration and can submit paid cloud workitems. Separate instruction licensing from Autodesk services and authorization; do not claim credential, install or cloud execution validation. Count the second full-llm-export entry only after distinguishing maintenance from public use."
+      },
+      {
+        "full_name": "open-science-pillars/sea-ice",
+        "repository_id": 1366941945,
+        "commit": "93b46624afbfd1af95fa9e4c7cb6938e8bc90a8c",
+        "tree": "117f5dfb878a641f30ade59b0311b8183da0b65b",
+        "read_paths": [
+          "README.md",
+          "LICENSE"
+        ],
+        "conclusion": "Read complete README and Apache-2.0. README explicitly declares planned status, no capability and nothing installable; frozen tree contains no skill or runtime manifest. Reject this placeholder as a new skill source, regardless of independent repository ID."
+      },
+      {
+        "full_name": "techczech/corpus-tools-skill",
+        "repository_id": 1223973460,
+        "commit": "b9187f1c6f3758a5f99aa3fa4cb0c7deffbe0edd",
+        "tree": "f764f1a4d5e6eec4b18720d34dc5c96f733f6e3f",
+        "read_paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Read complete README, root skill and MIT. README declares draft status and untested installation/corpus workflow. The representative recommends disabling TLS certificate validation as a download workaround. Hold this source rather than presenting it as an admitted stable toolchain; no unsafe command was run."
+      },
+      {
+        "full_name": "0dot77/medialab-stack",
+        "repository_id": 1195812100,
+        "commit": "efb6da3b390819e92976602db3ea0b69a038c81f",
+        "tree": "fd2fabb09723131729979480c1191125c7efa139",
+        "read_paths": [
+          "README.md",
+          "archive/SKILL.md",
+          "LICENSE"
+        ],
+        "conclusion": "Read complete Korean README, archive instruction and MIT. Seventeen distinct public task directories match the documented media-art creation/research/teaching workflow. Archive generates a catalogue and requires explicit confirmation for structural changes. Collector must preserve setup/template distribution references; no installer, media tool or educational outcome was tested."
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "open-science-pillars/sea-ice",
+        "blocking": true,
+        "reason": "Planned placeholder explicitly has no skill, runtime package or installable capability; not an implemented skill source."
+      },
+      {
+        "full_name": "techczech/corpus-tools-skill",
+        "blocking": true,
+        "reason": "The draft representative recommends bypassing TLS certificate verification, and the declared installation/corpus workflow is explicitly untested upstream; held for correction and evidence."
+      }
+    ],
+    "corrections": [],
+    "limitations": [
+      "No candidate was installed or executed.",
+      "Provider API, scientific accuracy, engineering behavior, education efficacy and full cross-client compatibility were not validated."
+    ],
+    "identity_reviews": [
+      {
+        "stage": "complete",
+        "full_name": "RookieRoll/mnemos",
+        "repository_id": 1374045870,
+        "commit": "5025c4215f258d99f5ebb5fbb1525cb0858b3b2b",
+        "tree": "ff85d13954b2b439ee7b0e044a550932b0610762",
+        "disposition": "accepted",
+        "admission_scope": "Distinct source-built pi/Windows integration and continuity adaptation, indexed as metadata only. Do not describe the upstream install links as distribution of this variant.",
+        "reason": "Fixed upstream tree has no pi directory, while this source has a manifest-backed local pi package, exported public skill, executable/config bootstrap and versioned continuity implementation. README explicitly documents go build from this checkout, copying the package/binary and pi install of the copy. Recent fixed history corroborates ongoing pi/config/memory maintenance. This is sufficient independent maintenance/distribution value for scoped admission, regardless of the API fork flag.",
+        "source_identity": {
+          "name": "RookieRoll/mnemos",
+          "id": 1374045870,
+          "fork": false,
+          "source": null,
+          "parent": null,
+          "head": "5025c4215f258d99f5ebb5fbb1525cb0858b3b2b",
+          "tree": "ff85d13954b2b439ee7b0e044a550932b0610762",
+          "baseline_id": false,
+          "baseline_name": false
+        },
+        "upstream_identity": {
+          "name": "polyxmedia/mnemos",
+          "id": 1212698895,
+          "fork": false,
+          "source": null,
+          "parent": null,
+          "head": "2c126aa0e139815a50dcd24c55f278fa809a3f2e",
+          "tree": "19f6797f885cf06fa0c25d7123231595cbcb218b",
+          "baseline_id": false,
+          "baseline_name": false
+        },
+        "comparison": {
+          "source_commit_tree_verified": true,
+          "upstream_commit_tree_verified": true,
+          "upstream_tree_truncated": false,
+          "upstream_pi_files": 0,
+          "source_pi_files": 19,
+          "shared_paths_with_changed_blob": 133,
+          "source_only_blob_paths": 427,
+          "upstream_only_blob_paths": 24,
+          "comparison_scope": "Exact fixed tree/blob-path comparison, not semantic review of every changed file. GitHub cross-history compare endpoint returned HTTP 404; no common ancestry or fork relationship inferred."
+        },
+        "extra_evidence": [
+          {
+            "path": "go.mod",
+            "blob_sha": "064a4f2ddb25f419aa2671a8a39aa8e36959ffc3",
+            "sha256": "0322fa1894cd801860cdc255ffb9e4e461145cd9b158e05d8b5596453a068ac8",
+            "url": "https://github.com/RookieRoll/mnemos/blob/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b/go.mod",
+            "bytes": 980
+          },
+          {
+            "path": "pi/extensions/bootstrap.ts",
+            "blob_sha": "608b04e0dd4a6a8a39e5f95ca833320b1532eb9a",
+            "sha256": "c987797955218fab9fb7ab90a487ef6057446e4e370346c0e8f886d177fcaa92",
+            "url": "https://github.com/RookieRoll/mnemos/blob/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b/pi/extensions/bootstrap.ts",
+            "bytes": 5424
+          },
+          {
+            "path": "pi/extensions/continuity-transport.ts",
+            "blob_sha": "da3b68c131a424c710f185a609cb3218b00b6c69",
+            "sha256": "fc17efeb3ecfd67e82237259a6f544602b24fbcf7209b68fe4afef5a5e127037",
+            "url": "https://github.com/RookieRoll/mnemos/blob/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b/pi/extensions/continuity-transport.ts",
+            "bytes": 3934
+          },
+          {
+            "path": "pi/extensions/index.ts",
+            "blob_sha": "90e385976dc0318a8d57ebca61cb1881d2f9cce2",
+            "sha256": "9a86cb5ad34c825bb963950132ca49e3f8565a5d2b42e31ca568670c37113882",
+            "url": "https://github.com/RookieRoll/mnemos/blob/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b/pi/extensions/index.ts",
+            "bytes": 16042
+          },
+          {
+            "path": "pi/mcp.json",
+            "blob_sha": "364271fb31593b748eb73bc90809ba9b265a2252",
+            "sha256": "24e2cd6edd57ba305b27daa40b80cea9813bcceb9d538d66f3ec82f5f77c0fba",
+            "url": "https://github.com/RookieRoll/mnemos/blob/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b/pi/mcp.json",
+            "bytes": 153
+          },
+          {
+            "path": "pi/package.json",
+            "blob_sha": "1b4f581da1cabfbd8ca6894a6e2a51928547291f",
+            "sha256": "97a11ed24e459f8ea235ace706e41f327b6f6fa6cc11127d6f84ae3960c46e97",
+            "url": "https://github.com/RookieRoll/mnemos/blob/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b/pi/package.json",
+            "bytes": 1098
+          },
+          {
+            "path": "pi/README.md",
+            "blob_sha": "f719c3a3f5ce597417bad7a6816df8c89ade37e3",
+            "sha256": "b5f0f1cf0196fa4ca9d1bec8916f63e18955970b2620cdc6386f6b79f23b644f",
+            "url": "https://github.com/RookieRoll/mnemos/blob/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b/pi/README.md",
+            "bytes": 5910
+          }
+        ],
+        "comparison_evidence": [
+          {
+            "path": "go.mod",
+            "blob_sha": "f5408bb2aec491df3d26eb0ad344f6f9836c132f",
+            "sha256": "e8aa40a04685c4a3382cefe75b0593c3ad16e9c26849fec5f13db00cbb212563",
+            "url": "https://github.com/polyxmedia/mnemos/blob/2c126aa0e139815a50dcd24c55f278fa809a3f2e/go.mod",
+            "bytes": 1139
+          }
+        ],
+        "history_evidence": [
+          {
+            "commit": "5025c4215f258d99f5ebb5fbb1525cb0858b3b2b",
+            "subject": "Fix memory visibility and cooldown handling and add scoped evidence review",
+            "url": "https://github.com/RookieRoll/mnemos/commit/5025c4215f258d99f5ebb5fbb1525cb0858b3b2b"
+          },
+          {
+            "commit": "eb03dd05e353d785e46e10b26c097f8831d5c40a",
+            "subject": "Record isolated integration verification",
+            "url": "https://github.com/RookieRoll/mnemos/commit/eb03dd05e353d785e46e10b26c097f8831d5c40a"
+          },
+          {
+            "commit": "8db1f4b05954380fa0913ea8c3fb6b213ced3b87",
+            "subject": "Make hook fixtures follow checkout project",
+            "url": "https://github.com/RookieRoll/mnemos/commit/8db1f4b05954380fa0913ea8c3fb6b213ced3b87"
+          },
+          {
+            "commit": "3aa4de0ec898dc4316b16bc27c2d64c8deb38f13",
+            "subject": "Preserve unconfirmed memory delivery evidence",
+            "url": "https://github.com/RookieRoll/mnemos/commit/3aa4de0ec898dc4316b16bc27c2d64c8deb38f13"
+          },
+          {
+            "commit": "bcd68c7d2e835263ed29640bc8e75dd241ffbe4c",
+            "subject": "Accept complete v1 Pi configuration projection",
+            "url": "https://github.com/RookieRoll/mnemos/commit/bcd68c7d2e835263ed29640bc8e75dd241ffbe4c"
+          },
+          {
+            "commit": "4ebdbb7655775b1223392da6c3c9bf9f7e4f277b",
+            "subject": "Avoid recording undisplayed Pi pre-tool memory",
+            "url": "https://github.com/RookieRoll/mnemos/commit/4ebdbb7655775b1223392da6c3c9bf9f7e4f277b"
+          },
+          {
+            "commit": "b4f63b38ccd44943713771bc3aa2f4be879990a0",
+            "subject": "Apply approved PreToolUse cue timing",
+            "url": "https://github.com/RookieRoll/mnemos/commit/b4f63b38ccd44943713771bc3aa2f4be879990a0"
+          },
+          {
+            "commit": "e6fce8850d96e86119c8168730ece69fbaf25801",
+            "subject": "Fix delivery host confirmation reporting",
+            "url": "https://github.com/RookieRoll/mnemos/commit/e6fce8850d96e86119c8168730ece69fbaf25801"
+          },
+          {
+            "commit": "6c73dc18089b22e87dfa6fc0288e7078d5deb464",
+            "subject": "Implement host-independent upstream memory delivery",
+            "url": "https://github.com/RookieRoll/mnemos/commit/6c73dc18089b22e87dfa6fc0288e7078d5deb464"
+          },
+          {
+            "commit": "bb5d8e051df476ab13d41a1e94f0aaff5f49a4f6",
+            "subject": "fix: preserve memory save intent and session ownership in 0.18.1",
+            "url": "https://github.com/RookieRoll/mnemos/commit/bb5d8e051df476ab13d41a1e94f0aaff5f49a4f6"
+          }
+        ],
+        "metadata_updates": {
+          "section": "infra",
+          "summary_en": "Source-built Mnemos adaptation with a local pi package, Windows installation and explicit session-continuity workflows.",
+          "summary_zh": "基于源码构建的 Mnemos 扩展版本，提供本地 pi 包、Windows 安装与显式会话连续性工作流。",
+          "skill_count": 1,
+          "public_skill_paths": [
+            "pi/skills/mnemos/SKILL.md"
+          ],
+          "count_basis": "One scoped public mnemos workflow via the independently added pi package. Existing .agents/.claude host variants are not counted as additional tasks; three raw SKILL paths do not mean three distinct capabilities.",
+          "distribution_evidence": "Source README pi section provides pi install ./pi and a Windows go build/copy/local-pi-install route. pi/package.json is private and includes five runtime TypeScript modules, mcp.json and skills/, with pi.extensions/pi.skills/pi.mcp declarations. The current upstream fixed tree has no pi package.",
+          "license_scope": "Retain the root MIT license and original Polyxmedia/Andre attribution read by parent; preserved upstream module/repository metadata is not evidence that these independently added files are official upstream releases. External dependencies retain their terms.",
+          "limitations": "Source-only local package admission. Root curl, Homebrew, go install, release/update routes and pi manifest repository/homepage still point to polyxmedia/mnemos, a different GitHub ID. Those routes must not be used as evidence for obtaining this variant; build the reviewed RookieRoll checkout and use its copied package. pi package is private/unpublished, and local directory copies do not auto-update. No build, client import, data migration, credentials, memory calls, hooks, security/effectiveness validation or paid model invoked."
+        },
+        "review_scope": "This helper independently read the source README pi/Windows sections; full pi/README.md, pi/package.json, pi/mcp.json, source and upstream go.mod, bootstrap.ts and continuity-transport.ts. Targeted index.ts lines established imports and event wiring; not a full index.ts semantic audit. Parent separately read full root README, representative skill and MIT. Complete frozen upstream tree, source cached complete tree and 15 fixed-head commit subjects inspected; both commit->tree mappings rechecked with official GitHub Git API. All additional file bytes verified by Git blob and SHA-256."
+      }
+    ]
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "scope": "Independent review of all 23 science accepted metadata records, fixed identities/trees/core refs/public paths; four full semantic boundary samples (planned catalog, version mirrors and mixed tool licenses, proprietary runtime boundary, multilingual mirrors).",
+    "checked": [
+      {
+        "full_name": "niu0700139/ZionFreeCAD-Skill",
+        "repository_id": 1475043387,
+        "commit": "70a42c7a954638470cd4bd1ffc28e20b9f6ab302",
+        "tree": "fbe353d08bb2345923c4e72cc568bbd504704a5e",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "pwdh2026/boardsentinel",
+        "repository_id": 1482294259,
+        "commit": "22ce992a1f53a7f401fe09a161100133f67fac0c",
+        "tree": "5fe36c9809bf0901d720a4ded09c5f985b45b6ca",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/boardsentinel/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "brik64/skills",
+        "repository_id": 1482183301,
+        "commit": "66bd1a79c77506ee7baa75ceb653b211238eaabc",
+        "tree": "1c115a87357c630bfe2d9eb8c20131a811bdddf2",
+        "conclusion": "Independent complete README, selected representative and applicable license read, with listed packaging/license files. Counts and limits are consistent: instruction entries are not validated scientific programs; mirrors/versions and external proprietary components remain separately scoped.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/brik64-code/SKILL.md"
+        ],
+        "read_paths": [
+          "README.md",
+          "skills/brik64-code/SKILL.md",
+          "LICENSE"
+        ]
+      },
+      {
+        "full_name": "lastdefiance20/real-world-reconstruction-skill",
+        "repository_id": 1481807646,
+        "commit": "e782bbaae7a3a150d1b90a7c80039496e406e843",
+        "tree": "eff21acf10675c09b46483b80155cdaa2b50df3a",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/real-world-reconstruction/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "ghostship25/super-gis",
+        "repository_id": 1340285360,
+        "commit": "2dcc18bb21c4f92eb2581b6c1ba995b7d3f892e3",
+        "tree": "19463830103944ac4114feaf9be37015b877c2df",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "xxrust/control-cabinet-layout",
+        "repository_id": 1473299387,
+        "commit": "6ffd8e3286671a0a70820eab36bf2285d5bf527d",
+        "tree": "241b7940d6743d308ce4385c7988e605efc67c6b",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "gaberubin/cad-studio-plugin",
+        "repository_id": 1469491719,
+        "commit": "308acf57d8aaa1c3bf7e69f30832a9613f7fdc9e",
+        "tree": "b09a6e9cb479371c32428af399ce66312a251b71",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/build123d-cad/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "dolmario/local-ai-cad-kit",
+        "repository_id": 1464503267,
+        "commit": "ff4801e7a8d0f32e2f3506558aee66d9f8b1e871",
+        "tree": "06f18c383a0e2ae46605bb0a8b1f73acddea55e0",
+        "conclusion": "Independent complete README, selected representative and applicable license read, with listed packaging/license files. Counts and limits are consistent: instruction entries are not validated scientific programs; mirrors/versions and external proprietary components remain separately scoped.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/drawing-to-part/SKILL.md"
+        ],
+        "read_paths": [
+          "README.md",
+          "skills/drawing-to-part/SKILL.md",
+          "LICENSE",
+          "THIRD-PARTY-NOTICES.md",
+          "teil-2/LOCAL-AI-CAD-KIT-NEXT/LICENSE",
+          "teil-2/LOCAL-AI-CAD-KIT-NEXT/THIRD-PARTY-NOTICES.md",
+          "teil-3/README.md"
+        ]
+      },
+      {
+        "full_name": "darrencroton/ai-agent-science",
+        "repository_id": 1342044331,
+        "commit": "3b347cc7bed52bade7be8d392bb502fdffac6080",
+        "tree": "508bae326d9fa58c4607caf078ab90792e2317a3",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/frame/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "Aureusa/skyhound",
+        "repository_id": 1477900141,
+        "commit": "3bcb277a8f3d7a75e82c9a9d71cebb6731b2b78f",
+        "tree": "6df973e1d32f59077a34b5069db4b6a26f08e2f7",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/cutout-dataset/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "ctrlxbruce/Autocad-Civil3D-MCP",
+        "repository_id": 1457418225,
+        "commit": "0f545b4ead115b193edaf40924e594d45277523a",
+        "tree": "589d83fba302836d080786b03901d0fc90282719",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "claude-skill/civil3d/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "open-science-pillars/core",
+        "repository_id": 1289605645,
+        "commit": "1e4b0ecd753315efa5f0b46ae036381a425557a0",
+        "tree": "a6aefec5ab09da2db7ebe547bd5e22b894983eba",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/analysis-review/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "joshrud/bio-harness",
+        "repository_id": 1479927910,
+        "commit": "7d22cc9410a4c2cb758fb2264abb01bdabfbee1b",
+        "tree": "2b14d26586555fa8581277cb46e527f0fa6331c8",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "src/bioharness/playbooks/biomarkers/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "antunderwood/bio-skills",
+        "repository_id": 1432172838,
+        "commit": "3ef168d427bd1808ff806e2c496d062762b14567",
+        "tree": "174dd2c0870c2df3d6ec27b6f8f85bc0deb37de7",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/bio-conventions/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "lrgthu/scientific-research-skills",
+        "repository_id": 1467315640,
+        "commit": "b5ea7537dcf85a4ea14ddf276d827ad9a87fcaef",
+        "tree": "1c74d17d8b0955cdda9408e30013e2e64b2298f7",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "plugins/llm-review-triage/skills/llm-review-triage/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "vindhyadatascience/genefox-plugins",
+        "repository_id": 1422883200,
+        "commit": "91c7ab429188512d68641ca19e65339389955401",
+        "tree": "d2015bfcc2997058ff8b64908710949dc8f6b091",
+        "conclusion": "Independent complete README, selected representative and applicable license read, with listed packaging/license files. Counts and limits are consistent: instruction entries are not validated scientific programs; mirrors/versions and external proprietary components remain separately scoped.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/genefox-differential/SKILL.md"
+        ],
+        "read_paths": [
+          "README.md",
+          "skills/genefox-differential/SKILL.md",
+          "LICENSE",
+          "NOTICE",
+          ".claude-plugin/plugin.json",
+          ".claude-plugin/marketplace.json"
+        ]
+      },
+      {
+        "full_name": "Mason-zy/robot-payload-cad-skill",
+        "repository_id": 1478917948,
+        "commit": "bd7a9d390e44050f9767a77f1ff1849fef7bd854",
+        "tree": "787526e780c8c7d6572f809b254867354d8eda28",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "WenyuChiou/academic-writing-skills",
+        "repository_id": 1215322341,
+        "commit": "ec6bacb2e7ac199f0e9d207fa21e96be940ce48c",
+        "tree": "e764ac425e1622579cf8255696e2469a3d9f5287",
+        "conclusion": "Independent complete README, selected representative and applicable license read, with listed packaging/license files. Counts and limits are consistent: instruction entries are not validated scientific programs; mirrors/versions and external proprietary components remain separately scoped.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/academic-writing-skills-zh-cn/SKILL.md"
+        ],
+        "read_paths": [
+          "README.md",
+          "skills/academic-writing-skills-zh-cn/SKILL.md",
+          "LICENSE",
+          ".claude-plugin/plugin.json"
+        ]
+      },
+      {
+        "full_name": "EzraJay2333/openfoam-simulation",
+        "repository_id": 1280047657,
+        "commit": "486e26614eeb852e96290dde7589bc69225ae76a",
+        "tree": "c2004cedeb60530b21076196eb11135a025a95cc",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "xiuneng0-collab/research-mentor-skill",
+        "repository_id": 1476177518,
+        "commit": "bacd99fba4dc2fb230ff57680aa6cc38dc13836e",
+        "tree": "4f8740062c7f0a8fcd2070ade8736562630c54d6",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "research-mentor/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "twei0571/research-brief",
+        "repository_id": 1481002622,
+        "commit": "918a5b7378ece775abce2511a4fe627093c68598",
+        "tree": "70430ebd829262572ac2fcb2565c3c51a22189b2",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "skills/research-brief/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "K-Dense-AI/scientific-agents",
+        "repository_id": 1257798483,
+        "commit": "98c7fae46648724e1a43a1f2b207b0c82fcc462e",
+        "tree": "1f640ddd4857950a38c9966335e7676c60659555",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE.md",
+          "scientific-agents/accelerator-physicist/skills/accelerator-physicist/SKILL.md"
+        ],
+        "read_paths": []
+      },
+      {
+        "full_name": "lanl/bngsim",
+        "repository_id": 1262499988,
+        "commit": "fe535d2f32bf3ed726aab19738f05b95b382a36d",
+        "tree": "84ef51d1bf067dae1bd8e15377764c152c3ad2e7",
+        "conclusion": "Fixed identity/commit/tree, core reference paths and declared public path inventory reconcile with the cached official GitHub tree; metadata scope/limitations reviewed. Semantic full-read sample status is stated separately.",
+        "validated_reference_paths": [
+          "README.md",
+          "LICENSE",
+          "python/bngsim/agent_guide.md"
+        ],
+        "read_paths": []
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limitations": "No candidate installation, execution, account access, model calls or scientific validation. Full semantic review applies only to the four named samples; other 19 checked for metadata/evidence and count/license-scope consistency. Apache texts matched a previously fully read standard body with complete differences inspected. Original science report remains unchanged."
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "scope": {
+      "reviewed_report_stage": "complete",
+      "accepted_count": 30,
+      "report_sha256": "b3894faa3680795216681f1f3f731310f46080c3654a32c6960e2fb838ece44b",
+      "independent_full_boundary_samples": [
+        "NVIDIA/fleet-intelligence-client",
+        "cetra-ai/skills",
+        "paul-nameless/tg",
+        "viktor-platform/aps-automation-sdk"
+      ],
+      "collector_assisted_sources": [
+        "guillecura/direct-push",
+        "jongio/skills",
+        "keenableai/keenable-cli",
+        "loom-fun/loom-skills"
+      ]
+    },
+    "checked": [
+      {
+        "full_name": "keenableai/keenable-cli",
+        "repository_id": 1216820830,
+        "commit": "ad33a24a367d2e40aaac07963ed71b6ce2fcf7db",
+        "tree": "d96895f972309c7299da36018c6da314d4cc9d0c",
+        "read_paths": [
+          "README.md",
+          "skills/keenable-docs-lookup/SKILL.md",
+          "LICENSE",
+          "Cargo.toml",
+          "skills/keenable/SKILL.md",
+          "src/commands/setup.rs"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Collector-assisted full admission review; not independent self-review."
+      },
+      {
+        "full_name": "NVIDIA/fleet-intelligence-client",
+        "repository_id": 1277259669,
+        "commit": "5e1c1c501bf01d573007c567f28112786f005bf0",
+        "tree": "a8d0dfc354ffd25a42ef3f12006c933eb307caf4",
+        "read_paths": [
+          "README.md",
+          "skills/fleet-health-report/SKILL.md",
+          "LICENSE",
+          "docs/skills.md"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Independent full README, representative, license and listed distribution implementation review."
+      },
+      {
+        "full_name": "pairzhq/pairz",
+        "repository_id": 1029907174,
+        "commit": "e291398d517aa8cb6d582ac58e821f61c05beddf",
+        "tree": "711e9111e9de71e7b7a3e00af8269d8a6148d464",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "lode-hq/lode-mcp",
+        "repository_id": 1464745579,
+        "commit": "e7144f9b461d4061d8694d0fe9901675154e1fc3",
+        "tree": "b3f7a192ece1647cfbfa28e7e453670d39e6d0bd",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "guillecura/direct-push",
+        "repository_id": 1478680014,
+        "commit": "1d633017235c3558edcd98621cadb31d9c245ef3",
+        "tree": "dd7e41a649fc78fe2a3569062b5ba12dd614b573",
+        "read_paths": [
+          "README.md",
+          "skills/direct-push/SKILL.md",
+          "LICENSE",
+          "package.json"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Collector-assisted full admission review; not independent self-review."
+      },
+      {
+        "full_name": "loom-fun/loom-skills",
+        "repository_id": 1435111214,
+        "commit": "7a396ce5b094c25b84ac6f7e9720313c824b5b62",
+        "tree": "56ca34dc893196f8d4a3cdcaada129a9958afe28",
+        "read_paths": [
+          "README.md",
+          "skills/loom-benchmark/SKILL.md",
+          "LICENSE",
+          ".claude-plugin/marketplace.json",
+          ".claude-plugin/plugin.json",
+          "THIRD_PARTY_NOTICES.md"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Collector-assisted full admission review; not independent self-review."
+      },
+      {
+        "full_name": "jongio/skills",
+        "repository_id": 1246965079,
+        "commit": "21adf543712e0bd0fcdd6e98ace83c65d823246a",
+        "tree": "6a5b3d680ad8ad415a0371fc4b31788f570f7a25",
+        "read_paths": [
+          "README.md",
+          "skills/backlog-groom/SKILL.md",
+          "LICENSE",
+          ".claude-plugin/plugin.json",
+          "extensions/github-client.LICENSE",
+          "plugin.json",
+          "skills/eli5/LICENSE",
+          "skills/eval-doctor/LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Collector-assisted full admission review; not independent self-review."
+      },
+      {
+        "full_name": "wherobots/agent-skills",
+        "repository_id": 1204078902,
+        "commit": "7b7fe161ee671c333d36e539d3ee523734c3cfb6",
+        "tree": "9298dfd67af4599dea82aa88a79bd8cc3cf36875",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "mullermnm/flutter-lens",
+        "repository_id": 1481055578,
+        "commit": "a6d26e2428b96c8ea72a19c2b522d117038e5b84",
+        "tree": "ee9781d9e9f6dd589ac12a6c2f836d1cfcb8d6f2",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "Ocoya/docreel-agent",
+        "repository_id": 1482808214,
+        "commit": "356ac0ea2d457b8d4526d2affe141d1df48ebbba",
+        "tree": "55e4f67b9ff2eea2eef0d6625f015284cd6e1ba8",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "pontivehq/skills",
+        "repository_id": 1481468505,
+        "commit": "475fd7699caf786374612d794c8b0717c39c7915",
+        "tree": "dcfb44984b88d31cea9ba0dc25d3ace0ce7d9d39",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "svix/ai",
+        "repository_id": 1236069346,
+        "commit": "2ebc3ca43ff3f8b56e0c33ea16cc6e3a5680caa2",
+        "tree": "e6d428a639b5c334b0b0f722fe50dedb97742821",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "rel-kit/relkit",
+        "repository_id": 1348589695,
+        "commit": "3eb2fe4b843148d281632252ce2111305c7de5ad",
+        "tree": "deaa566fc22a613812fcdfae161251ba2e6cbd66",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "cetra-ai/skills",
+        "repository_id": 1466936561,
+        "commit": "bbde27438519cb919c7f9747a320f2812031498b",
+        "tree": "c4a014576f85e2064c5179c34ccd062e1c6d8854",
+        "read_paths": [
+          "README.md",
+          "skills/cetra/SKILL.md",
+          "LICENSE",
+          ".claude-plugin/plugin.json",
+          ".claude-plugin/marketplace.json"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Independent full README, representative, license and listed distribution implementation review."
+      },
+      {
+        "full_name": "growthbook/skills",
+        "repository_id": 1191009452,
+        "commit": "52867bf8816ea10cd06c442c0ee3f42fbaf45ace",
+        "tree": "02b29de67e1aeb2badb4614742585121f2a2e68d",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "mlflow/skills",
+        "repository_id": 1133931294,
+        "commit": "e62d2b88750b9675c092fcc5cde0cfa8e19024d7",
+        "tree": "afd37920259c284773b1c2b2786fca693113886f",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "Uncoil-dev/skill",
+        "repository_id": 1468232447,
+        "commit": "cef65cc1fcb6b86edb70fd2ff77ed39f4714639a",
+        "tree": "f82619101a87eac1f276ffcf06cd6d926d2bf7ff",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "RookieRoll/mnemos",
+        "repository_id": 1374045870,
+        "commit": "5025c4215f258d99f5ebb5fbb1525cb0858b3b2b",
+        "tree": "ff85d13954b2b439ee7b0e044a550932b0610762",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "KerberosClaw/kc_ai_plugins",
+        "repository_id": 1383083445,
+        "commit": "2c5de93fb90b5915874551c3c484e0844ddc034b",
+        "tree": "cc1925dfe8f838e36c6f0db3548a0620a29968c9",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "ynishimura/kurama",
+        "repository_id": 1391475887,
+        "commit": "6342e318d7046d79562041916da04b83674158e3",
+        "tree": "e20091c31928b4bd24c382c137a920ceb7fc8372",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "hoklims/assertledger",
+        "repository_id": 1360776441,
+        "commit": "14cb29ad26a8152d0ac252a9cca0d93e724409bd",
+        "tree": "b4be51ab46355b7534ca568adcc091c5e84e1b73",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "Hexsis-LLC/orc-notes",
+        "repository_id": 1474691244,
+        "commit": "1ba150b57516cf59bf7d84fdc77f9419bcdeb810",
+        "tree": "b03ebee1281cd6516db98235f8f4f986cd50d226",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "PartiiGames/meshforge",
+        "repository_id": 1474780425,
+        "commit": "48c4a1eef4626a123a1273d00cc9626ac8423706",
+        "tree": "edcda443a02a0e49ab0e695e015e4bffa4c51905",
+        "read_paths": [
+          "LICENSE-MIT"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "paul-nameless/tg",
+        "repository_id": 168571188,
+        "commit": "f4f6c28eb460368c1ea78730809215bd3b6ba0ae",
+        "tree": "4172b3d7a3390c80f4e488208aa7584125ee5545",
+        "read_paths": [
+          "readme.md",
+          "tg/resources/skill/SKILL.md",
+          "UNLICENSE",
+          "pyproject.toml",
+          "tg/cli/__init__.py"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Independent full README, representative, license and listed distribution implementation review."
+      },
+      {
+        "full_name": "Podwarden/leanprompt",
+        "repository_id": 1473022517,
+        "commit": "6f95698a8347147ea56ab7a5d029772660bd55b9",
+        "tree": "45def400698bfc85496041709b1eb598bb633e55",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "ourostack/ouro-ui",
+        "repository_id": 1413582224,
+        "commit": "788bf1be5d1f168552f1bc0f22a6ce608d37f1b0",
+        "tree": "dd0c6c07293c7c53841849176afefb0c57c528a7",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "sky-cloak/skycloak-mcp",
+        "repository_id": 1248015765,
+        "commit": "6db6571d1e33a8ff0003793e98c3573e5f795d4a",
+        "tree": "69a9c071f9e2ddfb764b3a3dea38a6bd0f54b75a",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "sh1ny/specwright",
+        "repository_id": 1265480233,
+        "commit": "fde2bdb82cc6c542439a6325a8c5ea611b0adff4",
+        "tree": "5d5c040709787cb45eca72b5369e8ae56ba504de",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "gke-labs/kube-agents",
+        "repository_id": 1232117277,
+        "commit": "5aba270f825458ab400d8b8029c0f3db2ff2cbe2",
+        "tree": "ed083ecbf1f79bb62ad86976d3c2d282feb07402",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "Luna-Flow/rille",
+        "repository_id": 1479149335,
+        "commit": "3fbcdd91fab63bc79322f6bdcef7af71fae117ef",
+        "tree": "c1ed8db3fd2296e78e103db9bf0a7a7249ed80e9",
+        "read_paths": [
+          "LICENSE"
+        ],
+        "conclusion": "No metadata/object objection within stated review scope. Metadata, count basis, licensing declarations and fixed-object/path inspection; not complete body review."
+      },
+      {
+        "full_name": "viktor-platform/aps-automation-sdk",
+        "repository_id": 1091128244,
+        "commit": "4f89407fd22b0aecace5c61c806f7d70c8b0c6dc",
+        "tree": "08a7595b4f6b7fd9e121e4ae827f98fdbd25c6d4",
+        "read_paths": [
+          "README.md",
+          ".agents/skills/aps-acc-public-activity-signing/SKILL.md",
+          "LICENSE",
+          ".agents/skills/full-llm-export/SKILL.md",
+          "pyproject.toml",
+          ".agents/skills/aps-acc-public-activity-signing/scripts/check_env_and_get_token.py",
+          ".agents/skills/aps-acc-public-activity-signing/scripts/check_env_and_get_token.py"
+        ],
+        "conclusion": "Independent full boundary review found a mandatory preflight that prints live access-token contents. Source moved to held; admission objection resolved by exclusion."
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "viktor-platform/aps-automation-sdk",
+        "blocking": false,
+        "reason": "Mandatory check_env_and_get_token.py prints {ok: true, token: token} to stdout, exposing a live credential to tool transcripts. Resolved: current product report puts the source in held.",
+        "evidence": {
+          "path": ".agents/skills/aps-acc-public-activity-signing/scripts/check_env_and_get_token.py",
+          "blob_sha": "7384b4b2b543e93c3361c62004f1d8b23f4c34c6",
+          "sha256": "c3ea435882af025456b0e2ff3a9b2930fc4ebb61a0530935c5a5b549dd59c90e",
+          "url": "https://github.com/viktor-platform/aps-automation-sdk/blob/4f89407fd22b0aecace5c61c806f7d70c8b0c6dc/.agents/skills/aps-acc-public-activity-signing/scripts/check_env_and_get_token.py",
+          "bytes": 1531
+        }
+      }
+    ],
+    "corrections": [],
+    "limitations": "No candidate installation, helper execution, model/cloud call, credential access, external message or repository change. Four independent boundary samples were fully read; four additional sources received collector-assisted admission and are not self-certified as independent. Other accepted sources received metadata/license/count/fixed-path review, not exhaustive skill-body or runtime validation. Root MIT/Apache license bodies were compared to fully read standard bodies where identical; collection-specific rights scopes remain separate. Final stage waits for product input closure."
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "scope": {
+      "report": "breadth-results.json",
+      "report_stage": "complete",
+      "accepted_count": 34,
+      "independent_content_samples": 4,
+      "collector_assisted_count": 6,
+      "reviewer": "science helper"
+    },
+    "checked": [
+      {
+        "full_name": "SHENAO1/paper-annotated-html",
+        "repository_id": 1453477580,
+        "commit": "91134c0bbd20ff4d6e11f0e619c4f6f22b003be8",
+        "tree": "a21baf8b2dc8f437279a4f521c3855e45fc4fa01",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 4,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "dragomergan/portable-local-llm-lab",
+        "repository_id": 1433463920,
+        "commit": "e10fec6605fe6d4510f6d3ed1e42e4c2dc5b2beb",
+        "tree": "d8a40813f6ab58121fc66ba2387cd078efbe1a45",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "Rupeshrajak456/skill-veritale",
+        "repository_id": 1447621868,
+        "commit": "b5427b9a1136f597c0104dd59a6c0a554be96cd4",
+        "tree": "16b266beea33c8bc2caf6755a83314ae5dd3abb4",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 4,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "SunshineMahiru/mirror-dialogue",
+        "repository_id": 1425679420,
+        "commit": "d5124214f2ebbf9fb3034e8cef5a3bf2c97b5ba5",
+        "tree": "acbd99d94b7ab15a5780b3bb73f58e6908742f3a",
+        "review_class": "collector-assisted",
+        "read_paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE"
+        ],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Helper performed primary collection review for this record; not counted as independent self-review. Full content and count/license limits remain in source report."
+      },
+      {
+        "full_name": "sayeemabdullah/peer",
+        "repository_id": 1342430094,
+        "commit": "1425e80ad12035509030224c4110a76ff9fc2dd9",
+        "tree": "6f314c4e4cf284756097a8dc281fd12563e691b8",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 4,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "ntars/Xael",
+        "repository_id": 1435597788,
+        "commit": "644eab2f3813c0e0abc3eaf954b9c68d165d9268",
+        "tree": "40ace91eb2fc667ccb1808cf6abc13098353a266",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 6,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "Prof-Ale/mathlab-aulas-visuais",
+        "repository_id": 1458383327,
+        "commit": "1cf8a3f162def08372025facb4905831a2244e9c",
+        "tree": "1e4e9526f08c875279a6cf943337170d402853b2",
+        "review_class": "collector-assisted",
+        "read_paths": [
+          "README.md",
+          "skill/SKILL.md",
+          "LICENSE",
+          "assets/fontes/LICENSE-caveat.txt",
+          "assets/fontes/LICENSE-fredoka.txt",
+          "assets/fontes/LICENSE-noto-sans-math.txt",
+          "assets/fontes/LICENSE-nunito.txt",
+          "assets/fontes/LICENSE-patrick-hand.txt",
+          "assets/vendor/katex/LICENSE",
+          "assets/vendor/page-flip/LICENSE",
+          "chatgpt/plugin/.codex-plugin/plugin.json"
+        ],
+        "canonical_path_count": 1,
+        "reference_count": 11,
+        "metadata_checks_passed": true,
+        "conclusion": "Helper performed primary collection review for this record; not counted as independent self-review. Full content and count/license limits remain in source report."
+      },
+      {
+        "full_name": "neway646464-prog/exam-platform-builder",
+        "repository_id": 1482262725,
+        "commit": "51ab671a5e57321dd569a532d1825f3cc69de8fc",
+        "tree": "0bf1ac957f56ae79ffb1845f3ed952cf09009300",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 4,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "ZengRuizu/study-site-builder",
+        "repository_id": 1470166329,
+        "commit": "45a4c37ee727f59484ca6bf38b9d9e4a6e0bc1ca",
+        "tree": "3c5a78a9a4726beb2ba936cd38ceedc4cdac3e6a",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "PriyanshuRaj2077/project-espresso",
+        "repository_id": 1479672343,
+        "commit": "8de202d5bd3c8378f8c2117a125774e29a94583c",
+        "tree": "93bd05e67392e479ff7d72e64bc1c6f72d4763af",
+        "review_class": "independent-content-sample",
+        "read_paths": [
+          "README.md",
+          ".agents/skills/doc-tutor/SKILL.md",
+          "LICENSE"
+        ],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "README explicitly permits portable doc-tutor installation in external projects; one public teaching workflow, not an internal-only agent rule. The push action is user-triggered; claims of retention/zero hallucination are not verified."
+      },
+      {
+        "full_name": "Mickleburg/tfl-solver",
+        "repository_id": 1359326317,
+        "commit": "96f512f2c1cd86b9bca85ea58e44f9de0759f5e7",
+        "tree": "0659270b06d9a7e5afe90623f0a8c70feb60ca19",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 7,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "alkurdy/agent-mentors",
+        "repository_id": 1452766719,
+        "commit": "3b81a9fac1c18b6fd26a6a3ef44c008ddb1759cf",
+        "tree": "c5eda97d02295f413ab7b0766f95678e3b27b2f5",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 10,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "mario-montanari/italiano-scrittura-anti-ai",
+        "repository_id": 1214309098,
+        "commit": "f8f29d85d9f7c9844e57573f7f10f813f1377cfc",
+        "tree": "de2d1a770eaabdd0b45ee7a00ae09d6abdb6120c",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 11,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "subarasi520/cmh-skills",
+        "repository_id": 1447946303,
+        "commit": "5751aeb797fd8264eb6906534b038fdf179999a1",
+        "tree": "3f9bdadf5d82714a8555f8180c0c471878b2012d",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "LunarXuan/paper-deconstruction",
+        "repository_id": 1474013479,
+        "commit": "3c746e2da76613ea2e7207962548b7edfaade5c8",
+        "tree": "6ca542a5fbc299b660500057d6366b5d55842b0d",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "techczech/cesky-narodni-korpus-skill",
+        "repository_id": 1225578248,
+        "commit": "e6688b8e82d126740c01af8fbd69a37e9eecc65f",
+        "tree": "775eebe1290c623b23506903f32c57169e2bb60f",
+        "review_class": "independent-content-sample",
+        "read_paths": [
+          "README.md",
+          "SKILL.md",
+          "LICENSE"
+        ],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "One public corpus skill; MIT is for instructions/client, not remote corpora or KonText. Account/token, stateful session and subcorpus write boundaries are recorded."
+      },
+      {
+        "full_name": "empios/humanizer-polish",
+        "repository_id": 1419663174,
+        "commit": "914dbf9f41a05af2806a14210e47329aa94fca46",
+        "tree": "925e99972f3df11c3a5a35e29b6b75bd37650add",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "tamhonvotri/vn-kyam-open-codebook",
+        "repository_id": 1456791608,
+        "commit": "8e1c40ce357d3176cc853383677801725dc7270b",
+        "tree": "1c51aa16ec748efccec0ae432b2e2b8df7abc2f0",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "tinygodsdev/bitext-word-alignment",
+        "repository_id": 1213949207,
+        "commit": "72598b7515604259e9c329ba4b1006ee03886b0e",
+        "tree": "66c9d914ba0ebc8c2313df7ce157532c86a5d759",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 4,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "Sahil-Jaggi-97/claude-accessibility-plugin",
+        "repository_id": 1324048185,
+        "commit": "3dbbf5a6202ed16d5db4e092bc65f832320a86c8",
+        "tree": "159935b1d7c6d3c309302fc3ebb2dbd3b4752e92",
+        "review_class": "independent-content-sample",
+        "read_paths": [
+          "README.md",
+          "skills/accessibility-audit/SKILL.md",
+          "LICENSE",
+          ".claude-plugin/plugin.json",
+          ".claude-plugin/marketplace.json",
+          "agents/accessibility-auditor.md"
+        ],
+        "canonical_path_count": 1,
+        "reference_count": 6,
+        "metadata_checks_passed": true,
+        "conclusion": "One public audit workflow plus its required agent, not two skills. Both manifests point to public root distribution. Static-source limits and non-certification of rendered accessibility/legal compliance are explicit."
+      },
+      {
+        "full_name": "susiefan/Read-for-Xixi",
+        "repository_id": 1467190421,
+        "commit": "fc8542fcae46b309b46a860137aa1b66eebf31b4",
+        "tree": "a3f7e85b5b8029b881abd88ec0dac9603a0da2a2",
+        "review_class": "collector-assisted",
+        "read_paths": [
+          "README.md",
+          "skills/create-reading-avatar/SKILL.md",
+          "LICENSE",
+          "ATTRIBUTION.md",
+          "skills/setup-picture-book/SKILL.md"
+        ],
+        "canonical_path_count": 2,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Helper performed primary collection review for this record; not counted as independent self-review. Full content and count/license limits remain in source report."
+      },
+      {
+        "full_name": "sanghyoLe/cc0-library",
+        "repository_id": 1463830339,
+        "commit": "5ad9b3d6e8922c5527d98534242e0f6e7d03b669",
+        "tree": "562dde781282e773b084e1d6a4bbee29221d2ce2",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 4,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "rubyforgood/designsystem",
+        "repository_id": 1384571557,
+        "commit": "717c866a95a55bde4851ba292c4c263a6c5d9bd4",
+        "tree": "e8e5110e549d539ce21b3f0c51f503c8e13ccc07",
+        "review_class": "collector-assisted",
+        "read_paths": [
+          "README.md",
+          "plugin/skills/audit-suite/SKILL.md",
+          "LICENSE",
+          ".claude-plugin/marketplace.json",
+          "plugin/.claude-plugin/plugin.json"
+        ],
+        "canonical_path_count": 5,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Helper performed primary collection review for this record; not counted as independent self-review. Full content and count/license limits remain in source report."
+      },
+      {
+        "full_name": "ShipCreekGroup/alaska-legislative-data",
+        "repository_id": 913135513,
+        "commit": "68fcfc4269058fbf4f9e8a87e648587115fc900e",
+        "tree": "358326442e27724843ca278835f2cc57c2c8e683",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "pyrite-wiki/proviso",
+        "repository_id": 1480028626,
+        "commit": "f2192549d3a3526c258ddf444fd695ea856ca852",
+        "tree": "89470fbae3de485fb89a5a8cc5556d6d40ddd10b",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "seanmcww/uk-english-lesson-planning",
+        "repository_id": 1301292575,
+        "commit": "eab09fd54a70167dd248ad56f9d2abfcdbd3296b",
+        "tree": "296088e480f5d91ccb70447f0de0d10ae14c8342",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 6,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "rrezartprebreza/education-ai-skills",
+        "repository_id": 1449682000,
+        "commit": "f1068bbbb8375a536a0226bdd7f8590f9e76d3b5",
+        "tree": "f2272e63440d1f4c410b4b442005531ace084f0b",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 10,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "chuonglife/edtech-vibe-coding",
+        "repository_id": 1455957679,
+        "commit": "ca30a68091fbe81ef0e188fae8739ed23c719f4e",
+        "tree": "bd93e47d2b95bbde24e74d7b69fe613d5ab3d9d1",
+        "review_class": "collector-assisted",
+        "read_paths": [
+          "README.md",
+          "skills/edtech-vibe-coding/SKILL.md",
+          "LICENSE",
+          ".claude-plugin/marketplace.json",
+          ".claude-plugin/plugin.json"
+        ],
+        "canonical_path_count": 1,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Helper performed primary collection review for this record; not counted as independent self-review. Full content and count/license limits remain in source report."
+      },
+      {
+        "full_name": "dpadilha1/ra-education-skills",
+        "repository_id": 1440191553,
+        "commit": "f8c21a87f0813e99f44d2ae887db6fe3c1b5b7b5",
+        "tree": "07ed06fe3681c2265f77208f3cc5365cea31fdbe",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "OVGU-VET-TechEd/EI_Content_Agent",
+        "repository_id": 1444029491,
+        "commit": "e04273506c41465c5b65b183dc07f6c3786b599a",
+        "tree": "118f0badb68dcae54935980c606e6024c85106d3",
+        "review_class": "independent-content-sample",
+        "read_paths": [
+          "README.md",
+          ".claude/skills/ei-add-paper/SKILL.md",
+          "LICENSE",
+          "LICENSE-CONTENT.md",
+          ".claude/settings.json"
+        ],
+        "canonical_path_count": 11,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Eleven public slash-command workflows, not private maintenance only. Explicit content license covers .claude/skills under CC-BY-4.0, with code MIT; private literature and public wiki are separated. Hook settings were read, not executed or security-certified."
+      },
+      {
+        "full_name": "cskwork/supercontent-skill",
+        "repository_id": 1273850753,
+        "commit": "2bd6fe665ce6e15656dfd6e5dad70520fce3e61e",
+        "tree": "4b0ddf0ee606d7839563b620695f77573a6eb3e8",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 1,
+        "reference_count": 4,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "0dot77/medialab-stack",
+        "repository_id": 1195812100,
+        "commit": "efb6da3b390819e92976602db3ea0b69a038c81f",
+        "tree": "fd2fabb09723131729979480c1191125c7efa139",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 17,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "Jellypod-Inc/school-skills",
+        "repository_id": 1211073082,
+        "commit": "cd484795e924e454caafd13ddc25c1ec76c48718",
+        "tree": "b306a5176c7463604ee099b9f58173e388861f3d",
+        "review_class": "independent-metadata-only",
+        "read_paths": [],
+        "canonical_path_count": 7,
+        "reference_count": 5,
+        "metadata_checks_passed": true,
+        "conclusion": "Metadata, count basis, licensing scope and immutable reference correspondence reviewed; no independent full-content reread claimed."
+      },
+      {
+        "full_name": "vanderbilt-data-science/knowledge-spaces",
+        "repository_id": 1156297573,
+        "commit": "08e7aef8dd32470f27fdc53a631e419ada0356b5",
+        "tree": "ea3f617569032ce8f8ef4be8f95f050f25df5815",
+        "review_class": "collector-assisted",
+        "read_paths": [
+          "README.md",
+          ".claude/skills/assessing-knowledge-state/SKILL.md",
+          "LICENSE"
+        ],
+        "canonical_path_count": 10,
+        "reference_count": 3,
+        "metadata_checks_passed": true,
+        "conclusion": "Helper performed primary collection review for this record; not counted as independent self-review. Full content and count/license limits remain in source report."
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limitations": "Primary collector-assisted six records are excluded from independent-content samples. Other records received metadata/path/license-scope review only. Parent independently re-fetches immutable objects; this pass compares fixed cache identities and refs, not runtime installation, legal rights certification, educational efficacy, scientific correctness or private-data security."
+  },
+  "integration_application": []
+}
