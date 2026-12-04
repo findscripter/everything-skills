@@ -46,7 +46,7 @@ source_license: MIT
 ```
 Sprint 容量 = 平均速率 × 可用因子
 示例：平均速率 30，可用因子 0.9 → 调整后容量 27
-承诺 = 23（容量的 85%）；拉伸 = 4（容量的 15%）
+承诺上限 = floor(27 × 0.85) = 22；剩余5点留作缓冲或非承诺拉伸
 ```
 
 可用因子参照：满负荷无请假 1.0；一人半休 0.9；Sprint 内有节假日 0.8；多人缺勤 0.7。
@@ -55,16 +55,13 @@ Sprint 容量 = 平均速率 × 可用因子
 
 按故事点的最少验收标准数：1-2 点→3-4 条；3-5 点→4-6 条；8 点→5-8 条；13+ 点→直接拆故事。
 
-脚本工具（源仓库自带，按需调用）：
+### 原生故事与Sprint计划
 
-```bash
-# 从样例 Epic 生成故事
-python scripts/user_story_generator.py
-# 带容量做 Sprint 规划
-python scripts/user_story_generator.py sprint 30
-```
+本条不分发故事生成脚本。先收集Epic目标、persona、能力、价值、依赖、成功指标和团队近3–5个Sprint的实际速率。按下方模板逐项写故事，给每条唯一ID与GWT验收；按INVEST逐项注明证据，13+点拆分后重估。
 
-可参考 `references/user-story-templates.md`（模板库、反模式）与 `references/sprint-planning-guide.md`（WSJF 排序、燃尽、DoD）。
+建立 `ID | persona | 价值 | 点数 | GWT | 依赖 | 优先级 | Sprint | 承诺/拉伸` 表。点数必须为团队确认的非负估算；未估算故事不能以0占用容量。按依赖可交付顺序装载，承诺总点数≤0.85×调整后容量；整数点数向下取整。拉伸不计承诺，且承诺+拉伸不得超过可用容量。容量为0时不排入交付。
+
+输出 backlog.md、sprint-plan.md（目标、可用因子依据、承诺合计、缓冲、风险与DoD）；将未覆盖Epic范围、未验收故事和依赖阻塞单列，不自动创建外部工单。
 
 ## 示例
 

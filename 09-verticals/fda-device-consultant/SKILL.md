@@ -44,30 +44,9 @@ source_license: MIT
 
 ## 指令
 
-路径决策框架（核心约束，勿改判定逻辑）：
+路径初筛：先确定产品分类、预期用途和是否需要上市前提交，再确认合法谓词与实质等同；有谓词也不自动代表可走510(k)。新颖低中风险可评估De Novo，高风险评估PMA。Special/Abbreviated/Traditional的适用条件按当期FDA指南逐项核对，不能用“仅制造变更”或“无设计变更”简单替代。
 
-```
-存在谓词器械？
-├── 是 → 实质等同？
-│   ├── 是 → 510(k)
-│   │   ├── 无设计变更 → Abbreviated 510(k)
-│   │   ├── 仅制造变更 → Special 510(k)
-│   │   └── 设计/性能变更 → Traditional 510(k)
-│   └── 否 → PMA 或 De Novo
-└── 否 → 新颖器械？
-    ├── 低-中风险 → De Novo
-    └── 高风险（III 类） → PMA
-```
-
-路径对比（时限/官费，作参考，以当年 FDA 收费表为准）：
-
-| 路径 | 适用 | 时限 | 官费 |
-|------|------|------|------|
-| 510(k) Traditional | 有谓词、设计变更 | 90 天 | ~$21,760 |
-| 510(k) Special | 仅制造变更 | 30 天 | ~$21,760 |
-| 510(k) Abbreviated | 符合指南/标准 | 30 天 | ~$21,760 |
-| De Novo | 新颖、低-中风险 | 150 天 | ~$134,676 |
-| PMA | III 类、无谓词 | 180+ 天 | ~$425,000+ |
+费用、时限、表单及电子递交要求随类型和财年变化；从FDA当期官方要求记录日期、来源、标准/小企业费率与暂停计时条件。本条不保留未绑定财年的固定费用，不把审评目标当承诺。
 
 510(k) 必备章节（21 CFR 807.87）：Cover Letter、Form 3514（CDRH 上市前审查封面）、器械描述、Indications for Use（Form 3881）、SE 并排比对、性能测试、软件文档（IEC 62304 关注度与危害分析）、标签、510(k) Summary。
 
@@ -75,16 +54,16 @@ CAPA 流程（820.100）：识别 → 调查（5 Whys / 鱼骨图根因分析）
 
 器械网络安全分级：Tier 1（高风险）= 联网且安全事件可致患者伤害；Tier 2 = 其他联网器械。上市前需威胁模型（STRIDE/攻击树/信任边界）、安全控制、SBOM（CycloneDX 或 SPDX）、安全测试、漏洞管理计划。
 
-辅助脚本（位于源技能 scripts/，按需调用）：
+### 原生台账替代未随包辅助
 
-```bash
-# 跟踪 FDA 申报里程碑
-python scripts/fda_submission_tracker.py /path/to/project --type 510k
-# 评估 QSR 合规（指定子系统）
-python scripts/qsr_compliance_checker.py /path/to/project --section 820.30
-# HIPAA 风险评估
-python scripts/hipaa_risk_assessment.py /path/to/project --category technical
-```
+原项目 submission tracker / QSR checker / HIPAA assessor 未分发，不存在可直接运行的三条Python命令。按以下流程产出可复核文件：
+
+- **申报跟踪表** `submission_id,pathway,product_code,section,required_evidence,owner,due_date,status,submission_version,FDA_correspondence`。依据选定路径的当前eSTAR/官方清单逐项填入；status为missing/draft/reviewed/submitted/accepted，只有实际回执能证明submitted/accepted。按到期日排序并列缺失附件、依赖测试与AI回复截止；不自动提交。
+- **质量体系差距表** `applicable_requirement,version,evidence,process_owner,sample,design_status,operating_status,gap,action,due_date`。针对设计开发、供应商、生产、投诉、CAPA抽样运行记录，逐项核对签字和可追溯性；缺证据不算符合，不从目录存在推断控制有效。
+- **HIPAA风险表**先确定组织是否为covered entity/business associate及PHI角色，再列ePHI资产/数据流、威胁、漏洞、可能性1–5、影响1–5、现有控制证据、措施、残余风险、接受人/复查日。风险积仅作内部排序；不得从联网或含健康数据直接断定法律适用。
+- 交付三张CSV、输入版本和缺口清单，由RA/QA及对应专业人员复核；工具报告不等于监管批准。
+
+**当前法规边界：** FDA说明QMSR自2026-02-02生效，21 CFR Part820引用ISO13485:2016；旧QSR 820.30/820.100编号仅作历史对照，不作为当前完整审计清单。见[FDA QMSR](https://www.fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr)。每次运行以当时适用文本核验。
 
 ## 示例
 
@@ -94,7 +73,7 @@ python scripts/hipaa_risk_assessment.py /path/to/project --category technical
 
 1. 存在谓词且预期用途一致 → 走 510(k)；因含设计/性能变更，选 Traditional 510(k)（约 90 天）。
 2. 在 510(k) 数据库锁定谓词 K 号，做 SE 并排比对，重点覆盖软件算法这一技术特征差异。
-3. 软件按 IEC 62304 出关注度与危害分析；联网传输 PHI → HIPAA 适用，技术保障落实唯一 ID、审计日志、TLS 1.2+ 传输加密。
+3. 核对软件文档与风险要求；联网传输健康数据需先判断主体/业务关系及PHI适用范围，再确定隐私、安全和合同义务。
 4. 网络安全归 Tier 1，准备 STRIDE 威胁模型与 SBOM（CycloneDX），附漏洞披露流程。
 5. 经 eSTAR 提交前核对官费已缴、Form 3514 字段与签名完整，避免常见 RTA 问题。
 
@@ -103,7 +82,7 @@ python scripts/hipaa_risk_assessment.py /path/to/project --category technical
 - 官费与审评时限会逐年调整，引用前务必核对当年 FDA 用户费用表，不要把表中数字当作承诺。
 - 提交前先排查常见 RTA 问题：漏缴用户费、Form 3514 不全、谓词 K 号未确认、SE 比对未覆盖全部技术特征。
 - QSR 强调"可追溯 + 签字记录"：设计输出须可追溯到输入，评审/验证/确认均留签字记录，否则审计易出不符合项。
-- HIPAA 适用性取决于是否处理 PHI：独立诊断且不传数据通常不适用；联网传患者数据、EHR 集成、存 PHI 的 SaMD 则适用。
+- HIPAA适用性需同时核对主体、业务关系、数据角色与活动；联网或处理健康数据本身不足以单独确认适用。
 - 所有输出为合规工程建议，最终需 RA/QA 与法务复核，不构成法律意见。
 
 ## 互见

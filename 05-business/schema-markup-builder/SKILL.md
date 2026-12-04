@@ -99,7 +99,7 @@ source_license: MIT
 **校验（发布前务必做，三者全用）：**
 1. **Google Rich Results Test** — `https://search.google.com/test/rich-results`：判断 Google 能否解析、哪些富媒体类型合格、区分 warning 与 error（error = 无富媒体结果，warning = 可能仍生效）。
 2. **Schema.org Validator** — `https://validator.schema.org`：对照完整 schema.org 规范的更广校验，能抓到 Google 漏掉、或影响非 Google 解析器的错误。
-3. **本地脚本** — `python3 scripts/schema_validator.py page.html`：提取页面所有 JSON-LD 块、按类型校验必填字段、对完整度打 0-100 分。
+3. **本地脚本** — `python3 scripts/schema_validator.py page.html`：提取页面所有 JSON-LD 块、按类型校验必填字段、对本地规则快照的完整度打 0-100 分。该分数及 required 字段名不是 Google 资格判定；输出是文字报告后追加 JSON，退出码 0 仅表示工具运行完成，CI 必须检查 results。畸形 @type、FAQ 条目/回答、面包屑 position 等输入返回 invalid_structure 诊断，不把异常中止或空报告当作验证。
 4. **Google Search Console**（部署后）：增强功能区显示规模化的真实错误，部署后 1-2 周更新，是唯一能看富媒体结果表现数据（曝光、点击）的地方。
 
 **沟通标准：** 结论先行（先给答案再解释）；每条结论都含 What + Why + How；行动有负责人和截止时间（不说「我们应该考虑」）；置信标注 🟢 已验证（测试通过）/ 🟡 中等（合规但未测）/ 🔴 假设（待核实）。
@@ -107,8 +107,8 @@ source_license: MIT
 ## 示例
 
 **主动触发（无需用户开口就要点出）：**
-- FAQ 内容页缺 FAQPage schema → 任何含问答格式却无 FAQPage 的页面都在白白丢富媒体结果，点出并主动生成。
-- Article schema 缺 `image` 字段 → 这是 Article 富媒体结果的必填字段，没有它 Google 不展示文章卡片。
+- FAQ 内容页缺 FAQPage schema → 先确认内容匹配并核对 Google 当前支持范围，不承诺所有 FAQ 页面都有富媒体结果。
+- Article schema 缺 `image` 字段 → 建议补充准确图片；Google Article 文档将其列为推荐属性，不能据此断言不具备展示资格。
 - schema 经 GTM 注入 → GTM 客户端渲染的 schema 常不被 Google 索引，建议改服务端注入。
 - `dateModified` 早于 `datePublished` → 逻辑上不可能、必然校验失败，点出并修复。
 - 同一实体出现多个冲突 `@type`（如同一公司分别定义 `LocalBusiness` 与 `Organization`）→ 应合并或让其一扩展另一个。
@@ -136,7 +136,11 @@ source_license: MIT
 | 使用已废弃属性 | 被校验器忽略 | 对照当前 schema.org 复核——类型会演进 |
 | 日期格式错误 | ISO 8601 校验失败 | 用 `"2024-01-15"` 或 `"2024-01-15T10:30:00Z"` |
 
-**Schema 与 AI 搜索**（如今越来越重要，不只为 Google 富媒体结果）：AI 搜索系统（Google AI Overviews、Perplexity、ChatGPT Search、Bing Copilot）靠结构化数据更快更可靠地理解内容。干净的 schema 能让它们识别内容类型（HowTo vs 观点 vs 产品）；FAQPage schema 提升被引用概率（AI 偏爱可直接抽取的结构化问答）；带 `author` 和 `datePublished` 的 Article 帮 AI 判断时效与权威；带 `sameAs` 的 Organization 跨网连接实体、增强实体识别。可执行动作：① 给任何含问答的页面加 FAQPage（哪怕只有 3 问）；② 给 `author` 加指向真实作者资料的 `sameAs`（LinkedIn、Wikipedia、Google Scholar）；③ 给 `Organization` 加链接社交资料与 Wikidata 的 `sameAs`；④ 保持 `datePublished` 与 `dateModified` 准确（AI 按时效过滤）。
+**Schema 与 AI 搜索**：下列是内容组织建议，不能当作已验证的排名或引用提升承诺。AI 搜索系统（Google AI Overviews、Perplexity、ChatGPT Search、Bing Copilot）靠结构化数据更快更可靠地理解内容。干净的 schema 能让它们识别内容类型（HowTo vs 观点 vs 产品）；FAQPage schema 提升被引用概率（AI 偏爱可直接抽取的结构化问答）；带 `author` 和 `datePublished` 的 Article 帮 AI 判断时效与权威；带 `sameAs` 的 Organization 跨网连接实体、增强实体识别。可执行动作：① 给任何含问答的页面加 FAQPage（哪怕只有 3 问）；② 给 `author` 加指向真实作者资料的 `sameAs`（LinkedIn、Wikipedia、Google Scholar）；③ 给 `Organization` 加链接社交资料与 Wikidata 的 `sameAs`；④ 保持 `datePublished` 与 `dateModified` 准确（AI 按时效过滤）。
+
+## 当前规则核验
+
+本地脚本与 references 是固定来源快照。使用前核对 [Google Article 文档](https://developers.google.com/search/docs/appearance/structured-data/article) 和 [支持范围更新](https://developers.google.com/search/updates)。当地规则与当前官方文档冲突时，以官方支持范围及真实测试结果为准。
 
 ## 互见
 

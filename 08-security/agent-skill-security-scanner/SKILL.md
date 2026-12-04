@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 - 安装一个来自不可信来源的 Agent 技能前，需要先做安全闸门（适用于 Claude Code 插件、OpenClaw / Codex 技能等）。
@@ -32,7 +37,7 @@ source_license: MIT
 1. 对技能目录或仓库 URL 运行扫描器。
 2. 按严重级（CRITICAL > HIGH > INFO）从高到低审阅发现项。
 3. 依据裁决决策：
-   - PASS（无 critical/high）：可安装。
+   - PASS（无 critical/high）：未发现内置规则命中，仍需人工核对入口、依赖、权限和外部调用后决定安装。
    - WARN（有 high/medium）：人工复核后再安装。
    - FAIL（有 critical）：不要安装，先整改。
 4. 逐条按 fix 字段整改；存疑则不安装，向作者求证。
@@ -43,6 +48,10 @@ source_license: MIT
 2. SKILL.md 与所有 `.md` 的提示注入：覆盖先前指令、角色劫持、绕过安全检查、零宽字符/HTML 注释隐藏指令、越权请求、外泄数据指令。
 3. 供应链：`requirements.txt`/`package.json`/内联 `pip install` 的 typosquatting（如 `reqeusts`）、未锁定版本、运行时安装。
 4. 文件系统与结构：越界路径、`.env`/隐藏文件、二进制（`.exe/.so/.dll`）、>1MB 大文件、指向目录外的符号链接、SUID/SGID 位。
+
+## 检查边界
+
+扫描器只读目标目录；本地修复限制所有内容读取留在目标的解析后路径内，目录外链接只报告结构风险。远程 URL 模式会调用 git clone 并创建/清理临时目录，不能把它当作无网络本地扫描；本次审查仅运行隔离本地 fixture，没有克隆用户仓库或使用凭证。`noqa`/ignore-line 可隐藏扫描结果，必须人工检查所有抑制行。新增 helper 已静态核对和本地样例运行，不能据此证明任意第三方技能安全。
 
 ## 指令
 
@@ -60,7 +69,7 @@ python3 scripts/skill_security_auditor.py /path/to/skill-name/ --strict
 python3 scripts/skill_security_auditor.py /path/to/skill-name/ --json
 ```
 
-退出码契约：`0=PASS`（安全）、`1=FAIL`（有 critical，或 `--strict` 下的 WARN）、`2=WARN`（建议人工复核）。
+退出码契约：`0=PASS`（本次静态规则未命中阻断项）、`1=FAIL`（有 critical，或 `--strict` 下的 WARN）、`2=WARN`（建议人工复核）。
 
 抑制误报：在该行加入 `# noqa: SEC-AUDITOR` 或 `auditor:ignore-line`，扫描器会跳过该行（安全工具自身引用危险模式串时用得到）。
 

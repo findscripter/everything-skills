@@ -8,7 +8,7 @@ tags: [商业, sales, 营收增长, b2b-saas, cro, 定价, 留存, 预测, c-lev
 level: 精通
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [revenue_forecast_model.py, churn_analyzer.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [cfo-financial-advisor, cmo-marketing-advisor, pricing-strategy, sales-enablement]
 combines_with: [pricing-strategy, sales-enablement, board-deck-builder]
@@ -38,7 +38,7 @@ source_license: MIT
 ## 步骤
 
 1. 先诊断，再上框架。任何输出前用「诊断问题」摸清现状（见下方指令）。
-2. 跑模型：用 `revenue_forecast_model.py` 做加权管线预测；用 `churn_analyzer.py` 做 NRR/GRR 与队列分析。
+2. 按下方数据契约建立加权管线、ARR 瀑布和队列留存表；不依赖未随包的原项目脚本。
 3. 对照「营收指标基准」判断红黄绿，定位最大漏洞（通常是 NRR < 100% 的「漏桶」）。
 4. 用 ARR 瀑布拆解营收来源（新签 / 扩展 / 收缩 / 流失）。
 5. 针对瓶颈给出可执行方案，并标注置信度。
@@ -54,20 +54,18 @@ source_license: MIT
 - 销售团队：上季度多少比例 AE 达标配额？新 AE 平均 ramp 多久达标？各分层销售周期方差？方差大 = 预测不可控。
 - 定价：客户如何表述你交付的价值/结果？上次提价是何时、赢率怎么变？若不到 20% 的潜客对价格有异议，说明定价偏低。
 
-核心命令：
+### 可复算的原生模型
 
-```bash
-# 加权管线预测：历史赢率校准 + 保守/基准/乐观情景
-python scripts/revenue_forecast_model.py
-
-# 留存分析：NRR、GRR、队列留存曲线、风险账户、扩展机会分层
-python scripts/churn_analyzer.py
-```
+1. 管线每行 `deal_id,account,amount_arr,stage,expected_close,stage_win_rate,period_close_probability`；仅纳入目标期间，去重并统一 ARR/币种。历史按相同分层与阶段校准概率，限定 0–1。加权 ARR=Σ(金额×阶段赢率×期间成交概率)。保守/基准/乐观分别写概率依据，输出总量、分阶段贡献和前十大集中度；它们是情景，不是统计置信区间。
+2. 留存每行同一客户在期初/期末的 ARR，另列新签、扩展、收缩、流失。只用期初客户计算 NRR/GRR；GRR=(期初−收缩−流失)/期初。期初为零标 NA；新客户不得抬高 NRR。按首购月份分队列，输出各存续月的客户数与 ARR/期初ARR，未成熟月份留空。
+3. 风险清单逐客户记录最近活跃、使用下降、工单、续约日期与事实来源。数据缺失标“待调查”，不要自动判安全；干预动作是供负责人审阅的草稿，不自动联系客户。
+4. 产能表按 AE 列入职月、满额配额、爬坡系数、在岗月份、历史达标率。有效产能=Σ(配额×爬坡系数×在岗比例×达标率)。与新签目标的差额形成招聘/管线需求。
+5. 输出 `pipeline-forecast.csv`、`arr-waterfall.csv`、`cohort-retention.csv`、`capacity.csv`，附输入快照日、参数及未验证假设。
 
 关键公式：
 
-- Magic Number = 净新增 ARR × 4 ÷ 上季度 S&M 支出
-- CAC 回本（月）= S&M 支出 ÷ 新签 ARR × (1 ÷ 毛利率%)
+- Magic Number = 本季度相对上季度的订阅收入增量 × 4 ÷ 上季度 S&M 支出（收入为季度值）；若使用 ARR 增量，不再重复乘 4。
+- CAC 回本（月）= 12 × 同口径获客 S&M 支出 ÷ 新签 ARR ÷ 毛利率（毛利率用 0–1）；零分母标 NA。
 - NRR = (期初 + 扩展 − 收缩 − 流失) ÷ 期初
 
 营收瀑布：期初 ARR + 新签 + 扩展(升级/交叉/加席) − 收缩(降级) − 流失 = 期末 ARR。
@@ -76,7 +74,7 @@ python scripts/churn_analyzer.py
 
 ## 示例
 
-输入「预测下季度」→ 产出基于管线的预测 + 置信区间（保守/基准/乐观）。
+输入「预测下季度」→ 产出基于管线的预测 + 情景区间（保守/基准/乐观，按明确假设计算，不代表统计置信区间）。
 
 输入「分析我们的流失」→ 产出队列流失分析 + 风险账户清单 + 干预计划。
 
@@ -107,9 +105,8 @@ NRR 解读：>120% 世界级（零新签也能长）；100–120% 健康；90–
 
 ## 互见
 
-- 销售流程 / MEDDPICC / 薪酬方案 / 招聘：`references/sales_playbook.md`
-- 定价模型 / 价值定价 / 打包：`references/pricing_strategy.md`
-- NRR 深挖 / 流失解剖 / 健康分 / 扩展：`references/nrr_playbook.md`
+- 本条表格覆盖营收计算；销售流程另记录阶段准入/退出证据与负责人，定价表记录价值单位/套餐/价格/客户验证，NRR 表记录流失原因/负责人/回访日期。原项目 sales_playbook、pricing_strategy、nrr_playbook 延伸文件未随包。
+
 - 跨 C-level 协作：定价→CPO+CFO；产品路线→CPO；招人→CFO+CHRO；NRR 下滑→CPO+COO；企业级大客户→CEO；管线 SLA→CMO；安全评审解阻→CISO；RevOps 规模化→COO。
 
 ---

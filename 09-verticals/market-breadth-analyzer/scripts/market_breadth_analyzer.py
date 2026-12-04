@@ -95,7 +95,7 @@ def main():
 
     summary = fetch_summary_csv(args.summary_url)
 
-    freshness = check_data_freshness(detail_rows)
+    freshness = check_data_freshness(detail_rows, detail_url=args.detail_url)
     if freshness.get("warning"):
         print(f"  WARNING: {freshness['warning']}")
     else:

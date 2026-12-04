@@ -93,16 +93,9 @@ prd/
 [失败]   展示接口返回的错误信息
 ```
 
-**可选辅助脚本**（源技能自带，纯标准库、无需 pip 安装）：
-```bash
-# 1. 扫描项目，输出分析 JSON（前/后端/全栈通用）
-python3 scripts/codebase_analyzer.py /path/to/project -o analysis.json
-# 2. 看 markdown 摘要复核
-python3 scripts/codebase_analyzer.py /path/to/project -f markdown
-# 3. 由分析 JSON 生成 PRD 目录骨架
-python3 scripts/prd_scaffolder.py analysis.json -o prd/ -n "My App"
-# 4. 按上面三阶段流程逐页填充 TODO
-```
+**本地执行方式**：本条分发的是上方完整三阶段原生流程，不包含上游分析器/脚手架。用 Read/Grep/Glob 读取目标项目，按阶段一的路由/接口字段建立清单，再按阶段二 A–F 为每项填写文档；用 Write 在经授权的 `prd/` 输出目录创建阶段三的目录结构。先检查该目录是否已有文件，保留用户内容。缺少页面/接口证据时写 `[TBC]` 与缺项，不生成貌似完整的 TODO 成品。
+
+交付核对：路由/接口清单中的每项都有对应文档；每页字段、校验、权限、交互、接口、入向/出向全部有源码定位；mock 推导的规格须与实装接口分开；附录与正文的枚举/API ID 一一对账。
 
 ## 示例
 
@@ -124,7 +117,7 @@ python3 scripts/prd_scaffolder.py analysis.json -o prd/ -n "My App"
 ## 互见
 
 - 配合 `resume-builder`、`lark-doc` 等文书类技能，可把产出的 PRD 进一步导入飞书云文档或转换格式。
-- 源技能附带 `references/framework-patterns.md`（各框架路由/状态/API/表单/权限模式）与 `references/prd-quality-checklist.md`（完整性/准确性/可读性校验清单），需要时可参阅。
+- 框架定位规则已在阶段一列出；交付完整性按“本地执行方式”的核对表检查。上游额外参考文档不作为本条运行依赖。
 
 ---
 *采编自 [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) 的 `code-to-prd` 技能（MIT 许可），原概念与三阶段方法论源自 [@lihanglogan](https://github.com/lihanglogan)。本条目为适配重写，非逐字翻译。*

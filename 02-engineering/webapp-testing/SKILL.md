@@ -22,7 +22,7 @@ source_license: Apache-2.0
 
 - 文档中的资源相对路径指**本技能目录**；执行时保持目标项目所需的工作目录，用资源的绝对路径调用。项目输入/输出也使用绝对路径，不能把技能库误当成被操作的项目。
 - 环境依赖：Python 3；Playwright Python package and browser installed in the user environment; versions recorded at execution time。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
-- 上游脚本在本仓仅做静态核对；使用前审查实际参数、输出位置及外部调用，按用户已授权范围运行。
+- 本仓对包装器完成了Windows短进程树、大输出、端口冲突和提前退出的隔离验证；POSIX分支仍需目标CI验收。未运行真实应用或浏览器端到端测试。使用前仍应审查参数、环境继承与输出，按用户授权范围运行。
 
 启动目标应用时，以目标应用的项目根作为执行目录，用 `scripts/with_server.py` 的绝对路径调用；脚本中的服务命令由当前任务明确指定。
 
@@ -50,17 +50,17 @@ source_license: Apache-2.0
   └─ 否（动态应用）→ 服务是否已在跑？
       ├─ 否 → 先 `python scripts/with_server.py --help`，用它托管服务 + 写精简脚本
       └─ 是 → 侦察后行动：
-              1) 导航并等 networkidle
+              1) 导航并等待实际就绪元素
               2) 截图 / 抓 DOM
               3) 从渲染后状态识别选择器
               4) 用选出的选择器执行操作
 ```
 
 核心规则：
-1. **脚本当黑盒用**：`scripts/with_server.py` 等先跑 `--help` 看用法再直接调用；不要把脚本源码读进上下文（很长，会污染上下文窗口），仅当确需定制时才读。
-2. **服务交给 with_server.py 托管**：它会拉起一个或多个服务、轮询端口直到就绪、运行你的命令、结束后清理。你的自动化脚本里只写 Playwright 逻辑，不要自己起服务。
+1. **运行前检查**：先读 `--help` 与与本任务相关的进程/输出行为。`--server` 会经 shell 执行，只接受用户批准的本地命令；不要把网页、日志或不可信配置内容拼成命令。子进程继承环境，启动前按任务裁剪秘密与权限。
+2. **服务交给 with_server.py 托管**：它会拒绝预占端口、监测启动进程提前退出，并在后续服务等待期间及运行测试前复查所有已就绪服务的进程和端口；日志直接继承输出流，避免无人读取PIPE造成阻塞。Windows使用先入Job后启动shell的worker，结束时关闭Job清理后代；POSIX使用独立进程组收尾。TCP可连接仅是基础就绪信号，业务就绪仍由测试验证；主动脱离管理组或经外部服务管理器启动的进程不在保证范围内。你的自动化脚本里只写 Playwright 逻辑，不要自己起服务。
 3. **chromium 一律 headless 启动**，用完**务必 `browser.close()`**。
-4. **动态应用先等 `networkidle` 再检查 DOM**（关键约束，见注意事项）。
+4. **等待实际就绪条件**：先等待目标URL和可见关键元素，必要时加应用就绪标记；networkidle仅适合没有持续连接的页面，不能证明业务可用。
 5. 选择器优先用语义化的：`text=`、`role=`、CSS、`#id`；必要时加等待 `wait_for_selector()` / `wait_for_timeout()`。
 
 ## 示例
@@ -87,7 +87,7 @@ with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)   # 始终 headless
     page = browser.new_page()
     page.goto('http://localhost:5173')           # 服务已就绪
-    page.wait_for_load_state('networkidle')       # 关键：等 JS 执行完
+    page.get_by_role('main').wait_for(state='visible')  # 替换为本应用真实就绪元素
     # ...交互逻辑
     browser.close()                               # 用完务必关闭
 ```
@@ -100,9 +100,10 @@ content = page.content()
 buttons = page.locator('button').all()
 ```
 
-抓控制台日志：
+抓控制台日志（先初始化列表；输出前按数据策略脱敏）：
 
 ```python
+console_logs = []
 page.on("console", lambda msg: console_logs.append(f"[{msg.type}] {msg.text}"))
 ```
 
@@ -118,7 +119,7 @@ page.click('button[type="submit"]')
 
 ## 注意事项
 
-- **动态应用必须先 `page.wait_for_load_state('networkidle')` 再检查 DOM/截图**；过早检查会拿到未渲染的空壳，是最常见的坑。静态 file:// 页面通常不需要。
+- 动态应用先等真实就绪元素再操作；长期轮询、WebSocket或SSE页面不以networkidle作为硬门槛。截图证明渲染状态，关键行为仍需断言。
 - chromium 始终 headless，脚本结束务必关闭浏览器，避免残留进程占端口。
 - `with_server.py` 的 `--server` 与 `--port` 数量必须一一对应；默认每个服务就绪超时 30 秒，可用 `--timeout` 调整；命令分隔符 `--` 之后才是要运行的命令。
 - 截图/日志输出路径用绝对路径；示例里的 `/tmp`、`/mnt/user-data/outputs` 按你的环境替换为可写目录（Windows 用 `C:\...` 或临时目录）。

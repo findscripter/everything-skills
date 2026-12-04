@@ -8,7 +8,7 @@ tags: [研发, observability, slo, 监控告警, 指标, 日志, 追踪, sre, pr
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [slo_designer.py, alert_optimizer.py, dashboard_generator.py, Prometheus, Grafana]
+tools: [Read, Write, Prometheus, Grafana]
 requires: []
 related: [slo-sli-implementation, distributed-tracing, prometheus-configuration, grafana-dashboards]
 combines_with: [grafana-dashboards, incident-commander-framework, error-log-detective]
@@ -39,25 +39,18 @@ source_license: MIT
 
 ## 指令
 
-环境：Python 3.7+，仅用标准库，无外部依赖。脚本位于源技能 `scripts/` 目录。
+### 本地设计流程
 
-```bash
-# 1. 生成 SLI/SLO 框架（从服务定义文件）
-python3 scripts/slo_designer.py --input assets/sample_service_api.json --output slo_framework.json
-# 或用命令行参数 + 仅看摘要
-python3 scripts/slo_designer.py --service-type api --criticality critical --user-facing true --service-name payment-service --summary-only
+本条不分发生成器或样例文件。下方 JSON 是内联服务/告警模板，保存为目标项目输入后由负责人填实际指标名、数据源、SLO 与历史窗口；不自动调用监控服务或修改配置。
 
-# 2. 告警优化（先只分析，再生成优化配置 / HTML 报告）
-python3 scripts/alert_optimizer.py --input assets/sample_alerts.json --analyze-only
-python3 scripts/alert_optimizer.py --input assets/sample_alerts.json --output optimized_alerts.json
-python3 scripts/alert_optimizer.py --input assets/sample_alerts.json --report alert_analysis.html --format html
+1. **SLO 表**：列服务、用户行为、good/total事件定义、排除项、窗口、目标、owner。事件型错误预算=`窗口总事件×(1−目标)`；时间型预算=`窗口时长×(1−目标)`，两种分母不能混用。燃尽率=`当前坏事件比例/(1−目标)`；零流量标无数据，目标为1时不能使用该除法。
+2. **告警表**：逐条记录 expr、for、标签、接收人、runbook、历史触发/误报/漏报与行动。按同症状、对象、时窗找重复，给出合并/抑制建议和可能失去的覆盖；无历史证据不声称误报下降。将短窗与长窗同时超过阈值作为触发条件，并用真实指标标签复核表达式。
+3. **仪表盘**：按角色选黄金信号/RED/USE面板，逐面板记标题、单位、数据源UID、查询、聚合标签、时间窗、阈值、下钻链接。使用目标 Grafana 实际版本创建/导出 JSON，保留 dashboard UID、数据源映射与变量；不手造声称兼容所有版本的 JSON。无 Grafana 时交面板规格，标待导入验证。
+4. **验证与交付**：保存 slo.md、告警规则、仪表盘规格/实际导出和 runbook；每条告警回放正常、越阈值、恢复、零流量和缺数据窗口，确认通知路由与用户已授权的测试方式。部署后验证数据、告警与下钻，再报告完成范围。
 
-# 3. 生成仪表盘（按角色 + Grafana 兼容 JSON + 文档）
-python3 scripts/dashboard_generator.py --service-type web --name "Customer Portal" --role sre --output portal_dashboard.json --doc-output portal_docs.md
-python3 scripts/dashboard_generator.py --input assets/sample_service_api.json --output dashboard.json --format grafana
-```
+以下数值是起始示例，须按用户需求与窗口调整：
 
-关键约束（来自源脚本，勿擅改）：
+
 
 按关键级别的 SLO 目标：
 - critical：可用性 99.99%，P95 < 100ms，P99 < 500ms，错误率 < 0.1%
@@ -65,7 +58,7 @@ python3 scripts/dashboard_generator.py --input assets/sample_service_api.json --
 - medium：99.5%，P95 < 500ms，P99 < 2000ms，错误率 < 1%
 - low：99%，P95 < 1000ms，P99 < 5000ms，错误率 < 2%
 
-多窗口燃尽率告警（短窗 / 长窗 / 燃尽率 / 预算消耗）：
+多窗口燃尽率告警（30天窗口示例；短窗 / 长窗 / 燃尽率 / 预算消耗；预算消耗=燃尽率×长窗/30天）：
 - 5m / 1h / 14.4 / 2%（页级紧急）
 - 30m / 6h / 6 / 5%
 - 2h / 1d / 3 / 10%
@@ -83,7 +76,7 @@ python3 scripts/dashboard_generator.py --input assets/sample_service_api.json --
 
 ## 示例
 
-服务定义 JSON（slo_designer 输入，必填 `name`/`type`/`criticality`）：
+服务定义 JSON（本地设计表输入，必填 `name`/`type`/`criticality`）：
 
 ```json
 {
@@ -102,7 +95,7 @@ python3 scripts/dashboard_generator.py --input assets/sample_service_api.json --
 }
 ```
 
-告警配置 JSON（alert_optimizer 输入，`historical_data` 可选但能提升分析质量）：
+告警配置 JSON（本地告警审阅输入，`historical_data` 可选但能提升分析质量）：
 
 ```json
 {

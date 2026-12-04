@@ -8,7 +8,7 @@ tags: [security, misc, governance, audit, skill-health, quality-scoring, cost-op
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python3, scanner.py, run_audit.py, analyzers/, cost_optimizer.py, recommender.py, report_generator.py, sqlite3]
+tools: [Read, Write, file-search, spreadsheet]
 requires: []
 related: [agent-skill-security-scanner-v2, agent-plugin-audit, skill-optimizer, agent-readiness-aeo-check]
 combines_with: [skill-optimizer, skill-creator, agent-skill-security-scanner-v2]
@@ -31,19 +31,19 @@ source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; origi
 
 - 只想审**单条**第三方技能**安装前是否安全** → 用 `agent-skill-security-scanner`（纯安全静态扫描）。
 - 只想对**单条**技能跑**发布准入闸门**（结构/质量/脚本/安全/市场合规 8 阶段，出 PASS/FAIL）→ 用 `agent-plugin-audit`。
-- 不做运行时沙箱 / 动态执行，也**不联网实时核验 CVE**；安全维度用的是内置静态规则。
+- 不做运行时沙箱 / 动态执行，也**不联网实时核验 CVE**；安全维度采用上方静态审阅判据。
 - 本条是**生态级元审计**，强调横向铺开（多技能 + 趋势 + 重复 + 缺口），不是逐条深挖。
 
 ## 步骤
 
-把生态当作被审对象，跑「发现 → 7 维评分 → 成本 → 缺口 → 报告」的流水线，结果落库以支持趋势对比。
+把生态当作被审对象，跑「发现 → 7 维评分 → 成本 → 缺口 → 报告」的流水线，结果保存为结构化文件以支持趋势对比。
 
 1. **发现（Discovery）**：扫描根目录，自动发现所有技能（定位每个 `SKILL.md` 及其 `scripts/`、`references/`）。先打印发现清单（技能数、各自路径与类型）再继续。
-2. **逐技能 7 维评分**：对每条技能跑 7 个分析器，按下方权重汇总成单技能总分。
+2. **逐技能 7 维评分**：对每条技能按 7 个维度审阅，按下方权重汇总成单技能总分。
 3. **跨技能全局分析（Cross-Skill）**：比较所有技能，找重复模块、共享的 DB 写法、治理水位不一致、可抽取的公共能力。
 4. **成本优化（Cost）**：评估每条技能的激活成本（SKILL.md token 量、无索引的大参考、脚本啰嗦输出、缺结构化 JSON 输出）。
-5. **缺口分析与推荐（Recommend）**：对照 20 类能力分类法找缺失项，为建议的新技能生成现成 SKILL.md 模板。
-6. **报告与落库（Report）**：生成结构化 Markdown 报告存入 `data/reports/`；评分写入 `score_history`、操作写入 `action_log`，供下次 `--compare` 出趋势 delta。
+5. **缺口分析与推荐（Recommend）**：对照本次确认的能力分类法找缺失项，为建议的新技能生成现成 SKILL.md 模板。
+6. **报告与落库（Report）**：生成结构化 Markdown 报告存入 `data/reports/`；评分保存到日期版 audit.json、操作写入 action-log.jsonl，供下次对账趋势 delta。
 
 ### 7 维评分权重与判据
 
@@ -59,35 +59,16 @@ source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; origi
 
 ## 指令
 
-```bash
-# 安装依赖
-pip install -r scripts/requirements.txt
+本条采用原生审阅流程，不分发 scanner、分析器、数据库或推荐引擎。先冻结用户指定根目录下的 SKILL.md 清单，逐项记录相对路径与 SHA-256；不自动扩展至全局安装目录、不执行被审技能。
 
-# 全生态完整审计（评分 + findings + 推荐 → 报告落 data/reports/）
-python scripts/run_audit.py
+- 按上表为每个适用维度列具体控制项，逐项记 `pass/fail/unknown/not-applicable` 与文件:行号。维度分=100×pass数/适用项数，unknown 不算通过；零适用项为 N/A。按适用维度权重归一汇总，同时单列未知项和覆盖率；安全阻断不能被均分抵消。
+- 重复检测先按任务触发、输入和交付物分组，再全文比较；记录共用片段、关键差异与是否可替代，不因字面相似直接合并。缺口分析对照用户确认的能力清单；没有清单时先列需求场景，不宣称覆盖固定“20类”。
+- 成本表记录正文/资源字节与读取策略、实际 tokenizer/模型（若有）、调用次数和日志输出量。没有 tokenizer 时仅报字节，不把估算当实际 token 账单。
+- 在指定输出目录写 audit.json 和 report.md；audit.json 每项包含 `name,path,sha256,dimensions,findings,cost,overlap,recommendations`，顶层含 `reviewed_at,scope,rubric_version`。另写 append-only 的 action-log.jsonl，记录时间、操作者、对象、动作和结果；不修改源技能。
+- 比较两次 audit.json 时按技能 ID 对齐，先确认量规与证据范围一致；列新增、移除、hash 变化和各维度 delta，量规变化另列，不混成质量升降。历史文件使用日期名保留，避免覆盖前次结果。
+- 新技能建议输出 `name、触发场景、输入、步骤、交付物、依赖、验收、来源/许可` 的草稿字段，交给 skill-creator 完善；不能把空模板标为已可运行。
 
-# 只审一条技能（部署前聚焦校验）
-python scripts/run_audit.py --skill <skill-name>
-
-# 只跑新技能缺口分析与推荐
-python scripts/run_audit.py --recommend
-
-# 与上次审计对比，输出评分 delta（趋势）
-python scripts/run_audit.py --compare
-
-# JSON 输出（供下游处理 / 进 CI）
-python scripts/run_audit.py --format json
-
-# 查看历史审计记录
-python scripts/run_audit.py --history
-
-# 单独发现可用技能 / 查看 sentinel 自身审计日志 / 检查数据库
-python scripts/scanner.py
-python scripts/governance.py
-python scripts/db.py
-```
-
-无该工具链时，按上表 7 维判据 + 成本/重复/缺口要点**手工执行等价检查**：逐文件读 SKILL.md 与脚本，按阈值打分，跨技能比对重复，对照分类法找缺口。
+发现、评分、趋势、缺口四种模式按上述对应步骤执行；单技能模式将冻结清单限定为一个条目，报告中明确缺少跨技能比较。
 
 ## 示例
 
@@ -102,21 +83,14 @@ python scripts/db.py
 6. 按优先级排序的行动计划
 ```
 
-常用工作流：
-
-```bash
-python scripts/run_audit.py              # 首次体检：全量评分 + findings + 推荐
-python scripts/run_audit.py --compare    # 监测演进：看评分随时间的 delta
-python scripts/run_audit.py --skill foo  # 部署前：单技能聚焦校验
-python scripts/run_audit.py --recommend  # 规划：下一个该建的技能 + 模板
-```
+常用工作流：首次体检保留冻结清单与 audit.json；复审读取上次结果并核对 hash 后审变化项；规划只读取需求能力清单与已审库存，输出缺口和草稿，不运行生成器。
 
 ## 注意事项
 
 - 7 维是**加权**汇总（质量 20% / 安全 20% / 性能 15% / 治理 15% / 文档 15% / 依赖 15%），不要只看单维。
 - 安全维度是**静态规则**：能抓硬编码 secrets、f-string SQL、HTTP 明文、token 进日志，但**不联网核验 CVE、不做动态执行**；判定为提示而非终审，关键发现需人工复核与环境验证。
-- 本条**自身实践它所倡导的治理**：所有审计写 `action_log`，评分写 `score_history`，报告存 `data/reports/`——这也是趋势对比（`--compare`）的数据底座。
-- 缺口分析对照的是一份 **20 类能力分类法**；推荐结果是**起点模板**而非成品，落地前需补具体内容并复核。
+- 本条**自身实践它所倡导的治理**：所有审计动作、评分和报告按上方文件契约保存，作为趋势对比的数据底座。
+- 缺口分析对照的是本次经用户确认的能力分类法；推荐结果是**起点模板**而非成品，落地前需补具体内容并复核。
 - 成本维度关注**激活开销**：过大的 SKILL.md、无索引的大参考、啰嗦/无 JSON 的脚本输出都会推高每次激活的 token，应优先瘦身高频技能。
 - 输出仅供参考，**不替代**针对具体环境的验证、测试与专家评审；缺输入/权限/成功标准时先停下问清。
 

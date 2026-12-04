@@ -27,6 +27,15 @@ jobs:
           node-version: 22
       - name: Install pinned development validators
         run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tests/prose-resources-requirements.txt
+      - name: Prepare explicit packaged-helper test dependencies
+        run: |
+          python -m pip install -r tests/prose-resources-requirements.txt
+          python -c "import pptx, pandas, scipy, statsmodels, gseapy, medchem, requests"
       - name: Provide the Arch package's declared interpreter for staging tests
         run: |
           node_path="$(command -v node)"

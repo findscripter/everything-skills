@@ -8,7 +8,7 @@ tags: [数据战略, 数据治理, 数据架构, 数据产品, 训练数据合�
 level: 精通
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [ai_training_data_audit.py, data_product_strategy_picker.py, data_asset_valuator.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [chief-ai-officer-advisor, data-pipeline-engineer]
 combines_with: [data-quality-frameworks, kpi-dashboard-design]
@@ -39,26 +39,23 @@ source_license: MIT
 
 **四个工作流**（择需执行，结尾统一用 `/cs:decide` 记录决策）：
 
-- **工作流 1 · AI 训练决策（约 1 小时）**：构建 `sources.json`（每个数据源一条）→ 跑审计 → 每个「缓解」指派负责人+整改项 → 每个 NO-GO 记录 kill 理由入法务日志 → 与 `general-counsel-advisor` 复核 Top-3 缓解项。
-- **工作流 2 · 架构决策（约 1 天）**：跑 `data_product_strategy_picker.py profile.json` → 与 `cto-advisor` 复核工程产能、与 `cfo-advisor` 复核 3 年 TCO → 签多年 SaaS 合同前可 `/cs:freeze 90`。
-- **工作流 3 · 并购数据资产估值（约 3 天）**：盘点语料（规模/新鲜度/独占性/客户重叠/合同限制）→ 跑估值器 → 走 M&A 尽调清单 → 把合同排除条款交法务做重签计划 → 选定产品化路径（行业基准报告 / 嵌入端点 / 直接授权）。
+- **工作流 1 · AI 训练决策（约 1 小时）**：构建 `sources.json`（每个数据源一条）→ 按本地训练资格表逐项审阅 → 每个「缓解」指派负责人+整改项 → 每个 NO-GO 记录 kill 理由入法务日志 → 与 `general-counsel-advisor` 复核 Top-3 缓解项。
+- **工作流 2 · 架构决策（约 1 天）**：填写本地架构决策表 → 与 `cto-advisor` 复核工程产能、与 `cfo-advisor` 复核 3 年 TCO → 签多年 SaaS 合同前可 `/cs:freeze 90`。
+- **工作流 3 · 并购数据资产估值（约 3 天）**：盘点语料（规模/新鲜度/独占性/客户重叠/合同限制）→ 计算本地估值情景 → 走 M&A 尽调清单 → 把合同排除条款交法务做重签计划 → 选定产品化路径（行业基准报告 / 嵌入端点 / 直接授权）。
 - **工作流 4 · 数据团队路线图（约 1 周）**：列出今天因缺数据/分析而无法做的 Top 5 决策 → 每个决策映射到解锁它的角色 → 按一次一个、ramp 后再招的节奏排序 → 与 `chro-advisor` 复核 comp band 与 leveling → 标出集中/嵌入触发日期。
 
 ## 指令
 
-```bash
-# 1. 审计数据源的 AI 训练资格（来源×数据类别×用例 → GO/缓解/NO-GO）
-python scripts/ai_training_data_audit.py                 # 用内置样例
-python scripts/ai_training_data_audit.py path/to/sources.json
+### 本地决策表（无需上游脚本）
 
-# 2. 选架构 + 分层自建/外购 + 招聘序列
-python scripts/data_product_strategy_picker.py           # 用内置 A 轮 SaaS 样例
-python scripts/data_product_strategy_picker.py path/to/profile.json
+输入为用户提供的 sources/profile/corpus 表，不读取生产数据正文。每个源记录 `source_id、权利人、取得方式、许可/同意证据、允许用途、地域、保留/删除要求、数据类别、拟定用例、缺证、复核人`。
 
-# 3. 评估客户数据语料价值 + 产品化可行性
-python scripts/data_asset_valuator.py                    # 用内置 B2B 样例
-python scripts/data_asset_valuator.py path/to/corpus.json
-```
+1. **训练资格**：逐源对照合同/同意与拟定用途。明确禁止或不能满足删除/共享条件→NO-GO；关键权利证据缺失→待法务确认，禁止默认 GO；有已签许可且用途/地域/期限均覆盖、隐私与安全措施已核实→提出 GO 建议。可修复缺口列“缓解措施、负责人、完成证据”，未完成前不启动训练。输出逐源判断及证据引用，而非用来源类别代替法律审查。
+2. **架构**：输入消费者数、业务域、数据体积/增长、时效、ML 用例、数据责任人和现有技能。按下表选候选，逐项比较延迟、运维能力、驻留、锁定和三年 TCO；`TCO=一次性迁移+36个月存储/计算/接入/许可/运维费用`。门槛冲突时以明确约束与实际验证为准。
+3. **估值**：逐资产列可依法使用的覆盖量、新鲜度、独占性、买方用途、可归属增量现金流、持续维护成本与合同排除比例。先剔除无权转让部分，再用 `净现值=Σ(各期增量现金流−维护成本)/(1+折现率)^期数−整合成本` 给低/中/高情景；概率折扣仅对有依据的情景应用，避免重复折价。不凭数据量或统一 ARR 倍数报估值。输出假设、估值区间、敏感因素与待尽调项。
+4. **岗位**：把前五个受阻决策映射到技能缺口与交付物，按依赖排招聘顺序，并记录入职后可验收成果。
+
+生成 decision.md，保留输入表、公式中间值、拒绝项与复核签名。`/cs:decide`、`/cs:freeze`、`cs-cdo-advisor` 是外部宿主约定；无此宿主时用该文件和复核日期完成记录。
 
 **被 `cs-cdo-advisor` 调用时的输出格式**：
 ```
@@ -79,7 +76,7 @@ python scripts/data_asset_valuator.py path/to/corpus.json
 | **数据类别** | 匿名聚合 / 行为 / PII / 第三方内容 / 受监管（PHI、PCI、儿童）|
 | **用例 Use case** | 产品内个性化 / 微调自有模型 / 训练基础模型 / 对外共享 |
 
-完整矩阵 + GDPR 第 6 条合法性基础决策树 + EU AI Act 高风险触发项见 `references/ai_training_data_rights.md`。
+对每个矩阵组合按上方本地训练资格流程核对权利证据；法规适用性须以当时官方规则及法务复核为依据，本文不提供自动法律分类。
 
 **架构由阶段驱动，而非偏好驱动**：
 - **仅仓库**（Snowflake/BigQuery/Postgres）：≤5 个数据消费者、<2TB、无 ML 用例。

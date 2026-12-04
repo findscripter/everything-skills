@@ -18,6 +18,10 @@ source_license: MIT
 ---
 把视频/音频/直播/桌面会话当作「可感知 + 可记忆 + 可动作」的对象：摄入 → 建索引理解 → 按时间戳检索证据 → 时间轴编辑/生成媒体。一切重活在 VideoDB 服务端完成，不在本地编码。
 
+## 随包监听器
+
+[RESOURCES.md](RESOURCES.md) 记录固定来源、MIT 许可和本地安全修复。已验证本地日志写入/追加、硬链接与 NTFS junction/reparse 路径拒绝、PID 清理前归属检查；未连接真实 VideoDB、未录制桌面、未验证套餐或媒体生成能力。SDK 调用必须按实际安装版本核对。
+
 ## 何时使用
 
 适用：
@@ -117,7 +121,9 @@ stream_url = timeline.generate_stream()
 
 字幕：`video.add_subtitle()` 或时间轴 `CaptionAsset`；配音/音乐/音效：`coll.generate_voice()`/`generate_music()`/`generate_sound_effect()`；图像：`coll.generate_image(prompt=..., aspect_ratio="16:9")`。
 
-桌面录制（仅 macOS）：`python scripts/ws_listener.py &` 启监听 → `cat /tmp/videodb_ws_id` 取 WS id → 跑录制 → 事件落 `/tmp/videodb_events.jsonl`，按 `channel`（transcript/visual_index）与 `unix_ts` 过滤查询。
+桌面录制（此监听器的信号处理面向 macOS/POSIX）：先确认已获录制和 VideoDB 上传授权，再在目标项目执行 `python "$SKILL_DIR/scripts/ws_listener.py" ./videodb-events`。`SKILL_DIR` 指本技能绝对目录；前台运行可用 Ctrl+C 结束。连接成功后读取 `./videodb-events/videodb_ws_id`，将该 ID 按实际 SDK capture/RTStream 接口用于录制；事件写入 `./videodb-events/videodb_events.jsonl`，按 `channel` 和 `unix_ts` 查询。不能再从 `/tmp` 猜测路径。
+
+`--help` 无需 SDK 或凭证；实际运行需 videodb/python-dotenv 和用户自行配置的凭证，并会加载当前项目 `.env`、连接云服务、写事件及 PID。省略目录时使用 `VIDEODB_EVENTS_DIR`，再回退 XDG_STATE_HOME 或用户状态目录。`--clear` 会在首次连接后删除已有事件日志，只有需要清空且已有授权时才加。不要在 Windows 直接运行该 POSIX 监听循环。事件包含录制内容，应保存在用户控制的私有目录。输出目录及父路径不允许符号链接/NTFS reparse point；清理只删除仍属于当前进程的 PID 标记。每个监听会话使用独立私有目录，不共享日志/PID路径；这不是对恶意并发替换目录的完整沙箱保证。
 
 ## 示例
 

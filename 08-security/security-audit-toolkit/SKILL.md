@@ -66,7 +66,7 @@ source_license: MIT
 
 **阶段 3 - 技术安全清单**：逐项显式核查，按系统类型自适应（见下方"指令"清单）。
 
-**阶段 4 - 红队推演（真实攻击）**：以攻者视角，针对每个向量模拟完整攻击。7 类攻击者画像：恶意用户（已有合法账号想提权）、滥用 Bot、被控智能体、敌意外部 API、粗心运维、恶意内鬼、供应链攻击者。每个场景按下方模板记录。
+**阶段 4 - 红队推演（授权测试）**：以攻者视角，针对每个向量模拟完整攻击。7 类攻击者画像：恶意用户（已有合法账号想提权）、滥用 Bot、被控智能体、敌意外部 API、粗心运维、恶意内鬼、供应链攻击者。每个场景按下方模板记录。
 
 **阶段 5 - 蓝队（防御与加固）**：对每条威胁给出具体防御，5 大类：① 架构（环境隔离 dev/staging/prod、显式信任边界、纵深防御）② 技术护栏（按用户/IP/智能体限流、最大 payload、超时、单次执行预算上限）③ 沙箱（最小权限容器、智能体工具集裁剪、代码沙箱 nsjail/gVisor/Firecracker）④ 监控（安全指标、关键事件告警、不可变审计轨迹）⑤ 响应（分类型 playbook、kill switch、密钥吊销流程、事件通报）。
 
@@ -129,21 +129,16 @@ AI/智能体专项：
 | 供应链 | 10% | 依赖、基础镜像、CI/CD 安全 |
 | 合规 | 5% | OWASP / 个保法 / PCI-DSS |
 
-裁决阈值：90-100 通过（可上生产）；70-89 带条件通过（缓解措施需文档化）；50-69 部分阻断（上线前需修复）；0-49 完全阻断（不安全，需重设计）。
+评分区间：90-100 为高控制覆盖；70-89 需补强；50-69 存在明显缺口；0-49 严重不足。最终上线裁决还必须满足证据覆盖、关键风险关闭和实际环境验证，不能由加权分直接授权部署。
 
-**自动化脚本**（源技能提供，路径以实际安装为准；`<target>` 为审计目标路径）：
-```bash
-python scripts/quick_scan.py --target <target>          # 快速扫描
-python scripts/full_audit.py --target <target>          # 完整审计
-python scripts/surface_mapper.py --target <target>      # 攻击面映射 → JSON
-python scripts/threat_modeler.py --target <target> --framework both   # stride|pasta|both
-python scripts/security_checklist.py --target <target>  # 技术清单
-python scripts/hardening_advisor.py --target <target> --level maximum # minimum|balanced|maximum
-python scripts/score_calculator.py --target <target>    # 量化评分
-python scripts/scanners/secrets_scanner.py --target <target>      # 密钥扫描
-python scripts/scanners/dependency_scanner.py --target <target>   # 依赖扫描
-python scripts/scanners/injection_scanner.py --target <target>    # 注入模式扫描
-```
+**本地执行与证据表**：本条不分发自动扫描器，按上方六阶段用只读文件工具审计用户指定的目标。不得把下述人工审阅称为扫描器、CVE 查询或运行时验证通过。
+
+1. 建 `audit-scope.md`：目标 commit、纳入/排除路径、运行环境、授权范围、入口和数据流。先读依赖锁文件、路由/鉴权配置、部署清单与工具注册点。
+2. 攻击面表每行填 `入口 | 身份/权限 | 输入 | 处理函数:行号 | 输出/外部系统 | 信任边界`；从调用者沿实际链路追到敏感操作。由此为每个组件列 STRIDE 威胁，并按业务目标串成 PASTA 攻击路径。
+3. 逐项核对上方技术清单；秘密检查只记录文件位置、类型与是否被版本跟踪，不复制值。依赖检查记录锁定版本和经授权查询的公告来源/日期；未查询时标“未核实 CVE”。注入检查追踪输入到解释器/SQL/模板的路径，不能只按关键字定漏洞。
+4. `findings` 每项记录 `id | 类别 | 影响×概率 | 路径/行号 | 前置权限 | 可达调用链 | 复现步骤 | 修复 | 验证状态`。红队步骤先做桌面推演；主动测试仅在明确授权的隔离目标内执行。
+5. 加固方案逐项对应 finding，列配置差异、兼容影响、负例、回滚方法与负责人。快速审查只覆盖改动及其调用链；完整审查须对范围清单逐路径结案。
+6. 每个评分域先列适用控制项，分数 = 100 × 已验证通过数 / 适用项数；未知项不算通过，零适用项单列 N/A 并按其余权重归一。列出证据覆盖率，再按上表加权。高危未验证项或关键证据缺失时，裁决为“待验证/阻断”，分数不能独立证明可上线。
 
 **固定输出结构**（每次审计统一返回）：① 系统摘要 → ② 攻击面地图 → ③ 漏洞清单（按严重度排序，列：# / 严重度 / 漏洞 / 向量 / 影响 / 修复）→ ④ 威胁模型（STRIDE/PASTA + 攻击树）→ ⑤ 修复方案（含代码/配置）→ ⑥ 加固增强 → ⑦ 评分表 → ⑧ 最终裁决（通过/带条件通过/阻断 + 技术依据 + 复评条件）。
 

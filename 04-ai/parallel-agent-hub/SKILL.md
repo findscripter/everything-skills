@@ -25,7 +25,7 @@ source_license: MIT
 - 内容创作：生成多个文案/草稿变体，A/B 对比择优。
 - 研究探索：并行尝试多种策略或假设。
 
-核心模型：主 Claude Code 会话作为**协调者（coordinator）**，派生 N 个子智能体，每个在独立的 git worktree 中**互不可见、互不通信**地完成同一任务，协调者按指标或 LLM 评审排名并合并赢家分支。
+核心模型：主 Claude Code 会话作为**协调者（coordinator）**，派生 N 个子智能体，每个在独立的 git worktree 中按任务约定**不读取其他方案、不互相通信**地完成同一任务，协调者按指标或 LLM 评审排名并合并赢家分支。
 
 **不该用的边界：**
 - 非 git 仓库（本技能强依赖 git worktree 与分支隔离）。
@@ -37,45 +37,17 @@ source_license: MIT
 
 协调者遵循生命周期：`INIT → DISPATCH → MONITOR → EVALUATE → MERGE`。
 
-1. **Init（初始化）** `/hub:init`：创建会话，生成
-   - `.agenthub/sessions/{session-id}/config.yaml`（任务配置）
-   - `.agenthub/sessions/{session-id}/state.json`（状态机）
-   - `.agenthub/board/`（留言板通道）
-   - session-id 用时间戳 `YYYYMMDD-HHMMSS`。
-2. **Dispatch（派发）** `/hub:spawn`：对 agent 1..N，把任务书写入 `.agenthub/board/dispatch/`，用 Agent 工具以 `isolation: "worktree"` 派生，**所有智能体在同一条消息里一次性并行启动**。
-3. **Monitor（监控）** `/hub:status`：查看 DAG/分支状态与进度。
-4. **Evaluate（评估）** `/hub:eval`：按指标或评审排名（见下方三种模式）。
-5. **Merge（合并）** `/hub:merge`：`git merge --no-ff` 赢家入基线分支，落败者打 tag 归档，清理 worktree，并把合并摘要写回留言板。
-
-一键全流程：`/hub:run`（init → baseline → spawn → eval → merge）。
+1. **Init**：确认仓库根、干净基线 commit、现有分支/worktree、预算与停止条件。由宿主工具创建隔离 worktree；工具不可用时使用已安装 Git 的 worktree 能力。分支前缀遵守用户/仓库规则，不写死名字。
+2. **Dispatch**：每个分支写任务书，固定输入 commit、可写范围、验收命令、超时/预算和结果格式。用宿主实际提供的 Agent/Task 工具派发；没有子智能体工具时停止并报告缺项，不假装 `/hub:*` 已安装。
+3. **Monitor**：维护一张 `agent | worktree | branch | parent_commit | current_commit | state | result_path` 表。用 `git worktree list --porcelain`、`git branch --list`、`git log --graph --oneline --all` 核对真实状态；每个分支尖端若未作为另一个尝试的 parent_commit，就是本会话前沿。不要仅凭分支名推断依赖。
+4. **Evaluate**：对各候选在相同输入/环境下执行预先审过的验收命令，记录 commit、退出码、指标值、单位、重复次数和原始输出路径；失败、超时、缺指标或非有限值排除。数值按预定方向排序，同分按正确性、简洁性、质量复核；无改进则不选赢家。
+5. **Merge**：先审赢家 diff 并复跑门禁，确认基线仍匹配，再按用户授权合并。给要保留的尝试打唯一 tag；仅清理本会话拥有、无运行进程、无未保存改动的 worktree，不能因名为 orphan 就删除。
 
 ## 指令
 
-**斜杠命令一览：**
-| 命令 | 作用 |
-|------|------|
-| `/hub:init` | 新建协作会话（任务、智能体数、评估标准） |
-| `/hub:spawn` | 在隔离 worktree 中并行启动 N 个子智能体 |
-| `/hub:status` | 显示 DAG 状态、智能体进度、分支状态 |
-| `/hub:eval` | 按指标或 LLM 评审排名 |
-| `/hub:merge` | 合并赢家分支、归档落败者 |
-| `/hub:board` | 读写智能体留言板 |
-| `/hub:run` | 一键全生命周期 |
+本条提供原生编排协议，不分发 `/hub:*` 命令、会话管理或排名脚本。状态由协调者保存在经授权的 `.agenthub/sessions/{id}/state.json`，字段为 `session_id,base_commit,budget,agents,metric,direction,state`；合法状态为 `init → running → evaluating → merged`，无赢家或取消为 `archived`。状态变化追加事件记录，不能把 failed/unknown 写成 completed。
 
-**智能体模板**（`--template`，定义于 `references/agent-templates.md`）：
-| 模板 | 迭代模式 | 适用 |
-|------|---------|------|
-| `optimizer` | 改→评→留/弃→重复 x10 | 性能、延迟、体积 |
-| `refactorer` | 重构→测试→迭代至通过 | 代码质量、技术债 |
-| `test-writer` | 写测试→测覆盖率→重复 | 测试覆盖缺口 |
-| `bug-fixer` | 复现→诊断→修→验证 | Bug 修复 |
-
-**分支命名（DAG，append-only 不可变）：** `hub/{session-id}/agent-{N}/attempt-{M}`。永不 rebase / force-push 智能体分支，永不删 commit（归档后只删分支 ref），每种方案都用 git tag 保留。
-
-**前沿（frontier）检测**——无子分支的分支尖端：
-```bash
-python scripts/dag_analyzer.py --frontier --session {id}
-```
+模板直接按任务选择：optimizer 每轮只改一件事并用固定基准决定保留；refactorer 保持行为、每轮跑相关测试；test-writer 以缺失行为覆盖为目标；bug-fixer 先真实复现再修到同一用例通过。每个模板都需要任务边界、允许调用和停止条件。
 
 **留言板** `.agenthub/board/` 三通道：`dispatch/`（协调者→智能体，派任务）、`progress/`（智能体→协调者，进度）、`results/`（智能体+协调者→全体，结果+合并摘要）。规则：append-only 永不改删；文件名唯一 `{seq:03d}-{author}-{timestamp}.md`；所有帖子必须带 YAML frontmatter。
 
@@ -92,25 +64,13 @@ Instructions:
 5. Exit when done
 ```
 
-**三种评估模式：**
-- 指标模式（benchmark、测试通过率、文件大小、响应时间）——在每个 worktree 跑 eval 命令解析数值：
-  ```bash
-  python scripts/result_ranker.py --session {id} \
-    --eval-cmd "pytest bench.py --json" \
-    --metric p50_ms --direction lower
-  ```
-- LLM 评审模式（代码质量、可读性、架构）——协调者读各方案 diff（`git diff base...agent-branch`），按 正确性 → 简洁性（改动越少越好）→ 质量 排序。
-- 混合模式——先跑指标，前列智能体差距在 10% 以内时，用 LLM 评审打破平局。
-
-**会话状态机**（`session_manager.py`）：`init → running → evaluating → merged`（或无赢家时 `→ archived`）。
-
-**核心脚本：** `hub_init.py`（初始化结构与会话）、`dag_analyzer.py`（前沿/DAG/分支状态）、`board_manager.py`（留言板增删改查）、`result_ranker.py`（按指标或 diff 质量排名）、`session_manager.py`（状态机与清理）。
+**评估模式**：指标模式用上方同环境结果表排序；LLM 评审模式由协调者读绑定 commit 的 diff，按正确性→简洁性→质量给有依据的结论，不调用未授权付费模型；混合模式先过机械门禁，差距在预定阈值内再做语义复核。
 
 ## 示例
 
 **场景：把一段 O(n²) 排序优化到更快。**
-1. `/hub:init`：任务=“优化 sort 性能”，agent-count=3，eval 指标=p50_ms（方向 lower）。
-2. `/hub:spawn --template optimizer`：3 个智能体在独立 worktree 各自尝试（哈希表 / 改算法 / SIMD 等）。
+1. 初始化：任务=“优化 sort 性能”，agent-count=3，eval 指标=p50_ms（方向 lower）。
+2. 按 optimizer 模板派发：3 个智能体在独立 worktree 各自尝试（哈希表 / 改算法 / SIMD 等）。
 3. 每个智能体把结果写回留言板，格式示例：
 ```markdown
 ---
@@ -127,13 +87,14 @@ parent: null
 - **Metric**: 142ms (baseline: 180ms, delta: -38ms)
 - **Confidence**: High — all tests pass
 ```
-4. `/hub:eval`：result_ranker 在各 worktree 跑基准，排名取最优（142ms）。
-5. `/hub:merge`：`git merge --no-ff` 赢家入基线，落败者 `git tag hub/archive/{session}/agent-{i}` 归档，清理 worktree。
+4. 评估：协调者 在各 worktree 跑基准，排名取最优（142ms）。
+5. 合并：`git merge --no-ff` 赢家入基线，落败者 `git tag hub/archive/{session}/agent-{i}` 归档，清理 worktree。
 
 ## 注意事项
 
 - **强依赖 git 仓库**；非 git 环境无法使用。
-- **智能体彼此隔离**：不看彼此的工作、不互相通信，只通过留言板单向写给协调者。
+- **worktree 只隔离文件改动，不是权限或秘密沙箱**；需要保密隔离时使用独立执行环境。
+- **方案独立性**：不看彼此的工作、不互相通信，只通过留言板单向写给协调者。
 - DAG **append-only 不可变**：不要 rebase / force-push 智能体分支，不要删 commit。
 - 派生时务必**一条消息一次性并行启动**全部智能体，否则退化为串行。
 - 协调者应对异常的主动触发：
@@ -141,7 +102,7 @@ parent: null
   |------|------|
   | 全部智能体崩溃 | 发失败摘要，建议换约束重试 |
   | 相对基线无改进 | 归档会话，建议换思路 |
-  | 检测到孤儿 worktree | `session_manager.py --cleanup {id}` |
+  | 检测到孤儿 worktree | 先核对拥有者、运行状态、未提交差异与保留 tag，再按授权清理 |
   | 会话卡在 `running` | 查留言板进度，考虑超时 |
 - 留言板帖子必须带 YAML frontmatter、文件名唯一、永不编辑或删除。
 

@@ -400,7 +400,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.output == "markdown":
             print("# Revshare Model\n")
         print(_render_human(m))
-    return 0
+    return 1 if m.validation_errors else 0
 
 
 if __name__ == "__main__":

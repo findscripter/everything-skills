@@ -33,7 +33,7 @@ source_license: MIT
 ## 步骤
 
 1. 选型：JS/TS 现代默认组合为 **pnpm workspaces + Turborepo + Changesets**。Turborepo（极简配置、一流远程缓存）；Nx（大型企业、项目图与插件生态）；pnpm（workspace 协议、磁盘高效）；Lerna/Changesets 负责版本与发布，新项目优先 Changesets。
-2. 摸清结构：先用分析脚本探测工具类型、工作区与内部依赖图（见下「指令」）。
+2. 摸清结构：按下方原生盘点探测工具类型、工作区与内部依赖图（见下「指令」）。
 3. 跨包影响分析：在合入共享包改动前，确定哪些 app 会被波及，沟通爆炸半径（blast radius）。
 4. 选择性构建/测试：所有命令用 `--filter`/`affected` 限定到受影响的包。
 5. 开启远程缓存：monorepo CI 没有远程缓存会比多仓还慢，远程缓存不是可选项。
@@ -43,12 +43,11 @@ source_license: MIT
 
 ## 指令
 
-工作区分析脚本（探测工具类型 / 工作区路径 / 内部依赖图）：
+工作区原生盘点（本条不分发分析脚本）：先读 package.json、锁文件、pnpm-workspace.yaml、turbo.json/nx.json/lerna.json，记录工具及项目锁定版本。用仓库已安装的包管理器列工作区，例如 `pnpm ls --depth -1 -r --json`；没有 pnpm 时按工作区 glob 解析各 package.json，不能为盘点自动安装工具。
 
-```bash
-python3 scripts/monorepo_analyzer.py /path/to/monorepo
-python3 scripts/monorepo_analyzer.py /path/to/monorepo --json
-```
+生成 `包名 | 相对路径 | dependencies | devDependencies | peerDependencies | scripts` 表，以包名与工作区清单求交构建内部有向边。对相同名字、无目标的 workspace 引用、循环、动态生成包单列问题。由改动包沿反向依赖遍历得到受影响包；用项目原生 dry-run/graph 结果交叉核对，再运行批准的构建测试。输出 dep-graph.md 和影响清单，列明基线 commit 与未解析项。
+
+
 
 Turborepo —— `turbo.json` 关键管线字段：`dependsOn: ["^build"]`（拓扑序先建依赖）、`outputs`（缓存产物，如 `.next/**`、`dist/**`）、`cache`、`dev` 用 `cache:false` + `persistent:true`。常用命令：
 

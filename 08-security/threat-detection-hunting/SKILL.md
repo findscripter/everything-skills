@@ -8,7 +8,7 @@ tags: [安全, ops, 威胁狩猎, threat-hunting, 异常检测, ioc, mitre-attac
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [threat_signal_analyzer.py, SIEM, EDR, Sysmon, MISP/OpenCTI, Bash/cron]
+tools: [SIEM, EDR, Sysmon, MISP/OpenCTI, spreadsheet]
 requires: []
 related: [security-incident-response, yara-rule-authoring, wireshark-traffic-analysis, shodan-reconnaissance]
 combines_with: [security-incident-response, yara-rule-authoring, wireshark-traffic-analysis]
@@ -38,7 +38,7 @@ source_license: MIT
 
 ## 步骤
 
-核心工具 `threat_signal_analyzer.py` 有三种模式：`hunt`（假设评分）、`ioc`（扫描清单生成）、`anomaly`（统计检测）。退出码：0=无高优先级发现；1=检出中优先级信号；2=确认高优先级发现（可用于自动升级）。
+本包采用下方三张可复算工作表完成 hunt / IOC / anomaly；不提供原项目的分析器或自动告警退出码。统计异常只形成调查线索，不能自动确认威胁或触发外部通知。
 
 1. 提出可测试假设：聚焦 1–2 个 ATT&CK 技术，先按本环境收敛范围。
 2. 假设评分：优先级 = 行为体相关性×3 + 管控缺口×2 + 数据可用性×1。评分 ≥7 升级为完整狩猎。
@@ -49,26 +49,15 @@ source_license: MIT
 
 ## 指令
 
-```bash
-# hunt 模式：对假设按 MITRE ATT&CK 覆盖评分
-python3 scripts/threat_signal_analyzer.py --mode hunt \
-  --hypothesis "Lateral movement via PtH using compromised service account" \
-  --actor-relevance 3 --control-gap 2 --data-availability 2 --json
+### 三种分析的输入、算法与输出
 
-# ioc 模式：从 IOC 源文件生成扫描目标
-python3 scripts/threat_signal_analyzer.py --mode ioc --ioc-file iocs.json --json
+- **hunt.csv**：`hypothesis,technique_id,actor_relevance,control_gap,data_availability,evidence,owner`。三项评分先约定为 0–3，缺项标 unknown；`priority=3×actor_relevance+2×control_gap+data_availability`，≥7 排入完整狩猎队列。分数衡量调查优先级，不证明存在攻击。
+- **ioc.csv**：每项 `type,value,last_seen_utc,source,confidence`，type 为 ip/domain/hash/url/mutex。固定本次 `as_of_utc`，age=(as_of−last_seen)天，按下述阈值标 current/stale；缺时间或未来时间标 unknown，不得假设新鲜。按(type,value)去重，冲突时间保留来源供复核。输出仅包含 current 的 `scan-targets.csv`，同时保留 stale/unknown 审计表；这一步不扫描网络。
+- **anomalies.csv**：输入按实体、动作、相同时段聚合的至少14天历史 `timestamp,entity,action,volume` 与当前窗口。冻结历史均值 μ 和样本标准差 s；`z=(volume−μ)/s`。s=0 时，当前值等于μ记无偏离，否则记“常量基线变化，人工调查”，不能除零。样本不足、负计数、无效时间或缺数单列失败。
+- 对计数突增，z≥3 为高优先级线索、2≤z<3 为观察；检测骤降时另报告 z≤−3，阈值策略预先固定。输出每实体原值、基线样本数、μ、s、z、级别和证据路径，避免跨实体混用基线。
+- **验证与交付**：用历史回放核查已知正常峰值，再以独立的身份/进程/网络三类遥测交叉验证；只有调查确认的恶意行为才进入事件响应。保存筛选条件、查询文本、时间范围与缺失遥测；发布SIEM规则或发送告警需任务授权。
 
-# anomaly 模式：检测遥测事件的统计离群点
-python3 scripts/threat_signal_analyzer.py --mode anomaly \
-  --events-file telemetry.json --baseline-mean 100 --baseline-std 25 --json
-
-# 列出支持的所有 MITRE ATT&CK 技术
-python3 scripts/threat_signal_analyzer.py --list-techniques
-```
-
-IOC 文件格式：`{"ips": ["1.2.3.4"], "domains": ["malicious.example.com"], "hashes": ["abc123..."]}`
-
-遥测事件文件格式（数组）：`[{"timestamp":"2024-01-15T14:32:00Z","entity":"host-01","action":"dns_query","volume":450}]`
+例：μ=100、s=25、当前volume=450，z=14，是高优先级偏离，仍不能写成“已失陷”。
 
 IOC 类型与时效阈值（超期标 stale，排除扫描）：IP 30 天（防火墙/NetFlow/代理日志，T1071/T1105）；域名 30 天（DNS/代理日志，T1568/T1583）；文件哈希 90 天（EDR 文件创建/AV，T1105/T1027）；URL 14 天（代理/浏览历史，T1566.002）；互斥体名 180 天（EDR 运行时，T1055）。
 
@@ -78,29 +67,9 @@ IOC 类型与时效阈值（超期标 stale，排除扫描）：IP 30 天（防�
 
 ## 示例
 
-快速狩猎（30 分钟，应对新情报/CVE）：
-```bash
-# 1. 假设评分
-python3 scripts/threat_signal_analyzer.py --mode hunt \
-  --hypothesis "Exploitation of CVE-YYYY-NNNNN in Apache" \
-  --actor-relevance 2 --control-gap 3 --data-availability 2 --json
-# 2. 构建 IOC 扫描清单
-echo '{"ips":["1.2.3.4"],"domains":["malicious.tld"],"hashes":[]}' > iocs.json
-python3 scripts/threat_signal_analyzer.py --mode ioc --ioc-file iocs.json --json
-# 3. 近 24h Web 遥测异常
-python3 scripts/threat_signal_analyzer.py --mode anomaly \
-  --events-file web_events_24h.json --baseline-mean 80 --baseline-std 20 --json
-```
-决策：hunt 优先级 ≥7 或任一 IOC 命中 → 升级为完整狩猎。
+快速狩猎（30 分钟）：固定范围与时间窗 → 在 hunt 表记录相关性2/缺口3/数据2，得分14 → 筛选有最近观察时间的 IOC → 用对应实体的历史基线计算近24小时异常 → 将命中日志与进程/身份上下文交叉验证。输出调查队列及无数据项，不生成虚构命中。
 
-持续监控（自动化，6 小时一次，退出码 2 自动告警）：
-```bash
-python3 scripts/threat_signal_analyzer.py --mode anomaly \
-  --events-file /var/log/telemetry/events_6h.json \
-  --baseline-mean "${BASELINE_MEAN}" --baseline-std "${BASELINE_STD}" \
-  --json > /var/log/threat-detection/$(date +%Y%m%d_%H%M%S).json
-if [ $? -eq 2 ]; then send_alert "Hard anomaly detected — threat_signal_analyzer"; fi
-```
+持续监控：由已授权的SIEM定时运行已审查询，每6小时保存结果和数据完整性状态。异常级别与通知动作分离；定时任务、目录权限、通知渠道与去重/抑制策略均须在目标环境验证，本条不附带 `send_alert` 函数。
 
 完整狩猎（多日）：Day1 复盘情报+映射近 30 天告警找覆盖缺口、评分 Top5 假设；Day2 拉近 14 天 SIEM 遥测跑基线异常+刷新 IOC 扫描+查狩猎 playbook；Day3 三角验证、升级 incident-response、沉淀检测规则、回报误报 IOC。
 

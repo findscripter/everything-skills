@@ -16,6 +16,10 @@ license: MIT
 source: sickn33/agentic-awesome-skills
 source_license: MIT
 ---
+## 随包检查器
+
+`scripts/i18n_checker.py` 已随包，Python 3.10+ 标准库；来源和本地修复见 [RESOURCES.md](RESOURCES.md)。从目标项目外调用时使用脚本绝对路径与项目绝对路径。仅扫描文件，不安装依赖或调用服务。
+
 ## 何时使用
 
 需要让应用支持多语言、多地区展示，且要系统化处理文案、日期、数字、布局方向时使用。典型场景：
@@ -51,7 +55,7 @@ source_license: MIT
 python scripts/i18n_checker.py <project_path>
 ```
 
-脚本会识别正例 i18n 用法（`t('key')`、`useTranslation`、`$t(`、`gettext(`、`useTranslations`、`FormattedMessage` 等），扫描 `locales/`、`translations/`、`lang/`、`i18n/`、`messages/` 下的 `*.json` 及 gettext `*.po`，并跨语言对比键的完整性。退出码：0＝通过，1＝发现关键问题。
+硬编码文案检测是启发式正则，仅覆盖所列英文形态，需人工复核动态键、复数、占位符和其他语言；不能称为全量语义校验。脚本会识别正例 i18n 用法（`t('key')`、`useTranslation`、`$t(`、`gettext(`、`useTranslations`、`FormattedMessage` 等），扫描 `locales/`、`translations/`、`lang/`、`i18n/`、`messages/` 下的 `*.json` 中的 JSON。支持 `locales/en/common.json` 与 `messages/en.json` 布局；优先以 en 作基准，否则取排序第一种语言并打印基准。每个应用的 locales/messages 根目录单独比较，不跨应用以语言/namespace覆盖数据；同一根中重复语言/namespace明示失败。JSON 解析失败、缺 namespace/键、无 locale 或扫描超过 50 个代码文件均不会静默通过。gettext `.po` 需另用 gettext 感知的工具检查，检测器会标记未检查。退出码：0＝已检查范围未发现关键问题，1＝关键问题或检查不完整。
 
 ## 示例
 

@@ -1,5 +1,7 @@
 # Path A — nf-core/rnaseq
 
+Modified by Everything Skills: unique illustrative FASTQ paths and bounded smoke-test claims.
+
 `nf-core/rnaseq` is the field-standard, community-audited pipeline for the reads → counts stage. It chains FastQC → trimming (Trim Galore or fastp) → optional contaminant/rRNA removal → alignment + quantification (STAR+Salmon, STAR+RSEM, or HISAT2) → tximport gene/transcript count merging → extensive QC → MultiQC, with reviewed defaults and per-process containers.
 
 This file covers *how to run it and what comes out*. For the Nextflow engine itself — profiles, executors, containers (Docker/Singularity/Conda/Wave), HPC/cloud, `-resume` caching, offline/`nf-core pipelines download` — use the **`nextflow`** skill. Don't duplicate that here.
@@ -15,7 +17,7 @@ sample,fastq_1,fastq_2,strandedness
 CONTROL_REP1,/data/ctrl1_R1.fastq.gz,/data/ctrl1_R2.fastq.gz,auto
 CONTROL_REP2,/data/ctrl2_R1.fastq.gz,/data/ctrl2_R2.fastq.gz,auto
 TREATED_REP1,/data/trt1_R1.fastq.gz,/data/trt1_R2.fastq.gz,auto
-TREATED_REP2,/data/trt1_R1.fastq.gz,,auto
+TREATED_REP2,/data/trt2_R1.fastq.gz,/data/trt2_R2.fastq.gz,auto
 ```
 
 - **sample** — sample ID. Rows that share a `sample` value are treated as the same sample sequenced over multiple lanes and are merged.
@@ -40,7 +42,7 @@ Set with `--aligner` (genome alignment) or `--pseudo_aligner` (lightweight). Def
 ## Running
 
 ```bash
-# Smoke-test first (tiny bundled data; proves the environment works)
+# Smoke-test the tiny test dataset/container branch; production data permissions and references still require their own checks
 nextflow run nf-core/rnaseq -r 3.26.0 -profile test,docker --outdir test_results
 
 # Real run with an iGenomes reference key

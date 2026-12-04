@@ -8,7 +8,7 @@ tags: [安全, ops, 云安全, cspm, iam, s3, 安全组, iac, terraform, aws, az
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [cloud_posture_check.py, aws-cli, jq, terraform]
+tools: [Read, Write, aws-cli, jq, terraform]
 requires: []
 related: [aws-penetration-testing, cloud-penetration-testing, k8s-security-policies, container-security-hardening]
 combines_with: [aws-penetration-testing, k8s-security-policies, terraform-specialist]
@@ -19,7 +19,7 @@ source_license: MIT
 名称：cloud-misconfig-auditor
 领域：安全 / ops
 
-云安全态势管理（CSPM）技能：系统性检查云配置错误，覆盖 IAM 提权路径、存储公开暴露、网络过度放行和基础设施即代码（IaC）安全。核心工具为 `cloud_posture_check.py`，支持 `iam` / `s3` / `sg` 三类检查，并对每个发现给出严重级别、MITRE ATT&CK 映射与最小权限整改建议。
+云安全态势管理（CSPM）技能：系统性检查云配置错误，覆盖 IAM 提权路径、存储公开暴露、网络过度放行和基础设施即代码（IaC）安全。本条以用户提供的只读配置导出为输入，按 IAM、S3、网络三张核对表生成有证据的发现；不包含自动 CSPM 扫描器。
 
 ## 何时使用
 
@@ -38,44 +38,18 @@ source_license: MIT
 
 ## 步骤
 
-1. 采集配置：用云 CLI 导出待审资源（IAM 策略文档、S3 ACL+公开访问阻断、安全组规则）为 JSON。
-2. 跑检查：用 `cloud_posture_check.py` 对每份配置执行对应 `--check`，输出 `--json`。
-3. 按退出码决策：0=无高危，1=高危（24 小时内整改），2=严重（立即整改，若已被利用升级到应急响应）。
-4. 套用严重级别修饰：互联网直连资源加 `--severity-modifier internet-facing`；承载 PCI/HIPAA/GDPR 等受监管数据加 `--severity-modifier regulated-data`（均将发现升一级）。
-5. 整改：对每条高危/严重发现，按工具给出的 `least_privilege_suggestion` 收敛权限；先记录业务理由再删权限，避免被悄悄加回。
-6. 上线门禁：把检查接入 CI/CD，退出码 2 即阻断部署。
+1. 冻结范围：记录账户/区域、导出时间、目标资源 ID 与授权，只读取批准的配置，不修改云状态。优先使用用户已导出的 JSON。
+2. 建证据表：`资源ID | 配置来源/时间 | JSON路径 | 观察值 | 关联策略/条件 | 风险线索 | 缺证 | 建议 | 验证状态`。缺少配置或导出失败应标“未审”，不能视为安全。
+3. IAM：对同一主体关联的身份策略、资源策略、权限边界、会话策略、SCP 和信任策略一起评估。检查 Allow/显式 Deny、Action/NotAction、Resource/NotResource、Condition 和可传递角色的权限；下表组合仅是待验证线索，不是已确认可利用性。
+4. S3：同时记录 ACL、桶策略、账户/桶级 Block Public Access、对象所有权及加密配置，核对实际适用的最严格公开访问限制；缺字段不等于 false，不能从一个 JSON 片段判断有效暴露。
+5. 网络：逐条审阅 IPv4/IPv6、协议、端口区间与安全组引用；区间覆盖危险端口和全协议都需列出。还需核对路由、子网、公网地址、NACL/防火墙，安全组规则本身不证明互联网可达。
+6. 分级：用下表作初筛，记录资产与数据上下文后由负责人确认。输出 findings.json 或 Markdown，并附修复差异与业务影响。对待证高影响项阻止“已安全”结论；修复动作另按授权执行。
 
 ## 指令
 
-工具三类检查可自动识别配置结构，也可显式 `--check`：
+输入可分为 policy.json、bucket_config.json、sg.json；这些是目标项目的数据，不是随包样例。输出不得包含凭据值。每条发现至少有一处配置定位、影响主体、必要条件、最小权限建议和复验步骤。需要 CI 门禁时，将已审查规则实现为项目测试并加入允许/拒绝/缺配置负例；本人工流程没有可供 CI 消费的退出码。
 
-```bash
-# IAM 策略提权路径分析
-python3 scripts/cloud_posture_check.py policy.json --check iam --json
-
-# S3 桶公开访问评估
-python3 scripts/cloud_posture_check.py bucket_config.json --check s3 --json
-
-# 安全组开放高危端口检查
-python3 scripts/cloud_posture_check.py sg.json --check sg --json
-
-# 全量检查 + 互联网直连升级
-python3 scripts/cloud_posture_check.py config.json --check all \
-  --provider aws --severity-modifier internet-facing --json
-
-# 受监管数据上下文（所有发现升一级）
-python3 scripts/cloud_posture_check.py config.json --check all \
-  --severity-modifier regulated-data --json
-
-# 从 AWS CLI 管道传入 IAM 策略
-aws iam get-policy-version --policy-arn arn:aws:iam::123456789012:policy/MyPolicy \
-  --version-id v1 | jq '.PolicyVersion.Document' | \
-  python3 scripts/cloud_posture_check.py - --check iam --json
-```
-
-退出码语义：0=无高危/严重，无需动作；1=高危，24 小时内整改；2=严重，立即整改并视情升级应急响应。
-
-关键 IAM 提权组合（单个动作不危险，组合即提权，必须分析整条 Statement 而非单动作）：
+关键 IAM 提权组合（需跨 Statement 和策略验证有效权限、角色信任、资源范围与条件）：
 
 | 提权模式 | 严重级 | 关键动作组合 | MITRE |
 |---|---|---|---|
@@ -88,15 +62,15 @@ aws iam get-policy-version --policy-arn arn:aws:iam::123456789012:policy/MyPolic
 | 凭证窃取 | 高 | iam:CreateAccessKey + iam:ListUsers | T1098.001 |
 | 服务级通配符 | 高 | iam:* / s3:* / ec2:* | T1078.004 |
 
-IAM 严重级要点：`Action=* 且 Resource=*` 全管理员通配 = 严重；`Principal:'*'` 公开主体 = 严重；提权双动作组合 = 严重；数据外泄类（`s3:GetObject`、`secretsmanager:GetSecretValue` 作用于 `*`）= 高。
+IAM初筛：广泛Allow、公开主体、敏感读取与可修改权限的动作应优先复核；表中严重级只表达潜在影响，最终结论须核对显式Deny、资源范围、条件、权限边界和完整调用链。
 
-S3 检查矩阵：`public-read-write` ACL 或桶策略 `"Principal":"*"`+Allow = 严重；`public-read`/`authenticated-read`、四项公开访问阻断任一缺失/为 false、无默认加密 = 高；非标准 SSE 算法 = 中。
+S3初筛：公开ACL、公开Allow策略、未启用公开访问阻断或加密配置异常均需复核；先检查配置完整性、有效BPA/条件和对象所有权，再判断实际公开读写与数据敏感程度。缺字段记未知，不能直接当false；公开策略也可能被更严格的阻断设置限制。
 
 安全组：入站对互联网 CIDR（`0.0.0.0/0`、`::/0`）开放 —— 22(SSH)/3389(RDP)/全端口 = 严重；1433/3306/5432/27017/6379/9200 等数据库端口 = 高，应仅允许应用层 SG 并下沉私有子网。
 
 ## 示例
 
-S3 推荐基线配置（账户级与桶级公开访问阻断四项必须同时启用，否则桶级可覆盖账户级）：
+S3 推荐基线配置（账户级与桶级公开访问阻断配置需同时核对；有效限制取适用层级中更严格的组合）：
 
 ```json
 {
@@ -143,28 +117,20 @@ resource "aws_iam_policy" "good_policy" {
 }
 ```
 
-CI/CD 部署门禁（terraform apply 前校验，严重发现阻断）：
-
-```bash
-terraform show -json plan.json | \
-  jq '[.resource_changes[].change.after | select(. != null)]' > resources.json
-python3 scripts/cloud_posture_check.py resources.json --check all --json
-if [ $? -eq 2 ]; then
-  echo "发现严重云安全问题 —— 阻断部署"
-  exit 1
-fi
-```
+IaC 评审：把 plan 中每个资源的类型、地址、before/after 和 unknown 标志保留下来再按上表审阅，不把所有 `change.after` 混成匿名数组。未知值保持待验证；静态 IaC 通过仍需在部署后核对实际配置与可达性。
 
 ## 注意事项
 
-- 必须分析完整 Statement，不要只看单个动作：`iam:PassRole` 单独不算严重，配上 `lambda:CreateFunction` 即确证提权路径。
-- 公开访问阻断要账户级 + 桶级双管齐下：桶级设置可覆盖账户级，仅启账户级不够。
-- 公开/互联网直连资源（DMZ、负载均衡、API 网关）务必加 `--severity-modifier internet-facing`，其高危等同严重，不可省略。
+- IAM 动作组合只能提出提权假设；必须核对整条有效权限链，不能仅凭两个动作就声称已确证。
+- 公开访问阻断同时核对账户级与桶级；桶级较宽设置不会覆盖更严格的账户级限制。
+- 公开/互联网直连资源（DMZ、负载均衡、API 网关）在证据表标记互联网暴露上下文，并由负责人复核优先级。
 - 不要只查管理员策略：提权链常源自看似无害的非管理员策略组合，生产身份上挂的所有策略都要查。
 - 整改先做根因分析：不理解为何授权就删，会被重新加回；先记录业务理由再删。
 - 服务账号易在开发期过度授权且上线未收敛，需用 AWS Access Analyzer 等核对实际使用权限并裁剪。
-- 受监管数据工作负载（PHI、持卡人数据）务必加 `--severity-modifier regulated-data`。
-- 完整 CSPM 检查清单见 `references/cspm-checks.md`；检测脚本见 `scripts/cloud_posture_check.py`。
+- 受监管数据工作负载（PHI、持卡人数据）在证据表标记数据类型与适用义务，交合规负责人确认。
+- 本条三张核对表只覆盖所列范围；云组织、密钥管理、日志、容器和备份等控制须在范围清单另列，不将局部审阅称为完整 CSPM 通过。
+
+官方规则依据：[AWS IAM策略评估](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)、[S3公开访问阻断](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html)；按实际评审日期重新核对。
 
 ## 互见
 

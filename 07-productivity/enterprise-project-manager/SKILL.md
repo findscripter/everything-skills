@@ -24,27 +24,13 @@ source_license: MIT
 
 ## 步骤
 
-采用**三层分析法**，每层对应一个脚本（输入为组合数据 JSON）。
+采用三层分析表，不依赖未随包脚本。输入是组合内每个项目的里程碑、预算/实际、范围验收、质量检查、风险台账和团队可用工时，固定统计日期、币种与评分量规；只读取已授权导出。
 
-**第一层 · 组合健康评分** — `project_health_dashboard.py`
-```bash
-python3 scripts/project_health_dashboard.py current_portfolio.json
-```
-加权维度：进度 25% / 预算 25% / 范围 20% / 质量 20% / 风险敞口 10%。
-RAG 判定：🟢 综合分 >80 且各维度 >60；🟡 综合分 60-80 或任一维度 40-60；🔴 综合分 <60 或任一维度 <40。
+**第一层 · 组合健康**：进度25%/预算25%/范围20%/质量20%/风险敞口10%。先由各项目owner按统一、带证据的0–100量规填写各维度；缺值不计算总分。综合分为加权和，先判红（<60或任一维度<40），再判绿（>80且各维度>60），其余黄。输出各维分、总分、RAG及源证据，不用平均掩盖单维红线。
 
-**第二层 · 风险矩阵与应对** — `risk_matrix_analyzer.py`
-```bash
-python3 scripts/risk_matrix_analyzer.py current_portfolio.json
-```
-流程：概率(1-5) × 影响(1-5) × 类别权重（技术 1.2 / 资源 1.1 / 财务 1.4 / 进度 1.0），再算 EMV。
-应对策略按风险分阈值：规避 >18 / 缓解 12-18 / 转移 8-12 / 接受 <8。
+**第二层 · 风险**：每项分别记录概率等级1–5、影响等级1–5、类别、事件概率0–1、货币损失及缓解成本。风险分=等级乘积×类别权重（技术1.2/资源1.1/财务1.4/进度1.0）；>18规避，12–18缓解，8≤分<12转移，<8接受。EMV单独按下面公式计算，等级分不能代替概率。
 
-**第三层 · 资源产能优化** — `resource_capacity_planner.py`
-```bash
-python3 scripts/resource_capacity_planner.py current_portfolio.json
-```
-目标利用率 70-85%（可持续）；识别关键路径瓶颈；做 what-if 重分配场景。
+**第三层 · 产能**：逐团队/角色列工作日×人数×每天可用工时，扣请假/固定运营后得到可用工时；利用率=已分配工时/可用工时。零产能却有工作为阻断；技能和项目依赖不匹配不能靠全公司平均抵消。列70–85%目标区间、瓶颈和每个重分配场景的前后利用率/里程碑影响。
 
 **周度健康复盘的硬性闸门（务必遵守）**：
 - 任一项目综合分 <60 或关键字段缺失 → **停**，先修复数据完整性。
@@ -53,57 +39,25 @@ python3 scripts/resource_capacity_planner.py current_portfolio.json
 
 ## 指令
 
-**EMV 与风险调整预算**
-```python
-def calculate_emv(risks):
-    category_weights = {"Technical": 1.2, "Resource": 1.1, "Financial": 1.4, "Schedule": 1.0}
-    total_emv = 0
-    for risk in risks:
-        risk["score"] = risk["probability"] * risk["impact"] * category_weights[risk["category"]]
-        total_emv += risk["probability"] * risk["financial_impact"]
-    return total_emv
+**EMV 与预算**：`单项EMV=事件概率(0–1)×货币损失`，组合EMV为各项之和；缓解后重新估计概率与损失，另加缓解成本，避免与原EMV重复计入。概率未知时给区间，禁止用1–5概率等级直接乘金额。风险调整预算=基准预算+经批准的应急储备+缓解成本，并说明相关风险与储备口径。
 
-def risk_adjusted_budget(base_budget, portfolio_risk_score, risk_tolerance_factor):
-    return base_budget * (1 + portfolio_risk_score * risk_tolerance_factor)
-```
+**优先级**：WSJF=(用户价值+时间紧迫性+风险降低)/工作量；RICE=reach×impact×confidence(0–1)/人月；ICE=(impact+confidence+ease)/3（各项须同量纲）。分母须>0，缺项不排名。保留指标与输入表，依赖优先于单纯分数。
 
-**优先级模型（按场景选用，勿混用）**
-```python
-def wsjf(user_value, time_criticality, risk_reduction, job_size):
-    return (user_value + time_criticality + risk_reduction) / job_size   # 资源受限敏捷组合、可量化延迟成本
+**三点估算与模拟**：输入每个任务乐观o、最可能m、悲观p，要求0≤o≤m≤p；PERT期望=(o+4m+p)/6，标准差近似=(p−o)/6，这本身不是蒙特卡洛。需要模拟时在团队已有表格/统计工具中为每次迭代从事先声明的分布抽样，按依赖图计算关键路径工期（并行取max，串行求和），固定随机种子与次数，输出P50/P80/P95及收敛检查；相关性须有依据，不能默认为独立。没有模拟环境时只交三点情景，不声称已跑蒙特卡洛。
 
-def rice(reach, impact, confidence_pct, effort_pm):
-    return (reach * impact * (confidence_pct / 100)) / effort_pm          # 面向客户、reach 可量化
-
-def ice(impact, confidence, ease):
-    return (impact + confidence + ease) / 3                               # 头脑风暴/快速排序
-```
-选型决策：资源受限+敏捷+延迟成本可量化→WSJF；面向客户+有 reach 指标→RICE；需快速排序/构思阶段→ICE；多方诉求冲突→MoSCoW；跨不可通约维度的复杂权衡→MCDA。
-
-**蒙特卡洛三点估算 + 组合风险相关性**
-```python
-def three_point_estimate(o, m, p):
-    return (o + 4*m + p) / 6, (p - o) / 6          # 期望, 标准差
-
-import math
-def portfolio_risk(individual_risks, correlations):
-    sum_sq = sum(r**2 for r in individual_risks)
-    sum_corr = sum(2*c*individual_risks[i]*individual_risks[j] for i, j, c in correlations)
-    return math.sqrt(sum_sq + sum_corr)
-```
-风险偏好与应急储备：保守(分 0-8) 25-30% / 适中(分 8-15) 15-20% / 激进(分 15+) 10-15%。
+**交付**：保存 portfolio-review.md、项目分数表、risk-register.csv、capacity-scenarios.csv；每条建议附负责人、成本、期限和复核指标。报告前对输入缺失与高风险闸门逐项结案。
 
 ## 示例
 
 周度组合健康复盘：
-1. 跑 `project_health_dashboard.py` → 项目 A 综合分 58（🔴）且预算维度缺失 → 触发闸门，停，补数据后重跑。
-2. 跑 `risk_matrix_analyzer.py` → 某集成风险分 20 >18 → 停，升级发起人，定规避方案。
-3. 跑 `resource_capacity_planner.py` → 后端团队利用率 94% → 标记重分配。
+1. 计算健康表 → 项目 A 综合分 58（🔴）且预算维度缺失 → 触发闸门，停，补数据后重跑。
+2. 计算风险表 → 某集成风险分 20 >18 → 停，升级发起人，定规避方案。
+3. 计算产能表 → 后端团队利用率 94% → 标记重分配。
 4. 汇总为高管报告：RAG 仪表盘 + 财务表现 vs 战略目标 + 风险热力图 + 含 ROI 的前瞻建议。
 
 ## 注意事项
 
-- **三脚本输出互补**，需综合而非孤立解读；高管报告要落到「关键问题 + 可执行建议」。
+- **三张表输出互补**，需综合而非孤立解读；高管报告要落到「关键问题 + 可执行建议」。
 - 类别权重、RAG 阈值、应对阈值是源约束，**勿随意改动**，否则失去可比性。
 - 组合 KPI 参考线：准时交付 >80%、预算偏差 <5%、质量分 >85、风险覆盖 >90%、利用率 75-85%；高风险问题解决 <7 天、中风险 <30 天。
 - 交接：向 Scrum Master 传战略优先级/资源/需关注风险；向 Product Owner 传 ROI/市场优先级；接收高管团队的目标变更与风险偏好调整。
@@ -111,8 +65,9 @@ def portfolio_risk(individual_risks, correlations):
 
 ## 互见
 
-- `assets/project_charter_template.md`（12 段项目章程）、`executive_report_template.md`（董事会级报告）、`raci_matrix_template.md`（RACI + 升级路径）、`sample_project_data.json`（示例组合数据）。
-- `references/portfolio-prioritization-models.md`、`risk-management-framework.md`、`portfolio-kpis.md`。
+- 项目章程模板：目标、范围/不做项、成功指标、发起人、owner、干系人、里程碑、预算、资源、依赖、风险、审批记录。
+- 高管报告模板：结论、RAG、变化、预算/实际、top风险、产能瓶颈、待决事项、负责人/期限。RACI表：活动、Responsible、唯一Accountable、Consulted、Informed、升级条件。
+- 优先级、风险和KPI规则已在正文，不依赖外部模板或样例文件。
 
 ---
 本条采编自 alirezarezvani/claude-skills（MIT 许可证）。

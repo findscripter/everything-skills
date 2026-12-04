@@ -22,7 +22,7 @@ source_license: MIT
 
 - 文档中的资源相对路径指**本技能目录**；执行时保持目标项目所需的工作目录，用资源的绝对路径调用。项目输入/输出也使用绝对路径，不能把技能库误当成被操作的项目。
 - 环境依赖：Python 3 (standard library)。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
-- 上游脚本在本仓仅做静态核对；使用前审查实际参数、输出位置及外部调用，按用户已授权范围运行。
+- 本次对正文调用契约及本地合成输入做了隔离核对；具体已验证分支与未完成外部验收见资源说明。使用前仍须核对目标输入、依赖与写入路径，不能把本地fixture通过当真实项目成功。
 
 ## 何时使用
 
@@ -50,7 +50,7 @@ source_license: MIT
 
 ## 指令
 
-仓库扫描（脚本随源技能提供，模式见下）：
+仓库扫描（随包脚本，路径相对本技能目录；实际用绝对路径调用）：
 
 ```bash
 # 扫描仓库的疑似密钥泄露
@@ -59,6 +59,7 @@ python3 scripts/env_auditor.py /path/to/repo
 # 给 CI 用的 JSON 输出
 python3 scripts/env_auditor.py /path/to/repo --json
 # 可选：--max-file-size-kb 512 跳过超大文件
+# 退出码：0未检出，1有发现；报告只含位置/模式，匹配源码行整体脱敏
 ```
 
 核心检测模式（按严重级，源技能内置）：
@@ -67,18 +68,24 @@ python3 scripts/env_auditor.py /path/to/repo --json
 - high：`xox[baprs]-…`（Slack）、`-----BEGIN … PRIVATE KEY-----`、`(secret|token|password|api_key) = '…'` 通用赋值
 - medium：`eyJ….….…`（JWT 样式）
 
-启动期/CI 必填变量校验（Bash 节选，完整脚本在 `references/validation-detection-rotation.md`）：
+启动期/CI 必填变量校验（独立Bash示例；参考文档作背景，以下是可运行入口）：
 
 ```bash
 set -euo pipefail
+MISSING=()
+WARNINGS=()
 ALWAYS_REQUIRED=(APP_SECRET APP_URL DATABASE_URL AUTH_JWT_SECRET AUTH_REFRESH_SECRET)
 for var in "${ALWAYS_REQUIRED[@]}"; do
-  [ -z "${!var:-}" ] && MISSING+=("$var")
+  if [ -z "${!var:-}" ]; then MISSING+=("$var"); fi
 done
 # 长度/格式约束示例：AUTH_JWT_SECRET 必须 ≥32 字符
 [ -n "${AUTH_JWT_SECRET:-}" ] && [ ${#AUTH_JWT_SECRET} -lt 32 ] && \
   WARNINGS+=("AUTH_JWT_SECRET 短于 32 字符——不安全")
-[ ${#MISSING[@]} -gt 0 ] && exit 1   # 缺必填变量直接失败
+if [ ${#MISSING[@]} -gt 0 ]; then
+  printf 'Missing required variables: %s\n' "${MISSING[*]}" >&2
+  exit 1
+fi
+exit 0
 ```
 
 预提交门禁（团队推荐 gitleaks）：
@@ -102,19 +109,11 @@ gitleaks detect --source . --report-path gitleaks-report.json   # 基线扫描
 
 应急轮换（确认泄露后）：
 
-1. 立即在服务商侧吊销被泄露凭据（AWS IAM 删 key / Stripe Roll key / GitHub PAT Revoke / `ALTER USER app_user PASSWORD '…'`）。
-2. 生成并向所有消费方（应用、服务、流水线）并行部署新凭据，逐个验证可认证，**全部健康后再吊销旧凭据**。
-3. 审计暴露窗口内的访问日志，排查异常使用。
-4. 扫 git 历史 / CI 日志 / 制品仓库是否仍含泄露值。
-5. 从历史清除（**会重写历史，先与团队协调**）：
-
-```bash
-git filter-repo --replace-text <(echo "LEAKED_VALUE==>REDACTED")
-git push origin --force --all                 # 需团队协调 + 强推权限
-git log --all -p | grep "LEAKED_VALUE" | wc -l  # 应为 0
-```
-
-6. 归档事故报告（范围、时间线、修复步骤），并收紧检测控制防复发。
+1. 活跃泄露/疑似滥用时，立即在服务商侧吊销或禁用旧凭据并处理可用性影响；无泄露的计划轮换才采用“新凭据部署验证后吊销旧值”。两种时序不得混写。
+2. 记录凭据ID/版本、消费方全集和暴露窗口，使用服务商控制台或受控秘密管理器更新，避免命令参数/日志出现值。
+3. 逐消费方验证新凭据权限与健康、旧凭据拒绝；检查暴露窗口审计日志。仅在授权范围运行，不向公共搜索服务查询秘密值。
+4. 用脱敏扫描器检查Git历史、CI日志和制品。需要重写历史时先备份并在隔离副本演练，明确受影响refs与协作计划；不能笼统force-push所有分支。
+5. 归档脱敏事故报告并补门禁；即使历史清理通过，已下载副本仍可能存在，不能代替凭据吊销。
 
 生产密钥源选型：单云用云原生 Secret Manager（AWS Secrets Manager / Azure Key Vault / GCP Secret Manager，IAM 集成、可自动轮换）；多云/混合用 HashiCorp Vault（统一 API + 动态短期凭据）；K8s 重度用 External Secrets Operator 或 CSI Driver 注入。
 

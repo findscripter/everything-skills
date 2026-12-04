@@ -73,6 +73,10 @@ def fetch_detail_csv(url: str = DEFAULT_DETAIL_URL) -> list[dict]:
     # Sort by date ascending
     rows.sort(key=lambda r: r["Date"])
 
+    if not rows:
+        print("NO VALID DATA")
+        return []
+
     print(f"OK ({len(rows)} rows, {rows[0]['Date']} to {rows[-1]['Date']})")
     return rows
 

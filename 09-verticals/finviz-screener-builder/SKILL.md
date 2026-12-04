@@ -18,7 +18,7 @@ source_license: MIT
 ---
 ## 何时使用
 
-当用户用自然语言描述选股条件、希望在 FinViz 上筛选时使用。把口语需求（如「高配当成长小型股」「超卖大盘高 ROE」「AI 云主题中盘以上」）翻译成 FinViz 过滤代码，拼出筛选器 URL 并在浏览器打开。公开版无需 API Key；若环境变量 `$FINVIZ_API_KEY` 存在则自动启用 FINVIZ Elite。
+当用户用自然语言描述选股条件、希望在 FinViz 上筛选时使用。把口语需求（如「高配当成长小型股」「超卖大盘高 ROE」「AI 云主题中盘以上」）翻译成 FinViz 过滤代码，拼出筛选器 URL 并在浏览器打开。默认公共版无需API Key；只有显式 `--elite` 才生成Elite链接，不读取环境凭据。
 
 不该用的边界：
 - 单只个股的深度基本面分析 → 用对应个股分析技能。
@@ -69,20 +69,22 @@ cat references/finviz_screener_filters.md
 
 ### 3. 执行前确认
 
-执行前用表格列出已选过滤项、视图（如 Overview `v=111`）和模式（Public/Elite 自动判定），让用户确认或调整。
+执行前用表格列出已选过滤项、视图（如 Overview `v=111`）和模式（默认Public，Elite须显式选择），让用户确认或调整。
 
 ### 4. 执行脚本
+
+脚本和过滤参考已随包，固定来源见[RESOURCES.md](RESOURCES.md)。路径相对本技能目录；先用绝对路径调用 `--url-only` 查看结果。省略该选项会打开系统浏览器，只在用户请求打开时执行。格式校验仅防参数注入，不能保证每个过滤码当前仍被网站支持。
 
 ```bash
 python3 scripts/open_finviz_screener.py \
   --filters "cap_small,fa_div_o3,fa_pe_u20,geo_usa" \
-  --view overview
+  --view overview --url-only
 ```
 
 主要参数：
 - `--filters`（可选）：逗号分隔过滤代码。注意 `theme_*` / `subtheme_*` token 不能放这里，改用 `--themes` / `--subthemes`。
 - `--themes` / `--subthemes`（可选）：逗号分隔主题/子主题 slug，接受裸 slug 或带前缀值。
-- `--elite`：强制 Elite 模式（未指定时由 `$FINVIZ_API_KEY` 自动判定）。
+- `--elite`：显式生成Elite链接；登录/套餐权限由浏览器验证，参数不是认证。
 - `--view`：overview / valuation / financial / technical / ownership / performance / custom。
 - `--order`：排序（如 `-marketcap`、`dividendyield`、`-change`）。
 - `--url-only`：只打印 URL 不开浏览器。

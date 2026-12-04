@@ -28,7 +28,7 @@ source_license: MIT
 
 ## 步骤
 
-1. **扫事实**：对目标仓库跑分析脚本，拿到文件数、语言分布、关键配置文件、目录结构、最大文件等机器可读信号，避免靠记忆臆测。
+1. **扫事实**：按下方只读命令列目标仓库文件，汇总语言分布、配置、目录与最大文件；不依赖未随包的分析器。
 2. **抓关键信号**：语言占比定主栈；关键配置（package.json / pyproject.toml / go.mod / Cargo.toml / docker-compose.yml / .github/workflows 等）定构建与 CI；目录结构定模块边界。
 3. **按受众填模板**，控制深度：
    - 初级：本地 setup + 护栏（先读核心 auth/data 模块，以测试为可执行示例）。
@@ -39,24 +39,21 @@ source_license: MIT
 
 ## 指令
 
-收集代码库事实（脚本仅依赖 Python 标准库，可直接跑）：
+### 原生只读盘点
+
+在用户指定目标仓库执行，不在技能目录执行；本包不包含 `codebase_analyzer.py`。
 
 ```bash
-# 文本摘要：语言分布 / 关键配置 / 最大文件 / 目录结构
-python3 scripts/codebase_analyzer.py /path/to/repo
-
-# 机器可读 JSON（便于 Agent 二次加工）
-python3 scripts/codebase_analyzer.py /path/to/repo --json
-
-# 控制目录树深度（默认 2）
-python3 scripts/codebase_analyzer.py /path/to/repo --max-depth 3
+git rev-parse --show-toplevel
+git status --short
+rg --files --hidden -g '!.git' -g '!node_modules' -g '!.next' -g '!dist' -g '!build' -g '!coverage' -g '!venv' -g '!.venv' -g '!__pycache__'
 ```
 
-脚本约束（采编自源技能，照搬其行为）：
-- 默认忽略 `.git node_modules .next dist build coverage venv .venv __pycache__`。
-- 按扩展名识别语言（.py→Python，.ts/.tsx→TypeScript，.go→Go，.rs→Rust，.java→Java 等）。
-- 关键配置清单含 monorepo 信号（pnpm-workspace.yaml / turbo.json / nx.json / lerna.json）。
-- JSON 含 file_count、languages、key_config_files、top_extensions、largest_files、directory_structure。
+1. 保存文件清单到项目之外的临时工作目录。按扩展名分组计数（.ts/.tsx同为TypeScript），报告无扩展名与未知类型；这个统计是文件数，不是代码行数。
+2. 从清单找package.json/锁文件、pyproject.toml、go.mod、Cargo.toml、构建脚本、Dockerfile、compose配置及CI工作流，实际读取内容后记录工具版本和启动/测试命令。文件名只能提供线索，不能据此臆造架构。
+3. 按路径前2–3级整理目录树；对文件读取metadata长度取前10大文件，不读取秘密内容。跳过符号链接/外部挂载；列出被忽略目录与未纳入版本控制的边界，避免“完整扫描”误称。
+4. 产出 `repo-facts.json`，字段为root_revision、file_count、languages（extension/count）、key_config_files（path/purpose/evidence）、largest_files（path/bytes）、directory_structure、exclusions。由实际命令结果填写，不预置样例数据。
+5. 按下节内联模板生成上手文档。setup命令只在授权的隔离环境执行，记录输入、环境、结果与未验证步骤；不能因为文件存在就写“启动成功”。
 
 ## 示例
 
@@ -83,18 +80,9 @@ git clone ...; cd repo; <安装>; docker compose up -d; cp .env.example .env; <�
 ## 分受众说明（初级 / 资深 / 外包）
 ```
 
-导出到 Notion（用官方 SDK，把 Markdown 转 blocks）：
+### 可选发布到团队知识库
 
-```javascript
-const { Client } = require('@notionhq/client')
-const notion = new Client({ auth: process.env.NOTION_TOKEN })
-const blocks = markdownToNotionBlocks(onboardingMarkdown) // 用 notion-to-md
-await notion.pages.create({
-  parent: { page_id: ONBOARDING_PARENT_PAGE_ID },
-  properties: { title: { title: [{ text: { content: 'Engineer Onboarding — MyApp' } }] } },
-  children: blocks,
-})
-```
+本条先交付本地Markdown。用户要求发布时，使用已连接Notion/Confluence工具，确认目标页面与权限，再按其实际块schema创建内容并回读标题、关键段落和链接。Markdown不能直接传给Notion的children；本包没有 `markdownToNotionBlocks` 转换器，`notion-to-md` 的方向是从Notion读出Markdown，不能充当反向实现。缺连接/授权时保留本地产物并说明未发布。
 
 ## 注意事项
 

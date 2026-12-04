@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 当用户要的不是安慰、而是一个**敢说市场已死就说市场已死**的犀利裁决时使用，典型场景：
@@ -87,10 +92,12 @@ python scripts/market_first_evaluator.py --size 8 --growth 7 --timing 9 --pull 8
 python scripts/pmf_signal_scorer.py --ellis-pct 45 --retention 8 --organic 7 --demand 8 --frequency 7
 
 # 每日 3x5 卡（正面要务上限 3-5）+ Anti-Todo 已完成日志（背面）
-python scripts/anti_todo_card.py --new --must-do "上线 PMF 看板" "回访 5 个流失用户" "写董事会更新"
-python scripts/anti_todo_card.py --did "修好了留存查询"
-python scripts/anti_todo_card.py --summary
+python scripts/anti_todo_card.py --file ./daily-card.json --new --must-do "上线 PMF 看板" "回访 5 个流失用户" "写董事会更新"
+python scripts/anti_todo_card.py --file ./daily-card.json --did "修好了留存查询"
+python scripts/anti_todo_card.py --file ./daily-card.json --summary
 ```
+
+卡片脚本有写文件副作用：本条显式使用项目内 `daily-card.json`；省略 `--file` 会写入 `ANDREESSEN_CARD_DIR` 或用户主目录 `.andreessen-cards`。`--new` 会重建当日卡，先确认没有需要保留的记录。`--sample` 仅内存演示，不持久化。
 
 ### 用操作语气交付裁决
 
