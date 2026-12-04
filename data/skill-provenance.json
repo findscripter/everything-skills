@@ -521,7 +521,7 @@
     {
       "name": "executive-adversarial-mentor",
       "local_path": "00-meta/executive-adversarial-mentor/SKILL.md",
-      "local_sha256": "fb0a374508ed4b13a9a3b4644cb4b273662f93dc239d6e9f9fce539b7bad8389",
+      "local_sha256": "12999145afd72dc6590b998b5ce7fbd3a68e8a541213e82588b74ddbe72eed3a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -985,7 +985,7 @@
     {
       "name": "notebooklm-source-grounded-qa",
       "local_path": "00-meta/notebooklm-source-grounded-qa/SKILL.md",
-      "local_sha256": "60801fd3e5b8eb68094ef233e881f5dbe1b0d36e5d814f89f77cc11950decedb",
+      "local_sha256": "4d8951e6fbfbb8365a88eb5ab6264fb02242f651058f705aeaa860122c0aee18",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -1490,7 +1490,7 @@
     {
       "name": "citation-management",
       "local_path": "01-documents/citation-management/SKILL.md",
-      "local_sha256": "0cee70048bed46320cbeb10580a3b11af4a386b2d85d18796e160f3494da2b3f",
+      "local_sha256": "e4f9eb7a88f21706f9016bcaa9a4ec86fcc9fa8deee265aa714ba7aa25f753ed",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -1562,7 +1562,7 @@
     {
       "name": "codebase-to-prd",
       "local_path": "01-documents/codebase-to-prd/SKILL.md",
-      "local_sha256": "daf7d5087d2e0201ab3ecbe0d6acdb0d2a1283fa192c9fe5d673feec756639a5",
+      "local_sha256": "d0413fdd684823ca6d8c03800cf14a011aabc5f59050e631eb1466c1f71ed4d7",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -1641,7 +1641,7 @@
     {
       "name": "content-humanizer",
       "local_path": "01-documents/content-humanizer/SKILL.md",
-      "local_sha256": "e7dd67f78a300f942bae04849d67548c0ec82a884cf3b4b042c1cb322c86c9a3",
+      "local_sha256": "c9aa1288bce4c471fbf136adf79155945cb0cdea33f9781040d5c7dab096052a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -1841,7 +1841,7 @@
     {
       "name": "html-animated-slides",
       "local_path": "01-documents/html-animated-slides/SKILL.md",
-      "local_sha256": "5cf63a59264bcc1b18b293cba82fa770afa6e28b11a825b60b5f776469461dc3",
+      "local_sha256": "85e14052c9e8236aca071a44c20a71b42ce7a9e03ce0bf4e9fb48011d00f4110",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -1891,7 +1891,7 @@
     {
       "name": "humanize-chinese-text",
       "local_path": "01-documents/humanize-chinese-text/SKILL.md",
-      "local_sha256": "95748ccc43783c4781d24e640e34c4f85d67beac7c27d4bbcb4eb9d7c1de2561",
+      "local_sha256": "fcba879ce5542230e8a32f3d292c521c086bbfb46ae1e7b4ef179a0fd2be4a88",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -2640,7 +2640,7 @@
     {
       "name": "api-design-reviewer",
       "local_path": "02-engineering/api-design-reviewer/SKILL.md",
-      "local_sha256": "1f0b65b7a590370c468b346240de7e598ec078362553d21e1d8fbd22e03a7491",
+      "local_sha256": "cd04443dbf9cddfc76bde97a59ec9b129840597273a2397f6bdc46315f22cc47",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -3411,7 +3411,7 @@
     {
       "name": "ci-cd-pipeline-builder",
       "local_path": "02-engineering/ci-cd-pipeline-builder/SKILL.md",
-      "local_sha256": "632c76d30de47625cdbb944432b822726b76a9bc47723ee8f6c124c539b8cdcb",
+      "local_sha256": "7e2fbe85487016f51af83e924793c14a4abd16a562e4d1e830be78bd74a7e68e",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -4448,7 +4448,7 @@
     {
       "name": "docker-development-optimizer",
       "local_path": "02-engineering/docker-development-optimizer/SKILL.md",
-      "local_sha256": "3d84ba622a08901c72c93601b97459046ab87cf1ed7dc4d61108cae63f31f19f",
+      "local_sha256": "a2fb058bd540d58b2360de16475dd9f388d92fd17fcf29c958299a2bcdf73da7",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -4852,7 +4852,7 @@
     {
       "name": "feature-flags-architect",
       "local_path": "02-engineering/feature-flags-architect/SKILL.md",
-      "local_sha256": "c1b54dbf54b187698e30348d2b6f3149611891d4702ad70128080d610ef643ae",
+      "local_sha256": "cf3abe159f02b1b1020ae4f12ca502b44b9fa016ca6de454261ae27a88d11908",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -5146,7 +5146,7 @@
     {
       "name": "fullstack-project-scaffolder",
       "local_path": "02-engineering/fullstack-project-scaffolder/SKILL.md",
-      "local_sha256": "a4e6d33c30437ecf384f080d07dea5464e52bc6a034afc44b3f17b262181f119",
+      "local_sha256": "90c60dbc04c769cf624a0d82723b0b674adb67f52577de894fab739ca95d1f54",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -5922,7 +5922,7 @@
     {
       "name": "i18n-localization-patterns",
       "local_path": "02-engineering/i18n-localization-patterns/SKILL.md",
-      "local_sha256": "a0b5e83606e39820db5fad74a031c3b55ab5408f7cb1c422902546e9059646fb",
+      "local_sha256": "8c58ee766b98139830305b83a30c6935a1e89dff3a8e50940e8b2fb252dd9921",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -5944,7 +5944,7 @@
     {
       "name": "incident-commander-framework",
       "local_path": "02-engineering/incident-commander-framework/SKILL.md",
-      "local_sha256": "169437706260f2759d22a099d54fa306613ff90b1e366eecb57538c807288289",
+      "local_sha256": "c2111ca11163e7f183b3e31c22626e39531d6de1da8aab8e1a8b89c95050b3e0",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -6872,7 +6872,7 @@
     {
       "name": "monorepo-navigator",
       "local_path": "02-engineering/monorepo-navigator/SKILL.md",
-      "local_sha256": "b235cc8b72913d7fafbd69b57e75e6cb838cbc7011d19f8eccc55fa5558a850c",
+      "local_sha256": "beb7461e2df33fe48e3e7fcc535b129840c26154f37c6cd67cd17d8beecbf216",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -7073,7 +7073,7 @@
     {
       "name": "observability-strategy-designer",
       "local_path": "02-engineering/observability-strategy-designer/SKILL.md",
-      "local_sha256": "1a7c1480bb94726e1de713d815ca5df40584160e42e5d9fb58ddb483312a5ab6",
+      "local_sha256": "682224f264b39035cb78903e9be41673240a0422f6afc8688bfebe18a2ac2d72",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -7139,7 +7139,7 @@
     {
       "name": "performance-profiler",
       "local_path": "02-engineering/performance-profiler/SKILL.md",
-      "local_sha256": "c94c0debb6cb3d6db3230cedaa441d4c0b89afa92ca7ae3c101ef4e830a24e6f",
+      "local_sha256": "3e19ef9e7fa24c46206948168289f1eeb41315171598d8fd7ec2838de8f98cea",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -8610,7 +8610,7 @@
     {
       "name": "tech-stack-evaluator",
       "local_path": "02-engineering/tech-stack-evaluator/SKILL.md",
-      "local_sha256": "5c0abc4bd9881a8da484a20b1ff128c523e81812db8cbb6e54238cf543a3014e",
+      "local_sha256": "873449c7d1defc708ab3e18fc4dc61f815a07030a03669c05f234409b34612d9",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -9008,7 +9008,7 @@
     {
       "name": "vp-engineering-advisor",
       "local_path": "02-engineering/vp-engineering-advisor/SKILL.md",
-      "local_sha256": "58f273eaf233c77a1aa8bb5bd6672eaf2cb21d98120b760ab83655de88962fbe",
+      "local_sha256": "aebc0e8616227ec622b55da2f5473be589b0938eff9a270d761d05b1cc81ea6d",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -9102,7 +9102,7 @@
     {
       "name": "web-artifacts-builder",
       "local_path": "02-engineering/web-artifacts-builder/SKILL.md",
-      "local_sha256": "58012fe0cfd205ba7ec652a94bd51611ec71a4cd439f0c48fdd17081ae73517f",
+      "local_sha256": "c2ab4c7876b1c698544b4ffdbffe05b1e18a6be2834160532ac28d3705b1aa41",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/skills",
@@ -9224,7 +9224,7 @@
     {
       "name": "webapp-testing",
       "local_path": "02-engineering/webapp-testing/SKILL.md",
-      "local_sha256": "ae9da6a5be556634bd586c3662d2400872e68a53a25ea27012b34c7f3a88040a",
+      "local_sha256": "763fe590ef3e6205e636d704cde23baa5d6f4fd25c9990667d2e6877d30663c2",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/skills",
@@ -9296,7 +9296,7 @@
     {
       "name": "zero-downtime-migration-architect",
       "local_path": "02-engineering/zero-downtime-migration-architect/SKILL.md",
-      "local_sha256": "df4955f129ae1077e165ee56886a5f65d2b377eefa789143332eac635365fd88",
+      "local_sha256": "3c39bbff8282164e1d009e739c7551640881d63f625f7832e265374a179120ce",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -9484,7 +9484,7 @@
     {
       "name": "chief-data-officer-advisor",
       "local_path": "03-data/chief-data-officer-advisor/SKILL.md",
-      "local_sha256": "35cdaef295ad6a8f4933327e428054801faa8d89262bc49ec6534f8110a83559",
+      "local_sha256": "db37131e4fdf7fb689684c9ca1ef2a58b92c109d10078447113a43c99f16e1ce",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -9881,7 +9881,7 @@
     {
       "name": "dataset-quality-auditor",
       "local_path": "03-data/dataset-quality-auditor/SKILL.md",
-      "local_sha256": "aeca3fdbffb9ce3f2d7786e7b966b8921d2d969757d8a894671b66177572d8a2",
+      "local_sha256": "fe713723a8a0f33debb8bfa2642debccec85f7e1716e3fe39aa6a947e16e8cde",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -9997,7 +9997,7 @@
     {
       "name": "financial-analysis-toolkit",
       "local_path": "03-data/financial-analysis-toolkit/SKILL.md",
-      "local_sha256": "7ca991a26fc55097e08098f993eff4f1a79a5fcd81d46f2434e64afebc9c8b16",
+      "local_sha256": "cfe1e267af49c62c5aaf53c85aefb1f287fc583873f31a219d32cd49b616c9c0",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -11270,7 +11270,7 @@
     {
       "name": "agent-workflow-pattern-designer",
       "local_path": "04-ai/agent-workflow-pattern-designer/SKILL.md",
-      "local_sha256": "72dc44768838bc7c93faa3328736be50d155e63f5857b952be2e1d7655a2dd77",
+      "local_sha256": "a37d68d840555f228ecd6300914e8381535000e20e4af050b61a03e514b3b0da",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -11458,7 +11458,7 @@
     {
       "name": "autoresearch-optimization-agent",
       "local_path": "04-ai/autoresearch-optimization-agent/SKILL.md",
-      "local_sha256": "fe11089dc4b3c50902732f5d67eb45f4644ef05ee77d1487f30324a2207486cf",
+      "local_sha256": "1118b8231250d55b9704be2142f75910f0fdf218105f7d6355b92a395e294a82",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -11552,7 +11552,7 @@
     {
       "name": "chief-ai-officer-advisor",
       "local_path": "04-ai/chief-ai-officer-advisor/SKILL.md",
-      "local_sha256": "88ebdcc11d55b4ed6f13d87dc7aa5ade9c8251d47d6176fb3acde2d0ab995eab",
+      "local_sha256": "0dade7b86feaad534408728ba917820a1a63cecff1b5bc7ec6c34ba151872337",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -12666,7 +12666,7 @@
     {
       "name": "multi-agent-workflow-designer",
       "local_path": "04-ai/multi-agent-workflow-designer/SKILL.md",
-      "local_sha256": "f45e92caba2acf393c10ba303af32d3f3b23ff858ccd999f3136065e2fd5423f",
+      "local_sha256": "b8990e685c262161674038913ae3690b6e89e84124251f8ce4fae19f691eea51",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -12717,7 +12717,7 @@
     {
       "name": "parallel-agent-hub",
       "local_path": "04-ai/parallel-agent-hub/SKILL.md",
-      "local_sha256": "813d4cf68cbdb478c7368c7e82f6f34b6230debed546f9f523f40873e3b09f82",
+      "local_sha256": "7c5346558807ccacd0181a3c330be0cc3923a8184bad048fa179fca97f79cb8f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -12767,7 +12767,7 @@
     {
       "name": "pipecat-voice-assistant",
       "local_path": "04-ai/pipecat-voice-assistant/SKILL.md",
-      "local_sha256": "63aa5f969f3166e34459746f4fd62723f890ae389adab7b586e7500da495cfe3",
+      "local_sha256": "e9744faa46ba9b873ff6eb5adb1c4e5026d13a7db8aff081b1f0d7334265545d",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -12935,7 +12935,7 @@
     {
       "name": "rag-clarity-gate",
       "local_path": "04-ai/rag-clarity-gate/SKILL.md",
-      "local_sha256": "b81581270dc2001007d7ec96c0af7797578c2788d6752a7508f6df624834d8ab",
+      "local_sha256": "d82f51e217fb645623a717edcea12ce79110f249aae62e12e40c2f8cef980f5e",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -13551,7 +13551,7 @@
     {
       "name": "ad-creative-generator",
       "local_path": "05-business/ad-creative-generator/SKILL.md",
-      "local_sha256": "80adb781e4c4c92fb322cdd6614bf069dc0135b824cee318ca494a4f94e55806",
+      "local_sha256": "654c615b688c03a8a39343dd57658e68b04bfdd3dfcc01786b0b675c0f66ded6",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -13718,7 +13718,7 @@
     {
       "name": "andreessen-vc-lens",
       "local_path": "05-business/andreessen-vc-lens/SKILL.md",
-      "local_sha256": "ba8b44025f31327f688c7f63510830f23dff32cedc6ad16c61f5bb1a03e3d9ba",
+      "local_sha256": "d6814471ff4e52dd04fc0ae2d59983bd7b70b725813661505fc6a422f5ca7b3f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -14095,7 +14095,7 @@
     {
       "name": "campaign-attribution-analytics",
       "local_path": "05-business/campaign-attribution-analytics/SKILL.md",
-      "local_sha256": "9010218a376adadec0964df1a972b698d7cfccf1324ae38509661ff40751d986",
+      "local_sha256": "c3206a8359de2a4c31df4115584feff4727b4c1d2d5ce4805dbb970c196e74d1",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -14117,7 +14117,7 @@
     {
       "name": "cfo-financial-advisor",
       "local_path": "05-business/cfo-financial-advisor/SKILL.md",
-      "local_sha256": "c89b59bc9c83d264b2c03e08a724c7e03e0aef9925e6fb067f2d9e403acaf2eb",
+      "local_sha256": "93682f7a549a83035a8ff4255a635e34d11ad814a98d4f404e76127cab37df30",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -14261,7 +14261,7 @@
     {
       "name": "cmo-marketing-advisor",
       "local_path": "05-business/cmo-marketing-advisor/SKILL.md",
-      "local_sha256": "c64a8f5ca2d169b50f7fde62215df806a6774d3c68b643f2fcd6339edb7590c4",
+      "local_sha256": "be915b16ae2b6064450df9ee64d3edc26cf8f95aca12ceeef447ab153a105ccf",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -14681,7 +14681,7 @@
     {
       "name": "cro-revenue-advisor",
       "local_path": "05-business/cro-revenue-advisor/SKILL.md",
-      "local_sha256": "1a9c34a056c0363425ed9e6e97b5e2b753ee33f84d414943af25e616add45dd5",
+      "local_sha256": "ae0a84f6a624961ef99c6b36b86d071ae130c07214ad0c1c6a83695e12961a65",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -14732,7 +14732,7 @@
     {
       "name": "customer-health-scorer",
       "local_path": "05-business/customer-health-scorer/SKILL.md",
-      "local_sha256": "057a2cbee9f4481abdd4e7c3c019e09d4c15db93ddf6c4b3800f7134452e41a5",
+      "local_sha256": "c8e895ac111ed8ad93810d22754c12776bc08b9413702b5c5d2eae2a8bdae0a3",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -14883,7 +14883,7 @@
     {
       "name": "deal-desk-reviewer",
       "local_path": "05-business/deal-desk-reviewer/SKILL.md",
-      "local_sha256": "4f36c05a123793de5cdfa47db182aa12f5589cd4878dcb48335302decc742a35",
+      "local_sha256": "0e30704a1318a77c98f6a1c65ee504f6ecbdc5e8cef77adb3ddbe7e7cfce8546",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -15261,7 +15261,7 @@
     {
       "name": "ib-deck-quality-check",
       "local_path": "05-business/ib-deck-quality-check/SKILL.md",
-      "local_sha256": "80372a61ff312b6cc150bbbd71e6e5777670a15f2f09370919c63f46ce225250",
+      "local_sha256": "69b6947100a4771e9afb5769b2d7f16048004c08816599d14b1d4c1e79df9db2",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/financial-services",
@@ -16296,7 +16296,7 @@
     {
       "name": "operator-audit-review",
       "local_path": "05-business/operator-audit-review/SKILL.md",
-      "local_sha256": "a7b596959f3d6418bb78fe28258e860742f56ae4258553ad4b0c7770c776555b",
+      "local_sha256": "3ac97c6dec805869810fed3c837094b288d6f3b9495f325642f4b2ad0d57a745",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -16391,7 +16391,7 @@
     {
       "name": "partnerships-strategy-architect",
       "local_path": "05-business/partnerships-strategy-architect/SKILL.md",
-      "local_sha256": "a4eaef4980a03422502cab7169a429064bdabd40825d7c330243079da46fdd65",
+      "local_sha256": "9e435580e7ae7b4a43c80786e00ec4caf041e1f95c0b3ed7e9b5afbde35bcc51",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -17117,7 +17117,7 @@
     {
       "name": "schema-markup-builder",
       "local_path": "05-business/schema-markup-builder/SKILL.md",
-      "local_sha256": "f280d32487c5b4a588d5c1309edd5f876114c452c9c05e030d576f706960cbf9",
+      "local_sha256": "7a48b466811eca82a3e119525ee81a0d5d4b3b14a0a2e4d3dde3bfc17caa7bc8",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -17799,7 +17799,7 @@
     {
       "name": "social-media-performance-analyzer",
       "local_path": "05-business/social-media-performance-analyzer/SKILL.md",
-      "local_sha256": "02a431dcad1fedc29c43cc910c06c64d6bb12b76cdc0ec796a91d6895c5ad101",
+      "local_sha256": "cad5a7bb08d91cfce3c487dc77fd76c0af1861d54951b8120ffedac728206de4",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -19459,7 +19459,7 @@
     {
       "name": "videodb-perception-editing",
       "local_path": "06-creative/videodb-perception-editing/SKILL.md",
-      "local_sha256": "02b074a6606c38d4168e78eebfff34ee30c745c6d37b11de84911038c474fcb6",
+      "local_sha256": "d1d9bddfac6b00b8ffb62cd36cbe1071a1d1e67998e402cee9bd69702befe8a3",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -19597,7 +19597,7 @@
     {
       "name": "agent-workflow-builder",
       "local_path": "07-productivity/agent-workflow-builder/SKILL.md",
-      "local_sha256": "821bbd3c845cde0ad64073cf2845928289ee33de3e23d37e7dfc6675179c1cc0",
+      "local_sha256": "1737dac8fa0ffd68bd8eff8f5cb6a4a869ccc9816f33a1f93db26f9405e9aa54",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -19619,7 +19619,7 @@
     {
       "name": "agile-product-owner",
       "local_path": "07-productivity/agile-product-owner/SKILL.md",
-      "local_sha256": "ead97e8332bd72d926d56b20641f95e15264a94726ae330973b7e7ed9a94965e",
+      "local_sha256": "9fd96ded49d4a1aaf4eeeac02940ee468feab2d135df88582ea3d70c7cb927ef",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -19713,7 +19713,7 @@
     {
       "name": "business-process-mapper",
       "local_path": "07-productivity/business-process-mapper/SKILL.md",
-      "local_sha256": "5375352232102de945a93b3dd15f6b94cd11d240d8a9afc85634b6cbe52b5623",
+      "local_sha256": "31eddbfe07db49f64b5196777520e7fe5dff1e5ce72c9eb7901d34ea18dfe583",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -19858,7 +19858,7 @@
     {
       "name": "codebase-onboarding-doc",
       "local_path": "07-productivity/codebase-onboarding-doc/SKILL.md",
-      "local_sha256": "7861873f7a03595f6aa90866d67f9a8e6b2a423b9e43ff39d5a9eeabad573222",
+      "local_sha256": "0684136af6895fa03dd7a8402c169aadd8cd9740357c916219c6d6ff6f963d9e",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -20074,7 +20074,7 @@
     {
       "name": "coo-operations-advisor",
       "local_path": "07-productivity/coo-operations-advisor/SKILL.md",
-      "local_sha256": "adaa9c28967b29019bd1c14e6fcd0afd7f68dece63d553c91b901249b5a14262",
+      "local_sha256": "a0d27d5f7d6157db13c00407835a7811650d495985df1a076383525829d97878",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -20096,7 +20096,7 @@
     {
       "name": "cpo-product-advisor",
       "local_path": "07-productivity/cpo-product-advisor/SKILL.md",
-      "local_sha256": "52bc8918ed3e660a59422795da1174651937c666ac1ee45fee8e7b0b543c7cfe",
+      "local_sha256": "df39b2d88fe7f8f8833b1eaaf528b93e9890269437a676dd2014928793fdf18f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -20190,7 +20190,7 @@
     {
       "name": "decision-log-recorder",
       "local_path": "07-productivity/decision-log-recorder/SKILL.md",
-      "local_sha256": "af068c399ed3f46da74898e42601d622c3a0deb2595ebe5acb0dba76ad135e0b",
+      "local_sha256": "c9fc7f548711cf53996340382fe445e16d60de674c5fa3d9ee263a0db1ee5d3f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -20290,7 +20290,7 @@
     {
       "name": "enterprise-project-manager",
       "local_path": "07-productivity/enterprise-project-manager/SKILL.md",
-      "local_sha256": "f2357ef01d69b7501884602f1c2d92161d2aae12d9243b0c4591ba44ff7d9773",
+      "local_sha256": "f21bcd6c947091c1a3eda88391a94ab3229afbe7de1f3bd6a0879d5447d48ad3",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -21087,7 +21087,7 @@
     {
       "name": "product-discovery-process",
       "local_path": "07-productivity/product-discovery-process/SKILL.md",
-      "local_sha256": "6b55ba333f53573576177fbe5fd9f53f33a3804a2cc788aa62ee3d8a5857309c",
+      "local_sha256": "8b1daff8a46cff658408513c30fee284d771045ce7b26aff57f8a7e993c9641a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -21109,7 +21109,7 @@
     {
       "name": "product-manager-toolkit",
       "local_path": "07-productivity/product-manager-toolkit/SKILL.md",
-      "local_sha256": "f1396f7272c7cb5f40536ee5cd06ff04610c93c73b0b970e7e32a340fd8dc0cf",
+      "local_sha256": "02874b2ccd9f7e4b864060dbf5f5bdc18b65d2a7311e085efbf5580fbd7778dd",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -21623,7 +21623,7 @@
     {
       "name": "agent-skill-security-scanner",
       "local_path": "08-security/agent-skill-security-scanner/SKILL.md",
-      "local_sha256": "c2059340193bad06304feedf52a2c38f92fbabd7491f51818f0997d3a95da098",
+      "local_sha256": "570d06c99f641c5774b88d61734c9099c14dd54912945c63d5e81fd22f2bab81",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -21695,7 +21695,7 @@
     {
       "name": "ai-ml-security-assessor",
       "local_path": "08-security/ai-ml-security-assessor/SKILL.md",
-      "local_sha256": "9d65b29df83973598f994e3289c6a80a580ade161c08bece0b6198b67335cbb0",
+      "local_sha256": "ce118e525f17fa088a358fab4f7bc2f6f271320521fcd99e8ac454f878715824",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -21717,7 +21717,7 @@
     {
       "name": "ai-system-security-audit",
       "local_path": "08-security/ai-system-security-audit/SKILL.md",
-      "local_sha256": "a36580d309036e4395068c35093a7e5e69f6d1da8e4d17c8f73008598f87c521",
+      "local_sha256": "2c3323f76eab19fc8c293aed7b7f82a307b5674d2bdc2213724af97a2b185d6a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -22211,7 +22211,7 @@
     {
       "name": "burpsuite-project-parser",
       "local_path": "08-security/burpsuite-project-parser/SKILL.md",
-      "local_sha256": "14ddf0d816247488478e5a2c904b6b428a67ce81a015056510677265fa465a4c",
+      "local_sha256": "1fed62219e1a9cb157b6b760474c88f6d20fbdfa23fd68f71d65cea88e492548",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -22312,7 +22312,7 @@
     {
       "name": "cloud-misconfig-auditor",
       "local_path": "08-security/cloud-misconfig-auditor/SKILL.md",
-      "local_sha256": "e76233297a118b1325e0e296da47fc1469e1fb75963fa1f2d8d284f8535e1418",
+      "local_sha256": "25cae144c1fc7bc968ee51d107ff85fdd002d1d4bb9791cb9ddc4af0136f6422",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -22587,7 +22587,7 @@
     {
       "name": "env-secrets-hygiene",
       "local_path": "08-security/env-secrets-hygiene/SKILL.md",
-      "local_sha256": "84e99f9e15dcd2f81512e56e39b1c7965113ed43a1b957ecfd599db41d648629",
+      "local_sha256": "4f3b03cf11e99a83ecbd186b7b6ffd7171bf99883018ea0491dae90c43f675df",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -22953,7 +22953,7 @@
     {
       "name": "iso27001-isms-implementer",
       "local_path": "08-security/iso27001-isms-implementer/SKILL.md",
-      "local_sha256": "903711856d14c864cd4a8634754722fe91e95aa606b0c5c6e8f021ff2fd40f6a",
+      "local_sha256": "81514ad13db2c53830431b6c0f37df6d21039c667b1b69acda8d88907307a91a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -23003,7 +23003,7 @@
     {
       "name": "iso42001-aims-specialist",
       "local_path": "08-security/iso42001-aims-specialist/SKILL.md",
-      "local_sha256": "9eec998ef45f231732c1c2fd60c9a1ff636ed8f4395656572cfce0fc026c0500",
+      "local_sha256": "1ef9aaadacaf6b3fc83d7279f5964628cb831f6bef728ae98a4f72ba9fd302fa",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -23727,7 +23727,7 @@
     {
       "name": "security-audit-toolkit",
       "local_path": "08-security/security-audit-toolkit/SKILL.md",
-      "local_sha256": "1bf166abe9f7299cce04171e78b453d08b592fc439420de5d819fe169cf3ce56",
+      "local_sha256": "b2b3f5c3c124c63bb0b9f1cf0b2f94bb59015ab472419515597520cd2d3a9ef9",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -23771,7 +23771,7 @@
     {
       "name": "security-incident-response",
       "local_path": "08-security/security-incident-response/SKILL.md",
-      "local_sha256": "49479deaa1131d2826fef527d6c7396d2da9010bc2d1e5cdf9764827486d3684",
+      "local_sha256": "76ae4c39acd1ca1518d1bd03a4386fad16d8479d1e2049b4c4c6284295e1dd49",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -23893,7 +23893,7 @@
     {
       "name": "skill-ecosystem-auditor",
       "local_path": "08-security/skill-ecosystem-auditor/SKILL.md",
-      "local_sha256": "1628064bae54c0d2fbe14310da72596435f59c72309430d708e158bb8961ec8b",
+      "local_sha256": "e744842ac4450698ef05f42a7cce389f806d9672a0a1af5d8a9b5de6a8c523e5",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -23943,7 +23943,7 @@
     {
       "name": "soc2-compliance-preparer",
       "local_path": "08-security/soc2-compliance-preparer/SKILL.md",
-      "local_sha256": "6e88220729ca0f80e430536b3bf47252b46afdbff4687e7949a9872d09175e78",
+      "local_sha256": "80e5c63ffe8ca01ef6a2f5630cffab49fba6159ba2e98e2ca780f6f2368d18e8",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -24087,7 +24087,7 @@
     {
       "name": "threat-detection-hunting",
       "local_path": "08-security/threat-detection-hunting/SKILL.md",
-      "local_sha256": "5182de832b976cbd6ecfa5eb21b4725aff07c95e720aae3a9ea920cb736e9390",
+      "local_sha256": "abaaf1bde10ccb8cb7b2ab1c97cee712c3b890460c9da1cf66e03784d49c2afc",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -24116,7 +24116,7 @@
     {
       "name": "varlock-env-secrets-guard",
       "local_path": "08-security/varlock-env-secrets-guard/SKILL.md",
-      "local_sha256": "b09561157225be57ebfa115e2c87e1d419b556bf24038a5385589deb1f29e79a",
+      "local_sha256": "c5119d09e20ad919ac8aabd3c14591e3b989d04a0a8173f3e90e02657ba61e2a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -25078,7 +25078,7 @@
     {
       "name": "bulk-rnaseq-orchestrator",
       "local_path": "09-verticals/bulk-rnaseq-orchestrator/SKILL.md",
-      "local_sha256": "43ebb1f14ae717458d737d38f085e960d6338b0e3671c5c7ad8b67f79b211acb",
+      "local_sha256": "a798f12b6d611228f21c5fbbdddc31a2280bb138e9abe79e9edc73ad65519abb",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "K-Dense-AI/scientific-agent-skills",
@@ -25194,7 +25194,7 @@
     {
       "name": "capa-root-cause-officer",
       "local_path": "09-verticals/capa-root-cause-officer/SKILL.md",
-      "local_sha256": "192276514af17d675a1dff6f35081d93753e6b3dabe10ccab8f6dd1423b74b31",
+      "local_sha256": "b95aea95647e4ff2159094b208adc6dc4fed5a2292d024c5297e00bcd7efbfea",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -27383,7 +27383,7 @@
     {
       "name": "eu-ai-act-compliance",
       "local_path": "09-verticals/eu-ai-act-compliance/SKILL.md",
-      "local_sha256": "f7b866ef5fcfb09ed725651a87933c184f28cdd4cceb82fe3e608f6e6d910cb9",
+      "local_sha256": "159a7ffc4dd38e3ded296b0ab2670ec3ad5af9ac743e9336322aef3240e89540",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -27565,7 +27565,7 @@
     {
       "name": "fda-device-consultant",
       "local_path": "09-verticals/fda-device-consultant/SKILL.md",
-      "local_sha256": "5daa6c60491b16ef11a23438c6a46c1a4252c43bba1c688e222afa14c830bd90",
+      "local_sha256": "1bac4f5021ed60eb740de4392ac72d75e055e6ff33df6c5421a63a54c303389a",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -27666,7 +27666,7 @@
     {
       "name": "finviz-screener-builder",
       "local_path": "09-verticals/finviz-screener-builder/SKILL.md",
-      "local_sha256": "ed6a2d0ea14e110678e66c7c57daaea611577f1e6742c1e287d02f3214d1e0bd",
+      "local_sha256": "8b861f8cb7a6416aff755ff84c89c94b0bb64be5dd5941b8fdabadedaca1d47f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "tradermonty/claude-trading-skills",
@@ -27911,7 +27911,7 @@
     {
       "name": "gene-set-enrichment-analysis",
       "local_path": "09-verticals/gene-set-enrichment-analysis/SKILL.md",
-      "local_sha256": "b2a345899731097afe2a6ade682cb0f736f9a6b14f64db00b90710430d823a27",
+      "local_sha256": "c4d6e6061f768516fa80b1a292b7c59a9df92ba91e4ade6ec7e335fbf276ca83",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "K-Dense-AI/scientific-agent-skills",
@@ -27961,7 +27961,7 @@
     {
       "name": "general-counsel-advisor",
       "local_path": "09-verticals/general-counsel-advisor/SKILL.md",
-      "local_sha256": "8d6a395c73270ea80a76169240a0396df35fa804f35d358dc11e8fe26e32eed0",
+      "local_sha256": "6b6759787475471618be0951db6ba1754ceb0f9b101dc4d0ef2a3725d24d1bd9",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -28475,7 +28475,7 @@
     {
       "name": "institutional-flow-tracker",
       "local_path": "09-verticals/institutional-flow-tracker/SKILL.md",
-      "local_sha256": "01efef8f1a8556a5086043de97bef5568914877fc577621c35c074b61013c142",
+      "local_sha256": "08e2f461f3c7159e2fab105027a3591e000eaa74891fde79adcd1df6bcc8667f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "tradermonty/claude-trading-skills",
@@ -28892,7 +28892,7 @@
     {
       "name": "iso13485-qms-audit",
       "local_path": "09-verticals/iso13485-qms-audit/SKILL.md",
-      "local_sha256": "c69e204b21868ec58605340cb33f8b37f53a50fa9de2024dc1e839e14d5c114e",
+      "local_sha256": "a98326b60d85860f891224dfef54dc7feb3e0967ec995ec289ddba5304b9c76f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -29693,7 +29693,7 @@
     {
       "name": "market-breadth-analyzer",
       "local_path": "09-verticals/market-breadth-analyzer/SKILL.md",
-      "local_sha256": "dddd8967a545faf69c9254a6b2886f91d6c711e911467c637dba232c9185185b",
+      "local_sha256": "2088f6f4c64489940f0325abd7e918f7afd54889605d10fc9898b1520c8138a6",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "tradermonty/claude-trading-skills",
@@ -30009,7 +30009,7 @@
     {
       "name": "medchem-compound-triage",
       "local_path": "09-verticals/medchem-compound-triage/SKILL.md",
-      "local_sha256": "efe86b43a66041700c3ad752a2a3214a85e1b4839cc1bd65a1d5b6f38fe65391",
+      "local_sha256": "f673d3c129f2244d881556ab2b2130dbf171a79b3836757b7bcedc5b206961a8",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "K-Dense-AI/scientific-agent-skills",
@@ -30502,7 +30502,7 @@
     {
       "name": "nih-grant-finder",
       "local_path": "09-verticals/nih-grant-finder/SKILL.md",
-      "local_sha256": "21cdf53637bfaf597b4adb1a914c026586af19906d528c5c0e3efdd81bb41c4b",
+      "local_sha256": "b139b2dc4bb1f03beef75eb5ec8117b672df8acac511e4032b3d39235138f916",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -32815,7 +32815,7 @@
     {
       "name": "options-strategy-advisor",
       "local_path": "09-verticals/options-strategy-advisor/SKILL.md",
-      "local_sha256": "b93c3c9fc9001bde7a40422bebd614309274b922e7210582f81718a988259d83",
+      "local_sha256": "b68b2085dc3db0a5532799e135187050058262963538539aa66730146f5e4335",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "tradermonty/claude-trading-skills",
@@ -32915,7 +32915,7 @@
     {
       "name": "pair-trade-screener",
       "local_path": "09-verticals/pair-trade-screener/SKILL.md",
-      "local_sha256": "ce528bbf93615a14339ab3d3754de2bbb2aed68aa2aa496e2a1dccef8a3f3b0d",
+      "local_sha256": "a69aa31a1cfcb68ffa81c6d785506b996d564c508c84a837d1582e9cdc62223d",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "tradermonty/claude-trading-skills",
@@ -33867,7 +33867,7 @@
     {
       "name": "quality-documentation-control",
       "local_path": "09-verticals/quality-documentation-control/SKILL.md",
-      "local_sha256": "ac3d98bc88edbe1b6aab4e2a809ded819bb534217614d4b90c0c910629319b61",
+      "local_sha256": "24969d297dd9a977a9b275e98110ed3f5a6ff0b30ea2e0fa45052914e1f6604f",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -35034,7 +35034,7 @@
     {
       "name": "trade-position-sizer",
       "local_path": "09-verticals/trade-position-sizer/SKILL.md",
-      "local_sha256": "5c32e4f83369c8a6edaeff785b37fd970e89e3fabc84fc8140f79b22da856342",
+      "local_sha256": "31f7ea97c5b0afeebe8c91136ab506180e66d1ed951d9f79d571a10837cc7fac",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "tradermonty/claude-trading-skills",
@@ -35322,7 +35322,7 @@
     {
       "name": "value-dividend-screener",
       "local_path": "09-verticals/value-dividend-screener/SKILL.md",
-      "local_sha256": "16cd41edf59dcc8d72212afbec03d1c9c61b96b47190cb0d9496c22de5f5f1bc",
+      "local_sha256": "da67574f85916213425831593f85c1d0215779feb335152a43c8334b6b548a68",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "tradermonty/claude-trading-skills",
@@ -36347,7 +36347,7 @@
     {
       "name": "docker-container-optimizer",
       "local_path": "10-platform/docker-container-optimizer/SKILL.md",
-      "local_sha256": "c502f6fd9b6e0e0298abdfda3d224706fa791e940347f7f08865af8931820d82",
+      "local_sha256": "858bcae84cd846d40de0a872ca1e803b990676513fa87db308e91470dfcd4eb3",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -36752,7 +36752,7 @@
     {
       "name": "mcp-builder",
       "local_path": "10-platform/mcp-builder/SKILL.md",
-      "local_sha256": "05a80a971d030280c8b9e8654a7194c4118960a15884399f99d3dcbf175f4a93",
+      "local_sha256": "f4879942315cd5b887feb05ab938795e7d8670c54e96baffdce9af0d6f038301",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/skills",
@@ -37915,5 +37915,5 @@
       }
     }
   ],
-  "refreshed_at": "2026-12-04T07:04:23.724Z"
+  "refreshed_at": "2026-12-04T07:40:40.260Z"
 }

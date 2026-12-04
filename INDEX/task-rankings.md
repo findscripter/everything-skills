@@ -259,14 +259,14 @@ Build a company culture system · 2026-11-15
 
 ## 设计公司运营会议节奏 · company-operating-cadence
 
-Design a company operating cadence · 2026-11-15
+Design a company operating cadence · 2026-12-04
 
 检索任务：`公司会议节奏`、`运营节奏设计`、`company operating cadence`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`company-operating-system`](../07-productivity/company-operating-system/SKILL.md) | 责权图、周记分卡、L10议程、IDS与季度Rocks在正文可直接组成节奏模板。 |
-| 2 | [`coo-operations-advisor`](../07-productivity/coo-operations-advisor/SKILL.md) | 战略级联和流程诊断并行时采用；必跑ops与OKR脚本缺失，补齐后按全流程使用。 |
+| 1 | [`company-operating-system`](../07-productivity/company-operating-system/SKILL.md) | 责权图、每周记分卡、90分钟L10议程、IDS和季度Rocks直接组成公司会议节奏；额外框架比较/90天参考未随包，但本任务的内联日—年模板已可用。 |
+| 2 | [`coo-operations-advisor`](../07-productivity/coo-operations-advisor/SKILL.md) | 会议节奏还需战略级联、流程瓶颈和OKR跟踪时采用；运营/OKR脚本已按固定来源随包并有真实输入契约，演示不可代替公司数据。 |
 
 <a id="compress-long-agent-session"></a>
 
@@ -365,14 +365,14 @@ Design or refactor agent tool contracts · 2026-11-15
 
 ## 设计多智能体工作流 JSON 骨架 · design-agent-workflow-json
 
-Design a multi-agent workflow JSON skeleton · 2026-11-15
+Design a multi-agent workflow JSON skeleton · 2026-12-04
 
 检索任务：`多智能体工作流设计`、`生成Agent工作流骨架`、`Agent交接契约`、`multi-agent workflow design`、`agent workflow skeleton`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`multi-agent-workflow-designer`](../04-ai/multi-agent-workflow-designer/SKILL.md) | 五种模式、命令默认值、输出参数与交接字段明确，内联 JSON 可对照；脚手架和参考文件已随包。 |
-| 2 | [`agent-workflow-pattern-designer`](../04-ai/agent-workflow-pattern-designer/SKILL.md) | 采用相同五模式与脚手架，交接和预算约束等价，可作相同 JSON 工作流任务的紧凑备选。 |
+| 1 | [`multi-agent-workflow-designer`](../04-ai/multi-agent-workflow-designer/SKILL.md) | 五模式、默认参数、输出覆盖语义和交接字段完整，附顺序/评估/编排JSON示例及随包脚手架；明确生成配置不等于执行器已落实预算或超时。 |
+| 2 | [`agent-workflow-pattern-designer`](../04-ai/agent-workflow-pattern-designer/SKILL.md) | 相同五模式脚手架与交接契约已随包且可用，精炼概括重试/超时和评估器模板；适合偏好紧凑说明的相同JSON骨架任务。 |
 
 <a id="design-relational-schema"></a>
 
@@ -456,14 +456,14 @@ Extract forward guidance from earnings calls · 2026-11-15
 
 ## 规划 AI 系统输入的静态签名评估 · engineering-ai-static-signature-review
 
-Plan static signature assessment of AI system inputs · 2026-11-15
+Plan static signature assessment of AI system inputs · 2026-12-04
 
 检索任务：`AI静态签名评估`、`LLM输入签名审计`、`plan ai signature assessment`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`ai-system-security-audit`](../08-security/ai-system-security-audit/SKILL.md) | 直接列出输入格式、覆盖与护栏输出，适合规划静态签名评估；核心 scripts/ai_threat_scanner.py 缺失，不能执行或据其静态分数宣称抗攻击能力。 |
-| 2 | [`ai-ml-security-assessor`](../08-security/ai-ml-security-assessor/SKILL.md) | 覆盖相同评估与审批门，但扫描器和 references/atlas-coverage.md 均缺失，须补齐才可执行所述扫描与覆盖核对。 |
+| 1 | [`ai-ml-security-assessor`](../08-security/ai-ml-security-assessor/SKILL.md) | 从带case ID的输入清单到五类特征、误报/未知、架构证据及ATLAS核对形成明确报告；把静态命中与真实模型/工具权限验收分开，无缺失扫描器阻碍原生流程。 |
+| 2 | [`ai-system-security-audit`](../08-security/ai-system-security-audit/SKILL.md) | 随包扫描器可重复产生签名命中和JSON初筛，适合需要机械清单的场景；现已明确分数/退出码不等于攻击成功率或部署许可，真实调用链另行验收，ATLAS映射与启发式仍需人工核对。 |
 
 <a id="engineering-authorized-aws-assessment"></a>
 
@@ -482,14 +482,14 @@ Plan an authorized AWS attack-path assessment · 2026-11-15
 
 ## 组织可用性事故响应与服务恢复 · engineering-availability-incident-response
 
-Coordinate an availability incident and restore service · 2026-11-15
+Coordinate an availability incident and restore service · 2026-12-04
 
 检索任务：`线上可用性事故响应`、`服务中断应急响应`、`respond to availability incident`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`sre-incident-responder`](../02-engineering/sre-incident-responder/SKILL.md) | 按影响定级、IC/沟通/技术分工、立即止损、可观测排查和SLI恢复校验组织闭环，不依赖缺失的本地分类器。 |
-| 2 | [`incident-commander-framework`](../02-engineering/incident-commander-framework/SKILL.md) | 指挥与沟通模板较全，但自动分类、时间线和PIR三个脚本及声明参考缺失；采用手工模板时仍需按组织权限与事故类型调整。 |
+| 1 | [`sre-incident-responder`](../02-engineering/sre-incident-responder/SKILL.md) | 更贴合进行中的可用性事故：影响定级、IC/沟通/技术分工、立即止损、观测排查及SLI/用户链路恢复验证依序展开；组织授权和恢复目标需按现场确定。 |
+| 2 | [`incident-commander-framework`](../02-engineering/incident-commander-framework/SKILL.md) | 已用完整证据化分级、UTC时间线和PIR原生流程替代缺失脚本，沟通/运行手册模板更丰富；适合指挥协调与复盘产物较重的事故，不能由角色自行扩张授权。 |
 
 <a id="engineering-aws-cost-analysis"></a>
 
@@ -586,15 +586,15 @@ Write an architecture decision record and index · 2026-11-15
 
 ## 优化 Dockerfile 镜像与构建缓存 · engineering-dockerfile-optimization
 
-Optimize a Dockerfile image and build cache · 2026-11-15
+Optimize a Dockerfile image and build cache · 2026-12-04
 
 检索任务：`优化Dockerfile`、`Docker镜像瘦身`、`optimize dockerfile`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`docker-expert`](../02-engineering/docker-expert/SKILL.md) | 包含环境勘察、沿用现有约定及构建/运行验证路径，不依赖缺失的本地分析器；示例 target、健康检查工具与基础镜像须按项目校正。 |
-| 2 | [`docker-development-optimizer`](../02-engineering/docker-development-optimizer/SKILL.md) | 四类优化清单和多语言模板清楚，但强制校验引用的 scripts/dockerfile_analyzer.py 与 compose_validator.py 未随目录提供，补齐后使用该路径。 |
-| 3 | [`docker-container-optimizer`](../10-platform/docker-container-optimizer/SKILL.md) | 提供同类构建缓存与多阶段决策，适合紧凑参考；同样缺少两份声明的校验脚本，不能按文中命令直接完成验收。 |
+| 1 | [`docker-container-optimizer`](../10-platform/docker-container-optimizer/SKILL.md) | 围绕镜像/缓存给出多阶段决策，并明确同上下文前后构建、热冷缓存、有效用户和应用运行验证；Compose安静解析不泄露展开值，静态发现与实测降幅分开。 |
+| 2 | [`docker-expert`](../02-engineering/docker-expert/SKILL.md) | 环境勘察、沿用项目约定、buildx/缓存/安全策略较广，适合复杂诊断备选；示例healthcheck工具和Compose target需与实际镜像对齐，不能直接复制即算可运行。 |
+| 3 | [`docker-development-optimizer`](../02-engineering/docker-development-optimizer/SKILL.md) | 已恢复Dockerfile/Compose静态检查器，适合规则清单与多语言模板初筛；规则输出不替代构建/运行验收，Node示例仍把开发依赖带入运行镜像，需按目标项目收敛。 |
 
 <a id="engineering-fix-reproducible-bug"></a>
 
@@ -627,14 +627,14 @@ Incrementally refactor imperative TypeScript to fp-ts · 2026-11-15
 
 ## 编写 GitHub Actions 测试构建流水线 · engineering-github-ci-workflow
 
-Write a GitHub Actions test/build workflow · 2026-11-15
+Write a GitHub Actions test/build workflow · 2026-12-04
 
 检索任务：`编写GitHub CI`、`GitHub Actions测试构建`、`write github actions ci`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`github-actions-author`](../10-platform/github-actions-author/SKILL.md) | 按触发器、runner、jobs、permissions、缓存和环境门禁组织YAML，并直接给测试/镜像/复用实例。 |
-| 2 | [`ci-cd-pipeline-builder`](../02-engineering/ci-cd-pipeline-builder/SKILL.md) | 先检测真实脚本再产出跨平台基线的思路贴合起步CI，但stack_detector.py与pipeline_generator.py缺失，自动生成路径须补齐。 |
+| 1 | [`ci-cd-pipeline-builder`](../02-engineering/ci-cd-pipeline-builder/SKILL.md) | 对测试/构建起步CI更直接：按锁文件和真实项目命令生成原生基线，记录缺项/产物/工作目录，最小权限并隔离部署；不再依赖缺失生成器或零退出占位。 |
+| 2 | [`github-actions-author`](../10-platform/github-actions-author/SKILL.md) | 需要GitHub特定矩阵、复用工作流、镜像与安全扫描时采用，示例丰富；按目标仓库补齐权限/真实命令和版本，部署echo示意与environment名称不能证明部署或审批已完成。 |
 
 <a id="engineering-go-cancellable-pool"></a>
 
@@ -666,15 +666,15 @@ Automate Chromium extraction and interaction in Go · 2026-11-15
 
 ## 生成 Grafana 运维看板配置 · engineering-grafana-operations-dashboard
 
-Create Grafana operations dashboard configuration · 2026-11-15
+Create Grafana operations dashboard configuration · 2026-12-04
 
 检索任务：`生成Grafana运维看板`、`Grafana监控面板配置`、`create grafana operations dashboard`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`grafana-dashboards`](../02-engineering/grafana-dashboards/SKILL.md) | 明确从RED/USE到PromQL、模板变量、JSON和Provisioning的配置产物；示例面板/告警schema须对齐目标Grafana版本。 |
-| 2 | [`observability-dashboard-builder`](../02-engineering/observability-dashboard-builder/SKILL.md) | 先检查现有schema并围绕排障问题设计最小看板，适合已有平台和查询数据；提供验收清单而非完整配置实例。 |
-| 3 | [`observability-strategy-designer`](../02-engineering/observability-strategy-designer/SKILL.md) | 支持角色化看板并连接SLI/SLO体系，但依赖的dashboard_generator.py及样例输入缺失，须补齐才可运行生成路径。 |
+| 1 | [`observability-dashboard-builder`](../02-engineering/observability-dashboard-builder/SKILL.md) | 先读目标平台现有JSON/schema和查询，再围绕健康/瓶颈/变化/动作产出最小看板；标题、单位、阈值、变量和可导入清单紧扣该交付物，避免假定固定版本。 |
+| 2 | [`grafana-dashboards`](../02-engineering/grafana-dashboards/SKILL.md) | Grafana专项备选，提供RED/USE PromQL、变量、JSON、Provisioning与IaC片段；旧graph/面板alert示例需按目标版本重写并实际导入，不能把片段当当前完整配置。 |
+| 3 | [`observability-strategy-designer`](../02-engineering/observability-strategy-designer/SKILL.md) | 看板还需连接SLI/SLO、错误预算、告警回放和runbook时采用；已用面板规格与目标Grafana导出流程替代缺失生成器，缺平台时明确只交规格待验收。 |
 
 <a id="engineering-legacy-framework-migration"></a>
 
@@ -733,14 +733,14 @@ Search public webpages and collect source leads · 2026-11-15
 
 ## 评审 REST API 契约与一致性 · engineering-rest-contract-review
 
-Review a REST API contract and consistency · 2026-11-15
+Review a REST API contract and consistency · 2026-12-04
 
 检索任务：`评审REST接口`、`REST接口规范审查`、`review rest api contract`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`api-design-principles`](../02-engineering/api-design-principles/SKILL.md) | 资源、方法、错误、分页与版本规则及示例直接在正文，能够据现有规格进行静态契约评审，不依赖本地专用脚本。 |
-| 2 | [`api-design-reviewer`](../02-engineering/api-design-reviewer/SKILL.md) | 更聚焦新旧 OpenAPI 对比与评分报告，但 CI 路径依赖的 api_linter.py、breaking_change_detector.py、api_scorecard.py 均缺失，补齐后才能完成该自动化交付。 |
+| 1 | [`api-design-reviewer`](../02-engineering/api-design-reviewer/SKILL.md) | 更聚焦既有REST契约评审：绑定新旧OpenAPI版本与调用者，逐JSON Pointer比较请求/响应兼容方向、$ref、鉴权和未知项，交评审/变更清单/评分卡；CI验证另需真实客户端。 |
+| 2 | [`api-design-principles`](../02-engineering/api-design-principles/SKILL.md) | 从零定资源、HTTP语义、错误、分页和版本约定时采用，另有GraphQL/Schema/DataLoader内容；REST静态规范评审可直接使用，但新旧契约差异与调用方兼容证据不及专门评审流程。 |
 
 <a id="engineering-review-code-diff"></a>
 
@@ -772,39 +772,39 @@ Integrate a secrets backend and rotation · 2026-11-15
 
 ## 安装前静态审查第三方 Agent 技能 · engineering-skill-install-security
 
-Statically review a third-party Agent skill before installation · 2026-11-15
+Statically review a third-party Agent skill before installation · 2026-12-04
 
 检索任务：`技能安装前安全审查`、`审查第三方技能安全`、`review skill before installation`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`agent-skill-security-scanner-v2`](../08-security/agent-skill-security-scanner-v2/SKILL.md) | 模式、行为、权限和误报研判已内联，使用现成 rg/读取即可完成报告，不依赖自动扫描器；结论仍是离线静态判断。 |
-| 2 | [`agent-skill-security-scanner`](../08-security/agent-skill-security-scanner/SKILL.md) | 四维扫描、退出码和整改契约明确，但核心 scripts/skill_security_auditor.py 缺失，须补齐后采用自动扫描流程。 |
+| 1 | [`agent-skill-security-scanner-v2`](../08-security/agent-skill-security-scanner-v2/SKILL.md) | 完整内联意图、行为、权限与误报研判，适合安装前通读审查；无自动扫描器，结论仅限静态证据。 |
+| 2 | [`agent-skill-security-scanner`](../08-security/agent-skill-security-scanner/SKILL.md) | 已恢复随包正则扫描器及退出码，可生成初筛报告；需人工核对抑制行、行为与依赖，PASS 不等于安全认证，URL 模式会克隆。 |
 
 <a id="engineering-slo-budget"></a>
 
 ## 定义 SLI/SLO 与错误预算告警 · engineering-slo-budget
 
-Define SLI/SLO and error-budget alerts · 2026-11-15
+Define SLI/SLO and error-budget alerts · 2026-12-04
 
 检索任务：`定义SLO错误预算`、`SLI SLO告警`、`define slo error budget`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`slo-sli-implementation`](../02-engineering/slo-sli-implementation/SKILL.md) | 围绕好事件比率、目标、预算与多窗口告警给出规则；剩余天数示例把分母燃尽率写成错误率乘积，可严重高估可用天数，须先修正公式并补齐记录规则，不能直接采用示例结果。 |
-| 2 | [`observability-strategy-designer`](../02-engineering/observability-strategy-designer/SKILL.md) | 将SLO与服务画像、角色看板和告警治理衔接，适合体系规划；slo_designer.py及输入样例缺失，不能按命令完成生成。 |
+| 1 | [`observability-strategy-designer`](../02-engineering/observability-strategy-designer/SKILL.md) | 已补完整原生 SLO 表、预算公式、零流量/目标为1边界与多窗口验证流程；可先交可核对规格，Grafana/告警仍需环境验收。 |
+| 2 | [`slo-sli-implementation`](../02-engineering/slo-sli-implementation/SKILL.md) | 围绕好事件比率、目标、预算与多窗口告警给出规则；剩余天数示例把分母燃尽率写成错误率乘积，可严重高估可用天数，须先修正公式并补齐记录规则，不能直接采用示例结果。 |
 
 <a id="engineering-static-skill-library-audit"></a>
 
 ## 静态审计技能库质量与重复 · engineering-static-skill-library-audit
 
-Statically audit skill-library quality and overlap · 2026-11-15
+Statically audit skill-library quality and overlap · 2026-12-04
 
 检索任务：`静态审计技能库`、`技能库质量重复审计`、`static skill library audit`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`skill-ecosystem-auditor`](../08-security/skill-ecosystem-auditor/SKILL.md) | 针对整库逐项质量、安全、治理、依赖、成本与跨技能重复给出报告骨架，自动工具链缺失时正文明确允许手工等价审查；无会话记录也可开展静态任务。 |
+| 1 | [`skill-ecosystem-auditor`](../08-security/skill-ecosystem-auditor/SKILL.md) | 整库发现、适用维度评分、未知项、重复全文比较和趋势文件契约已内联；不依赖缺失自动工具，安全阻断不能被均分抵消。 |
 | 2 | [`skill-optimizer`](../04-ai/skill-optimizer/SKILL.md) | 同样包含静态质检、冲突和Token诊断，但重心是会话触发、反应与完成证据；无会话数据时这些维度必须N/A，适合后续解释实际技能使用问题。 静态规则含固定frontmatter/篇幅/小节假设，须先适配目标Schema，不能把不同格式直接判为缺陷。 |
 
 <a id="engineering-terraform-module"></a>
@@ -876,13 +876,13 @@ Audit Web accessibility and recommend WCAG AA remediation · 2026-11-15
 
 ## 规划零停机数据库结构迁移 · engineering-zero-downtime-db-plan
 
-Plan a zero-downtime database schema migration · 2026-11-15
+Plan a zero-downtime database schema migration · 2026-12-04
 
 检索任务：`规划零停机数据库迁移`、`数据库Expand Contract迁移`、`plan zero downtime database migration`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`zero-downtime-migration-architect`](../02-engineering/zero-downtime-migration-architect/SKILL.md) | 风险、Expand-Contract、双写/CDC、回滚触发、预演与割接对账集中成计划；CI示例的两份脚本未随包，自动化校验需另备。 |
+| 1 | [`zero-downtime-migration-architect`](../02-engineering/zero-downtime-migration-architect/SKILL.md) | 风险、Expand-Contract、回滚与对账集中成计划；已恢复离线兼容性/规划器并修正参数，但真实迁移与回滚仍须 staging 演练。 |
 | 2 | [`database-migration-strategies`](../02-engineering/database-migration-strategies/SKILL.md) | 适合已有 ORM 的Schema演进与up/down脚本，包含双写回填切读阶段；跨库割接的持续同步与业务对账没有首选集中。 |
 
 <a id="evidence-based-user-persona"></a>
@@ -916,14 +916,14 @@ Generate a regulatory-network table from expression data · 2026-11-15
 
 ## 撰写功能 PRD 与验收标准 · feature-prd-document
 
-Write a feature PRD and acceptance criteria · 2026-11-15
+Write a feature PRD and acceptance criteria · 2026-12-04
 
 检索任务：`功能PRD`、`需求规格与验收`、`feature prd document`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
 | 1 | [`prd-spec-writer`](../07-productivity/prd-spec-writer/SKILL.md) | 完整章节、非目标、优先级、正负边界验收在正文，适合从想法到评审稿。 |
-| 2 | [`product-manager-toolkit`](../07-productivity/product-manager-toolkit/SKILL.md) | 排序访谈后的PRD备选；所引 references/prd_templates.md 与 assets/prd_template.md 均未提供。 |
+| 2 | [`product-manager-toolkit`](../07-productivity/product-manager-toolkit/SKILL.md) | 已内联 PRD 字段、RICE 校验/敏感性和访谈编码流程，适合排序与研究后的需求稿；专门 PRD 技能的逐条正负验收更集中。 |
 
 <a id="ga4-gtm-tracking-plan"></a>
 
@@ -955,26 +955,26 @@ Implement GDPR engineering controls · 2026-11-15
 
 ## 推演艰难抉择并制定沟通方案 · hard-call-with-communication
 
-Work through a hard decision and its communication · 2026-11-15
+Work through a hard decision and its communication · 2026-12-04
 
 检索任务：`艰难抉择`、`艰难决定沟通`、`hard call`、`hard decision communication`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
 | 1 | [`hard-call-advisor`](../00-meta/hard-call-advisor/SKILL.md) | 六步覆盖可逆性、时间视角、外部 CEO 视角、相关者、预公告与通知顺序，直接交付决策及沟通计划。 |
-| 2 | [`executive-adversarial-mentor`](../00-meta/executive-adversarial-mentor/SKILL.md) | hard-call 动作保留核心判断框架，但沟通对象、顺序和后续安排较简；还需其他高管挑战时采用。 |
+| 2 | [`executive-adversarial-mentor`](../00-meta/executive-adversarial-mentor/SKILL.md) | 艰难决策分支结合可逆性、下行假设与原生加权决策/相关方表；沟通顺序和后续安排比专门技能简略，不自动发送公告。 |
 
 <a id="humanize-chinese-prose"></a>
 
 ## 对中文文稿去 AI 腔并保留语域 · humanize-chinese-prose
 
-Humanize Chinese prose while preserving register · 2026-11-15
+Humanize Chinese prose while preserving register · 2026-12-04
 
 检索任务：`中文去AI味`、`中文去 AI 味`、`中文文稿降痕`、`humanize Chinese text`、`Chinese prose cleanup`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`humanize-chinese-text`](../01-documents/humanize-chinese-text/SKILL.md) | 直接限定中文，优先定点改写并保留事实、术语、引用和学术语域；脚本缺失时可手动完成。 |
+| 1 | [`humanize-chinese-text`](../01-documents/humanize-chinese-text/SKILL.md) | 限定中文、保留事实/引用/学术语域并提供完整本地改写；外部 CLI 已标为可选历史依赖，风格线索不证明作者身份或检测器通过。 |
 | 2 | [`avoid-ai-writing-patterns`](../01-documents/avoid-ai-writing-patterns/SKILL.md) | 中文等价清单与二次复检可作通用备选；特定学术或平台语域需补充目标约束。 |
 
 <a id="ib-template-fill"></a>
@@ -1087,27 +1087,27 @@ Plan organizational change adoption · 2026-11-15
 
 ## 生成付费广告文案变体 · paid-ad-copy
 
-Generate paid ad copy variants · 2026-11-15
+Generate paid ad copy variants · 2026-12-04
 
 检索任务：`付费广告文案`、`广告创意矩阵`、`paid ad copy variants`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`paid-ad-creative`](../05-business/paid-ad-creative/SKILL.md) | 按角度平台交付带字符数的上传矩阵，可消费用户给的数据；示例拉数CLI另备。 |
-| 2 | [`ad-creative-generator`](../05-business/ad-creative-generator/SKILL.md) | 同类备选；强制 scripts/ad_copy_validator.py 未随目录提供，须补齐后使用。 |
+| 1 | [`ad-creative-generator`](../05-business/ad-creative-generator/SKILL.md) | 已内联按版位核对、Unicode计数口径、事实依据与修改前后复检，交付多角度文案和编辑表；内部评分不冒充平台批准概率。 |
+| 2 | [`paid-ad-creative`](../05-business/paid-ad-creative/SKILL.md) | 可按用户投放数据交付上传矩阵与迭代报告；示例拉数CLI需另备，旧平台字数表与示例字符数须在当前编辑器重新核验。 |
 
 <a id="plan-premortem-review"></a>
 
 ## 在投入前对计划做事前验尸 · plan-premortem-review
 
-Run a premortem before committing resources · 2026-11-15
+Run a premortem before committing resources · 2026-12-04
 
 检索任务：`计划事前验尸`、`事前验尸`、`计划挑战`、`premortem plan`、`challenge this plan`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`premortem-plan-challenger`](../00-meta/premortem-plan-challenger/SKILL.md) | 直接交付假设评级、脆弱点地图、依赖链、可逆性与 30/60/90 天止损阀。 |
-| 2 | [`executive-adversarial-mentor`](../00-meta/executive-adversarial-mentor/SKILL.md) | challenge 动作覆盖同一失败倒推与止损框架；还需董事会问答或复盘时采用这个总入口。 |
+| 1 | [`premortem-plan-challenger`](../00-meta/premortem-plan-challenger/SKILL.md) | 首选处理单份尚未投入的计划：正文直接给出假设信心/影响评级、依赖链、可逆性、30/60/90天止损阀和完整挑战报告，输入与本任务最贴合。 |
+| 2 | [`executive-adversarial-mentor`](../00-meta/executive-adversarial-mentor/SKILL.md) | challenge覆盖同一事前验尸框架，并有完整决策加权/敏感度及相关方工作表；当还需董事会问答、艰难决策或事后复盘时选这个较宽入口。 |
 
 <a id="project-periodic-status-report"></a>
 
@@ -1165,28 +1165,28 @@ Read a public X post as structured data · 2026-11-15
 
 ## 登记已批准的高风险决策 · record-approved-high-risk-decision
 
-Record an approved high-risk decision · 2026-11-15
+Record an approved high-risk decision · 2026-12-04
 
 检索任务：`登记高风险决策`、`登记已批准决策`、`保留决策异议`、`record approved decision`、`log high-risk decision`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`structured-decision-framework`](../00-meta/structured-decision-framework/SKILL.md) | 批准检查、成功/终止阈值、逐字异议、双层记录与 90 天复盘均在正文，适合登记可追溯结论。 |
-| 2 | [`decision-log-recorder`](../07-productivity/decision-log-recorder/SKILL.md) | 需要跨会冲突、负责人和行动项治理时采用；手动记录流程自含，但 decision_tracker.py 未随目录提供。 |
+| 1 | [`structured-decision-framework`](../00-meta/structured-decision-framework/SKILL.md) | 首选登记已批准的高风险决策：批准门槛、所选/被否方案、量化成功与终止标准、逐字异议、两层记录及复盘日期均直接写入模板。 |
+| 2 | [`decision-log-recorder`](../07-productivity/decision-log-recorder/SKILL.md) | 适合多人会议的跨会记忆、行动项负责人/逾期和替代关系治理；decision_tracker.py已随包且显式文件格式/路径已说明，冲突检测仍是需人工裁决的词汇启发式。 |
 
 <a id="remove-ai-prose-patterns"></a>
 
 ## 去除现有文稿的 AI 腔调 · remove-ai-prose-patterns
 
-Remove AI-like patterns from an existing draft · 2026-11-15
+Remove AI-like patterns from an existing draft · 2026-12-04
 
 检索任务：`去AI味`、`去 AI 味`、`去除AI腔`、`remove AI writing patterns`、`humanize a draft`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`avoid-ai-writing-patterns`](../01-documents/avoid-ai-writing-patterns/SKILL.md) | 21 类检查、保留原意的改写与强制二次复检均在正文，无需外部脚本即可完成通用去腔调。 |
-| 2 | [`humanize-chinese-text`](../01-documents/humanize-chinese-text/SKILL.md) | 中文稿件可用最小改动、术语/引用保留与语域复核，有手动路径；仅适用中文。 |
-| 3 | [`content-humanizer`](../01-documents/content-humanizer/SKILL.md) | 品牌声音重建时采用，先提供声音范例；评分脚本和两份引用清单未随包提供，不能声称完成其校验。 |
+| 1 | [`avoid-ai-writing-patterns`](../01-documents/avoid-ai-writing-patterns/SKILL.md) | 通用首选：逐类标注、保留原意与作者声音的整体改写、改动说明和强制二次复检直接覆盖去除现有稿件模板腔，无需品牌重建前提。 |
+| 2 | [`humanize-chinese-text`](../01-documents/humanize-chinese-text/SKILL.md) | 中文稿件优先采用的专门备选：以最小改动保留事实/引用/术语并复核语域，默认原生流程自含；外部CLI仅为有固定版本与许可时的可选工具，不能保证检测器结果。 |
+| 3 | [`content-humanizer`](../01-documents/content-humanizer/SKILL.md) | 品牌声音和长文节奏重建时采用，需提供真实声音范例；评分器及两份参考已恢复，评分是文本启发式而非AI身份/真实性认证，现有英文分词与句法信号不替代中文人工审读。 |
 
 <a id="research-manuscript-writing"></a>
 
@@ -1231,27 +1231,27 @@ Create a multi-source technology news sentiment briefing · 2026-11-15
 
 ## 分析订阅企业单位经济与队列 · saas-unit-economics-cohorts
 
-Analyze subscription unit economics and cohorts · 2026-11-15
+Analyze subscription unit economics and cohorts · 2026-12-04
 
 检索任务：`SaaS单位经济分析`、`订阅队列LTV CAC`、`subscription unit economics cohorts`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`unit-economics-analyzer`](../09-verticals/unit-economics-analyzer/SKILL.md) | 客户级输入、ARR桥、GRR NDR、队列矩阵与Excel固定产物清楚。 |
-| 2 | [`cfo-financial-advisor`](../05-business/cfo-financial-advisor/SKILL.md) | 战略备选；要求运行的单位经济、burn、融资三个脚本均缺失，须补齐。 |
+| 1 | [`unit-economics-analyzer`](../09-verticals/unit-economics-analyzer/SKILL.md) | 客户级订阅收入质量分析仍为首选：ARR桥、GRR/NDR并列、绝对额与指数化队列、分层LTV/CAC、集中度和Excel工作簿产物定义更聚焦。 |
+| 2 | [`cfo-financial-advisor`](../05-business/cfo-financial-advisor/SKILL.md) | 战略财务备选已改为完整原生模型：按渠道/cohort计算CAC、实际/预测LTV和回本并处理零分母；需将这些结果连接到现金、融资稀释或董事会行动时采用。 |
 
 <a id="sales-weighted-forecast"></a>
 
 ## 编制销售管线加权预测 · sales-weighted-forecast
 
-Build a weighted sales pipeline forecast · 2026-11-15
+Build a weighted sales pipeline forecast · 2026-12-04
 
 检索任务：`销售加权预测`、`管线预测commit`、`weighted sales pipeline forecast`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`sales-forecast-builder`](../05-business/sales-forecast-builder/SKILL.md) | 最小CRM字段到概率、三情景、commit upside、风险和配额缺口表，契约完整。 |
-| 2 | [`cro-revenue-advisor`](../05-business/cro-revenue-advisor/SKILL.md) | B2B SaaS董事会营收预测备选；必跑forecast与churn两个脚本缺失。 |
+| 1 | [`sales-forecast-builder`](../05-business/sales-forecast-builder/SKILL.md) | 单次期间销售预测首选：最小CRM字段、阶段概率、已成交/开口管线、commit与upside、风险和配额缺口都有明确报告结构。 |
+| 2 | [`cro-revenue-advisor`](../05-business/cro-revenue-advisor/SKILL.md) | B2B SaaS战略备选已具备原生加权ARR/期间成交概率、留存队列、ARR瀑布与销售产能表；需把预测接到NRR、招聘或董事会营收规划时采用。 |
 
 <a id="select-production-llm-patterns"></a>
 
@@ -1296,27 +1296,27 @@ Repurpose source material across platforms · 2026-11-15
 
 ## 搭建初创财务与跑道情景模型 · startup-financial-scenarios
 
-Build startup financial and runway scenarios · 2026-11-15
+Build startup financial and runway scenarios · 2026-12-04
 
 检索任务：`初创财务情景模型`、`创业现金跑道建模`、`startup financial scenarios`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`startup-financial-modeler`](../05-business/startup-financial-modeler/SKILL.md) | 队列收入、成本招聘现金融资输入较清楚；使用前须修正净烧钱写作收入减支出的跑道符号矛盾。 |
-| 2 | [`cfo-financial-advisor`](../05-business/cfo-financial-advisor/SKILL.md) | 同类base bull bear战略模型备选；必跑burn、单位经济和融资脚本均缺失，先补齐。 |
+| 1 | [`cfo-financial-advisor`](../05-business/cfo-financial-advisor/SKILL.md) | 建议提升为当前首选：正文明确逐月现金滚动、最低现金阈值、净burn≤0边界、base/bull/bear依据和已确认融资，并给出现金/单位经济/cap table交付与校验。 |
+| 2 | [`startup-financial-modeler`](../05-business/startup-financial-modeler/SKILL.md) | 适合继续细化3–5年队列收入、成本与招聘结构；当前需先修月净烧钱符号与Y1 ARR/MRR样例矛盾，并将未校准的P10/P50/P90改为假设情景后再据此交付。 |
 
 <a id="stress-test-business-assumption"></a>
 
 ## 压力测试可证伪的商业假设 · stress-test-business-assumption
 
-Stress-test a falsifiable business assumption · 2026-11-15
+Stress-test a falsifiable business assumption · 2026-12-04
 
 检索任务：`商业假设压力测试`、`假设压力测试`、`stress-test business assumption`、`business assumption test`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`business-assumption-stress-test`](../00-meta/business-assumption-stress-test/SKILL.md) | 围绕单条假设提供反证、定量/定性分流、下行情景、敏感度和三类对冲，报告模板完整。 |
-| 2 | [`executive-adversarial-mentor`](../00-meta/executive-adversarial-mentor/SKILL.md) | stress-test 段能完成基本检验；还需计划挑战或艰难决策时可采用较宽的五动作入口。 |
+| 1 | [`business-assumption-stress-test`](../00-meta/business-assumption-stress-test/SKILL.md) | 单条可证伪假设的首选：反向证据、定量/定性分流、下行情景、敏感度和验证/应急/预警三类对冲均有聚焦步骤与报告模板。 |
+| 2 | [`executive-adversarial-mentor`](../00-meta/executive-adversarial-mentor/SKILL.md) | stress-test动作覆盖基本反证、下行情景和对冲；其完整决策/相关方工作表适合同时处理计划挑战、利益相关方或艰难决策，范围较本任务更宽。 |
 
 <a id="stripe-subscription-integration"></a>
 

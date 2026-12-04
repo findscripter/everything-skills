@@ -10,7 +10,9 @@ the seven skills with explicit skill-relative `scripts/...` tool declarations
 confirmed eight missing programs in UI design tokens, MDR evidence preparation,
 Azure architecture and GCP architecture. The three previously repaired skills
 remained complete. The separate 96 prose-only script candidates were not fully
-reviewed and are not represented as resolved by this change.
+reviewed and are not represented as resolved by this change. A later,
+separate review completes that frozen set; see
+[`data/skill-prose-resources-2026-12-04.audit.md`](../data/skill-prose-resources-2026-12-04.audit.md).
 
 The test checkpoints record failing coverage checks and the real Python
 file-open failure of the missing token generator. The repaired checks inspect
