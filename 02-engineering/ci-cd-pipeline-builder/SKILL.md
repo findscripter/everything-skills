@@ -43,43 +43,28 @@ source_license: MIT
 
 ## 指令
 
-检测技术栈（文本或 JSON 输出，JSON 可落盘供生成器复用）：
+### 原生检测与编写
 
-```bash
-python3 scripts/stack_detector.py --repo . --format text
-python3 scripts/stack_detector.py --repo . --format json > detected-stack.json
-```
+本条不分发 stack detector 或 pipeline generator。以只读文件工具盘点目标仓库，写 detected-stack.json：`runtime、version_evidence、package_manager、lockfile、install_command、lint/test/build_commands、workdir、artifacts、unknowns`。
 
-支持通过 stdin 或 `--input` 文件传入离线分析载荷。
+1. 从实际锁文件选择包管理器；多个冲突锁文件先澄清权威来源。读取 package.json scripts、pyproject.toml/tox.ini、go.mod、构建文件与现有CI，记录命令来源行号；不执行仓库发现阶段的任意脚本。
+2. 确认运行时版本与目标项目一致，确认每个命令存在。缺 lint/test/build 时列明确未覆盖项；若它是必要门禁则停止生成“可发布”结论，不能用 echo 或零退出占位冒充测试。
+3. 用下方相应平台模板填工作目录、安装命令、缓存锁文件与已核实的命令，保存前读取已有CI并保留其触发/权限/环境规则。输出计划差异及所需环境名，不含秘密值。
+4. 在无凭据的隔离环境运行同一安装/测试/构建链并检查真正产物；标明未执行阶段。PR只授予所需读取权限，避免将不可信PR代码与写令牌/生产secret放在同一job；部署必须独立受保护环境。
+5. 解析YAML并核对平台语义；推送后验证当前head实际触发的检查与产物。未跑远端CI或未验证部署时明确留给仓库维护者，不由本地语法检查代替。
 
-从检测结果生成流水线：
-
-```bash
-python3 scripts/pipeline_generator.py \
-  --input detected-stack.json \
-  --platform github \
-  --output .github/workflows/ci.yml \
-  --format text
-```
-
-直接端到端从仓库生成（GitLab 示例）：
-
-```bash
-python3 scripts/pipeline_generator.py --repo . --platform gitlab --output .gitlab-ci.yml
-```
-
-查看脚本接口：`python3 scripts/stack_detector.py --help` / `python3 scripts/pipeline_generator.py --help`。
-
-检测启发式（优先确定性文件信号）：锁文件决定包管理器偏好；语言清单决定运行时家族；脚本命令（若存在）驱动 lint/test/build 命令；缺失脚本时回退为保守的占位命令。
+GitLab基线字段：`stages: [test, build]`；按锁定运行时选image；test job设置stage=test、script为已核实安装与测试命令；build job设置stage=build、needs=[test]、script为构建命令、artifacts.paths为实际输出目录。没有测试/产物时先补契约，不填虚构路径。
 
 ## 示例
 
-GitHub Actions Node.js 基线（含 npm 缓存）：
+GitHub Actions Node.js 示例（仅适用于npm锁文件和已存在的lint/test/build；运行时与action版本按目标项目核实）：
 
 ```yaml
 name: Node CI
 on: [push, pull_request]
 
+permissions:
+  contents: read
 jobs:
   ci:
     runs-on: ubuntu-latest
@@ -100,6 +85,8 @@ Python 基线（setup-python + pytest）：
 ```yaml
 name: Python CI
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -140,9 +127,7 @@ jobs:
 
 ## 互见
 
-- references/github-actions-templates.md：GitHub Actions 模板
-- references/gitlab-ci-templates.md：GitLab CI 模板
-- references/deployment-gates.md：部署门禁与回滚约束
+- 本文内联GitHub/GitLab结构和部署门禁为起点，不依赖缺失的外部模板。发布路径与回滚命令须来自实际项目。
 
 ---
 

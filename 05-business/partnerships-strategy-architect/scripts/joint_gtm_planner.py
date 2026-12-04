@@ -364,8 +364,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.output == "markdown":
             print("# Joint GTM Plan\n")
         print(_render_human(plan))
-    return 0 if not plan.validation_errors else 0
-    # Note: validation errors print to stdout; exit 0 so pipelines can capture them.
+    # Keep structured diagnostics on stdout while stopping downstream automation.
+    return 1 if plan.validation_errors else 0
 
 
 if __name__ == "__main__":

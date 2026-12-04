@@ -53,23 +53,16 @@ source_license: MIT
 
 变更分类与审批级别：行政性（无内容影响，文件控制员批，如错别字/排版）；轻微（局部内容，过程负责人+QA）；重大（实质内容，完整评审周期）；紧急（安全/合规紧迫，加急+追溯审批）。
 
-文件校验工具：
+### 本地文件校验（不依赖上游脚本）
 
-```bash
-# 校验文件元数据
-python scripts/document_validator.py --doc document.json
+输入为受控文件元数据、文件主清单、审批矩阵、培训/生效记录及DMS审计导出；下方 document.json 是内联示例，不是合规证书。先保留原始文件和版本hash，只写审阅报告。
 
-# 交互式校验
-python scripts/document_validator.py --interactive
-
-# 输出 JSON 以便集成
-python scripts/document_validator.py --doc document.json --output json
-
-# 生成示例文件 JSON
-python scripts/document_validator.py --sample > sample_doc.json
-```
-
-校验项：编号规则合规、标题与状态、日期（生效/复审到期）、按类型的审批要求、变更历史完整性、Part 11 控制（审计追踪、签名）。
+1. 编号按上方 PREFIX/CATEGORY/SEQUENCE 与组织批准的版本规则拆分；检查前缀/类别允许值、顺序号格式、主清单唯一性。编号不存在或重复均列阻断，不自行分配新号。
+2. 校验 title、doc_type、revision、status、author 与主清单一致；日期须可解析、含明确业务时区，生效不得早于批准/培训完成，复审到期列预警；历史样例过期不自动更新为今天。
+3. 按文档类型和变更分类取得实际必需审批人，核对身份、角色、签署时间、签署含义与最终文件hash。意见未关闭、角色缺失、先发布后批等分别列出。
+4. 逐版本对账 change_history：版本不重复、日期递增、描述非空、当前版本存在；复核批准范围与实际差异、作废版本移除和留档证据。
+5. Part 11 控制使用系统证据验证：尝试无权限修改/删除审计记录、签名与记录解绑、不同身份访问，检查失败记录与恢复测试。仅凭 has_audit_trail/has_electronic_signature=true 或 signature_components=2 不能判通过；无DMS测试环境时标“未验证”交系统所有者验收。
+6. 输出 `检查项 | 对象/版本 | 证据位置 | pass/fail/unknown | 风险 | 整改责任人`，附输入覆盖、未验收项及复核日期；不自动签名、发布或替换正式受控文档。法规适用性和当前条款由质量/法规负责人复核，本文流程不替代正式体系验证。
 
 ## 示例
 
@@ -121,7 +114,7 @@ python scripts/document_validator.py --sample > sample_doc.json
 ## 互见
 
 - 设计开发文件控制 / CAPA 管理 / 风险管理（ISO 14971）等同体系其他 skill。
-- 原仓库参考：`references/document-control-procedures.md`（完整编号与变更指南）、`references/21cfr11-compliance-guide.md`（Part 11 详细要求与差距评估模板）。
+- 本地编号、变更、审批和系统证据表已在正文；上游额外参考不作为运行依赖。
 
 ---
 

@@ -1,14 +1,14 @@
 ---
 name: product-manager-toolkit
 title: 产品经理工具箱（RICE/PRD）
-description: 当需要做特性优先级排序、用户访谈综合或撰写 PRD 时使用；用 RICE 打分脚本与访谈分析脚本产出优先级清单/季度路线图/洞察报告，并套用 PRD 模板与发现框架；不适用于纯工程实现、UI 视觉设计或营销投放执行。触发词：RICE、优先级、PRD、用户访谈、路线图
+description: 当需要做特性优先级排序、用户访谈综合或撰写 PRD 时使用；用 RICE 计算表与访谈编码表产出优先级清单/季度路线图/洞察报告，并套用 PRD 模板与发现框架；不适用于纯工程实现、UI 视觉设计或营销投放执行。触发词：RICE、优先级、PRD、用户访谈、路线图
 domain: 协作/pm
 triggers: [RICE 打分, 特性优先级排序, 写 PRD / 需求文档, 用户访谈分析与综合, 季度路线图规划, MoSCoW/ICE/Kano 取舍, Jobs to Be Done 拆解, North Star/HEART 指标设计]
 tags: [产品管理, 优先级排序, rice, prd, 用户访谈, 产品发现, gtm, 协作]
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python, rice_prioritizer.py, customer_interview_analyzer.py, CSV, JSON]
+tools: [Read, Write, CSV, JSON, spreadsheet]
 requires: []
 related: [agile-product-owner, cpo-product-advisor, codebase-to-prd, enterprise-project-manager]
 combines_with: [agile-product-owner, jira-expert, customer-research-synthesizer]
@@ -38,7 +38,7 @@ source_license: MIT
 ### A. 特性优先级排序（Gather → Score → Analyze → Plan → Validate → Execute）
 
 1. 汇集需求来源：客服工单/访谈、销售管道阻塞项、技术债、战略目标。
-2. 用 RICE 脚本打分（CSV 输入，见下方指令）。
+2. 按本地 RICE 计算表打分（CSV 输入，见下方指令）。
 3. 分析组合平衡：速赢 vs 大赌注分布、避免全是 XL 项目、检查战略对齐缺口。
 4. 生成路线图：按季度产能分配、识别依赖、制定干系人沟通计划。
 5. 定稿前校验（务必逐项）：Top 优先级是否对齐战略；做 2x 估算误差的敏感性分析；找关键干系人查盲区；补齐特性间依赖；与工程复核工作量估算。
@@ -49,7 +49,7 @@ source_license: MIT
 1. 定义研究问题、目标分群，准备访谈脚本（结构 35 分钟：背景 5 / 问题探索 15 / 方案验证 10 / 收尾 5）。
 2. 每个分群招募 5-8 人，混合重度用户与流失用户。
 3. 半结构化访谈：聚焦问题而非方案，问「上次……是什么时候」而非「你会用吗」，拥抱沉默（默数到 7 再补话），全程少记录、经许可录音。
-4. 用访谈分析脚本抽取：痛点+严重度、需求+优先级、JTBD 模式、分段情绪、主题与金句、竞品提及。
+4. 按本地访谈编码表抽取：痛点+严重度、需求+优先级、JTBD 模式、分段情绪、主题与金句、竞品提及。
 5. 综合：跨访谈聚合同类痛点，3+ 次提及视为「模式」，用机会-方案树映射机会区，按频次×严重度排序。
 6. 验证：写假设（We believe… For… Will… 右/错判定标准），低保真原型测真实行为，迭代并沉淀学习。
 
@@ -63,34 +63,15 @@ source_license: MIT
 
 ## 指令
 
-RICE 优先级脚本（CSV 列：`name,reach,impact,confidence,effort,description`）：
+### 本地计算与访谈编码
 
-```bash
-# 生成样例数据
-python scripts/rice_prioritizer.py sample
+本条不分发脚本。输入 CSV 列为 `name,reach,impact,confidence,effort,description`，用下方取值表映射数值后计算 RICE；保留输入、映射值和结果列。Reach≥0、confidence∈[0,1]、effort>0，缺项或未知标签暂停该行，禁止把缺值当0或用0作除数。按分数降序排列，同分保留业务优先级说明。
 
-# 默认产能（10 人月）打分
-python scripts/rice_prioritizer.py features.csv
+路线图表补 `依赖、负责人、估算人月、季度、是否纳入`，先预留明确缓冲，再依赖拓扑顺序装入季度产能；不能仅按分数贪心装入互相阻塞的特性。把 reach/effort 分别减半和加倍重算，列出排名变化，输出 priorities.csv 和取舍说明。
 
-# 自定义团队产能（人月）
-python scripts/rice_prioritizer.py features.csv --capacity 20
+访谈输入使用经授权且去标识化的转录文本。逐段编码成 `访谈ID | 原文位置/短引文 | 用户场景 | 痛点 | 严重度依据 | JTBD | 情绪线索 | 需求/竞品 | 置信度`；不根据关键词猜心理状态。跨访谈按同一痛点归组，频次用独立参与者数而非提及次数，保留反例。输出 insights.md，列主题、支持/反对证据、样本范围、机会假设和待验证问题。该流程不调用外部模型或发送访谈内容。
 
-# JSON 输出（供 Jira 等集成）
-python scripts/rice_prioritizer.py features.csv --output json > priorities.json
 
-# CSV 输出（供电子表格）
-python scripts/rice_prioritizer.py features.csv --output csv
-```
-
-访谈分析脚本：
-
-```bash
-# 分析转录文本
-python scripts/customer_interview_analyzer.py interview.txt
-
-# JSON 输出（供聚合/看板）
-python scripts/customer_interview_analyzer.py interview.txt json > insights.json
-```
 
 **RICE 公式与取值约束（务必保留）：**
 
@@ -105,7 +86,7 @@ RICE 分 = (Reach × Impact × Confidence) / Effort
 
 解读阈值：≥1000 高优（下季度强候选）；500-999 中优；100-499 低优（待办池）；<100 暂缓（需新数据）。
 
-PRD 模板见 `references/prd_templates.md`；RICE/MoSCoW/Kano/ICE/JTBD/HEART 等完整框架见 `references/frameworks.md`。
+PRD 本地模板：标题/负责人/版本、问题与证据、目标用户、成功指标及基线、范围与不做项、用户流程、功能/字段/校验、非功能要求、依赖与风险、验收用例、发布与回滚、待决问题。一页版保留每栏摘要；Epic 版把功能拆为可独立验收故事。
 
 ## 示例
 
@@ -145,10 +126,8 @@ Will 提升结账完成率
 
 ## 互见
 
-- `references/frameworks.md` —— RICE/MoSCoW/Kano/ICE/JTBD/机会解决树/North Star/HEART/漏斗/GTM 等完整框架。
-- `references/prd_templates.md` —— 各场景 PRD 模板。
-- `references/input-output-examples.md` —— 脚本输入输出示例。
-- `assets/rice_input_template.csv`、`assets/prd_template.md` —— 可直接套用的输入模板。
+- 下方 CSV 示例可直接作为本地输入模板；按本节 PRD 字段创建 prd.md，不依赖外部模板文件。
+- RICE 用于定量初排；MoSCoW 用 Must/Should/Could/Won't 约束交付范围；ICE 用同一量纲的 impact/confidence/ease 排序；Kano 需实际用户调查后再分类；JTBD 记录场景/动机/期望结果；HEART 将 Happiness/Engagement/Adoption/Retention/Task success 逐项映射可测信号。不要声称已使用未随包的完整框架库。
 
 ---
 
