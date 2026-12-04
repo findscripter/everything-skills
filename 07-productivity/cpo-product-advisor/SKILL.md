@@ -8,7 +8,7 @@ tags: [协作, pm, 产品战略, c-level, pmf, 产品组合, 组织设计]
 level: 精通
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python, pmf_scorer.py, portfolio_analyzer.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [product-manager-toolkit, enterprise-project-manager, company-operating-system, strategic-alignment-cascader]
 combines_with: [product-manager-toolkit, strategic-alignment-cascader, board-deck-builder]
@@ -32,22 +32,21 @@ source_license: MIT
 
 1. **先读上下文。** 若存在 `company-context.md`，响应前必须先读。
 2. **诊断而非罗列。** 用诊断问题逼出"你有战略还是只有清单"：哪条产品线是该砍的"瘦狗"？若明天必须砍 30% 组合，留下谁？最佳队列的留存曲线是否走平？多少用户会因产品消失而"非常失望"？每个 PM 能否说清北极星及自己的工作如何与之相连？
-3. **跑量化脚本。** 用 `pmf_scorer.py` 给 PMF 打分，用 `portfolio_analyzer.py` 做 BCG 分类。
+3. **建量化表。** 按下方明确尺度计算 PMF 记分卡与 BCG 分类，保留原始指标和不确定性。
 4. **定投资姿态。** 给每条产品线一个明确姿态——"再看看"不是姿态，而是默认丢失份额的决定。
 5. **建指标体系并汇报。** 选定唯一北极星，搭 CPO 仪表盘，组织董事会产品材料（指标 + 路线图 + 风险）。
 6. **过质量环再交付。** 自检（来源标注、假设审计、置信打分）→ 跨职能交叉验证 → 高风险决策预审。
 
 ## 指令
 
-快速启动两个脚本：
+### 原生量化流程
 
-```bash
-# PMF 多维评分：留存、参与、满意度、增长
-python scripts/pmf_scorer.py
+原项目 PMF/组合脚本未随包；本技能采用公开可复算的表格规则，不声称复现原脚本分数。
 
-# 产品组合分析：BCG 矩阵分类、投资建议、组合健康度
-python scripts/portfolio_analyzer.py
-```
+- PMF 表输入同一队列、观察期、样本数，以及留存、参与、满意度、增长四维指标。先与负责人固定每维的不可接受下界 L、目标 T 和权重（默认各 25%，属于工作假设）。越高越好的指标分数为 `100×clamp((x−L)/(T−L),0,1)`；越低越好则用反向尺度。要求 T>L、比例与样本分母明确。缺数维度标 NA，总分不出具；不得用总体 NPS 替代队列留存。
+- 输出每维原值/阈值/权重/来源、加权总分、与上期差值。做权重±20%后重归一化的敏感度分析。总分只是内部决策辅助，不能证明 PMF；“非常失望”比例同时报告答题人数与样本选择。
+- 组合表每行产品线，输入市场增长率、公司份额、最大竞争者份额、收入、毛利、研发投入及留存。相对份额=公司份额/最大竞争者份额；竞争者份额缺失/为零时留 NA。以相对份额1及预先约定的增长阈值划分明星/现金牛/问号/瘦狗；再结合利润、战略依赖和迁移成本提出投/养/砍，不能仅按象限自动终止产品。
+- 保存 `pmf-scorecard.csv`、`product-portfolio.csv`、决策/负责人/复查日。产品组织表另列团队使命、依赖、容量、空缺角色与招聘顺序；质量审查逐项核对来源、假设、反例与风险责任人。
 
 **北极星三条铁律：** 只能有一个数；衡量交付给客户的价值而非营收；每个团队都能影响它。
 
@@ -99,10 +98,8 @@ python scripts/portfolio_analyzer.py
 
 ## 互见
 
-- 产品战略（愿景、JTBD、护城河、定位、BCG、董事会汇报）：参考源仓库 `references/product_strategy.md`。
-- 产品组织设计（团队拓扑、PM 配比、招聘、产品三人组、远程）：`references/product_org_design.md`。
-- PMF 手册（找 PMF、留存分析、Sean Ellis、PMF 后陷阱）：`references/pmf_playbook.md`。
-- 质量环与跨角色调用协议：`agent-protocol/SKILL.md`，可用 `[INVOKE:role|question]` 请求其他角色输入。
+- 产品战略与 PMF：使用本条记分卡、队列证据与组合表；源项目的 product_strategy、product_org_design、pmf_playbook 延伸文档不随包。
+- 跨职能输入：按具体问题请求负责角色的证据并记录回答；`[INVOKE:role|question]` 是提示约定，不是已安装命令，不能假定存在 agent-protocol 运行器。
 
 ---
 

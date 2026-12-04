@@ -8,7 +8,7 @@ tags: [thinking, decision-making, leadership, risk, critique]
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [decision_matrix_scorer.py, stakeholder_mapper.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [boardroom-deliberation, premortem-plan-challenger, business-assumption-stress-test]
 combines_with: [premortem-plan-challenger, board-meeting-prep, business-assumption-stress-test]
@@ -78,12 +78,15 @@ source_license: MIT
    - 区分诱因 vs 根因；找出被忽视的预警信号；区分可控 vs 不可控（别拿「不可控」当甩锅借口）。
    - 建变更登记表（动作/负责人/截止/如何验收）并定验收日期——没有验收日期的复盘只是表演。
 
-辅助脚本（可选）：
+### 可直接执行的决策表与相关方映射
 
-```bash
-python scripts/decision_matrix_scorer.py   # 加权多准则决策分析 + 敏感度（权重±30%看赢家是否翻盘）
-python scripts/stakeholder_mapper.py        # 按影响力×支持度画相关方四象限，找出阻挠者
-```
+本包不提供原项目的两个可选评分脚本；使用下列人工/电子表格流程，保存 `decision-matrix.csv` 和 `stakeholders.csv` 到目标项目。
+
+1. 决策表每行一个选项，每列一个准则。先记录准则定义、证据来源、非负权重（合计 1）与同向的 1–5 分尺度；成本类先反向评分。缺证据填 NA，不能当 0。硬性约束失败的选项先排除。
+2. 每个选项的加权分为 `SUMPRODUCT(权重, 各准则分)`。保留各项原分与理由；缺任一必需项时不生成总排名。
+3. 敏感度：逐一将每个权重乘 0.7 和 1.3，再将全部权重除以新总和；重算并记录 2×准则数个情景的赢家、分差与翻盘条件。排名频繁变化时报告决策脆弱，不给假精度。
+4. 相关方表列 `name,role,influence,support,impact,evidence,owner,next_action`。影响力 1–5，支持度 −2 至 +2；影响力≥3 为高，支持度>0 为支持，其余中立/反对。
+5. 高影响+支持者共同设计；高影响+反对者先调查顾虑；低影响+支持者保持知情；低影响+反对者记录影响并定期复查。每行给负责人和下一次核对时间。这里只生成草稿，不自动发送公告或邮件。
 
 魔鬼代言人四条铁律（贯穿所有动作）：
 - 永远给「恰好 3 条」具体顾虑，不是「这儿有些风险」。

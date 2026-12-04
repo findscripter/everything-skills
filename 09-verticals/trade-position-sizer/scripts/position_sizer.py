@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import sys
 from dataclasses import dataclass
@@ -34,6 +35,20 @@ class SizingParameters:
 
 def validate_parameters(params: SizingParameters) -> None:
     """Validate input parameters. Raise ValueError on invalid input."""
+    # Modified by Everything Skills: validate the actual mode before arithmetic.
+    for key, value in vars(params).items():
+        if isinstance(value, (int, float)) and not math.isfinite(value):
+            raise ValueError(f"{key} must be finite")
+    if params.stop_price is not None and params.atr is not None:
+        raise ValueError("Choose --stop or --atr, not both")
+    if params.atr_multiplier <= 0:
+        raise ValueError("atr_multiplier must be positive")
+    if params.atr is not None and params.entry_price is not None and params.atr * params.atr_multiplier >= params.entry_price:
+        raise ValueError("ATR stop must remain above zero for a long equity")
+    for key in ("max_position_pct", "max_sector_pct", "current_sector_exposure"):
+        value = getattr(params, key)
+        if value is not None and not 0 <= value <= 100:
+            raise ValueError(f"{key} must be in [0, 100]")
     if params.account_size <= 0:
         raise ValueError("account_size must be positive")
     if params.entry_price is not None and params.entry_price <= 0:
@@ -221,7 +236,7 @@ def calculate_position(params: SizingParameters) -> dict:
         calculations["kelly"] = kelly
         # Use half-kelly budget to determine shares
         budget = params.account_size * kelly["half_kelly_pct"] / 100
-        if params.stop_price:
+        if params.stop_price is not None:
             risk_per_share = params.entry_price - params.stop_price
             risk_shares = int(budget / risk_per_share)
             result["parameters"]["stop_price"] = params.stop_price
@@ -249,7 +264,7 @@ def calculate_position(params: SizingParameters) -> dict:
     result["final_position_value"] = round(final_shares * params.entry_price, 2)
 
     # Calculate actual risk for final shares
-    if params.stop_price:
+    if params.stop_price is not None:
         risk_per_share = params.entry_price - params.stop_price
         result["final_risk_dollars"] = round(final_shares * risk_per_share, 2)
         result["final_risk_pct"] = round(

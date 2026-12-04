@@ -37,33 +37,16 @@ This skill provides comprehensive options strategy analysis and education using 
 
 ## Prerequisites
 
-**Required:**
-- Python 3.9+ with `numpy`, `scipy`, `requests`
+**Required:** Python 3.9+ (standard library) for the bundled offline pricing CLI. NumPy/SciPy are only needed if adapting the illustrative analysis snippets below.
 
-**Optional:**
-- FMP API key (for real-time stock prices and historical volatility)
-  - Set via `FMP_API_KEY` environment variable or `--api-key` argument
-  - Without API key: Use manual inputs for stock price and volatility
+The executable is `scripts/black_scholes.py`, relative to this skill directory; invoke it by absolute path from the user's project. Source, license and modifications are recorded in [RESOURCES.md](RESOURCES.md). Supply actual observed/manual inputs; it neither fetches market data nor reads API keys.
 
-**Installation:**
 ```bash
-pip install numpy scipy requests
+python3 scripts/black_scholes.py --stock-price 180 --strike 185 --days 30 --volatility 0.25 --rate 0.04 --json
+python3 scripts/black_scholes.py --stock-price 180 --strike 175 --days 30 --volatility 0.25 --rate 0.04 --option-type put --json
 ```
 
-**Quick Start Examples:**
-```bash
-# Basic call option pricing (no API key needed)
-python3 scripts/black_scholes.py
-
-# With FMP API key for real-time data
-python3 scripts/black_scholes.py --ticker AAPL --api-key $FMP_API_KEY
-
-# Custom option parameters
-python3 scripts/black_scholes.py --stock-price 180 --strike 185 --days 30 --volatility 0.25
-
-# Put option analysis
-python3 scripts/black_scholes.py --stock-price 180 --strike 175 --days 30 --option-type put
-```
+All rates/volatility are annual decimals (0.25 = 25%). `--dividend-yield` defaults to 0; `--rate` is required. The CLI rejects expired, zero-volatility and nonfinite inputs. It outputs one leg's theoretical price and Greeks; theta is per day, vega/rho per percentage point, all per share. Multiply by signed quantity and contract multiplier when combining legs. Remaining snippets are illustrative calculation building blocks, not installed APIs or a strategy simulation CLI.
 
 ## When to Use This Skill
 
@@ -128,9 +111,9 @@ Example requests:
 
 **Optional from User:**
 - Implied Volatility (IV) - if not provided, use Historical Volatility (HV)
-- Risk-free rate - default to current 3-month T-bill rate (~5.3% as of 2025)
+- Risk-free rate: supply a dated rate with maturity/source; no stale rate is silently used.
 
-**Fetched from FMP API:**
+**External data inputs (retrieve separately only when authorized; bundled CLI does not fetch them):**
 - Current stock price
 - Historical prices (for HV calculation)
 - Dividend yield
@@ -169,7 +152,7 @@ HV = returns.std() * np.sqrt(252)  # 252 trading days
 
 **User Can Override:**
 - Provide IV from broker platform (ThinkorSwim, TastyTrade, etc.)
-- Script accepts `--iv 28.0` parameter
+- The bundled CLI accepts `--volatility 0.28` (annual decimal).
 
 ### Step 3: Price Options Using Black-Scholes
 
@@ -336,9 +319,9 @@ def calculate_pnl(strategy, stock_price_at_expiration):
 - **Max Profit**: Highest possible P/L
 - **Max Loss**: Worst possible P/L
 - **Breakeven Point(s)**: Stock price(s) where P/L = 0
-- **Profit Probability**: Percentage of price range that's profitable (simplified)
+- **Profitable scenario fraction**: percentage of the chosen grid with positive P/L; this is not a probability without an explicitly justified probability model.
 
-**Example Output:**
+**Illustrative report layout (probability/expected-value figures below are placeholders, not computed by this CLI; omit them in real reports unless a separately validated model supplies them):**
 ```
 Bull Call Spread: $180/$185 on AAPL (30 DTE, 10 contracts)
 
@@ -442,7 +425,7 @@ Setup:
 - Sell 1x $185 call (30 DTE) for $3.50
 
 Max Profit: $850 (Stock at $185+ = $5 stock gain + $3.50 premium)
-Max Loss: Unlimited downside (stock ownership)
+Max Loss: $17,650 if the stock falls to zero (100 shares × $176.50 net basis), before costs
 Breakeven: $176.50 (Cost basis - premium received)
 
 Greeks:
@@ -520,7 +503,7 @@ When to Use:
 - After big move, think consolidation
 - High IV environment (sell expensive options)
 
-Risk: Unlimited if one side tested
+Risk: $300 maximum expiration payoff loss while all four matched-expiry legs remain intact; early assignment, execution and legging risk require separate review
 - Use stop loss at 2x credit received (exit at -$400)
 
 Adjustments:
@@ -792,7 +775,7 @@ Straddle/Strangle:
 |----------|-----------|----------|------------|-------------|
 | Bull Call Spread | $250 | -$250 | Medium | Moderately bullish |
 | Long Call | Unlimited | -$500 | Low | Very bullish |
-| Covered Call | $850 | Unlimited | Medium | Own stock already |
+| Covered Call | $850 | $17,650 in this example | Medium | Own stock already |
 | Bull Put Spread | $300 | -$200 | Medium | Want credit spread |
 
 **Recommendation:** Bull call spread is good balance of risk/reward for moderate bullish thesis.
@@ -905,8 +888,8 @@ else:
 - **Educational focus**: Strategies explained clearly
 - **Theoretical pricing**: Black-Scholes approximation
 - **User IV input**: Optional, defaults to HV
-- **No real-time data required**: FMP Free tier sufficient
-- **Dependencies**: Python 3.9+, numpy, scipy, requests
+- **No real-time data required**: use explicit manual inputs; external data plans and access are separate.
+- **Dependencies**: bundled CLI uses Python 3.9+ standard library; optional snippets may need NumPy/SciPy.
 
 ## Common Use Cases
 
@@ -915,7 +898,7 @@ else:
 User: "Explain a covered call"
 
 Workflow:
-1. Load strategy reference (references/strategies_guide.md)
+1. Use the strategy setup and payoff sections in this document
 2. Explain concept, risk/reward, when to use
 3. Simulate example on AAPL
 4. Show P/L diagram
@@ -980,16 +963,11 @@ Workflow:
 
 ## Resources
 
-**References:**
-- `references/black_scholes_methodology.md` - Black-Scholes formulas, Greeks, and interpretation
-- `references/strategies_guide.md` - All 17+ strategies explained (future)
-- `references/greeks_explained.md` - Greeks deep dive (future)
-- `references/volatility_guide.md` - HV vs IV, when to trade (future)
+**Packaged resources:**
+- `references/black_scholes_methodology.md`: fixed upstream formulas and interpretation.
+- `scripts/black_scholes.py`: modified offline single-leg pricing and Greeks CLI.
 
-**Scripts:**
-- `scripts/black_scholes.py` - Pricing engine and Greeks
-- `scripts/strategy_analyzer.py` - Strategy simulation
-- `scripts/earnings_strategy.py` - Earnings-specific analysis
+The upstream snapshot did not contain the planned strategies/Greeks/volatility guides or strategy/earnings scripts. Those are not executable dependencies. For strategy payoff, create a leg table with option type, strike, signed contract count, multiplier and actual premium; at each expiration price sum `signed_count × multiplier × (intrinsic − premium)` plus stock P/L. Derive extrema and breakevens analytically by piecewise-linear intervals including strike boundaries and unbounded tails; a finite price grid alone does not establish max loss or profit probability. For different expiries, value remaining live legs with their own time/volatility assumptions. Earnings dates and prices are explicit external inputs, not an installed `earnings_calendar` module.
 
 **External Resources:**
 - Options Playbook: https://www.optionsplaybook.com/
@@ -1000,5 +978,5 @@ Workflow:
 
 **Version**: 1.0
 **Last Updated**: 2025-11-08
-**Dependencies**: Python 3.9+, numpy, scipy, requests
-**API**: FMP API (Free tier sufficient)
+**Dependencies**: Python 3.9+ standard library for CLI.
+**API**: none used by the bundled CLI.

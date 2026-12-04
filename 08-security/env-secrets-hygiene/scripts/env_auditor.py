@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Scan env files and source code for likely secret exposure patterns."""
+"""Scan likely secret patterns. Modified by Everything Skills: redact all
+matched source lines, skip symlinks, and return a nonzero finding status.
+"""
 
 from __future__ import annotations
 
@@ -54,7 +56,7 @@ def iter_files(root: Path) -> Iterable[Path]:
         dirnames[:] = [d for d in dirnames if d not in IGNORED_DIRS]
         for name in filenames:
             p = Path(dirpath) / name
-            if p.is_file():
+            if p.is_file() and not p.is_symlink():
                 yield p
 
 
@@ -82,7 +84,7 @@ def scan_file(path: Path, max_bytes: int, root: Path) -> List[Dict[str, object]]
                         "pattern": kind,
                         "file": str(path.relative_to(root)),
                         "line": lineno,
-                        "snippet": line.strip()[:180],
+                        "snippet": "[REDACTED: matched source line]",
                     }
                 )
     return findings
@@ -138,7 +140,7 @@ def main() -> int:
             print(f"[{item['severity'].upper()}] {item['file']}:{item['line']} ({item['pattern']})")
             print(f"  {item['snippet']}")
 
-    return 0
+    return 1 if findings else 0
 
 
 if __name__ == "__main__":

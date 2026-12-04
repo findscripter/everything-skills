@@ -8,7 +8,7 @@ tags: [legal, general-counsel, 合同审查, term-sheet, ip策略, 监管合规,
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [contract_risk_scanner.py, term_sheet_analyzer.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [nda-triage-reviewer, employment-contract-drafter, oss-license-compliance, board-minutes-drafter]
 combines_with: [nda-triage-reviewer, diligence-issue-extractor]
@@ -38,17 +38,17 @@ source_license: MIT
 
 ### 合同审查
 1. 把合同存为纯文本（plain text）。
-2. 运行 `python scripts/contract_risk_scanner.py path/to/contract.txt`（不给路径则用内置样例），它会标记 12 个最常见的「创始人杀手条款」。
+2. 原项目扫描器未随包。建立逐条款表，列条款号/原文/触发条件/影响/反提案/待律师确认项；逐项覆盖责任上限、赔偿、IP归属、保密、数据处理、付款、期限、自动续约、终止、排他/竞业、单方变更、准据法/争议解决12类。缺条款标 missing，模糊条款标 uncertain；同时读定义、例外、附件和交叉引用，不能仅按关键词判定。
 3. 对每个 HIGH 风险项，起草一个反提案（counter-proposal）。
 4. 把 redline + 反提案带给外部律师确认。
-5. 记录决策（原技能用 `/cs:decide`）。
+5. 保存决策日期、批准人、所用合同版本与待办；原项目 slash 命令不是本包可执行工具。
 
 ### 条款清单（term sheet）响应
-1. 按 `term_sheet_analyzer.py --help` 中的 schema 把条款清单存为 JSON。
-2. 运行 `python scripts/term_sheet_analyzer.py path/to/term_sheet.json`，得到 0–100 的创始人友好度评分与逐条标记。
+1. 建条款表：投前/投后估值、融资金额、完全稀释股数、期权池时点/规模、优先权倍数/参与性/上限、反稀释、董事席位、保护性条款、归属/回购、排他期。每项保留原文与单位，缺数不猜。
+2. 对每项按已约定谈判目标标有利/中性/不利/未知，给权重（合计1）与证据。可选内部友好度=Σ(100/50/0×权重)，未知项存在则不出总分；这不是法律风险概率。另按低/中/高退出金额计算清算分配瀑布，比较转换为普通股与优先股所得，核对总分配不超退出净额，交律师确认。
 3. 只挑最差的 3 条谈（不要试图赢下全部 20 条）。
 4. 签字前务必让证券/创投律师过一遍。
-5. 记录决策，并可设冷静期（原技能 `/cs:freeze 30`）防止反悔式重启谈判。
+5. 记录决策并按双方约定设置复核期限；不假定安装了原项目命令。
 
 ### IP 卫生审计
 1. 确认过去 12 个月每位员工与承包商都签了发明归属（invention assignment），无例外。

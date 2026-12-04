@@ -29,6 +29,8 @@ Requires: pandas. Salmon mode also needs pytximport (uv pip install pytximport).
 from __future__ import annotations
 
 import argparse
+import csv
+import math
 import sys
 from pathlib import Path
 
@@ -51,6 +53,17 @@ def _clean_sample_name(name: str) -> str:
         if name.endswith(suf):
             name = name[: -len(suf)]
     return name.rstrip(".")
+
+
+def validate_counts(counts):
+    """Everything Skills: reject ambiguous or invalid counts before integer casting."""
+    if counts.empty or counts.index.has_duplicates or counts.columns.has_duplicates:
+        raise ValueError("Counts must be nonempty with unique gene and sample IDs")
+    for value in counts.to_numpy().flat:
+        number = float(value)
+        if not math.isfinite(number) or number < 0 or number != int(number):
+            raise ValueError("Raw counts must be finite nonnegative integers; no truncation")
+    return counts.astype("int64")
 
 
 def build_from_salmon(quant_dir: Path, tx2gene: Path) -> pd.DataFrame:
@@ -110,10 +123,15 @@ def build_from_star(quant_dir: Path, strandedness: str) -> pd.DataFrame:
     for tab in tabs:
         # First 4 rows are summary stats (N_unmapped, N_multimapping, ...).
         df = pd.read_csv(tab, sep="\t", header=None, skiprows=4)
-        s = pd.Series(df[col].values, index=df[0].values, dtype="int64")
-        series[_clean_sample_name(tab.name)] = s
+        s = pd.Series(df[col].values, index=df[0].values)
+        name = _clean_sample_name(tab.name)
+        if name in series:
+            raise ValueError("Duplicate sample name after suffix normalization")
+        if series and set(s.index) != set(next(iter(series.values())).index):
+            raise ValueError("STAR files have different gene sets; verify reference versions")
+        series[name] = s
 
-    counts = pd.DataFrame(series).fillna(0).astype("int64")
+    counts = validate_counts(pd.DataFrame(series))
     counts.index.name = "gene_id"
     return counts
 
@@ -122,6 +140,13 @@ def build_from_featurecounts(counts_file: Path) -> pd.DataFrame:
     """Parse a combined featureCounts matrix into a gene x sample matrix."""
     if not counts_file.is_file():
         sys.exit(f"featureCounts file not found: {counts_file}")
+    # pandas renames duplicate headers (sample.bam -> sample.bam.1), so inspect
+    # the original columns before parsing can hide an ambiguous sample identity.
+    with counts_file.open(encoding="utf-8-sig", newline="") as stream:
+        header = next(csv.reader((line for line in stream
+                                  if line.strip() and not line.startswith("#")), delimiter="\t"), [])
+    if not header or any(not name.strip() for name in header) or len(header) != len(set(header)):
+        raise ValueError("featureCounts requires nonempty unique raw column headers")
     # featureCounts prepends a '#' command line; real header is the next row.
     df = pd.read_csv(counts_file, sep="\t", comment="#")
     # Layout: Geneid, Chr, Start, End, Strand, Length, <bam1>, <bam2>, ...
@@ -129,14 +154,18 @@ def build_from_featurecounts(counts_file: Path) -> pd.DataFrame:
     sample_cols = [c for c in df.columns if c not in meta_cols]
     if not sample_cols:
         sys.exit("No sample/count columns found in featureCounts file")
-    counts = df.set_index("Geneid")[sample_cols].astype("int64")
+    counts = df.set_index("Geneid")[sample_cols]
     counts.columns = [_clean_sample_name(c) for c in counts.columns]
+    counts = validate_counts(counts)
     counts.index.name = "gene_id"
     print(f"featureCounts: {len(sample_cols)} samples -> {list(counts.columns)}")
     return counts
 
 
 def write_outputs(counts: pd.DataFrame, output_dir: Path) -> None:
+    counts = validate_counts(counts)
+    if (output_dir / "counts.csv").exists() or (output_dir / "metadata_template.csv").exists():
+        raise ValueError("Output files already exist; select a new output directory")
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # Drop all-zero genes (uninformative; pydeseq2 filters further).
