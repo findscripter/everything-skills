@@ -42,7 +42,7 @@ source_license: MIT
 2. **生成骨架**：用 `scripts/workflow_scaffolder.py` 生成 JSON 骨架配置。
 3. **定义交接契约**：为每一条边（edge）补齐交接契约字段。
 4. **加护栏**：为每一步加上重试/超时与输出校验关卡。
-5. **小预算试跑**：在放大规模前，用较小的上下文预算做 dry-run 验证。
+5. **小预算试跑**：脚手架只生成JSON，不运行Agent、不验证预算/超时是否被执行器落实。先由本地执行器做无模型的契约检查，真实模型试跑需要既有授权与成本上限。
 
 ## 指令
 
@@ -63,6 +63,8 @@ python3 scripts/workflow_scaffolder.py sequential --name content-pipeline
 # 生成编排器工作流并落盘保存
 python3 scripts/workflow_scaffolder.py orchestrator --name incident-triage --output workflows/incident-triage.json
 ```
+
+`--output` 会创建父目录并覆盖同名文件，运行前确认目标不存在或保留备份，使用目标项目的绝对输出路径。
 
 脚本支持的 `pattern` 取值：`sequential | parallel | router | orchestrator | evaluator`；可选参数 `--name`（默认 `new-workflow`）、`--output`（落盘路径，缺省则打印到 stdout）。
 

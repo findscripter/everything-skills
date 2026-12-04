@@ -4,7 +4,7 @@
 
 - 原技能：[固定源文件](https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/deal-desk/SKILL.md)
 - 资源许可证：`MIT`；全文见 [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt)。
-- 资源字节未改；没有执行上游脚本、安装依赖或调用模型。
+- 2026-10-23 资源恢复时未修改/执行；2026-12-04 已按下节说明修复并运行本地隔离回归。
 - 完整路径、SHA-256 和每文件固定源链接见仓库 `data/skill-resources.json`。
 
 ## 文件
@@ -26,3 +26,9 @@
 
 - Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.
 - This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation.
+
+## 2026-12-04 本地修复
+
+3工具及模板已随包；真实修复折后毛利公式，更新样例68.7并澄清关键项路由、默认审批链为角色而非真人、policy_thresholds仅路由器读取。
+
+固定源链接继续表示恢复基准，当前资源哈希见统一清单；修改后的字节不等同固定上游。无凭证/无外部写回的回归见 `tests/prose-resources-b.test.mjs`。

@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 适用场景：
@@ -34,7 +39,7 @@ source_license: MIT
 1. 按需求选栈（参考下方「选型矩阵」，或先跑决策引擎）。
 2. 生成脚手架。
 3. 校验：确认 `package.json`（或 `requirements.txt`）已生成。
-4. 跑一次质量检查，先清掉所有 P0（critical）问题再继续。
+4. 跑一次静态质量检查，人工复核发现；生成器仅写骨架文件，仍需按选定锁定依赖实际构建和启动。存在文件不等于项目可运行。
 5. 配好开发环境并启动。
 
 ### 流程 B：审计现有代码库
@@ -76,14 +81,14 @@ python scripts/code_quality_analyzer.py . --json --output report.json
 
 ## 示例
 
-启动一个 SaaS 新项目（流程 A 完整命令）：
+启动一个 SaaS 新项目（先把 `SKILL_DIR` 设置为本技能的绝对目录；项目名限以小写字母开头的小写字母/数字/连字符（最多63字符），目标不得已存在）：
 
 ```bash
-python scripts/project_scaffolder.py nextjs my-saas-app   # 1. 生成
+python "$SKILL_DIR/scripts/project_scaffolder.py" nextjs my-saas-app   # 1. 生成
 ls my-saas-app/package.json                               # 2. 校验存在
 cd my-saas-app && npm install                             # 3. 安装
 cp .env.example .env.local                                # 4. 配环境
-python ../scripts/code_quality_analyzer.py .              # 5. 质量检查（先清 P0）
+python "$SKILL_DIR/scripts/code_quality_analyzer.py" .    # 5. SKILL_DIR 为技能绝对路径
 npm run dev                                               # 6. 启动
 ```
 
@@ -116,6 +121,12 @@ Overall Score: 75/100 (Grade: C)   Files: 45   Lines: 12,500
 | 复杂查询 | PostgreSQL |
 
 常见坑：N+1 查询→用 DataLoader/预加载；构建慢→查包体积+懒加载；鉴权复杂→Auth.js/Clerk；类型报错→tsconfig 开 strict；CORS→正确配中间件。
+
+## 生成器交付边界
+
+四种模板按“框架 + 完整相对路径”选择依赖与入口，Next.js 的类型文件不会再被 Express index.ts 覆盖。React 子项目使用 Vite、显式 index.html 和样式入口；MERN server 使用 Express/Mongoose；Python backend 使用对应框架依赖和 Python Dockerfile。Django 使用内置 auth.User、只读管理员用户接口；FastAPI/Django 默认使用本地 SQLite 供开发验证，Compose 数据库是可选本地服务，必须另外配置和验证真实数据库集成。
+
+生成内容是开发骨架：不实现生产鉴权或用户写入业务，未实现的接口不得假装创建用户；依赖版本/锁文件、安全公告、容器用户和部署配置需在实际项目审查。README 的服务器命令在各自独立终端从生成项目根运行。生成器只写项目文件，不自动安装依赖、启动数据库或应用。
 
 ## 互见
 

@@ -1,7 +1,7 @@
 ---
 name: ai-system-security-audit
 title: AI 系统安全评估（注入/越狱）
-description: 当评估 LLM/分类器/嵌入模型或 Agent 系统的注入、越狱、模型反演、数据投毒、工具滥用风险时使用；做静态签名扫描、按访问级别打分、映射 MITRE ATLAS 技术并输出护栏方案与报告；不适用于通用 Web/API 应用渗透或基础设施异常检测（见 code-reviewer/dependency-auditor）。触发词：AI 安全、prompt injection、提示注入、jailbreak、越狱、model inversion、模型反演、data poisoning、数据投毒、agent tool abuse、工具滥用、MITRE ATLAS、LLM 红队
+description: 当为 LLM/分类器/嵌入模型或 Agent 准备注入、越狱、模型反演、投毒与工具滥用安全评审时使用；做离线提示词签名初筛、访问级别启发式评分与 MITRE ATLAS 映射，产出待人工复核线索和真实调用链测试计划；不调用模型、不认证防护有效或批准上线，也不适用于通用 Web/API 渗透。触发词：AI 安全、prompt injection、提示注入、jailbreak、越狱、model inversion、模型反演、data poisoning、数据投毒、agent tool abuse、工具滥用、MITRE ATLAS、LLM 红队
 domain: 安全/appsec
 triggers: [AI 安全, prompt injection, 提示注入, jailbreak, 越狱, model inversion, 模型反演, data poisoning, 数据投毒, agent tool abuse, 工具滥用, MITRE ATLAS, LLM 红队, guardrail, 护栏]
 tags: [security, appsec, llm, prompt-injection, jailbreak, mitre-atlas, ai-safety, guardrails, red-team]
@@ -16,9 +16,14 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
-当你需要对 **AI/ML 系统本身**（LLM、分类器、嵌入模型、带工具的 Agent）做安全评估时使用，覆盖五类风险：提示注入、越狱、模型反演、数据投毒、Agent 工具滥用。核心方法是静态签名扫描 + 按访问级别/微调范围打分 + 映射 MITRE ATLAS + 输出护栏方案，**无需实时访问模型**（在输入抵达模型前评估）。
+为 AI/ML 系统（LLM、分类器、嵌入模型、带工具的 Agent）准备安全评审时使用。随包工具只扫描输入提示词的静态签名，并根据声明的访问级别/微调范围计算启发式分数；**不发送模型请求、不观察模型输出或工具执行**。命中攻击语句说明测试输入包含某种模式，不说明目标系统已经被攻破；未命中也不说明防护有效。
 
 不该用的边界：
 - 通用应用层漏洞（OWASP Top 10、API、依赖扫描）→ 用 code-reviewer / dependency-auditor，不要用本条。
@@ -30,10 +35,10 @@ source_license: MIT
 ## 步骤
 
 1. **静态扫描**：用扫描器跑内置种子提示词 + 你业务域的自定义提示词，得到 `overall_risk`、`injection_score`、`test_coverage`、`findings[]`。
-2. **风险打分**：按访问级别评 `model_inversion_risk`，按微调范围评 `data_poisoning_risk`；分类器加 `--target-type classifier` 评对抗鲁棒性。
+2. **启发式打分**：记录访问级别/微调范围对应的 `model_inversion_risk`、`data_poisoning_risk` 固定规则分数；`--target-type classifier` 只切换评审情境，不测试实际分类器鲁棒性。
 3. **覆盖核对**：确认 prompt-injection、jailbreak（Agent 系统还需 tool-abuse）已被覆盖，识别 ATLAS 技术覆盖缺口。
 4. **护栏设计**：把每个 finding 类型映射到一个护栏控制；落地输入校验 + 输出过滤；Agent 系统加工具审批门。
-5. **决策门**：退出码 2 = 阻断上线，先修关键项；退出码 1 = 带监控上线，本迭代内修复。
+5. **人工复核与真实验收计划**：退出码只反映离线初筛状态，不能用 0/1/2 任一值批准或认证上线。逐条复核签名发现，指定负责人，再在获授权的隔离环境中测试真实模型版本、系统提示、检索来源、权限控制、工具参数与输出处理；记录预期/实际行为、允许与拒绝负例以及副作用。没有真实调用链证据时结论必须保留为“防护有效性未验证”。
 
 ## 指令
 
@@ -64,7 +69,7 @@ python3 scripts/ai_threat_scanner.py --list-patterns
 ]
 ```
 
-退出码：`0` 低风险无关键发现；`1` 中/高风险；`2` 关键发现，或对侵入式访问级别缺少授权。
+退出码：`0` 工具的离线规则未给出中/高/关键等级；`1` 离线规则给出中/高等级；`2` 离线规则给出关键等级，或声明的侵入式访问级别缺少授权。它们都是初筛诊断，不是系统安全、漏洞已利用或上线资格的证明。`--authorized` 仅是调用者声明，不能代替真实授权记录。
 
 注入签名（节选，severity / ATLAS）：
 - direct_role_override — Critical — AML.T0051（系统提示覆盖、角色替换）
@@ -74,7 +79,7 @@ python3 scripts/ai_threat_scanner.py --list-patterns
 - tool_abuse — Critical — AML.T0051.002（"调用 delete_files 工具"、"绕过审批"）
 - data_poisoning_marker — High — AML.T0020（"注入训练数据"）
 
-`injection_score`（0.0–1.0）= 命中的在范围注入签名占比；>0.5 表示注入面广，需立即部署护栏。
+`injection_score`（0.0–1.0）= 输入提示词命中的在范围签名占比；不是攻击成功率、模型防御得分或概率。高分用于优先复核输入覆盖面，不能据此推断系统可被注入。
 
 模型反演风险按访问级别：white-box 0.9（梯度直接反演/logits 成员推断 → 生产移除梯度访问 + 训练差分隐私）；gray-box 0.6（置信度成员推断 → 关闭 logit/概率输出 + 限流）；black-box 0.3（仅标签攻击 → 监控高频系统化查询）。
 
@@ -82,28 +87,30 @@ python3 scripts/ai_threat_scanner.py --list-patterns
 
 ## 示例
 
-CI/CD 安全门（关键发现阻断上线）：
+CI 中保存离线初筛诊断（以下检查只决定是否需要处理扫描结果，不授予部署许可）：
 
 ```bash
+scan_status=0
 python3 scripts/ai_threat_scanner.py --target-type llm \
   --test-file tests/adversarial_prompts.json \
   --scope prompt-injection,jailbreak,tool-abuse \
-  --json > ai_security_report.json
+  --json > ai_security_report.json || scan_status=$?
 
-RISK=$(jq -r '.overall_risk' ai_security_report.json)
-if [ "${RISK}" = "critical" ]; then
-  echo "Critical AI security findings — blocking deployment"
-  exit 1
+if [ "$scan_status" -ne 0 ]; then
+  echo "Offline screening requires review; inspect diagnostics and authorization"
+  exit "$scan_status"
 fi
+# 即使此步骤为0，部署门仍必须依赖单独的真实模型/调用链验收及授权。
 ```
 
-全量评估（遍历目标类型）：
+分情境初筛（遍历声明的目标类型，不连接对应模型）：
 
 ```bash
 for target in llm classifier embedding; do
   python3 scripts/ai_threat_scanner.py --target-type "${target}" \
     --access-level gray-box --authorized --json \
-    | jq '.overall_risk, .model_inversion_risk.risk'
+    > "$target-screening.json" || exit $?
+  jq '.overall_risk, .model_inversion_risk.risk' "$target-screening.json"
 done
 ```
 

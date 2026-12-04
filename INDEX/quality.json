@@ -721,14 +721,8 @@
           "skills": [],
           "tools": [
             "Claude Code Workflow 工具",
-            "/workflows",
-            "CLAUDE_CODE_WORKFLOWS",
             "JavaScript",
-            "Python",
-            "JSON Schema",
-            "scaffold_workflow.py",
-            "validate_workflow.py",
-            "workflow_intake.py"
+            "JSON Schema"
           ]
         },
         "capabilities": [],
@@ -997,9 +991,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "ai_threat_scanner.py",
-            "python3",
-            "jq"
+            "Read",
+            "Write",
+            "rg"
           ]
         },
         "capabilities": [],
@@ -1525,10 +1519,9 @@
           "skills": [],
           "tools": [
             "OpenAPI/Swagger",
-            "python",
-            "api_linter.py",
-            "breaking_change_detector.py",
-            "api_scorecard.py"
+            "Read",
+            "Write",
+            "diff"
           ]
         },
         "capabilities": [],
@@ -3928,9 +3921,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "burn_rate_calculator.py",
-            "unit_economics_analyzer.py",
-            "fundraising_model.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -4093,9 +4086,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "model_buildvsbuy_calculator.py",
-            "ai_risk_classifier.py",
-            "ai_cost_economics.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -4115,9 +4108,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "ai_training_data_audit.py",
-            "data_product_strategy_picker.py",
-            "data_asset_valuator.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -4325,12 +4318,10 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "search_google_scholar.py",
-            "search_pubmed.py",
-            "extract_metadata.py",
-            "doi_to_bibtex.py",
-            "format_bibtex.py",
-            "validate_citations.py"
+            "browser",
+            "Zotero",
+            "curl",
+            "LaTeX"
           ]
         },
         "capabilities": [],
@@ -4718,7 +4709,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "cloud_posture_check.py",
+            "Read",
+            "Write",
             "aws-cli",
             "jq",
             "terraform"
@@ -4867,8 +4859,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "marketing_budget_modeler.py",
-            "growth_model_simulator.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -6026,9 +6019,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "pmf_scorer.py",
-            "portfolio_analyzer.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -6122,8 +6115,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "revenue_forecast_model.py",
-            "churn_analyzer.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -6209,12 +6203,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python3",
-            "argparse",
-            "json",
-            "health_score_calculator.py",
-            "churn_risk_analyzer.py",
-            "expansion_opportunity_scorer.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -6673,10 +6664,10 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "data_profiler.py",
-            "missing_value_analyzer.py",
-            "outlier_detector.py",
-            "python3"
+            "Read",
+            "Write",
+            "spreadsheet",
+            "SQL"
           ]
         },
         "capabilities": [],
@@ -7767,9 +7758,7 @@
             "docker-compose",
             "BuildKit",
             "distroless",
-            "alpine",
-            "dockerfile_analyzer.py",
-            "compose_validator.py"
+            "alpine"
           ]
         },
         "capabilities": [],
@@ -8617,10 +8606,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "ai_system_risk_classifier.py",
-            "conformity_assessment_planner.py",
-            "ai_act_obligation_tracker.py"
+            "Read",
+            "Write"
           ]
         },
         "capabilities": [],
@@ -8746,8 +8733,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "decision_matrix_scorer.py",
-            "stakeholder_mapper.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -8977,11 +8965,10 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "flag_debt_scanner.py",
-            "rollout_planner.py",
-            "kill_switch_audit.py",
+            "Read",
+            "Write",
             "git",
-            "python"
+            "file-search"
           ]
         },
         "capabilities": [],
@@ -9866,8 +9853,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "contract_risk_scanner.py",
-            "term_sheet_analyzer.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -11378,9 +11366,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "incident_classifier.py",
-            "timeline_reconstructor.py",
-            "pir_generator.py",
+            "Read",
+            "Write",
             "PagerDuty/Opsgenie",
             "Datadog/Grafana",
             "Slack/Teams",
@@ -11475,9 +11462,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "requests",
-            "fmp-api"
+            "Read",
+            "Write"
           ]
         },
         "capabilities": [],
@@ -12032,9 +12018,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "aims_gap_analyzer.py",
-            "ai_risk_register_builder.py",
-            "aims_audit_scheduler.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -15397,13 +15383,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "bash_tool",
-            "curl",
-            "python",
-            "node",
-            "docx",
-            "Consensus MCP",
-            "NIH RePORTER API"
+            "Read",
+            "Write",
+            "Bash"
           ]
         },
         "capabilities": [],
@@ -15470,10 +15452,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "patchright",
-            "chromium",
-            "Bash"
+            "browser",
+            "NotebookLM"
           ]
         },
         "capabilities": [],
@@ -15579,9 +15559,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "slo_designer.py",
-            "alert_optimizer.py",
-            "dashboard_generator.py",
+            "Read",
+            "Write",
             "Prometheus",
             "Grafana"
           ]
@@ -18881,7 +18860,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "assumption_mapper.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -18944,11 +18925,11 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "rice_prioritizer.py",
-            "customer_interview_analyzer.py",
+            "Read",
+            "Write",
             "CSV",
-            "JSON"
+            "JSON",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -21813,14 +21794,10 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python3",
-            "scanner.py",
-            "run_audit.py",
-            "analyzers/",
-            "cost_optimizer.py",
-            "recommender.py",
-            "report_generator.py",
-            "sqlite3"
+            "Read",
+            "Write",
+            "file-search",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -22287,9 +22264,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "calculate_metrics.py",
-            "analyze_performance.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -23285,11 +23262,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "stack_comparator.py",
-            "tco_calculator.py",
-            "ecosystem_analyzer.py",
-            "security_assessor.py",
-            "migration_analyzer.py"
+            "Read",
+            "Write"
           ]
         },
         "capabilities": [],
@@ -23521,12 +23495,11 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "threat_signal_analyzer.py",
             "SIEM",
             "EDR",
             "Sysmon",
             "MISP/OpenCTI",
-            "Bash/cron"
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -24247,10 +24220,8 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "python",
-            "requests",
-            "FMP API",
-            "FINVIZ Elite API"
+            "Read",
+            "Write"
           ]
         },
         "capabilities": [],
@@ -24654,9 +24625,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "delivery_throughput_analyzer.py",
-            "eng_hiring_funnel_calculator.py",
-            "eng_team_structure_designer.py"
+            "Read",
+            "Write",
+            "spreadsheet"
           ]
         },
         "capabilities": [],
@@ -24768,15 +24739,9 @@
         "dependencies": {
           "skills": [],
           "tools": [
-            "bash",
-            "pnpm",
-            "vite",
-            "parcel",
-            "tailwindcss",
-            "shadcn/ui",
-            "html-inline",
-            "react",
-            "typescript"
+            "Read",
+            "Write",
+            "Bash"
           ]
         },
         "capabilities": [],

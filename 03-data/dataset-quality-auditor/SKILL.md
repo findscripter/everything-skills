@@ -8,7 +8,7 @@ tags: [数据, wrangling, 数据质量, 数据审计, 缺失值, 异常值, 数�
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [data_profiler.py, missing_value_analyzer.py, outlier_detector.py, python3]
+tools: [Read, Write, spreadsheet, SQL]
 requires: []
 related: [data-quality-validator, data-quality-frameworks, csv-data-cleaner, spreadsheet-formula-auditor]
 combines_with: [csv-data-cleaner, scikit-learn-ml, polars-dataframe]
@@ -37,46 +37,37 @@ source_license: MIT
 按场景选其一切入。
 
 **模式 1 — 完整审计（全新数据集）**
-1. 画像：跑 `data_profiler.py`，拿到形状、类型、完整性、分布与 DQS。
-2. 缺失值：跑 `missing_value_analyzer.py`，把缺失机制分类为 MCAR/MAR/MNAR。
-3. 异常值：跑 `outlier_detector.py`，用 IQR / Z-score / 修正 Z-score 标记离群点。
+1. 画像：按本地审计契约做画像，拿到形状、类型、完整性、分布与 DQS。
+2. 缺失值：按分群比较缺失，形成 MCAR/MAR/MNAR 待验证假设。
+3. 异常值：按下方公式计算，用 IQR / Z-score / 修正 Z-score 标记离群点。
 4. 跨列检查：核对引用完整性、重复行、逻辑约束（如 `start <= end`）。
 5. 打分与报告：给出 DQS 并产出修复方案，问题按 严重度 × 波及面 排序。
 
 **模式 2 — 定向排查（怀疑具体列/指标/管道环节）**
 1. 先问三连：*什么坏了、什么时候开始、上游改了什么？*
-2. 只对可疑列跑相应脚本。
+2. 只对可疑列执行对应核查。
 3. 有已知良好基线时，对比分布。
 4. 追到根因（源系统 / ETL 变换 / 摄入延迟）。
 
 **模式 3 — 持续监控搭建（活管道）**
 1. 圈定驱动核心指标的 5–8 个关键列。
 2. 定阈值：可接受空值率、离群率、值域。
-3. 用 `data_profiler.py --monitor` 生成监控清单与告警逻辑。
+3. 按本地监控表记录阈值与告警逻辑。
 4. 按摄入节奏排程检查。
 
 ## 指令
 
-脚本默认读 CSV，统一用 `--format json` 可输出供下游使用。
+### 本地审计契约（无需上游脚本）
 
-```bash
-# 画像：形状/类型/空值率/基数/分布 + DQS
-python3 scripts/data_profiler.py --file data.csv
-python3 scripts/data_profiler.py --file data.csv --columns col1,col2,col3
-python3 scripts/data_profiler.py --file data.csv --format json
-python3 scripts/data_profiler.py --file data.csv --monitor   # 生成监控阈值
+以只读副本工作，输入 CSV/表格加业务 schema：编码/分隔符、关键列、允许的空值编码、类型/值域、唯一键、时间字段/时区/新鲜度上限、跨列约束。无这些定义只能画像，不能宣称 DQS 已完备或生产可用。
 
-# 缺失值：体量/模式/机制(MCAR/MAR/MNAR) + 逐列填补建议
-python3 scripts/missing_value_analyzer.py --file data.csv
-python3 scripts/missing_value_analyzer.py --file data.csv --threshold 0.05
-python3 scripts/missing_value_analyzer.py --file data.csv --format json
+1. 用支持 CSV 引号与换行的表格导入器或数据库加载数据，保留原始行号；检查空文件、重复列名、列数不齐、解析失败，异常行单列。标记而不覆盖源值。
+2. 每列输出 `行数、非空数、空值数/比例、不同值数、类型违规数、频数前10、最小/最大值`；数值列另列均值、样本标准差、中位数、Q1/Q3（注明分位数方法）。空数据或不足样本时为 N/A，不能填0。
+3. 按下方公式标离群原始行号；σ=0 或 MAD=0 时该方法不可判，改用业务阈值/IQR 并说明；离群不自动等于错误。按时间/用户段/地区交叉统计缺失率，相关性只能支持机制假设，不能由一份数据确认 MCAR/MAR/MNAR。
+4. 逐条验证唯一键、外键、start≤end、类型和值域、时间戳未来值及摄入延迟。每维分数=`100×通过的适用检查数/适用检查总数`，同时列检查粒度与失败行比例；未知规则不算通过。按下表加权；任一必需维度缺定义则 DQS=未完成，不能补默认高分。
+5. 输出 quality-report.md 与 findings.csv（列：检查ID、字段、原始行号、观察值摘要、规则、影响、置信度、建议）。监控表每个关键列列指标公式、阈值、窗口、负责人和告警动作；和基线比较时固定口径/窗口/分群，记录基线 hash。修复方案单独列，不自动删行/填补。
 
-# 异常值：多方法 + 业务影响判断
-python3 scripts/outlier_detector.py --file data.csv
-python3 scripts/outlier_detector.py --file data.csv --method iqr
-python3 scripts/outlier_detector.py --file data.csv --method zscore --threshold 2.5
-python3 scripts/outlier_detector.py --file data.csv --format json
-```
+
 
 **DQS（0–100，五维加权，报告必须置顶呈现）**
 
@@ -123,9 +114,9 @@ python3 scripts/outlier_detector.py --file data.csv --format json
 - **基数爆炸**：上千唯一值的自由文本伪装成类别字段，会悄悄撑爆 one-hot 编码。
 - **重复主键**：PK 不唯一会让下游 join 和聚合全部失效。
 - **分布漂移**：当前分布相对基线偏离 >2σ（均值/标准差），预示上游管道变更。
-- **相关性缺失**：空值扎堆在某时间段/用户段/地区——是 MNAR 证据，不是随机丢失。
+- **相关性缺失**：空值扎堆在某时间段/用户段/地区——说明缺失与已观测分群有关，可能符合 MAR；不能据此判定 MNAR。
 
-填补安全红线（按机制决定能否填）：MCAR 可放心填（均值/中位数）；MAR 须用纳入相关观测变量的模型条件填补；**MNAR 不可填**，填补必引入系统性偏差，须上报业务 owner。
+填补安全红线（按机制决定能否填）：MCAR/MAR/MNAR 机制需结合采集过程验证；任何填补均需记录假设并评估下游偏差，统计量只在训练集估计以防泄漏；疑似 MNAR 须与业务 owner 做敏感性分析，不自动填补。
 
 证据分级 + 人审：每条发现打置信标签——🟢 已核实 / 🟡 很可能 / 🔴 推测（待业务确认）。**绝不在未经人工确认下自动修复 🔴 级发现。**
 

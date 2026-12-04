@@ -1,14 +1,14 @@
 ---
 name: customer-health-scorer
 title: 客户健康度评分与扩展机会
-description: 当分析 SaaS 客户账号的健康度、流失风险或扩展机会时使用；用三个 Python CLI 工具读取客户 JSON，输出确定性健康分、流失风险分层与按优先级排序的扩展建议；不适用于实时数据流、CRM 直连或需要预测式 ML 的场景。触发词：客户健康度、health score、流失风险、churn、续约、扩展机会、upsell、NRR、客户成功
+description: 当分析 SaaS 客户账号的健康度、流失风险或扩展机会时使用；用明确字段、权重与阈值的表格规则读取客户快照，输出健康分、流失风险分层与按优先级排序的扩展建议；不适用于实时数据流、CRM 直连或需要预测式 ML 的场景。触发词：客户健康度、health score、流失风险、churn、续约、扩展机会、upsell、NRR、客户成功
 domain: 商业/growth
 triggers: [客户健康度, health score, 流失风险, churn, 续约, 扩展机会, upsell, NRR, 客户成功]
 tags: [customer-success, saas-metrics, health-scoring, churn, expansion, growth, python, cli]
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python3, argparse, json, health_score_calculator.py, churn_risk_analyzer.py, expansion_opportunity_scorer.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [churn-prevention, customer-research-synthesizer, cro-revenue-advisor, ai-customer-support]
 combines_with: [churn-prevention, lifecycle-email-sequence, cro-revenue-advisor]
@@ -31,55 +31,31 @@ source_license: MIT
 - 期望**预测式 ML / 概率模型**：这里是基于加权信号的算法打分，结果确定但非预测。
 - 单客户主观判断、定性访谈分析：工具只消费结构化字段。
 
-## 步骤
+## 输入与原生计算契约
 
-1. **准备输入 JSON**：顶层 `{"customers": [...]}`，每个客户对象含 `customer_id / name / segment（enterprise|mid_market|smb）/ arr`，以及各脚本要求的嵌套对象（见下「指令」中字段清单）。可参考源仓库 `assets/sample_customer_data.json`。
-2. **跑健康分** → 输出 JSON 落盘，确认记录数对得上。
-3. **跑流失风险** → 确认每个客户都有风险分层。
-4. **跑扩展机会** → 确认按优先级排序的机会列表非空。
-5. **组合解读**：三份结果一起看；下滑中的绿账号比稳定的黄账号更紧急。
+原项目三脚本和样例JSON未随包。本条提供可直接在电子表格执行的独立规则，不声称与原脚本分数逐位相同。
 
-## 指令
-
-环境：Python 3.7+，仅标准库，无外部依赖、无网络调用。所有脚本第一个位置参数为输入 JSON，`--format` 取 `text`（默认，人读）或 `json`（机读，便于管道）。
-
-```bash
-# 1. 健康度评分（维度权重：usage 30% / engagement 25% / support 20% / relationship 25%）
-#    分类：green 75-100 / yellow 50-74 / red 0-49
-python scripts/health_score_calculator.py portfolio.json --format json > health.json
-
-# 2. 流失风险（信号权重：usage_decline 30% / engagement_drop 25% / support_issues 20% /
-#    relationship_signals 15% / commercial_factors 10%）
-#    分层：Critical 80-100 / High 60-79 / Medium 40-59 / Low 0-39
-python scripts/churn_risk_analyzer.py portfolio.json --format json > risk.json
-
-# 3. 扩展机会（Upsell 升级 / Cross-sell 加模块 / Expansion 加席位或部门），含收入估算与优先级
-python scripts/expansion_opportunity_scorer.py portfolio.json --format json > expansion.json
-```
-
-各脚本必需字段（缺字段或类型错会报错）：
-
-- **健康分**：嵌套 `usage`(login_frequency, feature_adoption, dau_mau_ratio)、`engagement`(support_ticket_volume, meeting_attendance, nps_score, csat_score)、`support`(open_tickets, escalation_rate, avg_resolution_hours)、`relationship`(executive_sponsor_engagement, multi_threading_depth, renewal_sentiment)、以及 `previous_period`（用于趋势）。
-- **流失风险**：`contract_end_date` 加嵌套 `usage_decline / engagement_drop / support_issues / relationship_signals / commercial_factors`。
-- **扩展机会**：嵌套 `contract`(licensed_seats, active_seats, plan_tier, available_tiers)、`product_usage`(各模块采用标志与使用率)、`departments`(current 与 potential)。
-
-排错检查：输入 JSON 是否匹配该脚本 schema；必需字段是否齐全且类型正确；`python --version` 是否 ≥3.7；管道前确认上一步输出文件非空。
+1. 输入每客户唯一 `customer_id,name,segment,arr,as_of`，保留来源与期间。财务金额非负，比例0–1；缺项标NA，不用演示数据补齐。固定本次as_of，才能跨运行比较。
+2. **健康分**：四维先归一为0–100，分别是usage、engagement、support、relationship。usage用活跃/许可席位和已采用/可用核心功能比例的均值；engagement用已出席/应出席会议比例与 `(NPS+100)/200` 均值；support用 `100×max(0,1−逾期未解决工单/本期工单)`（本期确实无工单可记100，同时注明）；relationship由已核验的高管赞助、至少两位有效联系人、正面续约意向三个布尔事实的均值×100。分母缺失/零且非上述明示情况填NA。
+3. 总健康分=`0.30×usage+0.25×engagement+0.20×support+0.25×relationship`；任一维NA则总分未知。green≥75、yellow≥50、red<50。与同口径previous_period比较差值；没有历史不造趋势。
+4. **流失风险**：建立0–100的usage_decline、engagement_drop、support_issues、relationship_signals、commercial_factors五维。前两维=`100×max(0,(前期−本期)/前期)`；前期为0则未知。support_issues=100−support，relationship_signals=100−relationship。commercial_factors按“已书面取消=100；续约≤90天且书面异议未解决=75；其他明确异议=50；确认无异议=0”，事实不足为未知。加权0.30/0.25/0.20/0.15/0.10；Critical≥80、High≥60、Medium≥40、Low<40。它是优先级，不能解释成流失概率。
+5. **扩展机会**：仅对已验证健康且无未解决关键风险的客户检查席位使用率≥80%、用户要求的未购买模块、已证实的新部门需求。每机会记录type、证据、需求单位数、单价、增量ARR、负责人；单位为月价则×12。没有报价/需求时金额NA，不编造收入。
+6. 机会优先级按健康分高、明确需求强、到期近排序，并保留排序键；空列表是有效结果。生成 `health.csv`、`churn-risk.csv`、`expansion.csv`，核对客户全集与unknown清单；不得自动联系客户或改CRM。
 
 ## 示例
 
-```bash
-python scripts/health_score_calculator.py assets/sample_customer_data.json --format json
-```
+某合成客户四维80/60/100/100，健康分=`24+15+20+25=84`（green）；上一期90则下降6，应调查下降原因。风险五维20/40/0/0/50得21（Low），仍须保留依据。缺会议数据时engagement与总健康分为未知，不应凭其余三维重新加权成绿。
 
-输出（节选）：4 个客户，平均分 78.8，绿 3 / 黄 1 / 红 0；`CUST-001 Acme Corp` 总分 86.2（green），其中 usage 91.6、relationship 90.1。据此 Acme 进入扩展评估；任何分类掉到 yellow 且趋势下滑的账号优先做主动触达。
+规则权重、等级、窗口及输入快照一并存档；按产品类型校准需先冻结新版本再重算全部客户，不能比较不同规则的分数趋势。
+
 
 ## 注意事项
 
 - **看趋势不看快照**：下滑的绿账号优先级高于稳定的黄账号。
 - **阈值需校准**：默认阈值是行业通用值，应按你的产品与行业调整 segment 基准。
-- **三脚本合用**才有完整画像；QBR/高管会前固定跑一遍。
+- **三张表合用**才有完整画像；QBR/高管会前固定快照和规则版本再计算。
 - **收入估算是近似值**，基于使用模式推算，不可当作承诺数字。
-- 确定性算法：相同输入恒定输出，适合纳入流水线与回归对比。
+- 相同输入、as_of与规则版本应得到相同输出；人工事实判定保留证据以便复核。
 
 ## 互见
 

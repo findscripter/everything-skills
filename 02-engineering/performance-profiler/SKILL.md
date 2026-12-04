@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 适用：
@@ -113,6 +118,9 @@ npx source-map-explorer .next/static/chunks/*.js
 替换重磅依赖：`moment(67kB)→dayjs(7kB)`；`import _ from 'lodash'(71kB)→import debounce from 'lodash/debounce'(2kB)`；重组件改 `dynamic(() => import(...))` 动态加载。
 
 ### 负载测试（k6）
+
+`tests/load/api-load-test.js` 属于目标项目，未随本技能提供。下面仅是 options 配置片段，项目还须实现请求函数、输入数据及 errors 指标；先确认文件和场景存在，再运行后续命令。`script.py`、`dist/server.js`、`flamegraph.svg`、项目构建脚本也是调用者输入/输出。外部 profiler、k6、数据库和运行服务需实际可用；本地 performance_profiler.py 只提供静态文件指标，不能替代运行时剖析。
+
 
 ```javascript
 export const options = {

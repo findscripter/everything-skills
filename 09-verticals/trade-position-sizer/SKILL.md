@@ -22,7 +22,7 @@ source_license: MIT
 
 - 文档中的资源相对路径指**本技能目录**；执行时保持目标项目所需的工作目录，用资源的绝对路径调用。项目输入/输出也使用绝对路径，不能把技能库误当成被操作的项目。
 - 环境依赖：Python 3 (standard library)。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
-- 上游脚本在本仓仅做静态核对；使用前审查实际参数、输出位置及外部调用，按用户已授权范围运行。
+- 本次对正文调用契约及本地合成输入做了隔离核对；具体已验证分支与未完成外部验收见资源说明。使用前仍须核对目标输入、依赖与写入路径，不能把本地fixture通过当真实项目成功。
 
 ## 何时使用
 
@@ -36,7 +36,7 @@ source_license: MIT
 
 ## 步骤
 
-1. **收集参数**：账户规模（必填）。固定分数→入场价、止损价、风险%（默认 1）；ATR 法→入场价、ATR、倍数（默认 2.0）、风险%；凯利→胜率、平均盈、平均亏（可选入场/止损以折算股数）。可选组合约束：单仓上限%、板块上限%、当前板块敞口%。只给了代码没给点位时，先用查价/技术分析工具补出入场与止损。
+1. **收集参数**：账户规模（必填）。固定分数→入场价、止损价、风险%（CLI必须显式给出，如1）；ATR 法→入场价、ATR、倍数（默认 2.0）、风险%；凯利→胜率、平均盈、平均亏（可选入场/止损以折算股数）。可选组合约束：单仓上限%、板块上限%、当前板块敞口%。只给了代码没给点位时，先用查价/技术分析工具补出入场与止损。
 2. **跑脚本**（见下方指令）。
 3. **读方法学**：需要为所选方法补充背景、风险档位或约束最佳实践时，参阅源仓库 `references/sizing_methodologies.md`。
 4. **多情景对比**：用户未指定单一方法时，跑多组（固定分数 0.5/1.0/1.5%；ATR 1.5/2.0/3.0x），列表对比股数、市值、美元风险。
@@ -45,7 +45,7 @@ source_license: MIT
 
 ## 指令
 
-脚本路径 `scripts/position_sizer.py`，纯标准库，Python 3.9+，无需任何 API key。报告写入 `--output-dir`，文件名 `position_sizer_YYYY-MM-DD_HHMMSS.json` 与 `.md`。
+脚本路径 `scripts/position_sizer.py`，纯标准库，Python 3.9+，无需任何 API key。报告写入新的 `--output-dir`（避免同秒重复运行覆盖），文件名 `position_sizer_YYYY-MM-DD_HHMMSS.json` 与 `.md`。
 
 ```bash
 # 固定分数（最常用）
@@ -78,7 +78,7 @@ ATR：    stop_distance = atr * multiplier; stop = entry - stop_distance; 余同
 单仓约束：max_shares = int(account * max_position_pct/100 / entry)
 板块约束：max_shares = int((max_sector_pct - current_exposure)/100 * account / entry)
 ```
-互斥校验：`--risk-pct` 与 `--win-rate` 不能同时给；凯利模式须同时有 win-rate/avg-win/avg-loss；风险模式须有 `--entry` 且 `--stop` 或 `--atr` 二选一。
+互斥校验：`--risk-pct` 与 `--win-rate` 不能同时给；凯利模式须同时有 win-rate/avg-win/avg-loss；风险模式须有 `--entry` 且 `--stop` 或 `--atr` 二选一；输入须有限，ATR倍数>0且推导止损>0，组合百分比须在0–100。
 
 ## 示例
 

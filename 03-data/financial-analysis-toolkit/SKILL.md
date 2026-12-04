@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 当用户提供财务报表（利润表、资产负债表、现金流量表）或财务假设，需要做以下任一分析时使用：
@@ -30,7 +35,7 @@ source_license: MIT
 ## 步骤
 
 1. 定边界：明确分析目标、数据来源、时间区间、重要性阈值与精度目标，选定分析框架。
-2. 备数据：把财务数据整理为 JSON 输入文件（四个工具共用一套 schema，参见 `assets/sample_financial_data.json`）。**运行前先校验输入完整性**：检查缺失字段、空值、明显不合理的数值。
+2. 备数据：把财务数据整理为 JSON 输入文件（四个工具输入结构不同；`assets/sample_financial_data.json` 是包含四份输入的容器，按脚本分别取 ratio_analysis、dcf_valuation、budget_variance、forecast 子对象另存 JSON，不能把整个容器直接传入）。**运行前先校验输入完整性**：检查缺失字段、空值、明显不合理的数值。
 3. 跑工具：按需求调用对应脚本（均为 Python 标准库，零第三方依赖）。
 4. 校验输出：比率对照行业基准；**DCF 结果对照合理边界**（如隐含倍数 vs 可比公司），异常即回查假设。
 5. 出报告：用 `assets/` 下模板生成高管摘要、差异报告、DCF 报告（含敏感性表）、预测报告。
@@ -73,7 +78,7 @@ python scripts/dcf_valuation.py acme_dcf.json --projection-years 7 --format json
 
 ## 注意事项
 
-- **约束：WACC 必须大于终值增长率**，否则永续增长终值会被置为 0（公式分母为 `WACC − g`）。
+- **约束：WACC 必须大于终值增长率**，不满足时应停止估值并修正假设；即使脚本给出 0 终值，也不得将其作为有效估值（公式分母为 `WACC − g`）。
 - 重要性阈值默认 10% 或 5 万美元，低于阈值的差异会被过滤；按场景调 `--threshold-pct/--threshold-amt`。
 - 收入/费用变量的有利-不利判别方向相反，看报告时注意符号语义。
 - 输出务必回校源数据；模型所有假设需完整留痕，100% 解释重大差异。

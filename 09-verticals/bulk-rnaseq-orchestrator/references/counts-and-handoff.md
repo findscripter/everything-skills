@@ -5,7 +5,7 @@ Goal: turn quant output into the two files the **`pydeseq2`** skill wants, then 
 - `counts.csv` — a **gene × sample** matrix of **integers** (raw or length-scaled counts; never TPM/FPKM).
 - `metadata.csv` — one row per sample (index = sample IDs matching the count columns), columns describing the design (`condition`, `batch`, …).
 
-`scripts/build_counts_matrix.py` produces both. This file explains what it does and the nuances you must get right.
+Modified by Everything Skills: `scripts/build_counts_matrix.py` produces counts.csv and metadata_template.csv; fill and review the template before saving metadata.csv. This file explains what it does and the nuances you must get right.
 
 ## Orientation (don't trip on this)
 
@@ -76,16 +76,16 @@ After the `pydeseq2` skill produces `deseq2_results.csv` (columns include `log2F
 - **GSEA (preranked)** — use the **full** ranked gene list, ranked by the Wald `stat` (sign = direction, magnitude = evidence; more stable than ranking by log2FoldChange). Don't threshold first.
 - **ORA** — use the **thresholded** hit list: `padj < 0.05`, optionally also `|log2FoldChange| > 1`; consider running up- and down-regulated sets separately.
 
-The `pathway-enrichment` skill's `scripts/run_enrichment.py` reads a DESeq2 results CSV directly:
+The separate `gene-set-enrichment-analysis` skill has its own bundled `scripts/run_enrichment.py`. Resolve its actual installed directory; pathways.gmt and universe.txt are user-project inputs. Local GMT is the default; remote library access requires explicit --allow-network. It reads a DESeq2 results CSV directly:
 
 ```bash
 # GSEA straight from the DE table (auto-builds the rank from `stat`)
-python ../pathway-enrichment/scripts/run_enrichment.py gsea \
-  --deseq2 deseq2_results.csv --organism human --outdir enrichment/ --seed 123
+python "<gene-set-enrichment-analysis skill directory>/scripts/run_enrichment.py" gsea \
+  --deseq2 deseq2_results.csv --libraries pathways.gmt --organism human --outdir enrichment/ --seed 123
 
 # ORA from a symbol hit list
-python ../pathway-enrichment/scripts/run_enrichment.py ora \
-  --genes sig_symbols.txt --organism human --outdir enrichment/
+python "<gene-set-enrichment-analysis skill directory>/scripts/run_enrichment.py" ora \
+  --genes sig_symbols.txt --libraries pathways.gmt --background universe.txt --organism human --outdir enrichment/
 ```
 
 Make sure the IDs in `deseq2_results.csv` / `sig_symbols.txt` are symbols (or map them first). Then visualize with the `scientific-visualization` skill.

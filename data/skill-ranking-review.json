@@ -126,11 +126,11 @@
     },
     {
       "name": "ad-creative-generator",
-      "sha256": "80adb781e4c4c92fb322cdd6614bf069dc0135b824cee318ca494a4f94e55806",
+      "sha256": "654c615b688c03a8a39343dd57658e68b04bfdd3dfcc01786b0b675c0f66ded6",
       "task": "生成付费广告文案变体",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "生成付费广告文案变体：同类备选；强制 scripts/ad_copy_validator.py 未随目录提供，须补齐后使用。",
+      "reason": "已内联按版位核对、Unicode计数口径、事实依据与修改前后复检，交付多角度文案和编辑表；内部评分不冒充平台批准概率。",
       "compared_with": [
         "paid-ad-creative"
       ]
@@ -275,11 +275,11 @@
     },
     {
       "name": "agent-skill-security-scanner",
-      "sha256": "c2059340193bad06304feedf52a2c38f92fbabd7491f51818f0997d3a95da098",
+      "sha256": "570d06c99f641c5774b88d61734c9099c14dd54912945c63d5e81fd22f2bab81",
       "task": "安装前静态审查第三方 Agent 技能",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "安装前静态审查第三方 Agent 技能：四维扫描、退出码和整改契约明确，但核心 scripts/skill_security_auditor.py 缺失，须补齐后采用自动扫描流程。",
+      "reason": "已恢复随包正则扫描器及退出码，可生成初筛报告；需人工核对抑制行、行为与依赖，PASS 不等于安全认证，URL 模式会克隆。",
       "compared_with": [
         "agent-skill-security-scanner-v2"
       ]
@@ -333,11 +333,11 @@
     },
     {
       "name": "agent-workflow-builder",
-      "sha256": "821bbd3c845cde0ad64073cf2845928289ee33de3e23d37e7dfc6675179c1cc0",
+      "sha256": "1737dac8fa0ffd68bd8eff8f5cb6a4a869ccc9816f33a1f93db26f9405e9aa54",
       "task": "固定拓扑可恢复多Agent工作流",
       "decision": "distinct",
-      "review_scope": "full-body-comparison",
-      "reason": "全文比较后区分JSON架构蓝图、可恢复的JavaScript实现与现有团队治理：04两条设计器保持同组；builder依赖Workflow运行时交付确定性脚本，orchestrator处理任务登记/去重/路由/验收，后两者保持各自任务。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「固定拓扑可恢复多Agent工作流」的独立任务边界。本轮完整正文与资源调用核对：scaffold/validate/intake未分发；保留拓扑/API模板并明确项目变量、meta/schema手核与node语法检查的范围，必须核对外部Workflow运行时再做真实恢复验收。",
       "compared_with": [
         "agent-workflow-pattern-designer",
         "multi-agent-workflow-designer",
@@ -346,16 +346,13 @@
     },
     {
       "name": "agent-workflow-pattern-designer",
-      "sha256": "72dc44768838bc7c93faa3328736be50d155e63f5857b952be2e1d7655a2dd77",
+      "sha256": "a37d68d840555f228ecd6300914e8381535000e20e4af050b61a03e514b3b0da",
       "task": "设计多智能体工作流结构",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "设计多智能体工作流 JSON 骨架：采用相同五模式与脚手架，交接和预算约束等价，可作相同 JSON 工作流任务的紧凑备选。",
+      "reason": "相同五模式脚手架与交接契约已随包且可用，精炼概括重试/超时和评估器模板；适合偏好紧凑说明的相同JSON骨架任务。",
       "compared_with": [
-        "multi-agent-system-designer",
-        "multi-agent-workflow-designer",
-        "agent-workflow-builder",
-        "multi-agent-orchestrator"
+        "multi-agent-workflow-designer"
       ]
     },
     {
@@ -399,11 +396,11 @@
     },
     {
       "name": "agile-product-owner",
-      "sha256": "ead97e8332bd72d926d56b20641f95e15264a94726ae330973b7e7ed9a94965e",
+      "sha256": "9fd96ded49d4a1aaf4eeeac02940ee468feab2d135df88582ea3d70c7cb927ef",
       "task": "Scrum用户故事与Sprint待办",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "Scrum容量估点及验收标准，非通用项目管理或纯Kanban。",
+      "reason": "保留「Scrum用户故事与Sprint待办」的独立任务边界。本轮完整正文与资源调用核对：故事/INVEST/GWT/依赖/容量表替代缺失生成器，修正27容量的85%整数承诺上限为22。",
       "compared_with": []
     },
     {
@@ -459,11 +456,11 @@
     },
     {
       "name": "ai-ml-security-assessor",
-      "sha256": "9d65b29df83973598f994e3289c6a80a580ade161c08bece0b6198b67335cbb0",
+      "sha256": "ce118e525f17fa088a358fab4f7bc2f6f271320521fcd99e8ac454f878715824",
       "task": "规划 AI 系统输入的静态签名评估",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "规划 AI 系统输入的静态签名评估：覆盖相同评估与审批门，但扫描器和 references/atlas-coverage.md 均缺失，须补齐才可执行所述扫描与覆盖核对。",
+      "reason": "从带case ID的输入清单到五类特征、误报/未知、架构证据及ATLAS核对形成明确报告；把静态命中与真实模型/工具权限验收分开，无缺失扫描器阻碍原生流程。",
       "compared_with": [
         "ai-system-security-audit"
       ]
@@ -499,11 +496,11 @@
     },
     {
       "name": "ai-system-security-audit",
-      "sha256": "a36580d309036e4395068c35093a7e5e69f6d1da8e4d17c8f73008598f87c521",
+      "sha256": "2c3323f76eab19fc8c293aed7b7f82a307b5674d2bdc2213724af97a2b185d6a",
       "task": "规划 AI 系统输入的静态签名评估",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "规划 AI 系统输入的静态签名评估：直接列出输入格式、覆盖与护栏输出，适合规划静态签名评估；核心 scripts/ai_threat_scanner.py 缺失，不能执行或据其静态分数宣称抗攻击能力。",
+      "reason": "随包扫描器可重复产生签名命中和JSON初筛，适合需要机械清单的场景；现已明确分数/退出码不等于攻击成功率或部署许可，真实调用链另行验收，ATLAS映射与启发式仍需人工核对。",
       "compared_with": [
         "ai-ml-security-assessor"
       ]
@@ -614,11 +611,11 @@
     },
     {
       "name": "andreessen-vc-lens",
-      "sha256": "ba8b44025f31327f688c7f63510830f23dff32cedc6ad16c61f5bb1a03e3d9ba",
+      "sha256": "d6814471ff4e52dd04fc0ae2d59983bd7b70b725813661505fc6a422f5ca7b3f",
       "task": "创业点子市场与PMF裁决",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "固定市场优先反驳视角的BUILD/DERISK/KILL裁决，有独立方法边界。",
+      "reason": "保留「创业点子市场与PMF裁决」的独立任务边界。本轮完整正文与资源调用核对：恢复3工具；市场与PMF样例运行，卡片真实临时写入/追加/汇总，6项要务边界拒绝。正文固定--file并声明默认主目录写入及--new覆盖副作用。",
       "compared_with": []
     },
     {
@@ -682,11 +679,11 @@
     },
     {
       "name": "api-design-reviewer",
-      "sha256": "1f0b65b7a590370c468b346240de7e598ec078362553d21e1d8fbd22e03a7491",
+      "sha256": "cd04443dbf9cddfc76bde97a59ec9b129840597273a2397f6bdc46315f22cc47",
       "task": "评审 REST API 契约与一致性",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "评审 REST API 契约与一致性：更聚焦新旧 OpenAPI 对比与评分报告，但 CI 路径依赖的 api_linter.py、breaking_change_detector.py、api_scorecard.py 均缺失，补齐后才能完成该自动化交付。",
+      "reason": "更聚焦既有REST契约评审：绑定新旧OpenAPI版本与调用者，逐JSON Pointer比较请求/响应兼容方向、$ref、鉴权和未知项，交评审/变更清单/评分卡；CI验证另需真实客户端。",
       "compared_with": [
         "api-design-principles"
       ]
@@ -957,11 +954,11 @@
     },
     {
       "name": "autoresearch-optimization-agent",
-      "sha256": "fe11089dc4b3c50902732f5d67eb45f4644ef05ee77d1487f30324a2207486cf",
+      "sha256": "1118b8231250d55b9704be2142f75910f0fdf218105f7d6355b92a395e294a82",
       "task": "按固定指标自动迭代单文件",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "要求 Git、单变量和可复现评估命令，交付实验结果棘轮；不适用于不可量化目标和架构规划。",
+      "reason": "保留「按固定指标自动迭代单文件」的独立任务边界。本轮完整正文与资源调用核对：setup阻止路径/配置注入并生成预算停止要求；runner首轮失败不reset，后续仅回退干净target-only候选，拒绝无关提交与评估器改动。；交叉复核修复：Windows gated launcher先纳入Job Object，超时/正常退出均终止全Job并等待零活动进程；清理失败不回退。POSIX进程组分支未在Windows主机执行。；二次交叉复核修复：setup的run_cmd也复用固定兄弟run_evaluation，正常成功/超时均收尾自有Job/进程组，再返回合并日志；不从用户项目解析模块。",
       "compared_with": []
     },
     {
@@ -1397,11 +1394,11 @@
     },
     {
       "name": "bulk-rnaseq-orchestrator",
-      "sha256": "43ebb1f14ae717458d737d38f085e960d6338b0e3671c5c7ad8b67f79b211acb",
+      "sha256": "a798f12b6d611228f21c5fbbdddc31a2280bb138e9abe79e9edc73ad65519abb",
       "task": "bulk RNA链路与计数交接",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "完整编排路由，不把单步比对、差异统计和富集排为替代品。",
+      "reason": "保留「bulk RNA链路与计数交接」的独立任务边界。本轮完整正文与资源调用核对：计数桥拒绝小数截断、负值、重复标识与不一致STAR基因集；不覆盖输出。；交叉复核修复：先读取原始featureCounts表头，拒绝重复列，防止pandas自动后缀改名掩盖样本身份冲突。",
       "compared_with": []
     },
     {
@@ -1444,11 +1441,11 @@
     },
     {
       "name": "burpsuite-project-parser",
-      "sha256": "14ddf0d816247488478e5a2c904b6b428a67ce81a015056510677265fa465a4c",
+      "sha256": "1fed62219e1a9cb157b6b760474c88f6d20fbdfa23fd68f71d65cea88e492548",
       "task": "过滤检索 .burp 工程并导出代理历史与发现",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "硬依赖 Burp Pro 与解析扩展，不直接解析字节；一般 Burp GUI 测试不可替代。",
+      "reason": "保留「过滤检索 .burp 工程并导出代理历史与发现」的独立任务边界。本轮完整正文与资源调用核对：原生Java入口替代缺失wrapper，纠正JVM参数、wc列序与输出截断，明确Burp客户端/扩展前提。",
       "compared_with": []
     },
     {
@@ -1482,11 +1479,11 @@
     },
     {
       "name": "business-process-mapper",
-      "sha256": "5375352232102de945a93b3dd15f6b94cd11d240d8a9afc85634b6cbe52b5623",
+      "sha256": "31eddbfe07db49f64b5196777520e7fe5dff1e5ce72c9eb7901d34ea18dfe583",
       "task": "内部业务流程泳道与瓶颈诊断",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "消费阶段周期数据设计流程，不做销售漏斗和一次项目追踪。",
+      "reason": "保留「内部业务流程泳道与瓶颈诊断」的独立任务边界。本轮完整正文与资源调用核对：恢复3工具及流程模板；合成/内置流程实际运行。明确阶段分位数之和不等于端到端分位数，当前WIP/P50仅粗略代理而非Little定律精确估计。",
       "compared_with": []
     },
     {
@@ -1548,11 +1545,11 @@
     },
     {
       "name": "campaign-attribution-analytics",
-      "sha256": "9010218a376adadec0964df1a972b698d7cfccf1324ae38509661ff40751d986",
+      "sha256": "c3206a8359de2a4c31df4115584feff4727b4c1d2d5ce4805dbb970c196e74d1",
       "task": "营销归因漏斗及ROI报告",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "只吃静态JSON作确定性核算，与追踪实施和实时接入不同。",
+      "reason": "保留「营销归因漏斗及ROI报告」的独立任务边界。本轮完整正文与资源调用核对：恢复3脚本；分别以合成journey、漏斗、campaign执行JSON输出；输入三类schema不同，未把语法通过当因果归因或统计显著性。",
       "compared_with": []
     },
     {
@@ -1588,11 +1585,11 @@
     },
     {
       "name": "capa-root-cause-officer",
-      "sha256": "192276514af17d675a1dff6f35081d93753e6b3dabe10ccab8f6dd1423b74b31",
+      "sha256": "b95aea95647e4ff2159094b208adc6dc4fed5a2292d024c5297e00bcd7efbfea",
       "task": "医疗器械 QMS 出现投诉、审核发现或不合格需走纠正预防措施（CAPA）",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“医疗器械 CAPA 与根因分析”：不适用于风险管理（ISO 14971）或单纯返工等非系统性问题。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「医疗器械 QMS 出现投诉、审核发现或不合格需走纠正预防措施（CAPA）」的独立任务边界。本轮完整正文与资源调用核对：恢复CAPA台账脚本；实际生成样例JSON再作为--capas输入出指标；真实医疗QMS法规版本、根因与有效性需要专家/业务证据。",
       "compared_with": []
     },
     {
@@ -1665,14 +1662,14 @@
     },
     {
       "name": "cfo-financial-advisor",
-      "sha256": "c89b59bc9c83d264b2c03e08a724c7e03e0aef9925e6fb067f2d9e403acaf2eb",
+      "sha256": "93682f7a549a83035a8ff4255a635e34d11ad814a98d4f404e76127cab37df30",
       "task": "分析订阅企业单位经济与队列",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "分析订阅企业单位经济与队列：战略备选；要求运行的单位经济、burn、融资三个脚本均缺失，须补齐。 搭建初创财务与跑道情景模型：同类base bull bear战略模型备选；必跑burn、单位经济和融资脚本均缺失，先补齐。",
+      "reason": "战略财务备选已改为完整原生模型：按渠道/cohort计算CAC、实际/预测LTV和回本并处理零分母；需将这些结果连接到现金、融资稀释或董事会行动时采用。；建议提升为当前首选：正文明确逐月现金滚动、最低现金阈值、净burn≤0边界、base/bull/bear依据和已确认融资，并给出现金/单位经济/cap table交付与校验。",
       "compared_with": [
-        "unit-economics-analyzer",
-        "startup-financial-modeler"
+        "startup-financial-modeler",
+        "unit-economics-analyzer"
       ]
     },
     {
@@ -1699,7 +1696,7 @@
       "task": "满载渠道经济性与组合裁决",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "装载cost-to-serve后比较直销与伙伴；不设计伙伴项目结构。",
+      "reason": "保留「满载渠道经济性与组合裁决」的独立任务边界。本轮完整正文与资源调用核对：3脚本、模板、3参考文档已随包；参数--output是格式，--profile仅ROI/组合工具支持，正文相符。数据口径/模型启发式仍需人审。",
       "compared_with": []
     },
     {
@@ -1733,11 +1730,11 @@
     },
     {
       "name": "chief-ai-officer-advisor",
-      "sha256": "88ebdcc11d55b4ed6f13d87dc7aa5ade9c8251d47d6176fb3acde2d0ab995eab",
+      "sha256": "0dade7b86feaad534408728ba917820a1a63cecff1b5bc7ec6c34ba151872337",
       "task": "CAIO 战略 AI 自研外采决策",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "只回答 TCO、治理、自托管盈亏与岗位选择，不落地 RAG/Agent/部署；与工程实现技能互补。",
+      "reason": "保留「CAIO 战略 AI 自研外采决策」的独立任务边界。本轮完整正文与资源调用核对：用输入表、36月TCO、成本拐点/回本公式与风险路由替代3个缺失helper；不把历史价格/统一token阈值当当前事实。",
       "compared_with": [
         "production-llm-app-builder",
         "local-llm-inference"
@@ -1745,11 +1742,11 @@
     },
     {
       "name": "chief-data-officer-advisor",
-      "sha256": "35cdaef295ad6a8f4933327e428054801faa8d89262bc49ec6534f8110a83559",
+      "sha256": "db37131e4fdf7fb689684c9ca1ef2a58b92c109d10078447113a43c99f16e1ce",
       "task": "CDO 战略数据决策",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "限定训练数据可用性、数据架构自采、估值和招聘四类判断，不执行 schema、ETL 或 RAG 落地。",
+      "reason": "保留「CDO 战略数据决策」的独立任务边界。本轮完整正文与资源调用核对：逐源权利证据、架构TCO、现金流估值和角色路线图替代3个缺失helper及参考。",
       "compared_with": [
         "data-pipeline-engineer"
       ]
@@ -1798,11 +1795,11 @@
     },
     {
       "name": "ci-cd-pipeline-builder",
-      "sha256": "632c76d30de47625cdbb944432b822726b76a9bc47723ee8f6c124c539b8cdcb",
+      "sha256": "7e2fbe85487016f51af83e924793c14a4abd16a562e4d1e830be78bd74a7e68e",
       "task": "按技术栈生成 GitHub Actions/GitLab CI 基线流水线",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "编写 GitHub Actions 测试构建流水线：先检测真实脚本再产出跨平台基线的思路贴合起步CI，但stack_detector.py与pipeline_generator.py缺失，自动生成路径须补齐。",
+      "reason": "对测试/构建起步CI更直接：按锁文件和真实项目命令生成原生基线，记录缺项/产物/工作目录，最小权限并隔离部署；不再依赖缺失生成器或零退出占位。",
       "compared_with": [
         "github-actions-author"
       ]
@@ -1836,11 +1833,11 @@
     },
     {
       "name": "citation-management",
-      "sha256": "0cee70048bed46320cbeb10580a3b11af4a386b2d85d18796e160f3494da2b3f",
+      "sha256": "e4f9eb7a88f21706f9016bcaa9a4ec86fcc9fa8deee265aa714ba7aa25f753ed",
       "task": "管理研究引文与 BibTeX 库",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "输出可复现的引文元数据、去重和格式统一，不做论文正文写作或绕过付费墙取全文。",
+      "reason": "保留「管理研究引文与 BibTeX 库」的独立任务边界。本轮完整正文与资源调用核对：固定快照没有六个引用脚本；替换为数据库原生检索/导出、DOI协商、Zotero逐字段去重及真实LaTeX构建，保留元数据/校验报告功能。",
       "compared_with": []
     },
     {
@@ -1999,11 +1996,11 @@
     },
     {
       "name": "cloud-misconfig-auditor",
-      "sha256": "e76233297a118b1325e0e296da47fc1469e1fb75963fa1f2d8d284f8535e1418",
+      "sha256": "25cae144c1fc7bc968ee51d107ff85fdd002d1d4bb9791cb9ddc4af0136f6422",
       "task": "读取云 IAM、存储与安全组配置做静态基线核查",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "防御配置态势与主动云利用/实时入侵响应有明确分流。",
+      "reason": "保留「读取云 IAM、存储与安全组配置做静态基线核查」的独立任务边界。本轮完整正文与资源调用核对：IAM/S3/网络证据表替代缺失扫描器，纠正BPA覆盖/权限组合误判，去掉不可执行的CI门禁。",
       "compared_with": []
     },
     {
@@ -2059,11 +2056,11 @@
     },
     {
       "name": "cmo-marketing-advisor",
-      "sha256": "c64a8f5ca2d169b50f7fde62215df806a6774d3c68b643f2fcd6339edb7590c4",
+      "sha256": "be915b16ae2b6064450df9ee64d3edc26cf8f95aca12ceeef447ab153a105ccf",
       "task": "战略营销预算与组织方案",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "决定定位、增长模式及招聘顺序，不承担具体活动执行。",
+      "reason": "保留「战略营销预算与组织方案」的独立任务边界。本轮完整正文与资源调用核对：两个模型替换为可复算渠道MQL→机会→新客→MRR/CAC/回本与逐月MRR情景，补定位/增长/组织表，缺分母不造0。",
       "compared_with": []
     },
     {
@@ -2109,11 +2106,11 @@
     },
     {
       "name": "codebase-onboarding-doc",
-      "sha256": "7861873f7a03595f6aa90866d67f9a8e6b2a423b9e43ff39d5a9eeabad573222",
+      "sha256": "0684136af6895fa03dd7a8402c169aadd8cd9740357c916219c6d6ff6f963d9e",
       "task": "陌生仓库上手与交接文档",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "代码栈入口本地启动说明，非代码质量评审或依赖许可审计。",
+      "reason": "保留「陌生仓库上手与交接文档」的独立任务边界。本轮完整正文与资源调用核对：原生git/rg只读文件盘点、语言/配置/目录/大小facts与完整上手模板替代缺失分析器；修正Notion反向转换误用，发布依赖真实连接与回读。",
       "compared_with": []
     },
     {
@@ -2130,11 +2127,11 @@
     },
     {
       "name": "codebase-to-prd",
-      "sha256": "daf7d5087d2e0201ab3ecbe0d6acdb0d2a1283fa192c9fe5d673feec756639a5",
+      "sha256": "d0413fdd684823ca6d8c03800cf14a011aabc5f59050e631eb1466c1f71ed4d7",
       "task": "从现有源码逆向完整 PRD",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "按页面/API 资源复原业务规格、枚举和交互，要求可读源码；不是从口述创建需求或代码质量审计。",
+      "reason": "保留「从现有源码逆向完整 PRD」的独立任务边界。本轮完整正文与资源调用核对：保留三阶段源码逆向PRD流程，移除缺失的可选辅助命令，补输出保护与路由/接口逐项对账。",
       "compared_with": []
     },
     {
@@ -2394,11 +2391,11 @@
     },
     {
       "name": "content-humanizer",
-      "sha256": "e7dd67f78a300f942bae04849d67548c0ec82a884cf3b4b042c1cb322c86c9a3",
+      "sha256": "c9aa1288bce4c471fbf136adf79155945cb0cdea33f9781040d5c7dab096052a",
       "task": "重写 AI 文稿并注入品牌声音",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "去除现有文稿的 AI 腔调：品牌声音重建时采用，先提供声音范例；评分脚本和两份引用清单未随包提供，不能声称完成其校验。",
+      "reason": "品牌声音和长文节奏重建时采用，需提供真实声音范例；评分器及两份参考已恢复，评分是文本启发式而非AI身份/真实性认证，现有英文分词与句法信号不替代中文人工审读。",
       "compared_with": [
         "avoid-ai-writing-patterns",
         "humanize-chinese-text"
@@ -2553,11 +2550,11 @@
     },
     {
       "name": "coo-operations-advisor",
-      "sha256": "adaa9c28967b29019bd1c14e6fcd0afd7f68dece63d553c91b901249b5a14262",
+      "sha256": "a0d27d5f7d6157db13c00407835a7811650d495985df1a076383525829d97878",
       "task": "设计公司运营会议节奏",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "设计公司运营会议节奏：战略级联和流程诊断并行时采用；必跑ops与OKR脚本缺失，补齐后按全流程使用。",
+      "reason": "会议节奏还需战略级联、流程瓶颈和OKR跟踪时采用；运营/OKR脚本已按固定来源随包并有真实输入契约，演示不可代替公司数据。",
       "compared_with": [
         "company-operating-system"
       ]
@@ -2576,11 +2573,11 @@
     },
     {
       "name": "cpo-product-advisor",
-      "sha256": "52bc8918ed3e660a59422795da1174651937c666ac1ee45fee8e7b0b543c7cfe",
+      "sha256": "df39b2d88fe7f8f8833b1eaaf528b93e9890269437a676dd2014928793fdf18f",
       "task": "产品愿景组合与产品组织决策",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "组合层投资养护淘汰，区别于单功能PRD和Sprint交付。",
+      "reason": "保留「产品愿景组合与产品组织决策」的独立任务边界。本轮完整正文与资源调用核对：补四维归一化PMF记分卡、阈值/权重/敏感度、BCG相对份额与投养砍证据，缺数不出总分，源延伸参考不假定本地存在。",
       "compared_with": []
     },
     {
@@ -2617,11 +2614,11 @@
     },
     {
       "name": "cro-revenue-advisor",
-      "sha256": "1a9c34a056c0363425ed9e6e97b5e2b753ee33f84d414943af25e616add45dd5",
+      "sha256": "ae0a84f6a624961ef99c6b36b86d071ae130c07214ad0c1c6a83695e12961a65",
       "task": "编制销售管线加权预测",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "编制销售管线加权预测：B2B SaaS董事会营收预测备选；必跑forecast与churn两个脚本缺失。",
+      "reason": "B2B SaaS战略备选已具备原生加权ARR/期间成交概率、留存队列、ARR瀑布与销售产能表；需把预测接到NRR、招聘或董事会营收规划时采用。",
       "compared_with": [
         "sales-forecast-builder"
       ]
@@ -2661,11 +2658,11 @@
     },
     {
       "name": "customer-health-scorer",
-      "sha256": "057a2cbee9f4481abdd4e7c3c019e09d4c15db93ddf6c4b3800f7134452e41a5",
+      "sha256": "c8e895ac111ed8ad93810d22754c12776bc08b9413702b5c5d2eae2a8bdae0a3",
       "task": "客户健康风险与扩展优先表",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "静态JSON的确定性客户组合评分，不等于预测式ML或留存流程设计。",
+      "reason": "保留「客户健康风险与扩展优先表」的独立任务边界。本轮完整正文与资源调用核对：独立表格规则完整定义健康/风险五维/扩展机会字段、尺度、权重与阈值，缺数保留unknown、空机会有效；明确不复现未分发原脚本分数。",
       "compared_with": []
     },
     {
@@ -2855,11 +2852,11 @@
     },
     {
       "name": "dataset-quality-auditor",
-      "sha256": "aeca3fdbffb9ce3f2d7786e7b966b8921d2d969757d8a894671b66177572d8a2",
+      "sha256": "fe713723a8a0f33debb8bfa2642debccec85f7e1716e3fe39aa6a947e16e8cde",
       "task": "深度审计数据集质量并排修复优先级",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "交付 DQS、缺失机制、异常/漂移和建模就绪清单；比快速画像多出系统治理，但不是自动管道质量代码。",
+      "reason": "保留「深度审计数据集质量并排修复优先级」的独立任务边界。本轮完整正文与资源调用核对：完整CSV/schema/行号/统计/离群/DQS/监控表替代3个缺失helper；缺规则不得默认高分，缺失机制只作假设。",
       "compared_with": [
         "dataset-profiler",
         "data-quality-validator"
@@ -2954,11 +2951,11 @@
     },
     {
       "name": "deal-desk-reviewer",
-      "sha256": "4f36c05a123793de5cdfa47db182aa12f5589cd4878dcb48335302decc742a35",
+      "sha256": "0e30704a1318a77c98f6a1c65ee504f6ecbdc5e8cef77adb3ddbe7e7cfce8546",
       "task": "单笔交易评分卡与具名审批路由",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "结构化条款及毛利分诊，不自动批准或做整篇法律红线。",
+      "reason": "保留「单笔交易评分卡与具名审批路由」的独立任务边界。本轮完整正文与资源调用核对：3工具及模板已随包；真实修复折后毛利公式，更新样例68.7并澄清关键项路由、默认审批链为角色而非真人、policy_thresholds仅路由器读取。",
       "compared_with": []
     },
     {
@@ -2985,11 +2982,11 @@
     },
     {
       "name": "decision-log-recorder",
-      "sha256": "af068c399ed3f46da74898e42601d622c3a0deb2595ebe5acb0dba76ad135e0b",
+      "sha256": "c9fc7f548711cf53996340382fe445e16d60de674c5fa3d9ee263a0db1ee5d3f",
       "task": "已批准决策分层记忆",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "登记已批准的高风险决策：需要跨会冲突、负责人和行动项治理时采用；手动记录流程自含，但 decision_tracker.py 未随目录提供。",
+      "reason": "适合多人会议的跨会记忆、行动项负责人/逾期和替代关系治理；decision_tracker.py已随包且显式文件格式/路径已说明，冲突检测仍是需人工裁决的词汇启发式。",
       "compared_with": [
         "structured-decision-framework"
       ]
@@ -3326,26 +3323,26 @@
     },
     {
       "name": "docker-container-optimizer",
-      "sha256": "c502f6fd9b6e0e0298abdfda3d224706fa791e940347f7f08865af8931820d82",
+      "sha256": "858bcae84cd846d40de0a872ca1e803b990676513fa87db308e91470dfcd4eb3",
       "task": "优化 Dockerfile 镜像与构建缓存",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "优化 Dockerfile 镜像与构建缓存：提供同类构建缓存与多阶段决策，适合紧凑参考；同样缺少两份声明的校验脚本，不能按文中命令直接完成验收。",
+      "reason": "围绕镜像/缓存给出多阶段决策，并明确同上下文前后构建、热冷缓存、有效用户和应用运行验证；Compose安静解析不泄露展开值，静态发现与实测降幅分开。",
       "compared_with": [
-        "docker-expert",
-        "docker-development-optimizer"
+        "docker-development-optimizer",
+        "docker-expert"
       ]
     },
     {
       "name": "docker-development-optimizer",
-      "sha256": "3d84ba622a08901c72c93601b97459046ab87cf1ed7dc4d61108cae63f31f19f",
+      "sha256": "a2fb058bd540d58b2360de16475dd9f388d92fd17fcf29c958299a2bcdf73da7",
       "task": "优化 Dockerfile 镜像与构建缓存",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "优化 Dockerfile 镜像与构建缓存：四类优化清单和多语言模板清楚，但强制校验引用的 scripts/dockerfile_analyzer.py 与 compose_validator.py 未随目录提供，补齐后使用该路径。",
+      "reason": "已恢复Dockerfile/Compose静态检查器，适合规则清单与多语言模板初筛；规则输出不替代构建/运行验收，Node示例仍把开发依赖带入运行镜像，需按目标项目收敛。",
       "compared_with": [
-        "docker-expert",
-        "docker-container-optimizer"
+        "docker-container-optimizer",
+        "docker-expert"
       ]
     },
     {
@@ -3596,11 +3593,11 @@
     },
     {
       "name": "enterprise-project-manager",
-      "sha256": "f2357ef01d69b7501884602f1c2d92161d2aae12d9243b0c4591ba44ff7d9773",
+      "sha256": "f21bcd6c947091c1a3eda88391a94ab3229afbe7de1f3bd6a0879d5447d48ad3",
       "task": "企业项目组合治理报告",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "多项目组合预算风险治理，区别于单Sprint和一般团队资源规划。",
+      "reason": "保留「企业项目组合治理报告」的独立任务边界。本轮完整正文与资源调用核对：组合健康/风险/产能表替代缺失工具，区分概率等级和0–1概率修复EMV定义，保留模拟与情景边界。",
       "compared_with": []
     },
     {
@@ -3625,11 +3622,11 @@
     },
     {
       "name": "env-secrets-hygiene",
-      "sha256": "84e99f9e15dcd2f81512e56e39b1c7965113ed43a1b957ecfd599db41d648629",
+      "sha256": "4f3b03cf11e99a83ecbd186b7b6ffd7171bf99883018ea0491dae90c43f675df",
       "task": "建立 .env 安全约定、泄漏扫描和轮换门禁",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "应用 env 卫生而非 Vault HA 基础设施；varlock 两项可能共享具体环境校验任务需全文比较。",
+      "reason": "保留「建立 .env 安全约定、泄漏扫描和轮换门禁」的独立任务边界。本轮完整正文与资源调用核对：扫描器整行脱敏、排除文件符号链接、有发现退出1；参考流程移除明文日志/公共秘密搜索/笼统force-push。",
       "compared_with": []
     },
     {
@@ -3683,11 +3680,11 @@
     },
     {
       "name": "eu-ai-act-compliance",
-      "sha256": "f7b866ef5fcfb09ed725651a87933c184f28cdd4cceb82fe3e608f6e6d910cb9",
+      "sha256": "159a7ffc4dd38e3ded296b0ab2670ec3ad5af9ac743e9336322aef3240e89540",
       "task": "对一套 AI 系统做欧盟《AI 法案》（Regulation (EU) 2024/1689）合规分级、规划符合性评估或梳理各角色义务",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“欧盟 AI 法案合规分级”：不适用于是否上线 AI 的高管战略决策，也不替代法律意见。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「对一套 AI 系统做欧盟《AI 法案》（Regulation (EU) 2024/1689）合规分级、规划符合性评估或梳理各角色义务」的独立任务边界。本轮完整正文与资源调用核对：将3个缺失法律分类helper替换为系统事实表、逐条适用性判断、评估路线与角色义务矩阵；透明度和GPAI单独核对，新增Art6(1)产品路径和未知项停止条件。",
       "compared_with": []
     },
     {
@@ -3744,15 +3741,15 @@
     },
     {
       "name": "executive-adversarial-mentor",
-      "sha256": "fb0a374508ed4b13a9a3b4644cb4b273662f93dc239d6e9f9fce539b7bad8389",
+      "sha256": "12999145afd72dc6590b998b5ce7fbd3a68e8a541213e82588b74ddbe72eed3a",
       "task": "对抗式挑战高管计划与艰难决策",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "在投入前对计划做事前验尸：challenge 动作覆盖同一失败倒推与止损框架；还需董事会问答或复盘时采用这个总入口。 压力测试可证伪的商业假设：stress-test 段能完成基本检验；还需计划挑战或艰难决策时可采用较宽的五动作入口。 推演艰难抉择并制定沟通方案：hard-call 动作保留核心判断框架，但沟通对象、顺序和后续安排较简；还需其他高管挑战时采用。",
+      "reason": "艰难决策分支结合可逆性、下行假设与原生加权决策/相关方表；沟通顺序和后续安排比专门技能简略，不自动发送公告。；challenge覆盖同一事前验尸框架，并有完整决策加权/敏感度及相关方工作表；当还需董事会问答、艰难决策或事后复盘时选这个较宽入口。；stress-test动作覆盖基本反证、下行情景和对冲；其完整决策/相关方工作表适合同时处理计划挑战、利益相关方或艰难决策，范围较本任务更宽。",
       "compared_with": [
-        "premortem-plan-challenger",
+        "business-assumption-stress-test",
         "hard-call-advisor",
-        "business-assumption-stress-test"
+        "premortem-plan-challenger"
       ]
     },
     {
@@ -3828,11 +3825,11 @@
     },
     {
       "name": "fda-device-consultant",
-      "sha256": "5daa6c60491b16ef11a23438c6a46c1a4252c43bba1c688e222afa14c830bd90",
+      "sha256": "1bac4f5021ed60eb740de4392ac72d75e055e6ff33df6c5421a63a54c303389a",
       "task": "为医疗器械产品规划美国 FDA 上市路径、准备 510(k)/PMA/De Novo 申报、做 QSR(21 CFR 820) 质量体系、HIPAA 合规或器械网络安全评估",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "主要交付FDA路径/申报及设计控制方案，现场检查准备是更窄的另一个任务。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「为医疗器械产品规划美国 FDA 上市路径、准备 510(k)/PMA/De Novo 申报、做 QSR(21 CFR 820) 质量体系、HIPAA 合规或器械网络安全评估」的独立任务边界。本轮完整正文与资源调用核对：跟踪器/质量/HIPAA脚本替换为三张字段明确台账；据FDA官方更新QMSR生效边界，撤除无财年费用和过度简化路径，实际提交/批准必须有回执。",
       "compared_with": [
         "fda-qsr-audit-prep"
       ]
@@ -3850,11 +3847,11 @@
     },
     {
       "name": "feature-flags-architect",
-      "sha256": "c1b54dbf54b187698e30348d2b6f3149611891d4702ad70128080d610ef643ae",
+      "sha256": "cf3abe159f02b1b1020ae4f12ca502b44b9fa016ca6de454261ae27a88d11908",
       "task": "制定功能开关渐进放量、kill-switch 与清理计划",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "管理 Release 开关生命周期，明确排除永久权限位；部署流水线只是后续配合。",
+      "reason": "保留「制定功能开关渐进放量、kill-switch 与清理计划」的独立任务边界。本轮完整正文与资源调用核对：调用清单/Git历史核实/放量表/预发kill-switch正负例替代缺失工具/模板/slash命令。",
       "compared_with": []
     },
     {
@@ -3907,11 +3904,11 @@
     },
     {
       "name": "financial-analysis-toolkit",
-      "sha256": "7ca991a26fc55097e08098f993eff4f1a79a5fcd81d46f2434e64afebc9c8b16",
+      "sha256": "cfe1e267af49c62c5aaf53c85aefb1f287fc583873f31a219d32cd49b616c9c0",
       "task": "财报比率 DCF 与预算预测分析",
       "decision": "distinct",
-      "review_scope": "full-body-comparison",
-      "reason": "全文比较后保持独立：前者固定JSON输入生成Python文本/JSON/Markdown报告，后者交付活公式Excel及敏感性模型；交付格式不同。前者四脚本与样例模板缺失，后者recalc.py也缺失，使用前补齐相应资源。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「财报比率 DCF 与预算预测分析」的独立任务边界。本轮完整正文与资源调用核对：恢复4脚本/样例/报告模板；拆分样例容器4子对象分别实际运行。明确WACC<=g停止估值，零结果不是有效估值。",
       "compared_with": [
         "dcf-valuation-model"
       ]
@@ -3936,11 +3933,11 @@
     },
     {
       "name": "finviz-screener-builder",
-      "sha256": "ed6a2d0ea14e110678e66c7c57daaea611577f1e6742c1e287d02f3214d1e0bd",
+      "sha256": "8b861f8cb7a6416aff755ff84c89c94b0bb64be5dd5941b8fdabadedaca1d47f",
       "task": "用户用自然语言描述选股条件（基本面/技术面/主题）并想在 FinViz 筛选",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“FinViz 选股器 URL 构建”：不适用于单只个股深度分析、持仓组合复盘、图表形态识别或财报事件选股。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「用户用自然语言描述选股条件（基本面/技术面/主题）并想在 FinViz 筛选」的独立任务边界。本轮完整正文与资源调用核对：显式--elite；不读取FINVIZ_API_KEY，--url-only不打开浏览器。",
       "compared_with": []
     },
     {
@@ -4112,11 +4109,11 @@
     },
     {
       "name": "fullstack-project-scaffolder",
-      "sha256": "a4e6d33c30437ecf384f080d07dea5464e52bc6a034afc44b3f17b262181f119",
+      "sha256": "90c60dbc04c769cf624a0d82723b0b674adb67f52577de894fab739ca95d1f54",
       "task": "按团队条件选择技术栈并搭建全栈项目骨架",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "交付多栈脚手架与选型依据，具体 API/Schema/CI 专项明确分流。",
+      "reason": "保留「按团队条件选择技术栈并搭建全栈项目骨架」的独立任务边界。本轮完整正文与资源调用核对：恢复3脚本及4profiles；真实修复四模板str路径拼接异常、拒绝越界目录名及既有目录；修正cd后技能路径；只证明生成文件未证明四栈安装启动。；交叉复核修复：按template与完整相对路径生成依赖/入口/配置，拒绝引号等不安全项目名；修正Vite入口和样式、Django依赖/内置用户/配置、Python Dockerfile、MERN依赖及MongoDB服务示例。初次文件数验收不足已在TDD承认。真实Next/Vite/MERN编译、Django check/migrate和匿名负例、FastAPI ASGI、MERN有界HTTP补证通过。生产鉴权/数据库集成/容器与浏览器未验收。",
       "compared_with": []
     },
     {
@@ -4197,20 +4194,20 @@
     },
     {
       "name": "gene-set-enrichment-analysis",
-      "sha256": "b2a345899731097afe2a6ade682cb0f736f9a6b14f64db00b90710430d823a27",
+      "sha256": "c4d6e6061f768516fa80b1a292b7c59a9df92ba91e4ade6ec7e335fbf276ca83",
       "task": "基因集富集与FDR图表",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "已有基因列表后的分析，非上游差异计算和原始数据源查询。",
+      "reason": "保留「基因集富集与FDR图表」的独立任务边界。本轮完整正文与资源调用核对：默认本地GMT、显式联网开关、完整背景、有效排序与不覆盖输出约束。",
       "compared_with": []
     },
     {
       "name": "general-counsel-advisor",
-      "sha256": "8d6a395c73270ea80a76169240a0396df35fa804f35d358dc11e8fe26e32eed0",
+      "sha256": "6b6759787475471618be0951db6ba1754ceb0f9b101dc4d0ef2a3725d24d1bd9",
       "task": "审查合同/条款清单、判断何时请外部律师、制定 IP 策略或评估合规暴露（HIPAA/GDPR/FDA/金融）",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“总法律顾问（合同/IP/条款）”：不适用于替代持牌律师出具正式法律意见。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「审查合同/条款清单、判断何时请外部律师、制定 IP 策略或评估合规暴露（HIPAA/GDPR/FDA/金融）」的独立任务边界。本轮完整正文与资源调用核对：合同12类逐条原文/例外/附件核对、反提案及term-sheet字段/权重/退出瀑布替代缺失两工具；slash命令不假定已安装。",
       "compared_with": []
     },
     {
@@ -4646,11 +4643,11 @@
     },
     {
       "name": "html-animated-slides",
-      "sha256": "5cf63a59264bcc1b18b293cba82fa770afa6e28b11a825b60b5f776469461dc3",
+      "sha256": "85e14052c9e8236aca071a44c20a71b42ce7a9e03ce0bf4e9fb48011d00f4110",
       "task": "创建或转换单文件动画 HTML 幻灯片",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "交付零依赖满屏 HTML，明确不交付原生 PPTX；保留与两份 PPTX 技能的格式边界。",
+      "reason": "保留「创建或转换单文件动画 HTML 幻灯片」的独立任务边界。本轮完整正文与资源调用核对：提取器补分组/表格、备注空值和未支持对象警告；拒绝已有输出目录。",
       "compared_with": [
         "pptx-document-processing",
         "python-pptx-deck-generator"
@@ -4714,11 +4711,11 @@
     },
     {
       "name": "humanize-chinese-text",
-      "sha256": "95748ccc43783c4781d24e640e34c4f85d67beac7c27d4bbcb4eb9d7c1de2561",
+      "sha256": "fcba879ce5542230e8a32f3d292c521c086bbfb46ae1e7b4ef179a0fd2be4a88",
       "task": "中文文本最小改动去 AI 腔",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "去除现有文稿的 AI 腔调：中文稿件可用最小改动、术语/引用保留与语域复核，有手动路径；仅适用中文。 对中文文稿去 AI 腔并保留语域：直接限定中文，优先定点改写并保留事实、术语、引用和学术语域；脚本缺失时可手动完成。",
+      "reason": "限定中文、保留事实/引用/学术语域并提供完整本地改写；外部 CLI 已标为可选历史依赖，风格线索不证明作者身份或检测器通过。；中文稿件优先采用的专门备选：以最小改动保留事实/引用/术语并复核语域，默认原生流程自含；外部CLI仅为有固定版本与许可时的可选工具，不能保证检测器结果。",
       "compared_with": [
         "avoid-ai-writing-patterns",
         "content-humanizer"
@@ -4747,11 +4744,11 @@
     },
     {
       "name": "i18n-localization-patterns",
-      "sha256": "a0b5e83606e39820db5fad74a031c3b55ab5408f7cb1c422902546e9059646fb",
+      "sha256": "8c58ee766b98139830305b83a30c6935a1e89dff3a8e50940e8b2fb252dd9921",
       "task": "为应用实现 locale、翻译键和 RTL 国际化",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "代码可翻译能力与格式布局是交付物，区别于文案翻译或语言审核。",
+      "reason": "保留「为应用实现 locale、翻译键和 RTL 国际化」的独立任务边界。本轮完整正文与资源调用核对：恢复检查器；真实修复平铺JSON语言误分组、无效JSON静默跳过、无locale/50文件截断假通过；注明PO未实现和正则英文覆盖局限。；交叉复核修复：按每个应用locale资源根分别对比，避免同语言/namespace在不同应用间覆盖；同根重复namespace报错。a/locales缺键与z/locales完整的负例实际从0改为1。",
       "compared_with": []
     },
     {
@@ -4767,11 +4764,11 @@
     },
     {
       "name": "ib-deck-quality-check",
-      "sha256": "80372a61ff312b6cc150bbbd71e6e5777670a15f2f09370919c63f46ce225250",
+      "sha256": "69b6947100a4771e9afb5769b2d7f16048004c08816599d14b1d4c1e79df9db2",
       "task": "投行deck终审分级报告",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "只读跨页数字叙事和视觉QC，不生成或修改演示文件。",
+      "reason": "保留「投行deck终审分级报告」的独立任务边界。本轮完整正文与资源调用核对：逐页实体/指标/期间/币种/口径台账及归一/对账公式替代缺失提取器，保留真实视觉QC。",
       "compared_with": []
     },
     {
@@ -4848,14 +4845,13 @@
     },
     {
       "name": "incident-commander-framework",
-      "sha256": "169437706260f2759d22a099d54fa306613ff90b1e366eecb57538c807288289",
+      "sha256": "c2111ca11163e7f183b3e31c22626e39531d6de1da8aab8e1a8b89c95050b3e0",
       "task": "对可用性事故划分级别、重建时间线并组织复盘",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "组织可用性事故响应与服务恢复：指挥与沟通模板较全，但自动分类、时间线和PIR三个脚本及声明参考缺失；采用手工模板时仍需按组织权限与事故类型调整。",
+      "reason": "已用完整证据化分级、UTC时间线和PIR原生流程替代缺失脚本，沟通/运行手册模板更丰富；适合指挥协调与复盘产物较重的事故，不能由角色自行扩张授权。",
       "compared_with": [
-        "sre-incident-responder",
-        "devops-troubleshooter"
+        "sre-incident-responder"
       ]
     },
     {
@@ -4890,11 +4886,11 @@
     },
     {
       "name": "institutional-flow-tracker",
-      "sha256": "01efef8f1a8556a5086043de97bef5568914877fc577621c35c074b61013c142",
+      "sha256": "08e2f461f3c7159e2fab105027a3591e000eaa74891fde79adcd1df6bcc8667f",
       "task": "需要用 SEC 13F 季报追踪机构（对冲基金/共同基金）持仓增减、识别「聪明钱」吸筹或派发的个股",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“13F 机构持仓流向追踪”：不适用于日内实时信号、微盘股(<1亿美元)及 3 个月内短线择时。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「需要用 SEC 13F 季报追踪机构（对冲基金/共同基金）持仓增减、识别「聪明钱」吸筹或派发的个股」的独立任务边界。本轮完整正文与资源调用核对：缺失的FMP自动化改为有字段/修订处理/机构交集/股数变化/集中度公式的离线13F对账与报告；不使用真实凭证或收费API，期权与披露局限对照SEC官方说明。",
       "compared_with": []
     },
     {
@@ -5106,11 +5102,11 @@
     },
     {
       "name": "iso13485-qms-audit",
-      "sha256": "c69e204b21868ec58605340cb33f8b37f53a50fa9de2024dc1e839e14d5c114e",
+      "sha256": "a98326b60d85860f891224dfef54dc7feb3e0967ec995ec289ddba5304b9c76f",
       "task": "需要为医疗器械质量管理体系（QMS）规划/执行 ISO 13485 内部审核、判定不符合项严重度、跟踪 CAPA 闭环或准备认证机构外审",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "输出审核计划、证据与不符合项分级；体系建立及程序设计是不同交付物。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「需要为医疗器械质量管理体系（QMS）规划/执行 ISO 13485 内部审核、判定不符合项严重度、跟踪 CAPA 闭环或准备认证机构外审」的独立任务边界。本轮完整正文与资源调用核对：恢复审核排程工具；合成过程输入生成优先级JSON。默认模板不等于用户真实过程，审核独立性、条款覆盖及QMS有效性仍需实际取证。",
       "compared_with": [
         "iso13485-qms-implementer"
       ]
@@ -5137,20 +5133,20 @@
     },
     {
       "name": "iso27001-isms-implementer",
-      "sha256": "903711856d14c864cd4a8634754722fe91e95aa606b0c5c6e8f021ff2fd40f6a",
+      "sha256": "81514ad13db2c53830431b6c0f37df6d21039c667b1b69acda8d88907307a91a",
       "task": "建立 ISO27001 ISMS、SoA、风险登记册与认证证据",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "管理体系控制落地而非渗透/法规逐条法律解释，ISO42001 的 AI 体系是另一标准。",
+      "reason": "保留「建立 ISO27001 ISMS、SoA、风险登记册与认证证据」的独立任务边界。本轮完整正文与资源调用核对：恢复2脚本/3参考；修正缺--scope和--standard、错误domains及仅凭.json扩展名输出Markdown的问题；标注样例资产与控制子集范围。",
       "compared_with": []
     },
     {
       "name": "iso42001-aims-specialist",
-      "sha256": "9eec998ef45f231732c1c2fd60c9a1ff636ed8f4395656572cfce0fc026c0500",
+      "sha256": "1ef9aaadacaf6b3fc83d7279f5964628cb831f6bef728ae98a4f72ba9fd302fa",
       "task": "进行 ISO42001 条款差距、AI风险登记与内审排期",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "内审级 AIMS 证据而非高管战略或 EU AI Act 符合性；标准产物明确不同。",
+      "reason": "保留「进行 ISO42001 条款差距、AI风险登记与内审排期」的独立任务边界。本轮完整正文与资源调用核对：三脚本替为完整差距/风险/12月审计台账；明确字段、进度分、风险积、控制关联、残余接受与独立性/容量检查，不把内部评分当认证。",
       "compared_with": []
     },
     {
@@ -5927,11 +5923,11 @@
     },
     {
       "name": "market-breadth-analyzer",
-      "sha256": "dddd8967a545faf69c9254a6b2886f91d6c711e911467c637dba232c9185185b",
+      "sha256": "2088f6f4c64489940f0325abd7e918f7afd54889605d10fc9898b1520c8138a6",
       "task": "需要量化市场宽度健康度、判断涨势是否广泛、给出基于宽度的仓位建议",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“市场宽度健康度评分”：不适用于个股选股/择时信号、回测撮合、自定义数据源接入与图形宽度图解读。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「需要量化市场宽度健康度、判断涨势是否广泛、给出基于宽度的仓位建议」的独立任务边界。本轮完整正文与资源调用核对：真实loopback全流程修复空CSV IndexError与freshness错误源HEAD；明确Python3.9+/requests和输出覆盖。",
       "compared_with": []
     },
     {
@@ -6081,20 +6077,20 @@
     },
     {
       "name": "mcp-builder",
-      "sha256": "05a80a971d030280c8b9e8654a7194c4118960a15884399f99d3dcbf175f4a93",
+      "sha256": "f4879942315cd5b887feb05ab938795e7d8670c54e96baffdce9af0d6f038301",
       "task": "将外部 API 封装为 MCP 工具服务器与评估集",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "建 server/schema/分页错误处理为目标，调用既有 MCP 与写 Skill 明确区分。",
+      "reason": "保留「将外部 API 封装为 MCP 工具服务器与评估集」的独立任务边界。本轮完整正文与资源调用核对：缺失评估脚本本会启动服务器并调用模型；改为实际MCP客户端只读评估、权限负例、逐题轨迹、精确答案比较及预算，输出XML/CSV。",
       "compared_with": []
     },
     {
       "name": "medchem-compound-triage",
-      "sha256": "efe86b43a66041700c3ad752a2a3214a85e1b4839cc1bd65a1d5b6f38fe65391",
+      "sha256": "f673d3c129f2244d881556ab2b2130dbf171a79b3836757b7bcedc5b206961a8",
       "task": "需要对化合物库做药物化学过滤、初筛或优先级排序",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“药物化学过滤与化合物筛选”：不适用于纯属性范围卡阈值（用 RuleFilters/描述符）、活性预测、对接打分、合成路线规划。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「需要对化合物库做药物化学过滤、初筛或优先级排序」的独立任务边界。本轮完整正文与资源调用核对：本仓独立实现适配器，不复制存在歧义的上游代码；保留无效分子行、明确过滤组合和原始输出。；交叉复核修复：先解析规则列表及清理query空白，再验证至少一个有效过滤选项，拒绝只有逗号/空白的空选择。",
       "compared_with": []
     },
     {
@@ -6255,11 +6251,11 @@
     },
     {
       "name": "monorepo-navigator",
-      "sha256": "b235cc8b72913d7fafbd69b57e75e6cb838cbc7011d19f8eccc55fa5558a850c",
+      "sha256": "beb7461e2df33fe48e3e7fcc535b129840c26154f37c6cd67cd17d8beecbf216",
       "task": "设计共享包、affected 构建和多包版本发布流程",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "monorepo 组织与发布工作比单一 Turborepo 缓存配置更广，不按共享构建词统一排名。",
+      "reason": "保留「设计共享包、affected 构建和多包版本发布流程」的独立任务边界。本轮完整正文与资源调用核对：工作区清单、包依赖表、反向遍历与dry-run对账替代缺失分析器，保留项目配置归属。",
       "compared_with": []
     },
     {
@@ -6334,16 +6330,13 @@
     },
     {
       "name": "multi-agent-workflow-designer",
-      "sha256": "f45e92caba2acf393c10ba303af32d3f3b23ff858ccd999f3136065e2fd5423f",
+      "sha256": "b8990e685c262161674038913ae3690b6e89e84124251f8ce4fae19f691eea51",
       "task": "规划多智能体工作流",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "设计多智能体工作流 JSON 骨架：五种模式、命令默认值、输出参数与交接字段明确，内联 JSON 可对照；脚手架和参考文件已随包。",
+      "reason": "五模式、默认参数、输出覆盖语义和交接字段完整，附顺序/评估/编排JSON示例及随包脚手架；明确生成配置不等于执行器已落实预算或超时。",
       "compared_with": [
-        "agent-workflow-pattern-designer",
-        "multi-agent-system-designer",
-        "agent-workflow-builder",
-        "multi-agent-orchestrator"
+        "agent-workflow-pattern-designer"
       ]
     },
     {
@@ -6518,11 +6511,11 @@
     },
     {
       "name": "nih-grant-finder",
-      "sha256": "21cdf53637bfaf597b4adb1a914c026586af19906d528c5c0e3efdd81bb41c4b",
+      "sha256": "b139b2dc4bb1f03beef75eb5ec8117b672df8acac511e4032b3d39235138f916",
       "task": "NIH资助匹配策略DOCX",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "具体想法定位研究所及机制，只限NIH。",
+      "reason": "保留「NIH资助匹配策略DOCX」的独立任务边界。本轮完整正文与资源调用核对：发现额外3个未冻结helper及Office validator缺失；用财年边界算法、当前公告逐项匹配、可追溯计数、9节DOCX及真实渲染验收替代；修正R21/R03套R01日期错误。",
       "compared_with": []
     },
     {
@@ -6547,11 +6540,11 @@
     },
     {
       "name": "notebooklm-source-grounded-qa",
-      "sha256": "60801fd3e5b8eb68094ef233e881f5dbe1b0d36e5d814f89f77cc11950decedb",
+      "sha256": "4d8951e6fbfbb8365a88eb5ab6264fb02242f651058f705aeaa860122c0aee18",
       "task": "查询已上传 NotebookLM 文档",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "依赖指定笔记本和可见登录，输出源锚定问答；不是开放网络研究或自建 RAG 系统。",
+      "reason": "保留「查询已上传 NotebookLM 文档」的独立任务边界。本轮完整正文与资源调用核对：用授权笔记本选择、来源勾选、逐引用原文核验、有限追问和项目CSV登记替代缺失run/auth/notebook/ask/cleanup链；不安装浏览器、不读cookie、不写账户状态。",
       "compared_with": [
         "rag-pipeline-builder"
       ]
@@ -6600,11 +6593,11 @@
     },
     {
       "name": "observability-strategy-designer",
-      "sha256": "1a7c1480bb94726e1de713d815ca5df40584160e42e5d9fb58ddb483312a5ab6",
+      "sha256": "682224f264b39035cb78903e9be41673240a0422f6afc8688bfebe18a2ac2d72",
       "task": "规划指标日志追踪、SLI/SLO 与告警治理体系",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "生成 Grafana 运维看板配置：支持角色化看板并连接SLI/SLO体系，但依赖的dashboard_generator.py及样例输入缺失，须补齐才可运行生成路径。 定义 SLI/SLO 与错误预算告警：将SLO与服务画像、角色看板和告警治理衔接，适合体系规划；slo_designer.py及输入样例缺失，不能按命令完成生成。",
+      "reason": "已补完整原生 SLO 表、预算公式、零流量/目标为1边界与多窗口验证流程；可先交可核对规格，Grafana/告警仍需环境验收。；看板还需连接SLI/SLO、错误预算、告警回放和runbook时采用；已用面板规格与目标Grafana导出流程替代缺失生成器，缺平台时明确只交规格待验收。",
       "compared_with": [
         "grafana-dashboards",
         "observability-dashboard-builder",
@@ -7343,11 +7336,11 @@
     },
     {
       "name": "operator-audit-review",
-      "sha256": "a7b596959f3d6418bb78fe28258e860742f56ae4258553ad4b0c7770c776555b",
+      "sha256": "3ac97c6dec805869810fed3c837094b288d6f3b9495f325642f4b2ad0d57a745",
       "task": "Kubernetes Operator审计报告",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "CRD、reconcile与能力等级的技术审计，虽在business分卷仍非经营审计。",
+      "reason": "保留「Kubernetes Operator审计报告」的独立任务边界。本轮完整正文与资源调用核对：恢复3检查器；修复JSON模式吞FAIL退出码及空CRD通过；正文移除||true吞错、修正技能路径及不存在的strict，限定静态启发式，未安装CRD或运行集群。",
       "compared_with": []
     },
     {
@@ -7356,7 +7349,7 @@
       "task": "运营排队团队定编",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "排队运营工作量的数学定编，与项目人力负载规划工作单元不同。",
+      "reason": "保留「运营排队团队定编」的独立任务边界。本轮完整正文与资源调用核对：3脚本/模板/参考已随包；参数与profile对应；样例执行，Erlang-C模型假设/真实队列SLA仍须验证。",
       "compared_with": []
     },
     {
@@ -7370,11 +7363,11 @@
     },
     {
       "name": "options-strategy-advisor",
-      "sha256": "b93c3c9fc9001bde7a40422bebd614309274b922e7210582f81718a988259d83",
+      "sha256": "b68b2085dc3db0a5532799e135187050058262963538539aa66730146f5e4335",
       "task": "Options trading strategy analysis and simulation tool. Provides theoretical pricing using Black-Scholes model, Greeks calculation, strategy P/L simulation, and risk management guidance. Use when user requests options strategy analysis, covered calls, protective puts, spreads, iron condors, earnings plays, or options risk management. Includes volatility analysis, position sizing, and earnings-based strategy recommendations. Educational focus with practical trade simulation.",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“期权策略分析与模拟”：Options trading strategy analysis and simulation tool. Provides theoretical pricing using Black-Scholes model, Greeks calculation, strategy P/L simulation, and risk management guidance. Use when user requests options strategy analysis, covered calls, protective puts, spreads, iron condors, earnings plays, or options risk management. Includes volatility analysis, position sizing, and earnings-based strategy recommendations. Educational focus with practical trade simulation.。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「Options trading strategy analysis and simulation tool. Provides theoretical pricing using Black-Scholes model, Greeks calculation, strategy P/L simulation, and risk management guidance. Use when user requests options strategy analysis, covered calls, protective puts, spreads, iron condors, earnings plays, or options risk management. Includes volatility analysis, position sizing, and earnings-based strategy recommendations. Educational focus with practical trade simulation.」的独立任务边界。本轮完整正文与资源调用核对：实际实现显式离线定价CLI、标准库公式与有限值校验；已去除硬编码演示和未使用联网函数。",
       "compared_with": []
     },
     {
@@ -7405,7 +7398,7 @@
       "task": "公司健康风险诊断",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "组织多职能量化健康与级联预警，非个人评估或单职能根因。",
+      "reason": "保留「公司健康风险诊断」的独立任务边界。本轮完整正文与资源调用核对：脚本和阶段基准已随包，原正文已区分交互/演示及混合JSON输出；实际stdin录入公司与14月跑道，报告反映输入。",
       "compared_with": []
     },
     {
@@ -7448,11 +7441,11 @@
     },
     {
       "name": "pair-trade-screener",
-      "sha256": "ce528bbf93615a14339ab3d3754de2bbb2aed68aa2aa496e2a1dccef8a3f3b0d",
+      "sha256": "a69aa31a1cfcb68ffa81c6d785506b996d564c508c84a837d1582e9cdc62223d",
       "task": "需要在板块内筛选配对交易/统计套利机会、构建市场中性策略或分析价差均值回归",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“配对交易统计套利筛选”：不适用于实盘下单执行、单边择时选股、期权/衍生品定价与行情数据采集清洗。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「需要在板块内筛选配对交易/统计套利机会、构建市场中性策略或分析价差均值回归」的独立任务边界。本轮完整正文与资源调用核对：本仓独立实现离线价格CSV筛选，Engle-Granger与BH校正、股数对冲比、显式探索范围。",
       "compared_with": []
     },
     {
@@ -7479,11 +7472,11 @@
     },
     {
       "name": "parallel-agent-hub",
-      "sha256": "813d4cf68cbdb478c7368c7e82f6f34b6230debed546f9f523f40873e3b09f82",
+      "sha256": "7c5346558807ccacd0181a3c330be0cc3923a8184bad048fa179fca97f79cb8f",
       "task": "隔离并行尝试同一任务并选赢家",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "多个 worktree 互不通信探索同题，交付择优合并；独立子问题分派、dmux 面板执行和协作架构不是同任务。",
+      "reason": "保留「隔离并行尝试同一任务并选赢家」的独立任务边界。本轮完整正文与资源调用核对：用宿主Agent+Git原生状态机/派工/排名/归档协议替代缺失hub命令与helper，说明worktree不隔离权限。",
       "compared_with": [
         "parallel-agent-dispatch",
         "dmux-multi-agent-workflows"
@@ -7491,11 +7484,11 @@
     },
     {
       "name": "partnerships-strategy-architect",
-      "sha256": "a4eaef4980a03422502cab7169a429064bdabd40825d7c330243079da46fdd65",
+      "sha256": "9e435580e7ae7b4a43c80786e00ec4caf041e1f95c0b3ed7e9b5afbde35bcc51",
       "task": "伙伴分层联合GTM与分润方案",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "设计合作结构，不承担已签渠道ROI核算和单笔折扣审批。",
+      "reason": "保留「伙伴分层联合GTM与分润方案」的独立任务边界。本轮完整正文与资源调用核对：3个随包工具入口核对，GTM和分润非法输入exit0经真实RED/GREEN修为exit1；补sample与财务启发式边界。",
       "compared_with": []
     },
     {
@@ -7651,11 +7644,11 @@
     },
     {
       "name": "performance-profiler",
-      "sha256": "c94c0debb6cb3d6db3230cedaa441d4c0b89afa92ca7ae3c101ef4e830a24e6f",
+      "sha256": "3e19ef9e7fa24c46206948168289f1eeb41315171598d8fd7ec2838de8f98cea",
       "task": "测量 CPU/内存/I/O/数据库瓶颈并提出优化",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "跨语言性能定位，而 Python 剖析和算法复杂度优化是更窄任务，不能按性能二字统一排序。",
+      "reason": "保留「测量 CPU/内存/I/O/数据库瓶颈并提出优化」的独立任务边界。本轮完整正文与资源调用核对：恢复静态扫描器及配方；合成仓库实际扫描。明确load脚本和服务为项目输入、k6片段未定义完整请求场景，静态指标不能证明性能改善。",
       "compared_with": []
     },
     {
@@ -7699,11 +7692,11 @@
     },
     {
       "name": "pipecat-voice-assistant",
-      "sha256": "63aa5f969f3166e34459746f4fd62723f890ae389adab7b586e7500da495cfe3",
+      "sha256": "e9744faa46ba9b873ff6eb5adb1c4e5026d13a7db8aff081b1f0d7334265545d",
       "task": "用 Pipecat 搭本地语音管线",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "以本地硬件 transport 串联可替换 STT/LLM/TTS，和 Azure 端到端实时 SDK 各有技术约束。",
+      "reason": "保留「用 Pipecat 搭本地语音管线」的独立任务边界。本轮完整正文与资源调用核对：基于官方固定示例适配通用context/worker API；检查模式与live开关分离，不加载.env或猜设备。",
       "compared_with": [
         "azure-realtime-voice-ai"
       ]
@@ -8001,16 +7994,16 @@
       "task": "品类支出帕累托与工具整合方案",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "品类级采购支出治理，区别于单笔报价或能源合同采购。",
+      "reason": "保留「品类支出帕累托与工具整合方案」的独立任务边界。本轮完整正文与资源调用核对：3脚本及模板/参考已随包；--output确为文件路径，未误改成格式参数；所有3个内置样例实际执行。",
       "compared_with": []
     },
     {
       "name": "product-discovery-process",
-      "sha256": "6b55ba333f53573576177fbe5fd9f53f33a3804a2cc788aa62ee3d8a5857309c",
+      "sha256": "8b1daff8a46cff658408513c30fee284d771045ce7b26aff57f8a7e993c9641a",
       "task": "产品机会验证计划",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "资源承诺前机会验证，不等于已定功能的PRD和排期。",
+      "reason": "保留「产品机会验证计划」的独立任务边界。本轮完整正文与资源调用核对：补CSV字段、impact×(1−confidence)、同分排序、四类实验匹配及预注册通过/停止门槛，保留OST及探索冲刺功能。",
       "compared_with": []
     },
     {
@@ -8033,11 +8026,11 @@
     },
     {
       "name": "product-manager-toolkit",
-      "sha256": "f1396f7272c7cb5f40536ee5cd06ff04610c93c73b0b970e7e32a340fd8dc0cf",
+      "sha256": "02874b2ccd9f7e4b864060dbf5f5bdc18b65d2a7311e085efbf5580fbd7778dd",
       "task": "撰写功能 PRD 与验收标准",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "撰写功能 PRD 与验收标准：排序访谈后的PRD备选；所引 references/prd_templates.md 与 assets/prd_template.md 均未提供。",
+      "reason": "已内联 PRD 字段、RICE 校验/敏感性和访谈编码流程，适合排序与研究后的需求稿；专门 PRD 技能的逐条正负验收更集中。",
       "compared_with": [
         "prd-spec-writer"
       ]
@@ -8289,11 +8282,11 @@
     },
     {
       "name": "quality-documentation-control",
-      "sha256": "ac3d98bc88edbe1b6aab4e2a809ded819bb534217614d4b90c0c910629319b61",
+      "sha256": "24969d297dd9a977a9b275e98110ed3f5a6ff0b30ea2e0fa45052914e1f6604f",
       "task": "需要为 ISO 13485/21 CFR Part 11 质量体系建立文件编号、版本、变更控制与电子签名审计",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“医疗器械质量文件控制管理”：不适用于非受控内部文档、纸质记录或一般邮件。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「需要为 ISO 13485/21 CFR Part 11 质量体系建立文件编号、版本、变更控制与电子签名审计」的独立任务边界。本轮完整正文与资源调用核对：编号/主清单/审批/版本/DMS实证核对表替代缺失validator；布尔元数据不证明Part11合规。",
       "compared_with": []
     },
     {
@@ -8358,11 +8351,11 @@
     },
     {
       "name": "rag-clarity-gate",
-      "sha256": "b81581270dc2001007d7ec96c0af7797578c2788d6752a7508f6df624834d8ab",
+      "sha256": "d82f51e217fb645623a717edcea12ce79110f249aae62e12e40c2f8cef980f5e",
       "task": "校验 RAG 文档的不确定性表述",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "只检查假设/估算标记和强制人工核实，不检验真值、不重构文档，也不搭 RAG 管线。",
+      "reason": "保留「校验 RAG 文档的不确定性表述」的独立任务边界。本轮完整正文与资源调用核对：新增2个本仓原创CC-BY-4.0哈希CLI，明示本地profile/边界/迁移；完整入库校验仍为外部硬前提。",
       "compared_with": [
         "fact-checking",
         "rag-pipeline-builder"
@@ -8765,11 +8758,11 @@
     },
     {
       "name": "schema-markup-builder",
-      "sha256": "f280d32487c5b4a588d5c1309edd5f876114c452c9c05e030d576f706960cbf9",
+      "sha256": "7a48b466811eca82a3e119525ee81a0d5d4b3b14a0a2e4d3dde3bfc17caa7bc8",
       "task": "网站JSON-LD生成与校验",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "具体结构化标记实现，独立于审计诊断和实体信号规划。",
+      "reason": "保留「网站JSON-LD生成与校验」的独立任务边界。本轮完整正文与资源调用核对：既有资源存在；修复JSON-LD顶层数组被跳过及非法@graph结构崩溃；区分本地规则评分与Google资格，修正FAQ/Article过度断言。；交叉复核修复：畸形@type、FAQ null/answer null、Breadcrumb缺position及Article image.url非字符串均产生invalid_structure和JSON摘要，不再抛出未捕获异常。",
       "compared_with": []
     },
     {
@@ -8924,11 +8917,11 @@
     },
     {
       "name": "security-audit-toolkit",
-      "sha256": "1bf166abe9f7299cce04171e78b453d08b592fc439420de5d819fe169cf3ce56",
+      "sha256": "b2b3f5c3c124c63bb0b9f1cf0b2f94bb59015ab472419515597520cd2d3a9ef9",
       "task": "按安全架构视角形成跨代码、API、基础设施的审计与阻断建议",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "通用安全路由覆盖广，正文使用范围明示优先更专门简单工具，不强拉专项统一排名。",
+      "reason": "保留「按安全架构视角形成跨代码、API、基础设施的审计与阻断建议」的独立任务边界。本轮完整正文与资源调用核对：六阶段原生审计补调用链/威胁/评分/覆盖率证据表，替代10个缺失扫描器；分数不能独立授权上线。",
       "compared_with": []
     },
     {
@@ -8942,11 +8935,11 @@
     },
     {
       "name": "security-incident-response",
-      "sha256": "49479deaa1131d2826fef527d6c7396d2da9010bc2d1e5cdf9764827486d3684",
+      "sha256": "76ae4c39acd1ca1518d1bd03a4386fad16d8479d1e2049b4c4c6284295e1dd49",
       "task": "对已声明安全事件分型、SEV定级、升级和易失证据取证",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "安全入侵 payload 为输入，与可靠性事故指挥和事前威胁狩猎明确区分。",
+      "reason": "保留「对已声明安全事件分型、SEV定级、升级和易失证据取证」的独立任务边界。本轮完整正文与资源调用核对：完整分诊记录替代缺失分类器/退出码，明确误报证据、未知项、人审与授权处置，保留取证与升级流程。",
       "compared_with": []
     },
     {
@@ -9188,11 +9181,11 @@
     },
     {
       "name": "skill-ecosystem-auditor",
-      "sha256": "1628064bae54c0d2fbe14310da72596435f59c72309430d708e158bb8961ec8b",
+      "sha256": "e744842ac4450698ef05f42a7cce389f806d9672a0a1af5d8a9b5de6a8c523e5",
       "task": "对整片技能生态做趋势、重复、缺口和整改分析",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "静态审计技能库质量与重复：针对整库逐项质量、安全、治理、依赖、成本与跨技能重复给出报告骨架，自动工具链缺失时正文明确允许手工等价审查；无会话记录也可开展静态任务。",
+      "reason": "整库发现、适用维度评分、未知项、重复全文比较和趋势文件契约已内联；不依赖缺失自动工具，安全阻断不能被均分抵消。",
       "compared_with": [
         "skill-optimizer"
       ]
@@ -9352,11 +9345,11 @@
     },
     {
       "name": "soc2-compliance-preparer",
-      "sha256": "6e88220729ca0f80e430536b3bf47252b46afdbff4687e7949a9872d09175e78",
+      "sha256": "80e5c63ffe8ca01ef6a2f5630cffab49fba6159ba2e98e2ca780f6f2368d18e8",
       "task": "准备 SOC2 TSC 控制矩阵、证据和 TypeI/II 差距评估",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "元数据明确 SOC2 审计准备，摘录仅有 Overview 标题，故本轮范围判断依赖 description，不声称已全文核对。",
+      "reason": "保留「准备 SOC2 TSC 控制矩阵、证据和 TypeI/II 差距评估」的独立任务边界。本轮完整正文与资源调用核对：恢复3脚本与3参考文档；修正3处本地兄弟技能链接。控制矩阵仅为启动样表，不能代表完整AICPA准则或审计结论。",
       "compared_with": []
     },
     {
@@ -9390,11 +9383,11 @@
     },
     {
       "name": "social-media-performance-analyzer",
-      "sha256": "02a431dcad1fedc29c43cc910c06c64d6bb12b76cdc0ec796a91d6895c5ad101",
+      "sha256": "cad5a7bb08d91cfce3c487dc77fd76c0af1861d54951b8120ffedac728206de4",
       "task": "社媒互动点击与ROI分析",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "社媒渠道指标和基准评估，非跨渠道归因或创作。",
+      "reason": "保留「社媒互动点击与ROI分析」的独立任务边界。本轮完整正文与资源调用核对：补分母/缺数、逐帖加权汇总、真实ROAS和假设价值分离、排序输出；修正示例为8.27%/1.41%，无营收不报真实ROI。",
       "compared_with": []
     },
     {
@@ -9837,11 +9830,11 @@
     },
     {
       "name": "tech-stack-evaluator",
-      "sha256": "5c0abc4bd9881a8da484a20b1ff128c523e81812db8cbb6e54238cf543a3014e",
+      "sha256": "873449c7d1defc708ab3e18fc4dc61f815a07030a03669c05f234409b34612d9",
       "task": "比较技术栈与 build/buy 并给风险和五年 TCO",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "选择决策尚未确定为前提，指定框架实施或紧急故障排除。",
+      "reason": "保留「比较技术栈与 build/buy 并给风险和五年 TCO」的独立任务边界。本轮完整正文与资源调用核对：5个固定源库文件--help实际静默退出0，未伪装成可用CLI；用显式加权评分、5年TCO/NPV、生态/安全证据和迁移工作量表替代全部五项功能。",
       "compared_with": []
     },
     {
@@ -9931,11 +9924,11 @@
     },
     {
       "name": "threat-detection-hunting",
-      "sha256": "5182de832b976cbd6ecfa5eb21b4725aff07c95e720aae3a9ea920cb736e9390",
+      "sha256": "abaaf1bde10ccb8cb7b2ab1c97cee712c3b890460c9da1cf66e03784d49c2afc",
       "task": "按假设从遥测主动狩猎并沉淀检测规则",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "告警前找潜伏威胁不同于已声明事件处置、红队模拟与云配置态势。",
+      "reason": "保留「按假设从遥测主动狩猎并沉淀检测规则」的独立任务边界。本轮完整正文与资源调用核对：用三张完整hunt/IOC/anomaly工作表补原分析器功能；IOC需要last_seen，固定as_of，零标准差有明确分支，高z不等于已确认威胁。",
       "compared_with": []
     },
     {
@@ -9985,11 +9978,11 @@
     },
     {
       "name": "trade-position-sizer",
-      "sha256": "5c32e4f83369c8a6edaeff785b37fd970e89e3fabc84fc8140f79b22da856342",
+      "sha256": "31f7ea97c5b0afeebe8c91136ab506180e66d1ed951d9f79d571a10837cc7fac",
       "task": "要为某笔多头股票交易确定买入股数、控制单笔风险或核查组合集中度",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“风险化仓位计算”：不适用于做空、期权、加密及无止损的盲目买入。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「要为某笔多头股票交易确定买入股数、控制单笔风险或核查组合集中度」的独立任务边界。本轮完整正文与资源调用核对：拒绝stop+ATR冲突、非有限值、无效ATR倍数/止损和组合百分比；零止损分支一致。",
       "compared_with": []
     },
     {
@@ -10246,11 +10239,11 @@
     },
     {
       "name": "value-dividend-screener",
-      "sha256": "16cd41edf59dcc8d72212afbec03d1c9c61b96b47190cb0d9496c22de5f5f1bc",
+      "sha256": "da67574f85916213425831593f85c1d0215779feb335152a43c8334b6b548a68",
       "task": "用户要筛选高质量分红股、构建收息组合、寻找估值合理又持续增长的红利标的",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“价值红利股筛选”：不适用于实盘下单、行情tick采集或非美股市场。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「用户要筛选高质量分红股、构建收息组合、寻找估值合理又持续增长的红利标的」的独立任务边界。本轮完整正文与资源调用核对：缺失自动化改为离线两段筛选、完整阈值与100分公式、缺值/负分母边界、可复算示例和JSON/Markdown交付；不再承诺旧套餐额度或静默降级付费抓取。",
       "compared_with": []
     },
     {
@@ -10264,11 +10257,11 @@
     },
     {
       "name": "varlock-env-secrets-guard",
-      "sha256": "b09561157225be57ebfa115e2c87e1d419b556bf24038a5385589deb1f29e79a",
+      "sha256": "c5119d09e20ad919ac8aabd3c14591e3b989d04a0a8173f3e90e02657ba61e2a",
       "task": "用 Varlock 合同校验、加密和脱敏注入环境变量",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "本地运行时 env 管道而非集中密钥库或事后历史泄漏扫描；与 env-secrets-hygiene 有明确分工。",
+      "reason": "保留「用 Varlock 合同校验、加密和脱敏注入环境变量」的独立任务边界。本轮完整正文与资源调用核对：db-ping.js属于目标项目示例；明确存在/只读/超时/脱敏前提，不虚构随包数据库脚本。",
       "compared_with": []
     },
     {
@@ -10390,11 +10383,11 @@
     },
     {
       "name": "videodb-perception-editing",
-      "sha256": "02b074a6606c38d4168e78eebfff34ee30c745c6d37b11de84911038c474fcb6",
+      "sha256": "d1d9bddfac6b00b8ffb62cd36cbe1071a1d1e67998e402cee9bd69702befe8a3",
       "task": "用 VideoDB 感知索引检索编辑视频",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "交付时间戳、可播放证据和时间轴动作，依赖服务凭据；原生从零演示渲染和精细本地剪辑各有边界。",
+      "reason": "保留「用 VideoDB 感知索引检索编辑视频」的独立任务边界。本轮完整正文与资源调用核对：恢复监听器；真实硬链接fixture证实先截断后拒绝的数据损坏并修复。增加无SDK的--help，修正/tmp输出误述为显式目录；实际SDK/录屏仍待授权环境验证。；交叉复核修复：输出目录及父路径拒绝符号链接/NTFS reparse point；清理PID前检查文件仍属于当前进程，保留后来监听者标记。真实NTFS junction与PID替换负例通过；私有独立会话目录仍为前提，不声称抵抗恶意并发路径替换的完整沙箱。",
       "compared_with": [
         "demo-video-generator",
         "fal-ai-media-generation"
@@ -10433,11 +10426,11 @@
     },
     {
       "name": "vp-engineering-advisor",
-      "sha256": "58f273eaf233c77a1aa8bb5bd6672eaf2cb21d98120b760ab83655de88962fbe",
+      "sha256": "aebc0e8616227ec622b55da2f5473be589b0938eff9a270d761d05b1cc81ea6d",
       "task": "为 VPE 设计交付、招聘、组织与生产运营模型",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "明确区分 CTO 技术方向及日常负责人；工程运营决策不是代码或架构实现。",
+      "reason": "保留「为 VPE 设计交付、招聘、组织与生产运营模型」的独立任务边界。本轮完整正文与资源调用核对：DORA窗口/分母、招聘cohort转化/零转化与组织责任表替代3个缺失分析器，输出90天行动记录。",
       "compared_with": []
     },
     {
@@ -10480,11 +10473,11 @@
     },
     {
       "name": "web-artifacts-builder",
-      "sha256": "58012fe0cfd205ba7ec652a94bd51611ec71a4cd439f0c48fdd17081ae73517f",
+      "sha256": "c2ab4c7876b1c698544b4ffdbffe05b1e18a6be2834160532ac28d3705b1aa41",
       "task": "构建可分享的复杂 React 多组件自包含 bundle.html 制品",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "固定 claude.ai artifact、React/Vite/Tailwind/Parcel 内联目标，区别于常规 Web 工程；需核对声明的脚本与组件包后使用。",
+      "reason": "保留「构建可分享的复杂 React 多组件自包含 bundle.html 制品」的独立任务边界。本轮完整正文与资源调用核对：原依赖2 shell及shadcn压缩包不随包且隐式全局安装/动态依赖；改为项目本地Vite+singlefile原生链，明确版本/组件来源/离线浏览器验收；未安装或构建真实项目。",
       "compared_with": []
     },
     {
@@ -10519,11 +10512,11 @@
     },
     {
       "name": "webapp-testing",
-      "sha256": "ae9da6a5be556634bd586c3662d2400872e68a53a25ea27012b34c7f3a88040a",
+      "sha256": "763fe590ef3e6205e636d704cde23baa5d6f4fd25c9990667d2e6877d30663c2",
       "task": "区分持久 E2E 回归套件与本地临时交互验证",
       "decision": "distinct",
-      "review_scope": "full-body-comparison",
-      "reason": "全文比较后边界明确：playwright-e2e-testing交付测试工程、fixtures、视觉基线和CI，且排除一次性探索；webapp-testing交付本地服务托管、侦察、截图日志与精简Python脚本，二者不强行同组。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "保留「区分持久 E2E 回归套件与本地临时交互验证」的独立任务边界。本轮完整正文与资源调用核对：Windows Job启动握手/POSIX进程组修复进程树、PIPE阻塞、预占端口、早退；真实Windows短进程验证通过。；交叉复核多服务缺口已修：等待后续服务期间及测试执行前复查已就绪服务进程/端口；首服务提前退出时禁止运行测试。",
       "compared_with": [
         "playwright-e2e-testing"
       ]
@@ -10707,11 +10700,11 @@
     },
     {
       "name": "zero-downtime-migration-architect",
-      "sha256": "df4955f129ae1077e165ee56886a5f65d2b377eefa789143332eac635365fd88",
+      "sha256": "3c39bbff8282164e1d009e739c7551640881d63f625f7832e265374a179120ce",
       "task": "为高风险数据库、服务或基础设施切换设计可回滚零停机迁移",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "规划零停机数据库结构迁移：风险、Expand-Contract、双写/CDC、回滚触发、预演与割接对账集中成计划；CI示例的两份脚本未随包，自动化校验需另备。",
+      "reason": "风险、Expand-Contract、回滚与对账集中成计划；已恢复离线兼容性/规划器并修正参数，但真实迁移与回滚仍须 staging 演练。",
       "compared_with": [
         "database-migration-strategies"
       ]

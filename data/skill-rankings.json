@@ -292,7 +292,7 @@
     "id": "company-operating-cadence",
     "title": "设计公司运营会议节奏",
     "title_en": "Design a company operating cadence",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "公司会议节奏",
       "运营节奏设计",
@@ -302,14 +302,14 @@
       {
         "skill": "company-operating-system",
         "sha256": "5ffc893c325f42bb51ff7bd211523fe1a7d767d3ce9af4add325ef046551dbe9",
-        "reason": "责权图、周记分卡、L10议程、IDS与季度Rocks在正文可直接组成节奏模板。",
-        "reason_en": "Provides accountability, weekly scorecards, L10 agenda, IDS and quarterly Rocks as an inline cadence template."
+        "reason": "责权图、每周记分卡、90分钟L10议程、IDS和季度Rocks直接组成公司会议节奏；额外框架比较/90天参考未随包，但本任务的内联日—年模板已可用。",
+        "reason_en": "Inlines accountability, weekly scorecards, a 90-minute L10 agenda, IDS and quarterly Rocks for this cadence task; extra comparison/90-day references are absent, while the core day-to-year template is complete."
       },
       {
         "skill": "coo-operations-advisor",
-        "sha256": "adaa9c28967b29019bd1c14e6fcd0afd7f68dece63d553c91b901249b5a14262",
-        "reason": "战略级联和流程诊断并行时采用；必跑ops与OKR脚本缺失，补齐后按全流程使用。",
-        "reason_en": "Use when cadence also needs strategy cascading and process diagnosis; required ops and OKR scripts are absent."
+        "sha256": "a0d27d5f7d6157db13c00407835a7811650d495985df1a076383525829d97878",
+        "reason": "会议节奏还需战略级联、流程瓶颈和OKR跟踪时采用；运营/OKR脚本已按固定来源随包并有真实输入契约，演示不可代替公司数据。",
+        "reason_en": "Use when cadence also needs strategy cascading, process diagnosis and OKR tracking; the restored ops/OKR helpers now have real-input contracts, and demos must not substitute for company data."
       }
     ]
   },
@@ -512,7 +512,7 @@
     "id": "design-agent-workflow-json",
     "title": "设计多智能体工作流 JSON 骨架",
     "title_en": "Design a multi-agent workflow JSON skeleton",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "多智能体工作流设计",
       "生成Agent工作流骨架",
@@ -523,15 +523,15 @@
     "entries": [
       {
         "skill": "multi-agent-workflow-designer",
-        "sha256": "f45e92caba2acf393c10ba303af32d3f3b23ff858ccd999f3136065e2fd5423f",
-        "reason": "五种模式、命令默认值、输出参数与交接字段明确，内联 JSON 可对照；脚手架和参考文件已随包。",
-        "reason_en": "Five patterns, command defaults, output options and handoff fields are explicit with inline JSON examples; scaffolder and references are packaged."
+        "sha256": "b8990e685c262161674038913ae3690b6e89e84124251f8ce4fae19f691eea51",
+        "reason": "五模式、默认参数、输出覆盖语义和交接字段完整，附顺序/评估/编排JSON示例及随包脚手架；明确生成配置不等于执行器已落实预算或超时。",
+        "reason_en": "Defines five patterns, defaults, overwrite behavior and handoff fields with sequential/evaluator/orchestrator JSON and a packaged scaffolder; generated configuration does not prove runtime budget or timeout enforcement."
       },
       {
         "skill": "agent-workflow-pattern-designer",
-        "sha256": "72dc44768838bc7c93faa3328736be50d155e63f5857b952be2e1d7655a2dd77",
-        "reason": "采用相同五模式与脚手架，交接和预算约束等价，可作相同 JSON 工作流任务的紧凑备选。",
-        "reason_en": "Uses the same five patterns and scaffolder with equivalent handoff and budget constraints, providing a compact alternative."
+        "sha256": "a37d68d840555f228ecd6300914e8381535000e20e4af050b61a03e514b3b0da",
+        "reason": "相同五模式脚手架与交接契约已随包且可用，精炼概括重试/超时和评估器模板；适合偏好紧凑说明的相同JSON骨架任务。",
+        "reason_en": "Packages the same five-pattern scaffolder and handoff contract, with concise retry/timeout guidance and an evaluator example; a compact alternative for the same JSON-skeleton task."
       }
     ]
   },
@@ -695,7 +695,7 @@
     "id": "engineering-ai-static-signature-review",
     "title": "规划 AI 系统输入的静态签名评估",
     "title_en": "Plan static signature assessment of AI system inputs",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "AI静态签名评估",
       "LLM输入签名审计",
@@ -703,16 +703,16 @@
     ],
     "entries": [
       {
-        "skill": "ai-system-security-audit",
-        "sha256": "a36580d309036e4395068c35093a7e5e69f6d1da8e4d17c8f73008598f87c521",
-        "reason": "直接列出输入格式、覆盖与护栏输出，适合规划静态签名评估；核心 scripts/ai_threat_scanner.py 缺失，不能执行或据其静态分数宣称抗攻击能力。",
-        "reason_en": "Lists input format, coverage and guardrail outputs directly for planning; ai_threat_scanner.py is missing, and static scores cannot establish attack resistance."
+        "skill": "ai-ml-security-assessor",
+        "sha256": "ce118e525f17fa088a358fab4f7bc2f6f271320521fcd99e8ac454f878715824",
+        "reason": "从带case ID的输入清单到五类特征、误报/未知、架构证据及ATLAS核对形成明确报告；把静态命中与真实模型/工具权限验收分开，无缺失扫描器阻碍原生流程。",
+        "reason_en": "Maps case-labelled inputs through five feature checks, false positives/unknowns, architecture evidence and ATLAS review into a report; clearly separates static matches from model/tool-permission acceptance and needs no missing scanner."
       },
       {
-        "skill": "ai-ml-security-assessor",
-        "sha256": "9d65b29df83973598f994e3289c6a80a580ade161c08bece0b6198b67335cbb0",
-        "reason": "覆盖相同评估与审批门，但扫描器和 references/atlas-coverage.md 均缺失，须补齐才可执行所述扫描与覆盖核对。",
-        "reason_en": "Covers the same assessment and approval gates, but both the scanner and atlas-coverage.md are absent and required for the documented scan and coverage check."
+        "skill": "ai-system-security-audit",
+        "sha256": "2c3323f76eab19fc8c293aed7b7f82a307b5674d2bdc2213724af97a2b185d6a",
+        "reason": "随包扫描器可重复产生签名命中和JSON初筛，适合需要机械清单的场景；现已明确分数/退出码不等于攻击成功率或部署许可，真实调用链另行验收，ATLAS映射与启发式仍需人工核对。",
+        "reason_en": "The packaged scanner gives repeatable signature findings and JSON for mechanical triage; the revised body explicitly separates scores/exit codes from attack success or deployment approval, with real-chain acceptance and manual ATLAS/heuristic review still required."
       }
     ]
   },
@@ -745,7 +745,7 @@
     "id": "engineering-availability-incident-response",
     "title": "组织可用性事故响应与服务恢复",
     "title_en": "Coordinate an availability incident and restore service",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "线上可用性事故响应",
       "服务中断应急响应",
@@ -755,14 +755,14 @@
       {
         "skill": "sre-incident-responder",
         "sha256": "35934ed9f1263045ccfad4ecc774edf891887be313b7ac056dc8c8bca44f9f0a",
-        "reason": "按影响定级、IC/沟通/技术分工、立即止损、可观测排查和SLI恢复校验组织闭环，不依赖缺失的本地分类器。",
-        "reason_en": "Sequences impact triage, command/comms/technical roles, immediate mitigation, evidence-driven diagnosis and SLI recovery checks without missing local classifiers."
+        "reason": "更贴合进行中的可用性事故：影响定级、IC/沟通/技术分工、立即止损、观测排查及SLI/用户链路恢复验证依序展开；组织授权和恢复目标需按现场确定。",
+        "reason_en": "Best aligned with an active availability incident: impact triage, command/comms/technical roles, immediate mitigation, observation-driven diagnosis and SLI/user-path recovery checks; set authority and recovery targets for the actual incident."
       },
       {
         "skill": "incident-commander-framework",
-        "sha256": "169437706260f2759d22a099d54fa306613ff90b1e366eecb57538c807288289",
-        "reason": "指挥与沟通模板较全，但自动分类、时间线和PIR三个脚本及声明参考缺失；采用手工模板时仍需按组织权限与事故类型调整。",
-        "reason_en": "Contains command and communication templates, but three classification/timeline/PIR scripts and a declared reference are absent; adapt manual templates to organizational authority and incident type."
+        "sha256": "c2111ca11163e7f183b3e31c22626e39531d6de1da8aab8e1a8b89c95050b3e0",
+        "reason": "已用完整证据化分级、UTC时间线和PIR原生流程替代缺失脚本，沟通/运行手册模板更丰富；适合指挥协调与复盘产物较重的事故，不能由角色自行扩张授权。",
+        "reason_en": "Replaces missing scripts with complete evidence-based severity, UTC timeline and PIR procedures, plus richer communication/runbook templates; useful when command and review artifacts dominate, without expanding authority by role."
       }
     ]
   },
@@ -945,7 +945,7 @@
     "id": "engineering-dockerfile-optimization",
     "title": "优化 Dockerfile 镜像与构建缓存",
     "title_en": "Optimize a Dockerfile image and build cache",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "优化Dockerfile",
       "Docker镜像瘦身",
@@ -953,22 +953,22 @@
     ],
     "entries": [
       {
+        "skill": "docker-container-optimizer",
+        "sha256": "858bcae84cd846d40de0a872ca1e803b990676513fa87db308e91470dfcd4eb3",
+        "reason": "围绕镜像/缓存给出多阶段决策，并明确同上下文前后构建、热冷缓存、有效用户和应用运行验证；Compose安静解析不泄露展开值，静态发现与实测降幅分开。",
+        "reason_en": "Pairs image/cache and multi-stage decisions with same-context before/after builds, hot/cold cache controls, effective-user and application runtime checks; quiet Compose validation avoids expanded secrets and separates estimates from measured gains."
+      },
+      {
         "skill": "docker-expert",
         "sha256": "2f7f794811d3b843367a2c7a875a7dafc83b32e370b9c1ebbd2aed22f77decec",
-        "reason": "包含环境勘察、沿用现有约定及构建/运行验证路径，不依赖缺失的本地分析器；示例 target、健康检查工具与基础镜像须按项目校正。",
-        "reason_en": "Includes environment inspection, existing conventions and build/runtime checks without missing local analyzers; adapt example targets, health-check utilities and base images."
+        "reason": "环境勘察、沿用项目约定、buildx/缓存/安全策略较广，适合复杂诊断备选；示例healthcheck工具和Compose target需与实际镜像对齐，不能直接复制即算可运行。",
+        "reason_en": "Broader environment inspection, convention reuse, buildx, caching and security make it a diagnostic alternative; align health-check utilities and Compose targets with the actual image before using its examples."
       },
       {
         "skill": "docker-development-optimizer",
-        "sha256": "3d84ba622a08901c72c93601b97459046ab87cf1ed7dc4d61108cae63f31f19f",
-        "reason": "四类优化清单和多语言模板清楚，但强制校验引用的 scripts/dockerfile_analyzer.py 与 compose_validator.py 未随目录提供，补齐后使用该路径。",
-        "reason_en": "Has clear optimization checklists and language examples, but required dockerfile_analyzer.py and compose_validator.py are absent from its directory and must be supplied for that path."
-      },
-      {
-        "skill": "docker-container-optimizer",
-        "sha256": "c502f6fd9b6e0e0298abdfda3d224706fa791e940347f7f08865af8931820d82",
-        "reason": "提供同类构建缓存与多阶段决策，适合紧凑参考；同样缺少两份声明的校验脚本，不能按文中命令直接完成验收。",
-        "reason_en": "Provides a compact reference for caching and multi-stage decisions; the same two declared validation scripts are absent, so the documented checks cannot run as packaged."
+        "sha256": "a2fb058bd540d58b2360de16475dd9f388d92fd17fcf29c958299a2bcdf73da7",
+        "reason": "已恢复Dockerfile/Compose静态检查器，适合规则清单与多语言模板初筛；规则输出不替代构建/运行验收，Node示例仍把开发依赖带入运行镜像，需按目标项目收敛。",
+        "reason_en": "Restored Dockerfile/Compose analyzers support rule-based triage and language templates; their output does not replace build/runtime acceptance, and the Node example still needs production dependency pruning."
       }
     ]
   },
@@ -1032,7 +1032,7 @@
     "id": "engineering-github-ci-workflow",
     "title": "编写 GitHub Actions 测试构建流水线",
     "title_en": "Write a GitHub Actions test/build workflow",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "编写GitHub CI",
       "GitHub Actions测试构建",
@@ -1040,16 +1040,16 @@
     ],
     "entries": [
       {
-        "skill": "github-actions-author",
-        "sha256": "c08d0f8a9fdcb48c7a6e00fea205b27827f6ac70246242bf083a85d9be461934",
-        "reason": "按触发器、runner、jobs、permissions、缓存和环境门禁组织YAML，并直接给测试/镜像/复用实例。",
-        "reason_en": "Organizes YAML by triggers, runners, jobs, permissions, cache and environment gates, with direct test, image and reusable-workflow examples."
+        "skill": "ci-cd-pipeline-builder",
+        "sha256": "7e2fbe85487016f51af83e924793c14a4abd16a562e4d1e830be78bd74a7e68e",
+        "reason": "对测试/构建起步CI更直接：按锁文件和真实项目命令生成原生基线，记录缺项/产物/工作目录，最小权限并隔离部署；不再依赖缺失生成器或零退出占位。",
+        "reason_en": "More direct for starter test/build CI: derives a native baseline from lockfiles and real project commands, records gaps/artifacts/workdirs, and limits permissions while separating deployment; no missing generator or zero-exit placeholder."
       },
       {
-        "skill": "ci-cd-pipeline-builder",
-        "sha256": "632c76d30de47625cdbb944432b822726b76a9bc47723ee8f6c124c539b8cdcb",
-        "reason": "先检测真实脚本再产出跨平台基线的思路贴合起步CI，但stack_detector.py与pipeline_generator.py缺失，自动生成路径须补齐。",
-        "reason_en": "Its stack-first approach fits starter CI across platforms, but stack_detector.py and pipeline_generator.py are absent and required for generation."
+        "skill": "github-actions-author",
+        "sha256": "c08d0f8a9fdcb48c7a6e00fea205b27827f6ac70246242bf083a85d9be461934",
+        "reason": "需要GitHub特定矩阵、复用工作流、镜像与安全扫描时采用，示例丰富；按目标仓库补齐权限/真实命令和版本，部署echo示意与environment名称不能证明部署或审批已完成。",
+        "reason_en": "Use for GitHub-specific matrices, reusable workflows, images and security scanning; verify permissions, real commands and versions, and do not treat an echo deployment or environment name as proof of deployment or approval."
       }
     ]
   },
@@ -1107,7 +1107,7 @@
     "id": "engineering-grafana-operations-dashboard",
     "title": "生成 Grafana 运维看板配置",
     "title_en": "Create Grafana operations dashboard configuration",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "生成Grafana运维看板",
       "Grafana监控面板配置",
@@ -1115,22 +1115,22 @@
     ],
     "entries": [
       {
-        "skill": "grafana-dashboards",
-        "sha256": "aa0dcef53f09bd896355fa3959cb55517d05cafe9848fadb79c136d93f5527b9",
-        "reason": "明确从RED/USE到PromQL、模板变量、JSON和Provisioning的配置产物；示例面板/告警schema须对齐目标Grafana版本。",
-        "reason_en": "Explicitly covers RED/USE, PromQL, variables, JSON and provisioning outputs; align example panel/alert schemas with the target Grafana version."
-      },
-      {
         "skill": "observability-dashboard-builder",
         "sha256": "0f9a18fc368777c58c750b79debd4f11fc279eaa57be5d80bf6ccc96c8c240fd",
-        "reason": "先检查现有schema并围绕排障问题设计最小看板，适合已有平台和查询数据；提供验收清单而非完整配置实例。",
-        "reason_en": "Inspects existing schemas and designs minimal dashboards around operational questions for an existing platform; supplies acceptance checks rather than a complete config example."
+        "reason": "先读目标平台现有JSON/schema和查询，再围绕健康/瓶颈/变化/动作产出最小看板；标题、单位、阈值、变量和可导入清单紧扣该交付物，避免假定固定版本。",
+        "reason_en": "Starts from the target platform JSON/schema and queries, then builds a minimal health/bottleneck/change/action dashboard; titles, units, thresholds, variables and import checks fit this deliverable without assuming a fixed version."
+      },
+      {
+        "skill": "grafana-dashboards",
+        "sha256": "aa0dcef53f09bd896355fa3959cb55517d05cafe9848fadb79c136d93f5527b9",
+        "reason": "Grafana专项备选，提供RED/USE PromQL、变量、JSON、Provisioning与IaC片段；旧graph/面板alert示例需按目标版本重写并实际导入，不能把片段当当前完整配置。",
+        "reason_en": "A Grafana-specific alternative with RED/USE PromQL, variables, JSON, provisioning and IaC; adapt legacy graph/panel-alert examples to the target version and verify import rather than treating snippets as current complete configs."
       },
       {
         "skill": "observability-strategy-designer",
-        "sha256": "1a7c1480bb94726e1de713d815ca5df40584160e42e5d9fb58ddb483312a5ab6",
-        "reason": "支持角色化看板并连接SLI/SLO体系，但依赖的dashboard_generator.py及样例输入缺失，须补齐才可运行生成路径。",
-        "reason_en": "Connects role-specific dashboards with SLI/SLO strategy, but dashboard_generator.py and sample inputs are absent and required for its generation path."
+        "sha256": "682224f264b39035cb78903e9be41673240a0422f6afc8688bfebe18a2ac2d72",
+        "reason": "看板还需连接SLI/SLO、错误预算、告警回放和runbook时采用；已用面板规格与目标Grafana导出流程替代缺失生成器，缺平台时明确只交规格待验收。",
+        "reason_en": "Use when dashboards also need SLI/SLO, error budgets, alert replay and runbooks; panel specifications plus target-Grafana export replace the missing generator, with specification-only output when the platform is unavailable."
       }
     ]
   },
@@ -1244,7 +1244,7 @@
     "id": "engineering-rest-contract-review",
     "title": "评审 REST API 契约与一致性",
     "title_en": "Review a REST API contract and consistency",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "评审REST接口",
       "REST接口规范审查",
@@ -1252,16 +1252,16 @@
     ],
     "entries": [
       {
-        "skill": "api-design-principles",
-        "sha256": "5354e602b0f24c84be111dfaa4dae0cd9131800ead724e651f3450feffa17d10",
-        "reason": "资源、方法、错误、分页与版本规则及示例直接在正文，能够据现有规格进行静态契约评审，不依赖本地专用脚本。",
-        "reason_en": "Inlines resource, method, error, pagination and versioning rules/examples for static contract review without local custom scripts."
+        "skill": "api-design-reviewer",
+        "sha256": "cd04443dbf9cddfc76bde97a59ec9b129840597273a2397f6bdc46315f22cc47",
+        "reason": "更聚焦既有REST契约评审：绑定新旧OpenAPI版本与调用者，逐JSON Pointer比较请求/响应兼容方向、$ref、鉴权和未知项，交评审/变更清单/评分卡；CI验证另需真实客户端。",
+        "reason_en": "More focused on existing REST contracts: binds old/new OpenAPI and consumers, compares request/response compatibility, references, auth and unknowns by JSON Pointer, and delivers review/change lists/scorecards; CI still needs real client validation."
       },
       {
-        "skill": "api-design-reviewer",
-        "sha256": "1f0b65b7a590370c468b346240de7e598ec078362553d21e1d8fbd22e03a7491",
-        "reason": "更聚焦新旧 OpenAPI 对比与评分报告，但 CI 路径依赖的 api_linter.py、breaking_change_detector.py、api_scorecard.py 均缺失，补齐后才能完成该自动化交付。",
-        "reason_en": "Focuses on old/new OpenAPI comparison and a scorecard, but api_linter.py, breaking_change_detector.py and api_scorecard.py are absent and required for its automated deliverable."
+        "skill": "api-design-principles",
+        "sha256": "5354e602b0f24c84be111dfaa4dae0cd9131800ead724e651f3450feffa17d10",
+        "reason": "从零定资源、HTTP语义、错误、分页和版本约定时采用，另有GraphQL/Schema/DataLoader内容；REST静态规范评审可直接使用，但新旧契约差异与调用方兼容证据不及专门评审流程。",
+        "reason_en": "Use for initial resources, HTTP semantics, errors, pagination and version conventions, with additional GraphQL/Schema/DataLoader guidance; useful for static REST conventions, but less specific on contract diffs and consumer compatibility evidence."
       }
     ]
   },
@@ -1319,7 +1319,7 @@
     "id": "engineering-skill-install-security",
     "title": "安装前静态审查第三方 Agent 技能",
     "title_en": "Statically review a third-party Agent skill before installation",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "技能安装前安全审查",
       "审查第三方技能安全",
@@ -1329,14 +1329,14 @@
       {
         "skill": "agent-skill-security-scanner-v2",
         "sha256": "049dd88423ff15f44448a4fcbe851b129d359978dc67e2fbfd0c17bd2e01a4ca",
-        "reason": "模式、行为、权限和误报研判已内联，使用现成 rg/读取即可完成报告，不依赖自动扫描器；结论仍是离线静态判断。",
-        "reason_en": "Inlines patterns, behavior, permissions and false-positive review, allowing a report with existing search/read tools without an automatic scanner; conclusions remain offline and static."
+        "reason": "完整内联意图、行为、权限与误报研判，适合安装前通读审查；无自动扫描器，结论仅限静态证据。",
+        "reason_en": "Inlines intent, behavior, permissions and false-positive review for a full pre-install read; it has no automatic scanner and establishes static evidence only."
       },
       {
         "skill": "agent-skill-security-scanner",
-        "sha256": "c2059340193bad06304feedf52a2c38f92fbabd7491f51818f0997d3a95da098",
-        "reason": "四维扫描、退出码和整改契约明确，但核心 scripts/skill_security_auditor.py 缺失，须补齐后采用自动扫描流程。",
-        "reason_en": "Defines four scan dimensions, exit codes and fixes, but its core skill_security_auditor.py is missing and must be supplied before the automatic workflow."
+        "sha256": "570d06c99f641c5774b88d61734c9099c14dd54912945c63d5e81fd22f2bab81",
+        "reason": "已恢复随包正则扫描器及退出码，可生成初筛报告；需人工核对抑制行、行为与依赖，PASS 不等于安全认证，URL 模式会克隆。",
+        "reason_en": "The packaged regex scanner and exit contract now support screening reports; inspect suppressions, behavior and dependencies manually. PASS is not a safety certification, and URL mode clones a repository."
       }
     ]
   },
@@ -1344,7 +1344,7 @@
     "id": "engineering-slo-budget",
     "title": "定义 SLI/SLO 与错误预算告警",
     "title_en": "Define SLI/SLO and error-budget alerts",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "定义SLO错误预算",
       "SLI SLO告警",
@@ -1352,16 +1352,16 @@
     ],
     "entries": [
       {
+        "skill": "observability-strategy-designer",
+        "sha256": "682224f264b39035cb78903e9be41673240a0422f6afc8688bfebe18a2ac2d72",
+        "reason": "已补完整原生 SLO 表、预算公式、零流量/目标为1边界与多窗口验证流程；可先交可核对规格，Grafana/告警仍需环境验收。",
+        "reason_en": "Now supplies native SLO tables, budget formulas, zero-traffic/target-one boundaries and multi-window verification; it yields reviewable specifications pending real Grafana and alert validation."
+      },
+      {
         "skill": "slo-sli-implementation",
         "sha256": "4f95ef6429a18f8d25c221e2abcd91d61030d19512816b539d1a2c0a0743cd2a",
         "reason": "围绕好事件比率、目标、预算与多窗口告警给出规则；剩余天数示例把分母燃尽率写成错误率乘积，可严重高估可用天数，须先修正公式并补齐记录规则，不能直接采用示例结果。",
         "reason_en": "Provides ratios, targets, budgets and multi-window alerts; its remaining-days example incorrectly multiplies error rates in the denominator and can severely overestimate time. Correct the formula and supply recording rules before using its results."
-      },
-      {
-        "skill": "observability-strategy-designer",
-        "sha256": "1a7c1480bb94726e1de713d815ca5df40584160e42e5d9fb58ddb483312a5ab6",
-        "reason": "将SLO与服务画像、角色看板和告警治理衔接，适合体系规划；slo_designer.py及输入样例缺失，不能按命令完成生成。",
-        "reason_en": "Connects SLOs with service profiles, role dashboards and alert governance for strategy work; slo_designer.py and sample inputs are absent, blocking the documented generation commands."
       }
     ]
   },
@@ -1369,7 +1369,7 @@
     "id": "engineering-static-skill-library-audit",
     "title": "静态审计技能库质量与重复",
     "title_en": "Statically audit skill-library quality and overlap",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "静态审计技能库",
       "技能库质量重复审计",
@@ -1378,9 +1378,9 @@
     "entries": [
       {
         "skill": "skill-ecosystem-auditor",
-        "sha256": "1628064bae54c0d2fbe14310da72596435f59c72309430d708e158bb8961ec8b",
-        "reason": "针对整库逐项质量、安全、治理、依赖、成本与跨技能重复给出报告骨架，自动工具链缺失时正文明确允许手工等价审查；无会话记录也可开展静态任务。",
-        "reason_en": "Specifies library-wide quality, security, governance, dependency, cost and overlap reporting, with an explicit manual fallback when its automation is absent; session logs are not required for static work."
+        "sha256": "e744842ac4450698ef05f42a7cce389f806d9672a0a1af5d8a9b5de6a8c523e5",
+        "reason": "整库发现、适用维度评分、未知项、重复全文比较和趋势文件契约已内联；不依赖缺失自动工具，安全阻断不能被均分抵消。",
+        "reason_en": "Inlines inventory, applicable-dimension scoring, unknowns, full-text overlap review and versioned trend records; missing automation is no longer required and averages cannot erase security blockers."
       },
       {
         "skill": "skill-optimizer",
@@ -1519,7 +1519,7 @@
     "id": "engineering-zero-downtime-db-plan",
     "title": "规划零停机数据库结构迁移",
     "title_en": "Plan a zero-downtime database schema migration",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "规划零停机数据库迁移",
       "数据库Expand Contract迁移",
@@ -1528,9 +1528,9 @@
     "entries": [
       {
         "skill": "zero-downtime-migration-architect",
-        "sha256": "df4955f129ae1077e165ee56886a5f65d2b377eefa789143332eac635365fd88",
-        "reason": "风险、Expand-Contract、双写/CDC、回滚触发、预演与割接对账集中成计划；CI示例的两份脚本未随包，自动化校验需另备。",
-        "reason_en": "Organizes risk, expand-contract, dual-write/CDC, rollback triggers, rehearsal and reconciliation into a plan; its two CI example scripts are absent and must be supplied for automation."
+        "sha256": "3c39bbff8282164e1d009e739c7551640881d63f625f7832e265374a179120ce",
+        "reason": "风险、Expand-Contract、回滚与对账集中成计划；已恢复离线兼容性/规划器并修正参数，但真实迁移与回滚仍须 staging 演练。",
+        "reason_en": "Concentrates risk, expand-contract, rollback and reconciliation into a plan; restored offline compatibility/planning helpers use corrected arguments, while actual migration and rollback still need staging rehearsal."
       },
       {
         "skill": "database-migration-strategies",
@@ -1600,7 +1600,7 @@
     "id": "feature-prd-document",
     "title": "撰写功能 PRD 与验收标准",
     "title_en": "Write a feature PRD and acceptance criteria",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "功能PRD",
       "需求规格与验收",
@@ -1615,9 +1615,9 @@
       },
       {
         "skill": "product-manager-toolkit",
-        "sha256": "f1396f7272c7cb5f40536ee5cd06ff04610c93c73b0b970e7e32a340fd8dc0cf",
-        "reason": "排序访谈后的PRD备选；所引 references/prd_templates.md 与 assets/prd_template.md 均未提供。",
-        "reason_en": "A PRD alternative after prioritization/interviews, but its cited PRD reference and asset templates are absent."
+        "sha256": "02874b2ccd9f7e4b864060dbf5f5bdc18b65d2a7311e085efbf5580fbd7778dd",
+        "reason": "已内联 PRD 字段、RICE 校验/敏感性和访谈编码流程，适合排序与研究后的需求稿；专门 PRD 技能的逐条正负验收更集中。",
+        "reason_en": "Now inlines PRD fields, RICE validation/sensitivity and interview coding for requirements after prioritization and research; the dedicated PRD skill concentrates positive/negative acceptance criteria."
       }
     ]
   },
@@ -1675,7 +1675,7 @@
     "id": "hard-call-with-communication",
     "title": "推演艰难抉择并制定沟通方案",
     "title_en": "Work through a hard decision and its communication",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "艰难抉择",
       "艰难决定沟通",
@@ -1691,9 +1691,9 @@
       },
       {
         "skill": "executive-adversarial-mentor",
-        "sha256": "fb0a374508ed4b13a9a3b4644cb4b273662f93dc239d6e9f9fce539b7bad8389",
-        "reason": "hard-call 动作保留核心判断框架，但沟通对象、顺序和后续安排较简；还需其他高管挑战时采用。",
-        "reason_en": "Its hard-call action retains the core framework with lighter audience, order and follow-up guidance; use when other executive challenges are also needed."
+        "sha256": "12999145afd72dc6590b998b5ce7fbd3a68e8a541213e82588b74ddbe72eed3a",
+        "reason": "艰难决策分支结合可逆性、下行假设与原生加权决策/相关方表；沟通顺序和后续安排比专门技能简略，不自动发送公告。",
+        "reason_en": "Combines its hard-call branch with reversibility, downside assumptions and native weighted/stakeholder tables; communication sequencing is lighter than the dedicated skill and it sends no announcements automatically."
       }
     ]
   },
@@ -1701,7 +1701,7 @@
     "id": "humanize-chinese-prose",
     "title": "对中文文稿去 AI 腔并保留语域",
     "title_en": "Humanize Chinese prose while preserving register",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "中文去AI味",
       "中文去 AI 味",
@@ -1712,9 +1712,9 @@
     "entries": [
       {
         "skill": "humanize-chinese-text",
-        "sha256": "95748ccc43783c4781d24e640e34c4f85d67beac7c27d4bbcb4eb9d7c1de2561",
-        "reason": "直接限定中文，优先定点改写并保留事实、术语、引用和学术语域；脚本缺失时可手动完成。",
-        "reason_en": "Directly targets Chinese with local edits preserving facts, terminology, citations and academic register; a manual path is provided."
+        "sha256": "fcba879ce5542230e8a32f3d292c521c086bbfb46ae1e7b4ef179a0fd2be4a88",
+        "reason": "限定中文、保留事实/引用/学术语域并提供完整本地改写；外部 CLI 已标为可选历史依赖，风格线索不证明作者身份或检测器通过。",
+        "reason_en": "Targets Chinese while preserving facts, citations and academic register through a complete local rewrite; historical external CLIs are optional, and style cues establish neither authorship nor detector success."
       },
       {
         "skill": "avoid-ai-writing-patterns",
@@ -1945,7 +1945,7 @@
     "id": "paid-ad-copy",
     "title": "生成付费广告文案变体",
     "title_en": "Generate paid ad copy variants",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "付费广告文案",
       "广告创意矩阵",
@@ -1953,16 +1953,16 @@
     ],
     "entries": [
       {
-        "skill": "paid-ad-creative",
-        "sha256": "69dcc7c90c6bbd7265bee7e61d67039dcbb949f570ed95346b53f6a82ad38b94",
-        "reason": "按角度平台交付带字符数的上传矩阵，可消费用户给的数据；示例拉数CLI另备。",
-        "reason_en": "Creates upload-oriented variants by angle and platform from supplied data; reporting CLIs require separate provision."
+        "skill": "ad-creative-generator",
+        "sha256": "654c615b688c03a8a39343dd57658e68b04bfdd3dfcc01786b0b675c0f66ded6",
+        "reason": "已内联按版位核对、Unicode计数口径、事实依据与修改前后复检，交付多角度文案和编辑表；内部评分不冒充平台批准概率。",
+        "reason_en": "Now inlines placement checks, Unicode counting, factual support and before/after review for angle-based copy and an editorial table; its score is not a platform approval probability."
       },
       {
-        "skill": "ad-creative-generator",
-        "sha256": "80adb781e4c4c92fb322cdd6614bf069dc0135b824cee318ca494a4f94e55806",
-        "reason": "同类备选；强制 scripts/ad_copy_validator.py 未随目录提供，须补齐后使用。",
-        "reason_en": "Its mandatory scripts/ad_copy_validator.py is absent and must be supplied."
+        "skill": "paid-ad-creative",
+        "sha256": "69dcc7c90c6bbd7265bee7e61d67039dcbb949f570ed95346b53f6a82ad38b94",
+        "reason": "可按用户投放数据交付上传矩阵与迭代报告；示例拉数CLI需另备，旧平台字数表与示例字符数须在当前编辑器重新核验。",
+        "reason_en": "Uses supplied campaign data for upload matrices and iteration reports; reporting CLIs need separate provision, and historical platform limits/example counts require current editor verification."
       }
     ]
   },
@@ -1970,7 +1970,7 @@
     "id": "plan-premortem-review",
     "title": "在投入前对计划做事前验尸",
     "title_en": "Run a premortem before committing resources",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "计划事前验尸",
       "事前验尸",
@@ -1982,14 +1982,14 @@
       {
         "skill": "premortem-plan-challenger",
         "sha256": "44cb683a6d1640d3805f090a64542a71ebfdb9d98018d00e8ef95c3a4695a734",
-        "reason": "直接交付假设评级、脆弱点地图、依赖链、可逆性与 30/60/90 天止损阀。",
-        "reason_en": "Directly delivers rated assumptions, a vulnerability map, dependencies, reversibility and 30/60/90-day kill switches."
+        "reason": "首选处理单份尚未投入的计划：正文直接给出假设信心/影响评级、依赖链、可逆性、30/60/90天止损阀和完整挑战报告，输入与本任务最贴合。",
+        "reason_en": "Preferred for one plan before committing resources: its body directly defines confidence/impact ratings, dependency chains, reversibility, 30/60/90-day kill switches and a complete challenge report."
       },
       {
         "skill": "executive-adversarial-mentor",
-        "sha256": "fb0a374508ed4b13a9a3b4644cb4b273662f93dc239d6e9f9fce539b7bad8389",
-        "reason": "challenge 动作覆盖同一失败倒推与止损框架；还需董事会问答或复盘时采用这个总入口。",
-        "reason_en": "Its challenge action covers the same failure-backtracking and kill switches; use the broader entry when board questioning or postmortems are also needed."
+        "sha256": "12999145afd72dc6590b998b5ce7fbd3a68e8a541213e82588b74ddbe72eed3a",
+        "reason": "challenge覆盖同一事前验尸框架，并有完整决策加权/敏感度及相关方工作表；当还需董事会问答、艰难决策或事后复盘时选这个较宽入口。",
+        "reason_en": "Its challenge action covers the same premortem and now includes complete weighted-decision, sensitivity and stakeholder worksheets; choose the broader entry when board questioning, hard decisions or postmortems are also required."
       }
     ]
   },
@@ -2097,7 +2097,7 @@
     "id": "record-approved-high-risk-decision",
     "title": "登记已批准的高风险决策",
     "title_en": "Record an approved high-risk decision",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "登记高风险决策",
       "登记已批准决策",
@@ -2109,14 +2109,14 @@
       {
         "skill": "structured-decision-framework",
         "sha256": "f25002b23de2ffaa55bcfb114853f03d205da267372c4cd4043863d7fbf8b593",
-        "reason": "批准检查、成功/终止阈值、逐字异议、双层记录与 90 天复盘均在正文，适合登记可追溯结论。",
-        "reason_en": "Approval checks, success/termination thresholds, verbatim dissent, two-layer records and a 90-day review are all inline for traceable decisions."
+        "reason": "首选登记已批准的高风险决策：批准门槛、所选/被否方案、量化成功与终止标准、逐字异议、两层记录及复盘日期均直接写入模板。",
+        "reason_en": "Preferred for recording an approved high-risk decision: the template directly captures approval, chosen/rejected options, measurable success and termination criteria, verbatim dissent, two-layer records and a review date."
       },
       {
         "skill": "decision-log-recorder",
-        "sha256": "af068c399ed3f46da74898e42601d622c3a0deb2595ebe5acb0dba76ad135e0b",
-        "reason": "需要跨会冲突、负责人和行动项治理时采用；手动记录流程自含，但 decision_tracker.py 未随目录提供。",
-        "reason_en": "Use for cross-meeting conflicts, owners and action governance; the manual workflow is inline, but decision_tracker.py is absent."
+        "sha256": "c9fc7f548711cf53996340382fe445e16d60de674c5fa3d9ee263a0db1ee5d3f",
+        "reason": "适合多人会议的跨会记忆、行动项负责人/逾期和替代关系治理；decision_tracker.py已随包且显式文件格式/路径已说明，冲突检测仍是需人工裁决的词汇启发式。",
+        "reason_en": "Use for cross-meeting memory, action owners, overdue work and supersession governance. decision_tracker.py is now bundled with explicit file-format/path requirements; lexical conflict hints still require human adjudication."
       }
     ]
   },
@@ -2124,7 +2124,7 @@
     "id": "remove-ai-prose-patterns",
     "title": "去除现有文稿的 AI 腔调",
     "title_en": "Remove AI-like patterns from an existing draft",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "去AI味",
       "去 AI 味",
@@ -2136,20 +2136,20 @@
       {
         "skill": "avoid-ai-writing-patterns",
         "sha256": "1ae4cf99d7af7eecc6e14df3e094846ec1313cff538d0f984a6f1d1176016ac1",
-        "reason": "21 类检查、保留原意的改写与强制二次复检均在正文，无需外部脚本即可完成通用去腔调。",
-        "reason_en": "The body includes 21 checks, meaning-preserving rewriting and a mandatory second pass, without external scripts."
+        "reason": "通用首选：逐类标注、保留原意与作者声音的整体改写、改动说明和强制二次复检直接覆盖去除现有稿件模板腔，无需品牌重建前提。",
+        "reason_en": "General default: category-based annotation, meaning- and voice-preserving rewriting, change explanations and a mandatory second pass directly address an existing draft without requiring brand-voice rebuilding."
       },
       {
         "skill": "humanize-chinese-text",
-        "sha256": "95748ccc43783c4781d24e640e34c4f85d67beac7c27d4bbcb4eb9d7c1de2561",
-        "reason": "中文稿件可用最小改动、术语/引用保留与语域复核，有手动路径；仅适用中文。",
-        "reason_en": "Chinese drafts can use minimal edits, retained terminology/citations and register checks through its manual path; Chinese only."
+        "sha256": "fcba879ce5542230e8a32f3d292c521c086bbfb46ae1e7b4ef179a0fd2be4a88",
+        "reason": "中文稿件优先采用的专门备选：以最小改动保留事实/引用/术语并复核语域，默认原生流程自含；外部CLI仅为有固定版本与许可时的可选工具，不能保证检测器结果。",
+        "reason_en": "A focused alternative for Chinese drafts: minimal edits retain facts, citations and terminology with register checks. The native workflow is complete; external CLIs are optional with verified versions/licenses, and detector outcomes are not guaranteed."
       },
       {
         "skill": "content-humanizer",
-        "sha256": "e7dd67f78a300f942bae04849d67548c0ec82a884cf3b4b042c1cb322c86c9a3",
-        "reason": "品牌声音重建时采用，先提供声音范例；评分脚本和两份引用清单未随包提供，不能声称完成其校验。",
-        "reason_en": "Use for brand-voice rebuilding after supplying a voice example; its scorer and two referenced checklists are absent, so their checks cannot be claimed."
+        "sha256": "c9aa1288bce4c471fbf136adf79155945cb0cdea33f9781040d5c7dab096052a",
+        "reason": "品牌声音和长文节奏重建时采用，需提供真实声音范例；评分器及两份参考已恢复，评分是文本启发式而非AI身份/真实性认证，现有英文分词与句法信号不替代中文人工审读。",
+        "reason_en": "Use for brand voice and long-form rhythm rebuilding with a real voice sample. The scorer and both references are restored; scores are text heuristics, not authorship or truth certification, and English-oriented token/syntax signals do not replace Chinese editorial review."
       }
     ]
   },
@@ -2236,7 +2236,7 @@
     "id": "saas-unit-economics-cohorts",
     "title": "分析订阅企业单位经济与队列",
     "title_en": "Analyze subscription unit economics and cohorts",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "SaaS单位经济分析",
       "订阅队列LTV CAC",
@@ -2246,14 +2246,14 @@
       {
         "skill": "unit-economics-analyzer",
         "sha256": "451396f18f0501a3eaec1fb0df2a1d1485c8af35a0b4bb9d08adffde87d14e30",
-        "reason": "客户级输入、ARR桥、GRR NDR、队列矩阵与Excel固定产物清楚。",
-        "reason_en": "Defines customer-level inputs, ARR bridge, GRR/NDR, cohort matrices and workbook outputs."
+        "reason": "客户级订阅收入质量分析仍为首选：ARR桥、GRR/NDR并列、绝对额与指数化队列、分层LTV/CAC、集中度和Excel工作簿产物定义更聚焦。",
+        "reason_en": "Still preferred for customer-level subscription revenue quality: it focuses on the ARR bridge, paired GRR/NDR, absolute/indexed cohorts, segmented LTV/CAC, concentration and a defined workbook output."
       },
       {
         "skill": "cfo-financial-advisor",
-        "sha256": "c89b59bc9c83d264b2c03e08a724c7e03e0aef9925e6fb067f2d9e403acaf2eb",
-        "reason": "战略备选；要求运行的单位经济、burn、融资三个脚本均缺失，须补齐。",
-        "reason_en": "A strategic alternative, but its required unit-economics, burn and fundraising scripts are absent."
+        "sha256": "93682f7a549a83035a8ff4255a635e34d11ad814a98d4f404e76127cab37df30",
+        "reason": "战略财务备选已改为完整原生模型：按渠道/cohort计算CAC、实际/预测LTV和回本并处理零分母；需将这些结果连接到现金、融资稀释或董事会行动时采用。",
+        "reason_en": "The strategic alternative now has complete native models for channel/cohort CAC, observed versus projected LTV and payback with zero-denominator handling; choose it when these results must feed cash, dilution or board decisions."
       }
     ]
   },
@@ -2261,7 +2261,7 @@
     "id": "sales-weighted-forecast",
     "title": "编制销售管线加权预测",
     "title_en": "Build a weighted sales pipeline forecast",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "销售加权预测",
       "管线预测commit",
@@ -2271,14 +2271,14 @@
       {
         "skill": "sales-forecast-builder",
         "sha256": "9adf6b345f87e62db4f868b0c72e3c4cd780c9a50483b76572368f11a4e649f4",
-        "reason": "最小CRM字段到概率、三情景、commit upside、风险和配额缺口表，契约完整。",
-        "reason_en": "Defines minimum CRM fields, probabilities, scenarios, commit/upside, risk and gap-to-quota outputs."
+        "reason": "单次期间销售预测首选：最小CRM字段、阶段概率、已成交/开口管线、commit与upside、风险和配额缺口都有明确报告结构。",
+        "reason_en": "Preferred for a period sales forecast: minimum CRM fields, stage probabilities, closed/open pipeline, commit/upside, risk and gap-to-quota are tied to an explicit report structure."
       },
       {
         "skill": "cro-revenue-advisor",
-        "sha256": "1a9c34a056c0363425ed9e6e97b5e2b753ee33f84d414943af25e616add45dd5",
-        "reason": "B2B SaaS董事会营收预测备选；必跑forecast与churn两个脚本缺失。",
-        "reason_en": "A strategic B2B SaaS board-forecast alternative; its required forecast and churn helpers are absent."
+        "sha256": "ae0a84f6a624961ef99c6b36b86d071ae130c07214ad0c1c6a83695e12961a65",
+        "reason": "B2B SaaS战略备选已具备原生加权ARR/期间成交概率、留存队列、ARR瀑布与销售产能表；需把预测接到NRR、招聘或董事会营收规划时采用。",
+        "reason_en": "The B2B SaaS strategic alternative now supplies native weighted ARR/period-close probabilities, retention cohorts, ARR waterfalls and sales-capacity tables; use it to connect forecasting to NRR, hiring or board revenue planning."
       }
     ]
   },
@@ -2363,7 +2363,7 @@
     "id": "startup-financial-scenarios",
     "title": "搭建初创财务与跑道情景模型",
     "title_en": "Build startup financial and runway scenarios",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "初创财务情景模型",
       "创业现金跑道建模",
@@ -2371,16 +2371,16 @@
     ],
     "entries": [
       {
-        "skill": "startup-financial-modeler",
-        "sha256": "3c6f1ee136eeba1ff23779a97ec7f03118ff0b212adc2a98d7d46976eb1ba862",
-        "reason": "队列收入、成本招聘现金融资输入较清楚；使用前须修正净烧钱写作收入减支出的跑道符号矛盾。",
-        "reason_en": "Defines revenue, cost, hiring, cash and funding inputs; first correct the net-burn sign inconsistency in its runway formula."
+        "skill": "cfo-financial-advisor",
+        "sha256": "93682f7a549a83035a8ff4255a635e34d11ad814a98d4f404e76127cab37df30",
+        "reason": "建议提升为当前首选：正文明确逐月现金滚动、最低现金阈值、净burn≤0边界、base/bull/bear依据和已确认融资，并给出现金/单位经济/cap table交付与校验。",
+        "reason_en": "Promote to the current default: the body explicitly defines monthly cash roll-forward, minimum-cash thresholds, nonpositive-burn handling, justified base/bull/bear assumptions, confirmed financing, and cash/unit-economics/cap-table outputs and checks."
       },
       {
-        "skill": "cfo-financial-advisor",
-        "sha256": "c89b59bc9c83d264b2c03e08a724c7e03e0aef9925e6fb067f2d9e403acaf2eb",
-        "reason": "同类base bull bear战略模型备选；必跑burn、单位经济和融资脚本均缺失，先补齐。",
-        "reason_en": "A strategic scenario alternative; mandatory burn, unit-economics and fundraising helpers must be supplied."
+        "skill": "startup-financial-modeler",
+        "sha256": "3c6f1ee136eeba1ff23779a97ec7f03118ff0b212adc2a98d7d46976eb1ba862",
+        "reason": "适合继续细化3–5年队列收入、成本与招聘结构；当前需先修月净烧钱符号与Y1 ARR/MRR样例矛盾，并将未校准的P10/P50/P90改为假设情景后再据此交付。",
+        "reason_en": "Useful for extending a 3–5-year cohort-revenue, cost and hiring model, but first correct the net-burn sign and Year-1 ARR/MRR inconsistency, and treat uncalibrated P10/P50/P90 labels as assumption-based scenarios before delivery."
       }
     ]
   },
@@ -2388,7 +2388,7 @@
     "id": "stress-test-business-assumption",
     "title": "压力测试可证伪的商业假设",
     "title_en": "Stress-test a falsifiable business assumption",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-04",
     "triggers": [
       "商业假设压力测试",
       "假设压力测试",
@@ -2399,14 +2399,14 @@
       {
         "skill": "business-assumption-stress-test",
         "sha256": "b933767bd606c5859623c30226a4d13112f72914a71c579f17e2cccf8a83a6c7",
-        "reason": "围绕单条假设提供反证、定量/定性分流、下行情景、敏感度和三类对冲，报告模板完整。",
-        "reason_en": "Provides counter-evidence, quantitative/qualitative branching, downside scenarios, sensitivity and three hedge types for one assumption, with a complete report template."
+        "reason": "单条可证伪假设的首选：反向证据、定量/定性分流、下行情景、敏感度和验证/应急/预警三类对冲均有聚焦步骤与报告模板。",
+        "reason_en": "Preferred for one falsifiable assumption: counter-evidence, quantitative/qualitative branching, downside scenarios, sensitivity and validation/contingency/early-warning hedges have focused steps and a report template."
       },
       {
         "skill": "executive-adversarial-mentor",
-        "sha256": "fb0a374508ed4b13a9a3b4644cb4b273662f93dc239d6e9f9fce539b7bad8389",
-        "reason": "stress-test 段能完成基本检验；还需计划挑战或艰难决策时可采用较宽的五动作入口。",
-        "reason_en": "Its stress-test section covers the basic test; the broader five-action entry also supports plan challenges and hard decisions."
+        "sha256": "12999145afd72dc6590b998b5ce7fbd3a68e8a541213e82588b74ddbe72eed3a",
+        "reason": "stress-test动作覆盖基本反证、下行情景和对冲；其完整决策/相关方工作表适合同时处理计划挑战、利益相关方或艰难决策，范围较本任务更宽。",
+        "reason_en": "Its stress-test action covers counter-evidence, downside scenarios and hedges; complete decision/stakeholder worksheets help when plan challenges, stakeholder concerns or hard decisions are also in scope."
       }
     ]
   },

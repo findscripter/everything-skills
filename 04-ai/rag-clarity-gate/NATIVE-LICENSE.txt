@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Everything Skills contributors.
+
+The independently authored claim_id.py and document_hash.py helpers and their
+native resource documentation follow this repository's license for original
+code and documentation: CC-BY-4.0. Attribute Everything Skills contributors and
+identify modifications when sharing or adapting them.
+
+License deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This license scope covers these native helpers and their resource documentation.
+The adapted SKILL.md retains its separately declared upstream licensing scope.

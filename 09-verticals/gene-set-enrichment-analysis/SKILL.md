@@ -99,26 +99,26 @@ names = gp.get_library_name(organism="human")   # 200+ Enrichr 库
 print([n for n in names if "Reactome" in n or "KEGG" in n or "Hallmark" in n])
 ```
 
-封装脚本（自动处理符号清洗、去重、去 NA、从 DESeq2 表构造排序、逐库 FDR 过滤）：
+封装脚本已随包，资源路径相对本技能目录，实际运行用绝对路径；依赖gseapy/pandas/numpy/matplotlib。固定来源与修改见[RESOURCES.md](RESOURCES.md)。默认仅接受本地GMT；远程库请求会发送基因列表/查询，须显式加 `--allow-network`。输出目录须新建或为空。
 
 ```bash
 # 从命中列表跑 ORA（每行一个基因符号）
 python scripts/run_enrichment.py ora \
   --genes deg_symbols.txt \
   --libraries MSigDB_Hallmark_2020 GO_Biological_Process_2023 KEGG_2021_Human \
-  --organism human --outdir results/
+  --organism human --allow-network --outdir results/
 
 # 从 DESeq2 结果 CSV 跑预排序 GSEA（自动用 stat 构造排序）
 python scripts/run_enrichment.py gsea \
   --deseq2 deseq2_results.csv \
   --libraries MSigDB_Hallmark_2020 GO_Biological_Process_2023 \
-  --organism human --outdir results/ --seed 123
+  --organism human --allow-network --outdir results/ --seed 123
 
 # 从显式两列排序文件（gene,score）跑预排序 GSEA
-python scripts/run_enrichment.py gsea --rnk ranked_genes.csv --outdir results/
+python scripts/run_enrichment.py gsea --rnk ranked_genes.csv --libraries pathways.gmt --outdir results/
 ```
 
-`--help` 查看全部选项（背景文件、FDR 阈值、min/max 集合大小、置换次数）。
+本地ORA示例：`python scripts/run_enrichment.py ora --genes hits.txt --libraries pathways.gmt --background universe.txt --outdir results/`。命中必须属于显式背景。输出 `<method>_results.csv`、`<method>_significant.csv` 及尽力生成的点图；图失败须报告，不能称为图已交付。`--help`查看分方法选项；min/max与置换数仅用于GSEA。
 
 ## 示例
 
@@ -176,7 +176,7 @@ print(out[["Term", "ES", "NES", "NOM p-val", "FDR q-val", "Lead_genes"]].head(20
 2. **背景错误（ORA）** —— 用整个基因组而非检测到/表达的基因集，会虚高 p 值。必要时设自定义背景。
 3. **GSEA 前做了阈值过滤** —— GSEA 需要**完整**排序列表；只有 ORA 用切过的列表。
 4. **仅按 log2FoldChange 给 GSEA 排序** —— 对低 count 基因不稳；优先 `stat` 或 `sign(LFC) * -log10(p)`。
-5. **跨库多重检验** —— FDR 是在**单库内**计算的；跑多个库会成倍增加检验。报告逐库 FDR 并保守对待。
+5. **跨库多重检验** —— ORA与GSEA的校正口径分别记录；gseapy prerank合并多个基因集库时使用合并集合的FDR零分布，不得称为逐库独立FDR。预先固定库与方法，报告检验总数和实际校正范围。
 6. **冗余 GO 条目** —— 别报同一条目的 40 个变体；折叠并展示代表。
 7. **显著 ≠ 相关** —— 检查重叠数和基因集大小；小集合轻易就显著。
 8. **ORA 列表过短/过长** —— <10 基因功效不足；>2000 失去特异性（改用 GSEA）。

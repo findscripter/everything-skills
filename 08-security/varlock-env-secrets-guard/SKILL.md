@@ -111,8 +111,10 @@ echo $DATABASE_URL
 varlock load --format pretty | grep DATABASE_URL
 
 # ✅ 安全：在脱敏包裹下实际启动，连接失败的报错里密钥也不会裸露
-varlock run -- node scripts/db-ping.js
+varlock run -- node scripts/db-ping.js  # 目标项目自有、已审阅的只读诊断脚本
 ```
+
+`scripts/db-ping.js`、`server.js`、`.env.schema` 和 CI 文件均属于目标项目，不是本技能附件。诊断前确认脚本存在、数据库驱动及版本、只读连接行为、超时和输出脱敏；缺脚本时先报告缺项，不创建会执行写入/迁移的“ping”，也不以 schema 通过宣称连接可用。
 
 CI 门禁（缺变量直接红灯）：
 

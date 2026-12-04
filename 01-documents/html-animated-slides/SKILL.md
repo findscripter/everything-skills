@@ -24,7 +24,7 @@ source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; origi
 需要一份**纯前端、零依赖、富动画**的单文件 HTML 演示文稿，且每页要**严格满屏不滚动**时使用。三种典型场景：
 
 - **新建**：从主题/大纲/内容从零生成一套 deck（路演、教学、大会演讲、内部汇报）。
-- **转换**：把已有 `.ppt` / `.pptx` 转成网页版幻灯片。
+- **转换**：把已有`.pptx`转成网页版；旧`.ppt`须先由用户授权的办公软件转换，提取器不支持二进制PPT。
 - **增强**：在既有 HTML 演示上加页/改内容/调动画。
 
 不该用的边界：
@@ -50,15 +50,15 @@ source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; origi
 **Phase 3 · 生成全篇**。用 Phase 1 的内容 + Phase 2 的风格生成完整 deck：
 - 单个自包含 HTML，CSS/JS 全内联；
 - 在 `<style>` 中**完整内联** `viewport-base.css`（满屏适配的强制底座）；
-- 用 Fontshare/Google Fonts，**绝不用系统字体**；
+- 字体与图片若要完全离线自包含，使用有授权的内嵌资源；外链字体须显式记录联网依赖，并保留可读后备字体；
 - 每段加 `/* === SECTION NAME === */` 注释块。
 
 **Phase 4 · PPT 转换**：
 ```
 pip install python-pptx
-python scripts/extract-pptx.py <input.pptx> <output_dir>
+python scripts/extract-pptx.py <input.pptx> <new_output_dir>
 ```
-抽取后向用户确认标题/内容/图片数 → 走 Phase 2 选风格 → 转成目标风格 HTML，**保留全部文字、图片（来自 assets/）、页序、演讲备注（作为 HTML 注释）**。
+脚本与viewport-base.css已随包；来源/修改见[RESOURCES.md](RESOURCES.md)。资源路径相对技能目录，执行用绝对路径；输出目录必须不存在。产出extracted-slides.json与assets图片，保留分组文字、表格和备注；图表/媒体等不支持对象列warnings，须对原页视觉复核或另导出图像，不能宣称完全保真。抽取后核对标题/内容/图片数 → 走 Phase 2 选风格 → 转成目标风格 HTML，**保留全部文字、图片（来自 assets/）、页序、演讲备注（作为 HTML 注释）**。
 
 **Phase 5 · 交付**：删掉 `.claude-design/slide-previews/` → 用系统命令在浏览器打开 → 告知文件位置/风格名/页数、翻页方式（方向键/空格/滚动/滑动/导航点）、定制点（`:root` 改色、字体链接改排版、`.reveal` 改动画）；若启用了编辑：悬停左上角或按 `E` 进编辑、点文字即改、`Ctrl+S` 保存。
 

@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 ## 何时使用
 
 - 对一个 Kubernetes Operator 仓库做整体审计：一次性跑 CRD 校验 + reconcile lint + 能力等级评分，产出 Markdown 报告。
@@ -40,23 +45,26 @@ source_license: MIT
 
 ## 指令
 
-一键全量审计（源 /operator-audit 命令实现，保留原始约束）：
+全量审计前，将 `SKILL_DIR` 设为本技能的绝对路径、`OPERATOR_DIR` 设为目标仓库路径；不在源码树内猜测技能位置。以下 Bash 片段保留 CRD/reconcile 的失败状态：
 ```bash
-SKILL=engineering/kubernetes-operator/skills/kubernetes-operator
-DIR="${OPERATOR_DIR:-.}"
-
-echo "## CRD validation"
-python "$SKILL/scripts/crd_validator.py" --crd "$DIR/config/crd" || true
-
-echo ""
-echo "## Reconcile lint"
-python "$SKILL/scripts/reconcile_lint.py" --controller "$DIR/controllers" \
-  || python "$SKILL/scripts/reconcile_lint.py" --controller "$DIR/internal/controller" || true
-
-echo ""
-echo "## Capability audit"
-python "$SKILL/scripts/operator_capability_audit.py" --operator-dir "$DIR"
+: "${SKILL_DIR:?set absolute skill directory}"
+: "${OPERATOR_DIR:?set target repository}"
+status=0
+python "$SKILL_DIR/scripts/crd_validator.py" --crd "$OPERATOR_DIR/config/crd" || status=1
+if [ -d "$OPERATOR_DIR/controllers" ]; then
+  controllers="$OPERATOR_DIR/controllers"
+elif [ -d "$OPERATOR_DIR/internal/controller" ]; then
+  controllers="$OPERATOR_DIR/internal/controller"
+else
+  echo "Controller directory missing" >&2
+  exit 1
+fi
+python "$SKILL_DIR/scripts/reconcile_lint.py" --controller "$controllers" || status=1
+python "$SKILL_DIR/scripts/operator_capability_audit.py" --operator-dir "$OPERATOR_DIR" || status=1
+exit "$status"
 ```
+
+能力等级检查是证据词匹配报告，不是发布通过证明；独立核对实际 controller 数、CRD 数、读取错误和空目录。CRD 检查没有找到文档会以非零退出；reconcile 无发现仍需确认确实存在待审 Reconcile 函数。JSON 模式与文字模式均保留 FAIL 的非零退出码。
 
 单项运行：
 ```bash
@@ -69,7 +77,7 @@ python scripts/operator_capability_audit.py --operator-dir .
 
 CRD 校验关键项：必须开启 status 子资源（否则 status 更新会回触发 spec reconcile，死循环）；scope 默认 `Namespaced`；至少一个版本 `served: true` 且 `storage: true`；schema 含 conditions 数组；printer columns 含 Age 与 Status/Phase；禁止在 spec 根用 `x-kubernetes-preserve-unknown-fields: true`。
 
-Reconcile lint 关键项：返回须为 `(ctrl.Result, error)`；错误要触发 requeue（`ctrl.Result{Requeue: true}` 或 `RequeueAfter`）；只更新 status，不要 `client.Update()` 改 spec；禁止 reconcile 内 `time.Sleep`；HTTP 调用须带 context；finalizer 添加后须 defer；CRD 有 conditions 却无 `SetCondition` 调用要标记；reconcile 超 80 行应拆子函数。
+Reconcile lint 关键项：返回须为 `(ctrl.Result, error)`；非 nil error 通常由 controller-runtime 重新入队；仅需延迟重试时用 RequeueAfter，按项目版本核验；只更新 status，不要 `client.Update()` 改 spec；禁止 reconcile 内 `time.Sleep`；HTTP 调用须带 context；finalizer 的添加、外部清理和移除必须成对设计；CRD 有 conditions 却无 `SetCondition` 调用要标记；reconcile 超 80 行应拆子函数。
 
 OperatorHub 能力等级：L1 基础安装 / L2 无缝升级（PDB、转换 webhook、版本偏斜策略）/ L3 全生命周期（备份、恢复、故障自愈）/ L4 深度洞察（metrics、Prometheus rules、告警）/ L5 自动驾驶（自动扩缩、自动调优、异常检测）。公开发布前建议达到 L3。
 
@@ -91,7 +99,7 @@ OperatorHub 能力等级：L1 基础安装 / L2 无缝升级（PDB、转换 webh
 
 - 核心范式：Operator 是「reconcile 循环」而非脚本 —— `observe(actual) -> desired=read(spec) -> diff -> act -> update(status) -> requeue/done`，幂等且声明式（让 actual=desired），别写成「创建做 A、更新做 B、删除做 C」的命令式分支。
 - 高频致命反模式：reconcile 内 `time.Sleep`（改用 `RequeueAfter`）；用 `r.Client.Update` 设 status（应 `r.Status().Update`）；多副本无 leader election（脑裂）；无 finalizer（外部资源在删除时成孤儿）；CRD 无 status 子资源（死循环）。
-- 工具均为 stdlib-only Python，可直接接入 CI/预提交；新 CRD 合入前应全部 PASS，reconcile 函数应通过 strict 模式。
+- 工具均为 stdlib-only Python 正则启发式，不是真正的 YAML/Go AST 或集群校验；可接入 CI 提示，但实际 CRD 安装、status 更新、删除清理、重试和升级必须在隔离集群验证；新 CRD 合入前应全部 PASS，reconcile 函数应人工复核全部 FAIL/WARN（此 CLI 没有 --strict 参数）。
 - 框架选型速记：Go 团队新建 -> kubebuilder；Python 团队 -> KOPF；选不定语言 -> metacontroller；OpenShift 目标 -> operator-sdk。提交前先做 1 周 PoC。
 - 重要偏差提示：本条所属 domain 被预设为「商业/finance」，但源技能实质是 Kubernetes Operator 审计（研发/DevOps 域）。建议人工将 domain 改为「研发/devops」或「研发/review」，否则会与实际内容错配。
 
