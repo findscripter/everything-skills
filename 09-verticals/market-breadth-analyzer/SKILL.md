@@ -21,8 +21,8 @@ source_license: MIT
 本目录的脚本、参考文档和模板已随技能分发；固定来源、SHA-256 与许可见 [RESOURCES.md](RESOURCES.md) 及 [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt)。新增资源取自核验时的固定上游快照，不表示这是原正文采编时的版本。
 
 - 文档中的资源相对路径指**本技能目录**；执行时保持目标项目所需的工作目录，用资源的绝对路径调用。项目输入/输出也使用绝对路径，不能把技能库误当成被操作的项目。
-- 环境依赖：Python 3；requests; read-only remote market CSV retrieval requires network access。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
-- 上游脚本在本仓仅做静态核对；使用前审查实际参数、输出位置及外部调用，按用户已授权范围运行。
+- 环境依赖：Python 3.9+；requests; read-only remote market CSV retrieval requires network access。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
+- 本次已完成正文调用契约与本地隔离合成输入验证，具体分支见RESOURCES.md及测试证据；真实业务/外部环境验收仍需按任务执行，不能扩大解释fixture通过。
 
 ## 何时使用
 
@@ -40,7 +40,7 @@ source_license: MIT
 
 ## 步骤 / 指令
 
-数据方向约定：**分数越高越健康**，100 = 广泛参与（满健康），0 = 临界衰弱。免 API Key，仅需 Python 3.8+、`requests` 和外网访问 GitHub Pages。
+数据方向约定：**分数越高越健康**，100 = 广泛参与（满健康），0 = 临界衰弱。免 API Key，仅需 Python 3.9+、`requests` 和外网访问 GitHub Pages。
 
 1. 准备输出目录：用嵌套或带日期戳的 `--output-dir`（如定时任务）时**必须先建目录**，历史写入器要求目录已存在。
 2. 运行主脚本（默认 URL 已内置，可省略 `--detail-url/--summary-url`）：
@@ -53,7 +53,7 @@ python3 scripts/market_breadth_analyzer.py \
   --output-dir reports/<routine-or-date>
 ```
 
-   临时跑一次可省略 `--output-dir`（默认当前目录）。
+   临时跑一次也应显式指定空的临时输出目录；默认当前目录会写入报告与 market_breadth_history.json。同一数据日期会更新历史项，不要把技能安装目录或用户未备份的历史目录当输出。
 
 3. 脚本会自动：拉取明细 CSV（约 2500 行，2016 至今）+ 汇总 CSV（8 项指标）→ 校验数据新鲜度（>5 天会告警）→ 算 6 个分项分 → 按权重合成综合分并归入健康区间 → 写入历史并算趋势 → 输出 JSON + Markdown。
 4. 向用户呈现生成的 Markdown，重点突出：综合分与健康区间、最强/最弱分项、建议股票仓位、需关注的关键宽度价位、任何数据新鲜度告警。
@@ -101,6 +101,7 @@ Markdown: market_breadth_YYYY-MM-DD_HHMMSS.md
 ## 注意事项
 
 - **滞后指标**：宽度反映已发生的事，不预测未来，需配合前瞻指标使用。
+- **来源参数**：明细读取与Last-Modified探测均使用显式detail URL；只向获准来源发请求。自定义URL需保持相同CSV字段与口径，换数据源的科学有效性不由参数转发测试证明。空或全非法明细返回失败，不产生貌似有效的报告。
 - **数据新鲜度**：脚本对 >5 天的数据告警；CSV 由上游每日更新两次，分析前确认未过期。
 - **覆盖范围有限**：仅标普 500，无行业粒度、无成交量维度、不含国际市场/小盘股/其他资产。少数大权重板块可能主导读数。
 - **首次使用先读方法论**：`references/breadth_analysis_methodology.md` 含各分项打分细则、阈值与区间定义；常规执行无需加载，脚本已内置打分。

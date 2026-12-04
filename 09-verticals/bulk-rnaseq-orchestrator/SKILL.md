@@ -22,7 +22,7 @@ source_license: MIT
 
 - 文档中的资源相对路径指**本技能目录**；执行时保持目标项目所需的工作目录，用资源的绝对路径调用。项目输入/输出也使用绝对路径，不能把技能库误当成被操作的项目。
 - 环境依赖：Python 3；pandas；pytximport only for the tximport branch; nf-core / Nextflow / Salmon / STAR remain explicit environment dependencies。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
-- 上游脚本在本仓仅做静态核对；使用前审查实际参数、输出位置及外部调用，按用户已授权范围运行。
+- 本次对正文调用契约及本地合成输入做了隔离核对；具体已验证分支与未完成外部验收见资源说明。使用前仍须核对目标输入、依赖与写入路径，不能把本地fixture通过当真实项目成功。
 
 ## 何时使用
 
@@ -78,14 +78,14 @@ conda create -n rnaseq -c bioconda -c conda-forge \
 - **STAR**（`--from star`）：读各 `ReadsPerGene.out.tab`，按 `--strandedness`（unstranded/forward/reverse）选列。
 - **featureCounts**（`--from featurecounts`）：解析合并矩阵。
 
-产出 `counts.csv`（基因×样本整数）+ `metadata_template.csv`。**Salmon/RSEM 计数是估计值（非整数），会被四舍五入成整数**——因为 PyDESeq2 要求整数计数，配 `length_scaled_tpm` 时这是可接受的。
+产出 `counts.csv`（基因×样本整数）+ `metadata_template.csv`；输出文件已存在时拒绝覆盖。STAR/featureCounts原始计数必须为非负整数，原始featureCounts表头重复（在pandas自动改名前检查）、重复样本/基因ID或STAR基因集不一致时失败，不截断小数或静默补零。**Salmon/RSEM 计数是估计值（非整数），会被四舍五入成整数**——因为 PyDESeq2 要求整数计数，配 `length_scaled_tpm` 时这是可接受的。
 
 ## 示例
 
 **Path A — nf-core/rnaseq（推荐）**：
 ```bash
 # 0. 先校验 samplesheet（提前捕获最常见失败）
-python scripts/validate_samplesheet.py --samplesheet samplesheet.csv
+python scripts/validate_samplesheet.py --samplesheet samplesheet.csv --metadata metadata.csv
 # 1. 用内置微型数据冒烟测试环境
 nextflow run nf-core/rnaseq -r 3.26.0 -profile test,docker --outdir test_results
 # 2. 正式跑：钉 revision、选 aligner、传 samplesheet + 参考
@@ -108,6 +108,8 @@ salmon quant -i salmon_index -l A \
 python scripts/build_counts_matrix.py --from salmon \
   --quant-dir quant/ --tx2gene tx2gene.tsv --output-dir counts/
 ```
+
+校验器的本地相对FASTQ路径按执行工作目录解析，建议samplesheet写绝对路径；远程URI只标存在性未查。它允许重复sample跨lane合并，只拦重复fastq_1等已实现检查；不证明远程权限、FASTQ内容、参考版本或统计设计充分。合成STAR/featureCounts桥接验证与Salmon/Nextflow真实流水线验收分别记录，后两者需实际工具和数据。
 
 ## 注意事项
 

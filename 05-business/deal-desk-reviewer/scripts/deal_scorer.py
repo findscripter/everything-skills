@@ -120,19 +120,12 @@ def _clamp(x: float, lo: float = 0.0, hi: float = 100.0) -> float:
 
 
 def score_margin(deal: dict, profile: dict) -> DimensionScore:
-    """Effective margin after discount, compared to profile target.
-
-    Math: a D% discount on a product with gross_margin_pct G% drops margin to
-       new_margin = (G - D) / (1 - D/100) approximately, but the canonical
-       formulation we use is: net_margin = G - (D * (1 - cost_ratio)) which
-       resolves to:
-           net_margin = G - D * (G / 100)
-       i.e. a 30% discount on an 80% margin product wipes 24 points of margin,
-       leaving 56% — well below an 75% SaaS target.
-    """
+    """Margin on discounted revenue, holding unit cost at the list-price basis."""
     g = float(deal.get("gross_margin_pct", 0.0))
     d = float(deal.get("discount_pct", 0.0))
-    net_margin = g - (d * (g / 100.0))
+    if not (0 <= g <= 100 and 0 <= d < 100):
+        raise ValueError("gross_margin_pct must be 0..100 and discount_pct must be 0..<100")
+    net_margin = (g - d) / (1 - d / 100.0)
     target = profile["target_gross_margin"]
     # Score: 100 if net_margin >= target, sliding to 0 at (target - 30 pts)
     delta = net_margin - target

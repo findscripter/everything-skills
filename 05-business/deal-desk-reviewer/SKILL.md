@@ -65,6 +65,8 @@ python3 scripts/terms_redliner.py --sample
 python3 scripts/terms_redliner.py --input my_deal_terms.json --output json
 ```
 
+折后毛利以单位成本不变为假设：`(标价毛利率 − 折扣率)/(1 − 折扣率/100)`。例如标价100、成本20、打七折，毛利率为50/70≈71.43%，不是56%。费用或履约成本改变时重新建模。脚本默认审批链是角色名；交付前必须按组织现行审批表绑定到具名人员。`policy_thresholds` 仅折扣路由器读取，不会改写评分器的所有行业基准。
+
 打分权重（毛利 30%、风险 20%、战略 15%、商业 20%、结构 15%）偏 CFO 视角，是 `score_deal()` 顶部常量，可按需调权。若公司已有成文折扣矩阵，通过输入 JSON 的 `policy_thresholds` 字段覆盖默认行业阈值。
 
 **逼问清单（成交前必须先答完再跑脚本）**，深度优先、逐题问、不打包：
@@ -81,12 +83,12 @@ python3 scripts/terms_redliner.py --input my_deal_terms.json --output json
 
 ## 示例
 
-样例交易（28% 折扣的企业级 SaaS，带无上限赔偿＋MFN）：综合分 **55.4 / 100，正确判为 DECLINE**，并路由到 **AE → Deal Desk → VP Sales → CFO → CRO → General Counsel**。这印证了关键信号（无上限赔偿）覆盖综合分的设计——高分不等于可批。
+样例交易（28% 折扣的企业级 SaaS，带无上限赔偿＋MFN）：综合分 **68.7 / 100，正确判为 DECLINE**，并路由到 **AE → Deal Desk → VP Sales → CFO → CRO → General Counsel**。这印证了关键信号（无上限赔偿）覆盖综合分的设计——高分不等于可批。
 
 ## 注意事项
 
 - **绝不自动批准。** 任何结论（含 APPROVE）都点名必须签字的人，产出始终是建议。
-- **不要因分数高就跳过红线扫描。** 高综合分＋`UNCAPPED_INDEMNITY` 仍是 DECLINE，关键信号覆盖综合分。
+- **不要因分数高就跳过红线扫描。** 高综合分＋`UNCAPPED_INDEMNITY` 仍阻断 APPROVE；单个关键项至少 ESCALATE，两个及以上关键项为 DECLINE，关键信号覆盖综合分。
 - **别拿它做任意合同正文的法务审查。** 本技能只吃结构化条款 JSON；散文红线请用 general-counsel-advisor 的合同风险扫描脚本。
 - **别把折扣路由器当折扣计算器。** 它路由的是 AE/客户已提出的折扣，不计算"正确"折扣；定价逻辑在 pricing-strategist。
 - **别把每笔交易都路由到 CFO。** 路由器停在能签该交易的最低权限层；过度升级拖慢漏斗、纵容 AE 过度打折。

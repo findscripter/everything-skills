@@ -4,7 +4,7 @@
 
 - 原技能：[固定源文件](https://github.com/anthropics/skills/blob/da20c92503b2e8ff1cf28ca81a0df4673debdbf7/skills/webapp-testing/SKILL.md)
 - 资源许可证：`Apache-2.0`；全文见 [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt)。
-- 资源字节未改；没有执行上游脚本、安装依赖或调用模型。
+- 首次打包的原始资源字节未改；2026-12-04的本仓修改见下方记录。
 - 完整路径、SHA-256 和每文件固定源链接见仓库 `data/skill-resources.json`。
 
 ## 文件
@@ -24,3 +24,13 @@
 
 - Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.
 - This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation.
+
+## 当前本地修改与验证
+
+本仓2026-12-04修改 with_server.py：拒绝预占端口/提前退出，日志继承父输出流；Windows使用启动握手与kill-on-close Job Object管理子树，POSIX使用独立进程组及TERM/KILL收尾。保留上列Apache-2.0来源与许可证，修改由本仓Git提交追踪。
+
+Windows实际运行了有界的父/子服务、大输出、端口冲突与提前退出fixture，结束时核对记录PID和端口均释放。POSIX实现尚需Linux CI验证；没有运行真实浏览器或应用。证据见 tests/prose-resources-c.tdd.md。
+
+实现依据：[Windows Job Objects](https://learn.microsoft.com/en-us/windows/win32/procthread/job-objects)、[AssignProcessToJobObject](https://learn.microsoft.com/en-us/windows/win32/api/jobapi2/nf-jobapi2-assignprocesstojobobject)、[Python subprocess](https://docs.python.org/3/library/subprocess.html)。
+
+交叉复核补充：多服务启动期间持续复查已就绪服务，测试启动前再次检查；已通过“首服务提前退出、后服务延迟就绪”的真实有界负例，避免陈旧就绪状态放行测试。

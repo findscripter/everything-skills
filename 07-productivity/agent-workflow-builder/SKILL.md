@@ -8,7 +8,7 @@ tags: [workflow, multi-agent, orchestration, automation, claude-code, fan-out, p
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [Claude Code Workflow 工具, /workflows, CLAUDE_CODE_WORKFLOWS, JavaScript, Python, JSON Schema, scaffold_workflow.py, validate_workflow.py, workflow_intake.py]
+tools: [Claude Code Workflow 工具, JavaScript, JSON Schema]
 requires: []
 related: [multi-agent-orchestrator, task-decomposition-planner, multi-agent-workflow-designer, agent-workflow-pattern-designer]
 combines_with: [task-decomposition-planner, multi-agent-orchestrator, multi-agent-system-designer]
@@ -46,16 +46,11 @@ source_license: MIT
 
 构建 → 校验 → 运行循环：
 
-1. 从确认的拓扑生成脚手架：
-```bash
-python scripts/scaffold_workflow.py --topology pipeline --name pr-triage \
-  --description "Triage open PRs" > .claude/workflows/pr-triage.js
-```
-2. 编辑文件：先写 `meta` 块（纯字面量、首条语句），再写 async 主体，使用注入的全局：`agent()`、`pipeline()`、`parallel()`、`phase()`、`log()`、`budget`、`args`、`workflow()`。
-3. 运行前先校验，拦住会让解析器致命失败的错误：
-```bash
-python scripts/validate_workflow.py .claude/workflows/pr-triage.js
-```
+1. 原项目 scaffold/validate/intake Python辅助未随包。先确认目标客户端实际暴露Workflow能力及其版本；下方API属于该外部运行时，并非本包提供。没有该工具时停止执行，交付拓扑和契约设计，不能假装Node直接运行就能启动子智能体。
+2. 在目标项目新建 `.claude/workflows/<name>.js`，先写下方字面量 `meta`，再按选定拓扑写async主体。为示例里的questions/DIMENSIONS/schema填入本任务的确定输入；它们是待替换模板，不是随包配置。
+3. 手工验证：首语句meta、所有自由变量来源、逐边schema、循环次数/预算、超时/失败策略、工作树隔离、无fs/process/网络直接调用。可另用 `node --check <file>` 做语法检查，但它不识别运行时注入全局或证明可恢复性。必须再用客户端实际小任务测试单节点成功、失败重试、跳过与恢复；记录结果而非声称“校验器已通过”。
+
+
 4. 运行：`export CLAUDE_CODE_WORKFLOWS=1` 开启特性，把文件存到 `.claude/workflows/`，用 `/workflows` 启动并实时观察。按 P 暂停/恢复，按 X 跳过某个子智能体；失败的智能体会自动重试。
 
 关键 API：`agent(prompt, opts?)` 返回文本或（设了 `schema` 时）校验过的对象；`opts` 含 `label`、`phase`、`schema`、`model`（`haiku`/`sonnet`/`opus`/`inherit`/完整模型 ID）、`isolation: 'worktree'`。`pipeline(items, ...stages)` 各条数据独立穿过所有阶段、阶段间无屏障；`parallel(thunks)` 并发跑一组 `() => Promise` 缩略函数并等全部完成（屏障）。`budget` 有 `total`/`spent()`/`remaining()`，超额抛 `WorkflowBudgetExceededError`。模型选择：分类/抽取用轻模型（Haiku），综合/硬推理用重模型（Opus）。
@@ -107,7 +102,7 @@ export const meta = {
 
 ## 注意事项
 
-校验器强制的硬规则：
+运行前需对照目标运行时核对的规则（本包不含校验器）：
 - `meta` 必须是纯字面量且为首条语句——内部不得有变量、展开、模板字符串或函数调用；保留键（`__proto__`、`constructor`、`prototype`）会被拒。
 - 禁止非确定性：`Date.now()`、`Math.random()`、无参 `new Date()` 都会破坏恢复——时间戳通过 `args` 传入，需要随机性时改用索引来变化提示词。
 - 编排器内禁用文件系统/Node API（`require`、`fs`、`process`、网络）——这些工作要放进 `agent()` 提示词里（子智能体有完整工具权限）。

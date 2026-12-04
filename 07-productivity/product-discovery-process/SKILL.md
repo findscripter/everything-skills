@@ -8,7 +8,7 @@ tags: [协作, pm, 产品发现, 机会方案树, 假设验证, 用户研究, �
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [assumption_mapper.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [product-manager-toolkit, prd-spec-writer, agile-product-owner, customer-research-synthesizer]
 combines_with: [prd-spec-writer, product-manager-toolkit]
@@ -44,15 +44,15 @@ source_license: MIT
 
 ## 指令
 
-用脚本对假设做风险/确定性打分并生成优先测试计划：
+### 无需辅助脚本的假设排序
 
-```bash
-python3 scripts/assumption_mapper.py assumptions.csv
-# JSON 输出
-python3 scripts/assumption_mapper.py assumptions.csv --json
-```
+原项目假设脚本未随包。建立 `assumptions.csv`：`id,opportunity,assumption,category,impact,confidence,evidence,test,pass_threshold,owner,due_date`。category为desirability/viability/feasibility/usability；impact为1–5（1可忽略、5失败即不可交付），confidence为0–1且有证据依据。
 
-脚本从 CSV 读取假设、按「风险 × 不确定性」排序、输出带建议测试类型的优先测试计划。
+计算 `priority=impact×(1−confidence)`，从高到低排序，同分先测最便宜、最快能推翻的假设。缺证据的confidence保留unknown并列入优先取证队列，不擅自当已验证。
+
+为每类匹配实验：desirability→目标用户行为/问题访谈；viability→价格/成本/购买承诺；feasibility→限时技术原型；usability→给定任务的完成率/耗时。每项写样本来源、预算、预注册通过/停止阈值与截止日；结果写回实际样本/观测值/原始证据，再选择继续/转向/停止。
+
+例：影响5、信心0.2，优先级4；影响3、信心0.8，优先级0.6。这个排序是透明的内部启发式，不是失败概率。输出完整台账与按优先级的实验计划。
 
 **OST 质量门槛：** 收敛前至少 3 个不同机会；每个 Top 机会至少 2 个实验；每条分支都挂上证据来源。
 
@@ -82,7 +82,7 @@ python3 scripts/assumption_mapper.py assumptions.csv --json
 
 ## 互见
 
-- 框架细节见源仓库 `references/discovery-frameworks.md`
+- 框架执行按本条OST、四类假设、排序与实验契约；源项目 discovery-frameworks 延伸文件未随包，不是执行前提。
 - 下游衔接：RICE 优先级、用户故事/冲刺规划（agile-product-owner）、PRD（code-to-prd）
 - 上游/并行：UX 用户研究、产品分析（留存/漏斗）、实验设计（A/B 样本量）
 

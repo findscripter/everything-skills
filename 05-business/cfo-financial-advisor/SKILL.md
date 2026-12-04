@@ -8,7 +8,7 @@ tags: [商业, finance, cfo, 融资, 单位经济, 现金跑道, saas指标, 财
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [burn_rate_calculator.py, unit_economics_analyzer.py, fundraising_model.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [startup-financial-modeler, cro-revenue-advisor, cmo-marketing-advisor, board-deck-builder]
 combines_with: [startup-financial-modeler, board-deck-builder, pricing-strategy]
@@ -36,24 +36,22 @@ source_license: MIT
    - NDR 多少？> 100% 意味着不签新客也能增长。
    - 决策触发器是什么？跑道到几个月开始砍？现在定，别等危机。
 2. **建模**：自下而上 P&L、三表模型、人力成本模型；投影时**先建下行（downside）再建上行**，永远不向自己有利的方向取整。
-3. **跑脚本**产出量化结果（见下「指令」）。
+3. **按本地模型计算**量化结果（见下「指令」）。
 4. **对照指标看板与红旗**自检，命中即主动预警。
 5. **输出**按 Bottom Line → What（带置信度）→ Why → How to Act → Your Decision 组织；每条结论打标：🟢 已验证 / 🟡 中等 / 🔴 假设。
 
 ## 指令
 
-```bash
-# burn rate 与跑道场景（base/bull/bear），含招聘计划
-python scripts/burn_rate_calculator.py
+### 本地财务模型（无需上游脚本）
 
-# 分队列 LTV、分渠道 CAC、回本周期
-python scripts/unit_economics_analyzer.py
+输入采用同币种、同时间口径的现金余额、逐月收款/付款、招聘计划、客户cohort收入/毛利/流失、渠道获客费用/新客数、当前完全稀释股数与融资条款；每列附来源日期。缺输入则标未完成，不以样例当财务事实。
 
-# 稀释建模、cap table 投影、多轮融资场景
-python scripts/fundraising_model.py
-```
+- **现金/跑道**：逐月 `期末现金=期初现金+收款−付款+已确认融资`，期末成为下月期初；工资计全负载成本并按到岗月纳入。base/bull/bear分别改变有依据的收款、招聘、回款期和成本假设。跑道是首次跌破批准最低现金余额的月份；恒定净burn>0时才可用 `(现金−最低余额)/月净burn`近似，净burn≤0不报除零或负跑道。未签融资只列情景。
+- **单位经济**：按同一渠道和cohort计算 `CAC=可归属获客成本/新客数`；新客数0则N/A。`回本月数=CAC/(月ARPA×毛利率)`仅在分母>0和口径稳定时使用；LTV优先累计实际cohort毛利，未成熟部分另作预测。`ARPA×毛利率/月流失率`仅作稳定流失假设的敏感性估计，流失为0不报无限价值。输出各cohort趋势与已实测/预测分界。
+- **融资/稀释**：简单现金轮 `post-money=pre-money+新钱`，新投资者占比=新钱/post-money；旧股东比例按增发后总股数重算。逐轮列旧股、增发、期权池、SAFE/可转债转股条件与清算优先权，pre/post期权池扩张需按条款单算，不能用简单比例覆盖复杂条款。未提供条款则先输出缺项，不给完整cap table结论。
+- **交付**：cash-scenarios.csv、unit-economics.csv、cap-table-scenarios.csv和board-finance.md，保留公式、中间值、假设来源及敏感性；核对现金滚动、股权合计100%、负数/零分母/缺项边界，交CFO与法律/财务专业人员审阅，不触发投资或融资交易。
 
-参考资料：`references/financial_planning.md`（建模/SaaS 指标/FP&A/BvA）、`references/fundraising_playbook.md`（估值/term sheet/cap table/data room）、`references/cash_management.md`（treasury/AR-AP/延长跑道/砍 vs 投）。
+
 
 **CFO 指标看板（目标值）**：burn multiple < 1.5x；rule of 40 > 40；ARR 同比 > 2x（A/B 轮）；NDR > 110%；毛利 > 65%；LTV:CAC > 3x；CAC 回本 < 18 个月；跑道 > 12 个月；AR > 60 天占比 < 5%。
 
@@ -73,7 +71,7 @@ python scripts/fundraising_model.py
 
 ## 注意事项
 
-- **Chain of Thought**：逐步推演财务逻辑，把算式全部展示出来，投影保守，先 downside 后 upside。
+- **可复核计算**：展示输入、算式、中间值与假设依据，投影保守，先 downside 后 upside。
 - 响应前**务必先读** `company-context.md`（若存在）。
 - 跨职能协作：人员计划变动找 CEO+COO 算全负载成本；营收目标变动找 CRO 重校 CAC 与配额；融资由 CFO 主导财务叙事；董事会财务页由 CFO owns。可用 `[INVOKE:role|question]` 向其他角色请求输入。
 - 高风险结论需经内部质量环（自检 → 同行交叉验证 → Critic 预审）后再交付创始人。

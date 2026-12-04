@@ -19,9 +19,12 @@ Usage:
 """
 
 import argparse
+import importlib.util
+import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from datetime import datetime
 from pathlib import Path
 
@@ -43,13 +46,23 @@ config.yaml
 """
 
 
-def run_cmd(cmd, cwd=None, timeout=None):
-    """Run shell command, return (returncode, stdout, stderr)."""
-    result = subprocess.run(
-        cmd, shell=True, capture_output=True, text=True,
-        cwd=cwd, timeout=timeout
-    )
-    return result.returncode, result.stdout.strip(), result.stderr.strip()
+def run_cmd(cmd, cwd=None, timeout=60):
+    """Run setup's evaluation with the same owned-tree lifecycle as iterations.
+
+    Returns (code, combined_output, ""); timeout is reported as code -1.
+    The sibling module is resolved from this file, never from project imports.
+    Cleanup failure propagates instead of reporting setup/evaluation success.
+    """
+    runner_path = Path(__file__).with_name("run_experiment.py")
+    spec = importlib.util.spec_from_file_location("_autoresearch_lifecycle", runner_path)
+    runner = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(runner)
+    with tempfile.TemporaryDirectory(prefix="autoresearch-setup-") as temporary:
+        log_file = Path(temporary) / "evaluation.log"
+        code, _ = runner.run_evaluation(
+            Path(cwd or ".").resolve(), cmd, timeout / (60 * 2.5), log_file)
+        output = log_file.read_text(encoding="utf-8", errors="replace").strip()
+    return code, output, ""
 
 
 def get_autoresearch_root(scope, project_root=None):
@@ -112,8 +125,9 @@ Equal performance with simpler code IS worth it.
 Removing code that gets same results is the best outcome.
 
 ## Stop When
-You don't stop. The human will interrupt you when they're satisfied.
-If no improvement in 20+ consecutive runs, change strategy drastically.
+Stop at the agreed iteration/time/cost budget, the explicit goal, or user interruption.
+Set concrete limits in this section before the first candidate.
+If no improvement in 20+ consecutive runs, reassess strategy within that budget.
 """
     (experiment_dir / "program.md").write_text(content)
 
@@ -288,6 +302,15 @@ def main():
     if not all([args.domain, args.name, args.target, args.eval_cmd, args.metric]):
         parser.error("Required: --domain, --name, --target, --eval, --metric")
 
+    # Modified by Everything Skills: reject config/path injection before writing.
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", args.name):
+        parser.error("--name must be a lowercase slug")
+    if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.-]*", args.metric):
+        parser.error("--metric must be a simple metric identifier")
+    if args.time_budget <= 0 or any("\n" in v or "\r" in v for v in (args.target, args.eval_cmd)):
+        parser.error("Positive time budget and single-line target/evaluation are required")
+    if args.evaluator and not re.fullmatch(r"[a-z0-9_]+", args.evaluator):
+        parser.error("--evaluator must be a bundled evaluator name")
     root = get_autoresearch_root(args.scope, project_root)
 
     print(f"\n  autoresearch-agent setup")
@@ -309,8 +332,8 @@ def main():
     print("  Git repository found")
 
     # Check target file
-    target_path = project_root / args.target
-    if not target_path.exists():
+    target_path = (project_root / args.target).resolve()
+    if not target_path.is_relative_to(project_root) or not target_path.is_file():
         print(f"  Error: target file not found: {args.target}")
         sys.exit(1)
     print(f"  Target file found: {args.target}")
@@ -351,8 +374,8 @@ def main():
     code, out, err = run_cmd(args.eval_cmd, cwd=str(project_root), timeout=60)
     if code != 0:
         print(f"  Warning: eval command failed (exit {code})")
-        if err:
-            print(f"  stderr: {err[:200]}")
+        if out or err:
+            print(f"  output: {(out or err)[:200]}")
         print("  Fix the eval command before running the experiment loop.")
     else:
         # Check metric is parseable

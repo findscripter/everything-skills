@@ -8,7 +8,7 @@ tags: [api, rest, review, openapi, breaking-change, versioning, linting]
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [OpenAPI/Swagger, python, api_linter.py, breaking_change_detector.py, api_scorecard.py]
+tools: [OpenAPI/Swagger, Read, Write, diff]
 requires: []
 related: [code-reviewer, dependency-auditor]
 combines_with: [api-security-best-practices]
@@ -51,19 +51,21 @@ URL 结构：集合 `/users`、单体 `/users/123`、嵌套 `/users/123/orders`�
 
 版本策略：优先 URL 版本（`/api/v1` `/api/v2`，清晰易路由）；备选 Header / Media Type / Query 版本。
 
-破坏性变更判定（命中即需升版本）：删除响应字段、可选字段改必填、字段类型变更、删除端点、变更 URL 结构、改动错误响应格式。安全变更：新增可选字段、新增响应字段、新增端点、必填改可选、新增枚举值（需优雅处理）。
+兼容性必须区分请求与响应：请求约束收紧通常会拒绝旧调用；响应保证减少通常会破坏消费者。新增响应枚举值或字段也可能破坏严格客户端，须核对真实消费者及版本策略，不能统一标“安全”。
 
 状态码：400 参数错误 / 401 未认证 / 403 无权限 / 404 不存在 / 409 冲突 / 422 语义错误 / 429 限流 / 500 服务端错误。
 
-CI / 预提交接入：
-```yaml
-- name: api-linting
-  run: python scripts/api_linter.py openapi.json
-- name: breaking-change-detection
-  run: python scripts/breaking_change_detector.py openapi-v1.json openapi-v2.json
-- name: api-scorecard
-  run: python scripts/api_scorecard.py openapi.json
-```
+### 本地评审与对账（不分发lint脚本）
+
+输入须是绑定旧/新commit的OpenAPI文档与相关调用方。先识别OpenAPI版本并核对本地/外部 `$ref`；缺失或循环未解决时标未覆盖，不把schema片段当全量契约。
+
+1. 以 `path+method` 为键列端点表；按上方命名、方法、状态码、鉴权、错误模型、分页和文档维度逐端点记录 pass/fail/unknown、JSON Pointer和依据。
+2. 对齐旧新端点，再逐项比较参数位置/required/类型/范围、请求body、响应status/content-type/schema、security与默认值。删除端点、收窄可接受请求、增加必填请求字段、移除承诺的响应字段、改变鉴权都列潜在破坏项；区分请求与响应方向，不能把“必填改可选”“新增枚举值”一律归为兼容。
+3. 找到真实调用者，核对严格枚举解码、额外字段拒绝、状态码分支和默认值依赖。为每项写旧请求/响应、新行为、受影响客户端、迁移或版本策略；没有调用者证据时保持待确认。
+4. 五维评分各列适用控制项，分数=100×通过项/适用项，未知不算通过；按30/20/20/15/15加权并报告覆盖率。等级可用A≥90/B≥80/C≥70/D≥60/F<60，关键破坏项与安全缺口独立阻断，不能被平均分覆盖。
+5. 输出 api-review.md、breaking-changes.csv和scorecard；机械CI门禁须在目标项目选定并锁定兼容的OpenAPI校验器，加入真实客户端正/负例。此人工流程无shell退出码，不能直接贴进CI冒充自动测试。
+
+
 
 ## 示例
 

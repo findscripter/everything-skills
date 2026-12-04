@@ -32,8 +32,8 @@ source_license: MIT
 
 1. 摄取事件：构造 JSON payload（含 event_type、host、user、source_ip、timestamp、raw_payload）。
 2. 分类：将事件归入 14 类事件类型之一，得到默认 SEV、MITRE 技术映射与响应 SLA。
-3. 误报过滤：升级前先跑五类误报过滤器（CI/CD 代理、测试环境标签、定时任务、白名单身份、扫描器活动），确认误报则抑制升级并记录原因留审计。
-4. 定级与重定级：按 SEV 矩阵打分；命中“升级触发器”则自动重定为更高级别（见下表）。
+3. 误报过滤：升级前先跑五类误报过滤器（CI/CD 代理、测试环境标签、定时任务、白名单身份、扫描器活动），确认误报并经负责人复核后再关闭，记录证据和理由留审计。
+4. 定级与重定级：按 SEV 矩阵打分；命中“升级触发器”则提出更高级别并立即交负责人复核（见下表）。
 5. 升级路由：按 SEV 和事件类型确定立即联系人、桥接会议与外部通报。
 6. 取证：按 DFRWS 六阶段、易失优先原则采集证据，全程维护证据链（SHA-256、UTC 时间戳、工具来源、调查人、转移记录）。
 7. 监管通报：通报时钟从“事件声明/发现”起算，不是从调查结束起算；按适用框架的最严时限上报。
@@ -89,22 +89,17 @@ source_license: MIT
 
 ## 指令
 
-退出码契约（用于驱动自动化处置）：`0`=SEV3/SEV4 或干净，标准工单处理；`1`=SEV2，1 小时桥接会议、异步协同；`2`=SEV1，立即 15 分钟战情室、全员响应。
+### 本地分诊记录（不依赖脚本）
 
-```bash
-# 分类一个 JSON 事件
-python3 scripts/incident_triage.py --input event.json --classify --json
+本条不分发自动分诊器。对步骤 1 的事件 payload 用上方事件表、SEV 矩阵和升级条件逐项审阅，写出：
 
-# 分类 + 启用误报过滤
-python3 scripts/incident_triage.py --input event.json --classify --false-positive-check --json
-
-# 桌面演练：强制指定 SEV 级别
-python3 scripts/incident_triage.py --input event.json --severity sev1 --json
-
-# 从 stdin 读事件
-echo '{"event_type": "ransomware", "host": "prod-db-01", "raw_payload": {}}' | \
-  python3 scripts/incident_triage.py --classify --false-positive-check --json
+```json
+{"event_id":"exercise-001","event_type":"credential_compromise","severity":"sev2","evidence":[],"unknowns":[],"false_positive_status":"unverified","escalation_path":"SOC Lead → CISO","decision_by":null,"decided_at":null,"mode":"tabletop"}
 ```
+
+输入至少含 event_type、受影响资产/身份、带时区的 timestamp 和原始证据引用；缺失时记录 unknowns 并由值班人员复核，不默认为低风险。逐项记录 CI/CD、测试环境、定时任务、白名单和扫描活动的证据；标签或名称相似不足以关闭告警。只有与已批准活动、时间、身份及行为均对上的独立证据才能建议误报，由负责人确认。
+
+严重级别选择最严重的已证实条件，同时记录尚未排除的高影响情景与下一次复核时间。事件类型默认值只用于初筛，不能等待第二条信号才开始紧急保护。输出本地处置草案（联系人、时限、取证顺序、待授权动作）；不自动发消息、吊销凭据或隔离主机。本地记录不提供 shell 退出码，接入自动化前必须由团队实现并验证消费契约。
 
 DFRWS 六阶段：Identification → Preservation（写保护/快照/法律保全）→ Collection（按易失性顺序采集）→ Examination（2 小时内）→ Analysis（4 小时内）→ Presentation（结案前出报告）。
 
@@ -114,26 +109,11 @@ DFRWS 六阶段：Identification → Preservation（写保护/快照/法律保�
 
 ## 示例
 
-快速 triage（15 分钟，单告警，升级决策前）：
-
-```bash
-# 1. 带误报过滤分类
-python3 scripts/incident_triage.py --input alert.json \
-  --classify --false-positive-check --json
-# 2. 检查输出中的 severity、escalation_path、false_positive_flag
-# 3. severity=sev1/sev2 → 立即呼叫 SOC Lead
-# 4. false_positive_flag=true → 记录并关闭
-```
-决策：退出码 2 = 立即开 SEV1 战情室；退出码 1 = 30 分钟内 SEV2 桥接会议。
+快速 triage（15 分钟，单告警）：保存 alert.json 的只读副本与 hash → 填本地分诊记录 → 核对误报证据与未知项 → 根据已授权升级流程联系负责人。桌面演练写 `mode: tabletop`，不得触发真实通报或生产动作。
 
 SEV1 全流程时间线：T+0 检测到达 → T+5 分类 → T+10 呼叫 CISO、开战情室、启动监管时钟 → T+15 启动取证（易失优先）+ 并行遏制评估 → T+30 遏制动作人工审批门 → T+45 执行已批准遏制 → T+60 评估遏制效果、PII/PHI 范围通报法务 → T+4h 终版证据包与驻留时间估计 → T+8h 根除与恢复计划 → T+72h 监管通报提交（若触发 GDPR/NIS2）。
 
-桌面演练模拟：
-
-```bash
-echo '{"event_type": "credential_compromise", "user": "admin_user", "source_ip": "203.0.113.5"}' | \
-  python3 scripts/incident_triage.py --classify --false-positive-check --json
-```
+桌面演练：输入 credential_compromise、admin_user、203.0.113.5 时，默认 SEV2；若没有资产/时间/活动证据，则 false_positive_status 保持 unverified。提出补证和联系人草案，不能因地址看似测试地址就自动关闭。
 
 ## 注意事项
 
@@ -142,7 +122,7 @@ echo '{"event_type": "credential_compromise", "user": "admin_user", "source_ip":
 - 升级前先跑误报过滤。把每条告警都升到 SEV1 会损害 SOC 公信力并造成告警疲劳。
 - SEV1 期间每个决策（含不确定下做的决策）都要带时间戳和理由写入证据链；未记录的决策在监管调查中无法辩护。
 - 结案 ≠ 调查完成。事件在根除与恢复完成时关闭；取证报告与监管提交可在运营关闭后继续。
-- 避免单源定级。仅凭单条 SIEM 告警无佐证常导致误分类；声明 SEV1 前至少收集两个独立信号。
+- 避免单源定级。仅凭单条 SIEM 告警无佐证常导致误分类；尽可能收集独立信号；证据不足应标不确定性，不能因此延迟紧急保护或升级。
 - 遏制动作（网络隔离、凭据吊销）的人工审批门不可绕过；自动化变更动作可能造成生产中断、毁证与法律责任。
 - 同源反复误报应在检测层调优消除，而非每次在 triage 反复过滤。
 

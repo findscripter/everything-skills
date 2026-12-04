@@ -44,7 +44,7 @@ source_license_scope: "Fixed comparison scope: K-Dense: individual SKILL metadat
 
 ## 指令
 
-**版本基线**：示例对齐 medchem 2.0.5（PyPI stable, 2024-11）。
+**版本基线**：正文API示例来自medchem 2.0.5历史参考；本次随包适配器实际核对了medchem 2.1.1、datamol 0.12.5。项目应记录并固定实际依赖，不把历史stable标签当当前最新版。
 
 安装：
 
@@ -193,12 +193,14 @@ group = mc.groups.ChemicalGroup(groups=["common_warhead_covalent_inhibitors"])
 warhead_mols = [m for m in mol_list if group.has_match(m)]
 ```
 
-**批量脚本（源仓库 scripts/filter_molecules.py，支持 CSV/TSV/SDF/SMILES）**
+**随包批量脚本（本仓独立实现；支持CSV/TSV/SDF/TXT，每行一个SMILES）**
 
 ```bash
 uv run python scripts/filter_molecules.py input.csv \
-  --rules rule_of_five,rule_of_cns --pains --nibr --output filtered.csv
+  --rules rule_of_five,rule_of_cns --pains --nibr --n-jobs 1 --output filtered.csv
 ```
+
+脚本路径相对本技能目录，执行时用绝对路径。输入CSV/TSV需 `smiles` 列（可用 `--smiles-column`）；输出保留全部记录与 `triage_row/triage_status/triage_pass/triage_details`，无效分子标invalid_smiles而不静默丢弃。过滤选项先清理空白/逗号，至少有一个有效选择才执行；只有全部已选过滤通过时triage_pass为true；输出文件必须不存在。支持 `--query`、`--complexity 90|95|99`；Lilly等原生可选工具只在上方API流程中使用，不是该CLI已实现的开关。依赖由用户环境提供，不自动安装或访问网络。来源、独立实现范围与许可见[RESOURCES.md](RESOURCES.md)。
 
 ## 注意事项
 
@@ -213,7 +215,7 @@ uv run python scripts/filter_molecules.py input.csv \
 
 - 官方文档：https://medchem-docs.datamol.io/
 - GitHub：https://github.com/datamol-io/medchem ｜ PyPI：medchem 2.0.5
-- 源仓库参考文件：`references/api_guide.md`（逐模块 API 与返回类型）、`references/rules_catalog.md`（规则/警示/复杂度度量清单与选型指引）
+- 固定上游延伸资料（未作为本地必需资源）：[api_guide.md](https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/medchem/references/api_guide.md)、[rules_catalog.md](https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/medchem/references/rules_catalog.md)。
 
 ---
 

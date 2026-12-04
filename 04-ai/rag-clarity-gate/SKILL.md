@@ -33,6 +33,12 @@ source_license: MIT
 - 不做文档类型分类、不重构文档、不加深链/引用、不评判文笔。
 - 小语料能整体塞进上下文、无需建知识库时，不必走门禁。
 
+## 随包资源与门禁边界
+
+两项本仓独立编写的 Python 3 标准库 helper 已随包，算法与许可见 [RESOURCES.md](RESOURCES.md)。相对路径以本技能目录为根；在目标项目执行时用 helper 与输入文件的绝对路径。它们只生成 claim ID 和校验文档hash，不是完整CGD schema/语义/事实验证器，也不会计算 `rag-ingestable`。
+
+本地 hash profile 与未知上游实现不声明兼容。接入既有知识库前，先确认消费方采用同一 profile 并保存旧ID/摘要迁移映射；不能静默改写已有引用。完整CGD验证器属于目标入库管道的外部前提，未提供或未跑通时输出人工复核稿，保持 `rag-ingestable: false`，报告“尚未完成机器入库验收”，不得以hash通过宣布入库安全。
+
 ## 步骤 / 指令
 
 按「9 点语义审查 → 状态字段落盘 → 两轮 HITL → 产出 CGD」推进。9 点决定「有哪些问题」，结构字段（C7-C10 规则）保证状态自洽（如发现冲突即标 `clarity-status: UNCLEAR`，未解决不得声明 `REVIEWED`）。
@@ -68,30 +74,31 @@ source_license: MIT
 **附带脚本（确定性计算）：**
 ```bash
 # 稳定哈希式 claim ID
-python scripts/claim_id.py "Base price is $99/mo" "api-pricing/1"   # → claim-75fb137a
+python scripts/claim_id.py 'Base price is $99/mo' 'api-pricing/1'  # 12位十六进制本地ID
 python scripts/claim_id.py --test
-# 文档 SHA-256（按 FORMAT_SPEC §2.2-2.4 规范化：剥 frontmatter 的 document-sha256 行、去尾空白、3+ 换行折叠为 2、NFC、CRLF→LF）
+# 文档 SHA-256（按 RESOURCES.md 的 everything-skills-cgd-sha256-v1 规范化）
 python scripts/document_hash.py my-doc.cgd.md
 python scripts/document_hash.py --verify my-doc.cgd.md
 ```
-Claim ID 推荐哈希式 `claim-[a-f0-9]{8,}`（1000 条碰撞率 ~0.012%，超 1000 用 12+ 位）。
+本地 Claim ID 使用12位十六进制；导入前检查同ID是否对应相同 text/location，有碰撞立即停止并扩展方案，不把短hash当全局唯一证明。
 
 ## 示例
 
-通过审查后产出的 CGD（`.cgd.md`，YAML + 正文 + 结束标记）：
+人工复核后的CGD模板（`.cgd.md`，YAML + 正文 + 结束标记；示例身份/日期仅占位，不构成真实确认；替换ID/hash后仍需外部门禁验收）：
 ```yaml
 ---
 clarity-gate-version: 2.1
+hash-profile: everything-skills-cgd-sha256-v1
 processed-date: 2026-01-12
 processed-by: Claude + Human Review
 clarity-status: CLEAR          # CLEAR | UNCLEAR
 hitl-status: REVIEWED          # PENDING | REVIEWED | REVIEWED_WITH_EXCEPTIONS
 hitl-pending-count: 0
 points-passed: 1-9
-rag-ingestable: true           # 校验器计算，勿手填
-document-sha256: 7d865e959b2466918c9863afca942d0fb89d7c9ac0c99bafc3749504ded97730
+rag-ingestable: false          # 外部完整门禁尚未运行，不因hash通过置true
+document-sha256: REPLACE_WITH_CALCULATED_HASH
 hitl-claims:
-  - id: claim-75fb137a
+  - id: REPLACE_WITH_CALCULATED_CLAIM_ID
     text: "Revenue projection is $50M"
     value: "$50M"
     source: "Q3 planning doc, page 12"
@@ -143,7 +150,7 @@ Clarity Gate: CLEAR | REVIEWED
 - `confirmed-by`/`confirmed-date` 要么都填要么都空，半填即 W-HC01；来源勿写 "research"/"TBD" 等模糊词（W-HC02）。
 - 要在正文里书写 `*(estimated)*` 这类标记本身又不想被解析，用反引号包裹：`` `*(estimated)*` ``。
 - SOT（Source of Truth）= 带 `tier:` 块的 CGD，须含 `## Verified Claims` 表（列序 Claim/Value/Source/Verified，违反触发 E-TB01~E-TB07，如缺节、无数据行、列缺失/错序、空单元格、日期格式错、Verified 日期超 24h 落在未来）；表不得置于排除块内；用 `[STABLE]`/`[CHECK]`/`[VOLATILE]`/`[SNAPSHOT]` 标注时效。
-- 哈希跨平台确定性：BOM/CRLF/CR 归一、边界检测防止对 CGD 结构外内容算哈希。
+- 哈希跨平台确定性与边界检查见 RESOURCES.md；这些检查不覆盖上文E/W规则，完整规则由已确认兼容的外部验证器验收。保存最终确认状态后重算hash，再运行 --verify；规范化结果发生变化的正文或状态修改会使旧摘要失效；BOM/换行/NFC/尾空白等按profile归一的等价变化不会改变摘要。
 
 ## 互见
 

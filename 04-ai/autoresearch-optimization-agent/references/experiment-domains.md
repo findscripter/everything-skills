@@ -1,11 +1,13 @@
 # Experiment Domains Guide
 
+Modified by Everything Skills: these are configuration templates, not ready-to-run evaluations. Setup executes --eval immediately. Review and configure the evaluator and project inputs before invoking setup; an LLM command can send the target content to a provider and incur charges. Use an already configured project evaluator path when a copied template still needs editing. Never treat a CLI subscription as unlimited or free. Create the dedicated branch using the user's required prefix and pass --skip-branch.
+
 ## Domain: Engineering
 
 ### Code Speed Optimization
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain engineering \
   --name api-speed \
   --target src/api/search.py \
@@ -22,7 +24,7 @@ python scripts/setup_experiment.py \
 ### Bundle Size Reduction
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain engineering \
   --name bundle-size \
   --target webpack.config.js \
@@ -37,7 +39,7 @@ Edit `evaluate.py` to set `TARGET_FILE = "dist/main.js"` and add `BUILD_CMD = "n
 ### Test Pass Rate
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain engineering \
   --name fix-flaky-tests \
   --target src/utils/parser.py \
@@ -50,7 +52,7 @@ python scripts/setup_experiment.py \
 ### Docker Build Speed
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain engineering \
   --name docker-build \
   --target Dockerfile \
@@ -63,7 +65,7 @@ python scripts/setup_experiment.py \
 ### Memory Optimization
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain engineering \
   --name memory-usage \
   --target src/processor.py \
@@ -78,7 +80,7 @@ python scripts/setup_experiment.py \
 Requires NVIDIA GPU. See [autoresearch](https://github.com/karpathy/autoresearch).
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain engineering \
   --name ml-training \
   --target train.py \
@@ -95,7 +97,7 @@ python scripts/setup_experiment.py \
 ### Medium Article Headlines
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain marketing \
   --name medium-ctr \
   --target content/titles.md \
@@ -108,13 +110,13 @@ python scripts/setup_experiment.py \
 Edit `evaluate.py`: set `TARGET_FILE = "content/titles.md"` and `CLI_TOOL = "claude"`.
 
 **What the agent optimizes:** Title phrasing, curiosity gaps, specificity, emotional triggers.
-**Cost:** Uses your CLI subscription (Claude Max = unlimited).
+**Cost:** Requires separately authorized CLI/provider access and a fixed cost/call budget; quota and billing depend on the actual plan.
 **Speed:** ~2 min/experiment, ~30/hour.
 
 ### Social Media Copy
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain marketing \
   --name twitter-engagement \
   --target social/tweets.md \
@@ -129,7 +131,7 @@ Edit `evaluate.py`: set `PLATFORM = "twitter"` (or linkedin, instagram).
 ### Email Subject Lines
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain marketing \
   --name email-open-rate \
   --target emails/subjects.md \
@@ -144,7 +146,7 @@ Edit `evaluate.py`: set `PLATFORM = "email"`.
 ### Ad Copy
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain marketing \
   --name ad-copy-q2 \
   --target ads/google-search.md \
@@ -163,7 +165,7 @@ Edit `evaluate.py`: set `PLATFORM = "ad"`.
 ### Article Structure & Readability
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain content \
   --name article-structure \
   --target drafts/my-article.md \
@@ -176,7 +178,7 @@ python scripts/setup_experiment.py \
 ### SEO Descriptions
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain content \
   --name seo-meta \
   --target seo/descriptions.md \
@@ -193,7 +195,7 @@ python scripts/setup_experiment.py \
 ### System Prompt Optimization
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain prompts \
   --name support-bot \
   --target prompts/support-system.md \
@@ -221,7 +223,7 @@ Requires `tests/cases.json` with test inputs and expected outputs:
 ### Agent Skill Optimization
 
 ```bash
-python scripts/setup_experiment.py \
+python scripts/setup_experiment.py --skip-branch \
   --domain prompts \
   --name skill-improvement \
   --target SKILL.md \

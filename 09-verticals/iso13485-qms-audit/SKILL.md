@@ -16,6 +16,11 @@ license: MIT
 source: alirezarezvani/claude-skills
 source_license: MIT
 ---
+
+## 随包资源与运行前提
+
+缺失的脚本及本条明确引用的资源已按固定快照恢复，来源与许可见 [RESOURCES.md](RESOURCES.md)。Python 3.10+；脚本相对本技能目录，项目输入与输出须使用明确路径。先用 `--help` 核对参数；演示输出不能作为真实业务结果。
+
 医疗器械质量管理体系（QMS）的 ISO 13485:2016 内部审核方法论：覆盖基于风险的审核排程、按条款取证执行、不符合项分级与 CAPA 闭环、认证/法规外审准备。
 
 ## 何时使用

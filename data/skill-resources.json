@@ -180,45 +180,45 @@
       "skill_path": "02-engineering/webapp-testing",
       "resolution": "bundle",
       "source": {
-        "repository": "anthropics/skills",
-        "commit": "da20c92503b2e8ff1cf28ca81a0df4673debdbf7",
-        "path": "skills/webapp-testing",
-        "url": "https://github.com/anthropics/skills/blob/da20c92503b2e8ff1cf28ca81a0df4673debdbf7/skills/webapp-testing/SKILL.md",
-        "role": "resource-restoration-snapshot"
+        "repository": "findscripter/everything-skills",
+        "commit": "7bf7b57e187c29c0595365cdb72da516ca7003f9",
+        "path": "02-engineering/webapp-testing",
+        "url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/02-engineering/webapp-testing/SKILL.md",
+        "role": "repository-native-repair-snapshot"
       },
       "resources": [
         {
           "path": "02-engineering/webapp-testing/examples/console_logging.py",
           "sha256": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da",
-          "source_url": "https://github.com/anthropics/skills/blob/da20c92503b2e8ff1cf28ca81a0df4673debdbf7/skills/webapp-testing/examples/console_logging.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/02-engineering/webapp-testing/examples/console_logging.py",
           "license": "Apache-2.0",
           "license_path": "02-engineering/webapp-testing/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "02-engineering/webapp-testing/examples/element_discovery.py",
           "sha256": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0",
-          "source_url": "https://github.com/anthropics/skills/blob/da20c92503b2e8ff1cf28ca81a0df4673debdbf7/skills/webapp-testing/examples/element_discovery.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/02-engineering/webapp-testing/examples/element_discovery.py",
           "license": "Apache-2.0",
           "license_path": "02-engineering/webapp-testing/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "02-engineering/webapp-testing/examples/static_html_automation.py",
           "sha256": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064",
-          "source_url": "https://github.com/anthropics/skills/blob/da20c92503b2e8ff1cf28ca81a0df4673debdbf7/skills/webapp-testing/examples/static_html_automation.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/02-engineering/webapp-testing/examples/static_html_automation.py",
           "license": "Apache-2.0",
           "license_path": "02-engineering/webapp-testing/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "02-engineering/webapp-testing/scripts/with_server.py",
-          "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
-          "source_url": "https://github.com/anthropics/skills/blob/da20c92503b2e8ff1cf28ca81a0df4673debdbf7/skills/webapp-testing/scripts/with_server.py",
+          "sha256": "eddb2a94676fd938ad6297ffa8ef13bbce10305a922f712f54ef46313ba70a60",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/02-engineering/webapp-testing/scripts/with_server.py",
           "license": "Apache-2.0",
           "license_path": "02-engineering/webapp-testing/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "02-engineering/webapp-testing/UPSTREAM-LICENSE.txt",
           "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-          "source_url": "https://github.com/anthropics/skills/blob/da20c92503b2e8ff1cf28ca81a0df4673debdbf7/skills/webapp-testing/LICENSE.txt",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/02-engineering/webapp-testing/UPSTREAM-LICENSE.txt",
           "license": "Apache-2.0",
           "license_path": "02-engineering/webapp-testing/UPSTREAM-LICENSE.txt"
         }
@@ -228,8 +228,9 @@
         "Playwright Python package and browser installed in the user environment; versions recorded at execution time"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "Original upstream snapshot: anthropics/skills@da20c92503b2e8ff1cf28ca81a0df4673debdbf7 / skills/webapp-testing. Attribution and original license retained. Current source snapshot includes repository fixes.",
+        "Windows Job启动握手/POSIX进程组修复进程树、PIPE阻塞、预占端口、早退；真实Windows短进程验证通过。",
+        "Source snapshot is the integrated local-resource commit that must be published before release; it is not the historical adaptation origin."
       ],
       "audit_references": [
         {
@@ -296,8 +297,9 @@
         "Python 3 (standard library)"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "脚本原字节保留；正文明确它只产JSON，需另接实际编排运行时。",
+        "已实测五模式和非法模式；没有启动真实智能体，未证明外部框架恢复/权限行为。",
+        "Fixed resource snapshot does not establish original adaptation revision."
       ],
       "audit_references": [
         {
@@ -334,10 +336,11 @@
       "resources": [
         {
           "path": "04-ai/autoresearch-optimization-agent/references/experiment-domains.md",
-          "sha256": "9657e432e40c4672bb4d5b68212908e29a9ec54646683629d286bfa26ab2de9b",
+          "sha256": "e73c3fbdb9ac2ac4d0d8fcd519d08886e2f63aae07eb7b87ae38b49182c87f01",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/autoresearch-agent/skills/autoresearch-agent/references/experiment-domains.md",
           "license": "MIT",
-          "license_path": "04-ai/autoresearch-optimization-agent/UPSTREAM-LICENSE.txt"
+          "license_path": "04-ai/autoresearch-optimization-agent/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "9657e432e40c4672bb4d5b68212908e29a9ec54646683629d286bfa26ab2de9b"
         },
         {
           "path": "04-ai/autoresearch-optimization-agent/references/program-template.md",
@@ -355,17 +358,19 @@
         },
         {
           "path": "04-ai/autoresearch-optimization-agent/scripts/run_experiment.py",
-          "sha256": "edfa79750c820ed742f3cb696952b9be415cd1fec305b11283b8da46414ee215",
+          "sha256": "3c7d654c1a6761c4ee10ef7cce9923b6fe19694855891aa9d30098114792ef16",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/autoresearch-agent/skills/autoresearch-agent/scripts/run_experiment.py",
           "license": "MIT",
-          "license_path": "04-ai/autoresearch-optimization-agent/UPSTREAM-LICENSE.txt"
+          "license_path": "04-ai/autoresearch-optimization-agent/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "edfa79750c820ed742f3cb696952b9be415cd1fec305b11283b8da46414ee215"
         },
         {
           "path": "04-ai/autoresearch-optimization-agent/scripts/setup_experiment.py",
-          "sha256": "c60ff39f4597368db4d7dfd1c14af11c3c1fa58e2e284ac15685e9800ea4adaf",
+          "sha256": "89d7984ebd7d1835567187bd517fd40143d3af9b240f09a7950c9c9fb61f842b",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/autoresearch-agent/skills/autoresearch-agent/scripts/setup_experiment.py",
           "license": "MIT",
-          "license_path": "04-ai/autoresearch-optimization-agent/UPSTREAM-LICENSE.txt"
+          "license_path": "04-ai/autoresearch-optimization-agent/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "c60ff39f4597368db4d7dfd1c14af11c3c1fa58e2e284ac15685e9800ea4adaf"
         },
         {
           "path": "04-ai/autoresearch-optimization-agent/UPSTREAM-LICENSE.txt",
@@ -437,9 +442,11 @@
         "The fixed evaluator command and its dependencies must already exist; LLM evaluators require a separately authorized Claude/Codex/Gemini CLI session"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation.",
-        "Upstream evaluators live outside the source skill directory; copied into the location resolved by setup_experiment.py."
+        "setup阻止路径/配置注入并生成预算停止要求；runner首轮失败不reset，后续仅回退干净target-only候选，拒绝无关提交与评估器改动。",
+        "已实测真实临时Git基线失败保留、改进保留、变差回退和无关提交拒绝；setup/log/evaluator额外入口另记录；未调用LLM或真实项目评估。",
+        "Fixed resource snapshot does not establish original adaptation revision.",
+        "交叉复核修复：Windows gated launcher先纳入Job Object，超时/正常退出均终止全Job并等待零活动进程；清理失败不回退。POSIX进程组分支未在Windows主机执行。",
+        "二次交叉复核修复：setup的run_cmd也复用固定兄弟run_evaluation，正常成功/超时均收尾自有Job/进程组，再返回合并日志；不从用户项目解析模块。"
       ],
       "audit_references": [
         {
@@ -1104,7 +1111,7 @@
         },
         {
           "path": "05-business/deal-desk-reviewer/scripts/deal_scorer.py",
-          "sha256": "e9271af74dde1fe45622787cab00a36ad80eb4a5185d20accafec1fbbd6555ba",
+          "sha256": "e8230c424a7ab15c4481aba622d9b8ad336cd2a17a9848c57470b5530c66de18",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/deal-desk/scripts/deal_scorer.py",
           "license": "MIT",
           "license_path": "05-business/deal-desk-reviewer/UPSTREAM-LICENSE.txt"
@@ -1136,7 +1143,8 @@
       ],
       "notes": [
         "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation.",
+        "2026-12-04 local behavior fix: 3工具及模板已随包；真实修复折后毛利公式，更新样例68.7并澄清关键项路由、默认审批链为角色而非真人、policy_thresholds仅路由器读取。"
       ],
       "audit_references": [
         {
@@ -1188,76 +1196,78 @@
       "skill_path": "05-business/partnerships-strategy-architect",
       "resolution": "bundle",
       "source": {
-        "repository": "alirezarezvani/claude-skills",
-        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
-        "path": "commercial/skills/partnerships-architect",
-        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/SKILL.md",
-        "role": "resource-restoration-snapshot"
+        "repository": "findscripter/everything-skills",
+        "commit": "7bf7b57e187c29c0595365cdb72da516ca7003f9",
+        "path": "05-business/partnerships-strategy-architect",
+        "url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/SKILL.md",
+        "role": "repository-native-repair-snapshot"
       },
       "resources": [
         {
           "path": "05-business/partnerships-strategy-architect/assets/partnership_intake_template.md",
           "sha256": "4f6372c5800e3683b46d915b018b5071bd03673290630d2ba0bf03ece8a99b81",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/assets/partnership_intake_template.md",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/assets/partnership_intake_template.md",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "05-business/partnerships-strategy-architect/references/channel_partner_canon.md",
           "sha256": "77ee29bd98a8613125abb6930899bd2c66f6455481eaca946a93191b40d7f0a3",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/references/channel_partner_canon.md",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/references/channel_partner_canon.md",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "05-business/partnerships-strategy-architect/references/joint_gtm_canon.md",
           "sha256": "681ff7b579b83048b1ba43e34bc0fbcfb52854d3d3ea4e99612db4291faf51e9",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/references/joint_gtm_canon.md",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/references/joint_gtm_canon.md",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "05-business/partnerships-strategy-architect/references/partnership_anti_patterns.md",
           "sha256": "0e34072089ab65612f78fb6c1a893c872b1913c03bf07c85a9c14b72044c0cf5",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/references/partnership_anti_patterns.md",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/references/partnership_anti_patterns.md",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "05-business/partnerships-strategy-architect/scripts/joint_gtm_planner.py",
-          "sha256": "13fe4b8ef3ec47fc8635c3bd67dcb8a742b1c886d7809f271d0cb307ce4ecd6b",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/scripts/joint_gtm_planner.py",
+          "sha256": "5cf24513ddb4c3ca883c57b86d1f858c8528eb4f725bdee7c298f3e749bb3e02",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/scripts/joint_gtm_planner.py",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "05-business/partnerships-strategy-architect/scripts/partner_tier_classifier.py",
           "sha256": "e57354fa73393ffef700a01697ff162538055a27b038f8a33a5202698f18a891",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/scripts/partner_tier_classifier.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/scripts/partner_tier_classifier.py",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "05-business/partnerships-strategy-architect/scripts/revshare_modeler.py",
-          "sha256": "dbf84d214af4735d2c85aeb599c3b2cfa39a51d495e73d5202612b6f34a45252",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/commercial/skills/partnerships-architect/scripts/revshare_modeler.py",
+          "sha256": "49aa1127d2cd1c2f2d83ea9c0faa5fbd40a52147d0ccc2461c051ce2fd233939",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/scripts/revshare_modeler.py",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt",
           "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
-          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt",
           "license": "MIT",
           "license_path": "05-business/partnerships-strategy-architect/UPSTREAM-LICENSE.txt"
         }
       ],
       "dependencies": [
-        "Python 3 (standard library)"
+        "Python3.10+ standard library",
+        "Responsible-owner financial/contract input review"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "Original upstream snapshot: alirezarezvani/claude-skills@56d41613d1ca1e2b0614a19c3816ec97a6159ec2 / commercial/skills/partnerships-architect. Attribution and original license retained. Current source snapshot includes repository fixes.",
+        "3个随包工具入口核对，GTM和分润非法输入exit0经真实RED/GREEN修为exit1；补sample与财务启发式边界。",
+        "Source snapshot is the integrated local-resource commit that must be published before release; it is not the historical adaptation origin."
       ],
       "audit_references": [
         {
@@ -1429,7 +1439,7 @@
         },
         {
           "path": "05-business/schema-markup-builder/scripts/schema_validator.py",
-          "sha256": "3208581ba89078f927a0cab880d9094ae38c94726201e4ed6ada4b4c9a90009c",
+          "sha256": "6ecb1b378263e4710fb59fa57579e5da9af9230b010bd8adb17909e807249c5b",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/schema-markup/scripts/schema_validator.py",
           "license": "MIT",
           "license_path": "05-business/schema-markup-builder/UPSTREAM-LICENSE.txt"
@@ -1447,7 +1457,9 @@
       ],
       "notes": [
         "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation.",
+        "2026-12-04 local behavior fix: 既有资源存在；修复JSON-LD顶层数组被跳过及非法@graph结构崩溃；区分本地规则评分与Google资格，修正FAQ/Article过度断言。",
+        "交叉复核修复：畸形@type、FAQ null/answer null、Breadcrumb缺position及Article image.url非字符串均产生invalid_structure和JSON摘要，不再抛出未捕获异常。"
       ],
       "audit_references": [
         {
@@ -1883,17 +1895,19 @@
         },
         {
           "path": "08-security/env-secrets-hygiene/references/validation-detection-rotation.md",
-          "sha256": "5f71dff7ae1b479b49a1335dc1999e45484c05672c35b47af75b258296132b6a",
+          "sha256": "0cdbbeb9bf64b546f929c588090ec9c7673c7adc86c9803e5bd16266be6955f1",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/env-secrets-manager/references/validation-detection-rotation.md",
           "license": "MIT",
-          "license_path": "08-security/env-secrets-hygiene/UPSTREAM-LICENSE.txt"
+          "license_path": "08-security/env-secrets-hygiene/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "5f71dff7ae1b479b49a1335dc1999e45484c05672c35b47af75b258296132b6a"
         },
         {
           "path": "08-security/env-secrets-hygiene/scripts/env_auditor.py",
-          "sha256": "679d1435a809e9c9572e97d310daef1e4cd8aeeea19278c348ca71ec01a27802",
+          "sha256": "40d8884c5b7790783ff35157ab3073fbeac4adcce6d18668ec893cb77fdcda5a",
           "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/env-secrets-manager/scripts/env_auditor.py",
           "license": "MIT",
-          "license_path": "08-security/env-secrets-hygiene/UPSTREAM-LICENSE.txt"
+          "license_path": "08-security/env-secrets-hygiene/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "679d1435a809e9c9572e97d310daef1e4cd8aeeea19278c348ca71ec01a27802"
         },
         {
           "path": "08-security/env-secrets-hygiene/UPSTREAM-LICENSE.txt",
@@ -1907,8 +1921,9 @@
         "Python 3 (standard library)"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "扫描器整行脱敏、排除文件符号链接、有发现退出1；参考流程移除明文日志/公共秘密搜索/笼统force-push。",
+        "已实测合成token发现、输出不含原值与干净负例；未读取真实秘密或执行轮换/历史重写。扫描模式和跳过文件存在覆盖限制。",
+        "Fixed resource snapshot does not establish original adaptation revision."
       ],
       "audit_references": [
         {
@@ -2022,10 +2037,11 @@
       "resources": [
         {
           "path": "09-verticals/bulk-rnaseq-orchestrator/references/counts-and-handoff.md",
-          "sha256": "957241bffd1ec772697c47dda3d3a4474abbbd9d6f0d8ed9d0c854b708158e77",
+          "sha256": "e0b8d04978ec24e325f353a10ff4de472bcaa47d5c9ff9b66943165cffc571bb",
           "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/bulk-rnaseq/references/counts-and-handoff.md",
           "license": "MIT",
-          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt"
+          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "957241bffd1ec772697c47dda3d3a4474abbbd9d6f0d8ed9d0c854b708158e77"
         },
         {
           "path": "09-verticals/bulk-rnaseq-orchestrator/references/design-and-qc.md",
@@ -2036,24 +2052,27 @@
         },
         {
           "path": "09-verticals/bulk-rnaseq-orchestrator/references/upstream-manual.md",
-          "sha256": "d467f8a45e6464f5e0b4292fa14f3602cc01556771e2ce4f6eb695d329173a87",
+          "sha256": "b263488271a74cf683470ee85f0839fd8d7dee07a16bb56ac4304c4e1850097c",
           "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/bulk-rnaseq/references/upstream-manual.md",
           "license": "MIT",
-          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt"
+          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "d467f8a45e6464f5e0b4292fa14f3602cc01556771e2ce4f6eb695d329173a87"
         },
         {
           "path": "09-verticals/bulk-rnaseq-orchestrator/references/upstream-nfcore.md",
-          "sha256": "47ff74b1a2afeeaade186dbea15a46fc4b66d80660b8e954bb9363514f2bdbac",
+          "sha256": "97e7ed810710abaebee0d098a704556b914f18eeefa27f25b7d3e2483f6944c7",
           "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/bulk-rnaseq/references/upstream-nfcore.md",
           "license": "MIT",
-          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt"
+          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "47ff74b1a2afeeaade186dbea15a46fc4b66d80660b8e954bb9363514f2bdbac"
         },
         {
           "path": "09-verticals/bulk-rnaseq-orchestrator/scripts/build_counts_matrix.py",
-          "sha256": "17e7de8ad99847fc6b87441e446f302679cadc138d31252dffabf9e43cd65553",
+          "sha256": "88922a1d0e3a5e903845cdfdc60458c6568200c511928323e8bf4bed0254aa6a",
           "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/bulk-rnaseq/scripts/build_counts_matrix.py",
           "license": "MIT",
-          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt"
+          "license_path": "09-verticals/bulk-rnaseq-orchestrator/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "17e7de8ad99847fc6b87441e446f302679cadc138d31252dffabf9e43cd65553"
         },
         {
           "path": "09-verticals/bulk-rnaseq-orchestrator/scripts/validate_samplesheet.py",
@@ -2076,8 +2095,10 @@
         "pytximport only for the tximport branch; nf-core / Nextflow / Salmon / STAR remain explicit environment dependencies"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "计数桥拒绝小数截断、负值、重复标识与不一致STAR基因集；不覆盖输出。",
+        "已实测featureCounts有效计数、全零行移除与小数拒绝；Salmon/Nextflow/真实FASTQ、参考和DE设计未验收。",
+        "Fixed resource snapshot does not establish original adaptation revision.",
+        "交叉复核修复：先读取原始featureCounts表头，拒绝重复列，防止pandas自动后缀改名掩盖样本身份冲突。"
       ],
       "audit_references": [
         {
@@ -2206,119 +2227,121 @@
       "skill_path": "09-verticals/market-breadth-analyzer",
       "resolution": "bundle",
       "source": {
-        "repository": "tradermonty/claude-trading-skills",
-        "commit": "c5d3e5d6d10276bf149db8108a253de22e141252",
-        "path": "skills/market-breadth-analyzer",
-        "url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/SKILL.md",
-        "role": "resource-restoration-snapshot"
+        "repository": "findscripter/everything-skills",
+        "commit": "7bf7b57e187c29c0595365cdb72da516ca7003f9",
+        "path": "09-verticals/market-breadth-analyzer",
+        "url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/SKILL.md",
+        "role": "repository-native-repair-snapshot"
       },
       "resources": [
         {
           "path": "09-verticals/market-breadth-analyzer/references/breadth_analysis_methodology.md",
           "sha256": "992b7af208b6fe30dee6b00ee5a934014ab273c37b6ad6dfe4405e579693d49c",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/references/breadth_analysis_methodology.md",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/references/breadth_analysis_methodology.md",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/calculators/__init__.py",
           "sha256": "df009f89a78a47d507b31f11629be439bd083dc6f3d01c7b2dd025d862207437",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/calculators/__init__.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/calculators/__init__.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/calculators/bearish_signal_calculator.py",
           "sha256": "284b224793c173f107d41b5137957f5d2fe7a130845d9b8465f9a8081f1412fe",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/calculators/bearish_signal_calculator.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/calculators/bearish_signal_calculator.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/calculators/cycle_calculator.py",
           "sha256": "ba533a7bedc14183098ba322ecab609d2b8d4f6ee87ea41c512af7a1761e0c59",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/calculators/cycle_calculator.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/calculators/cycle_calculator.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/calculators/divergence_calculator.py",
           "sha256": "db9efba56f0b8d9ae17445cac2496678759a44d2e69bbf999875888b2f3ac0a5",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/calculators/divergence_calculator.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/calculators/divergence_calculator.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/calculators/historical_context_calculator.py",
           "sha256": "cb40031214236595e346a988014fcd37ef5d80932700bb5036c1b415f2a6d6b3",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/calculators/historical_context_calculator.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/calculators/historical_context_calculator.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/calculators/ma_crossover_calculator.py",
           "sha256": "7b1972fec6741265da72d702d9b36ee2ca24a2e223476e37369c5a015e67982e",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/calculators/ma_crossover_calculator.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/calculators/ma_crossover_calculator.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/calculators/trend_level_calculator.py",
           "sha256": "4d333e1314a6d9962858bde0d57909afc5928a6c8962f0d2976fc1450715d05d",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/calculators/trend_level_calculator.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/calculators/trend_level_calculator.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/csv_client.py",
-          "sha256": "e6383c5ba7c8ee4db85a99c536e99378ff402a06b2eae46b80dc6cb8c2d67459",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/csv_client.py",
+          "sha256": "288326cc7de1e72e28433ae66d35d7a2453ee10707e0b5c2d5e5a004b982fb26",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/csv_client.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/history_tracker.py",
           "sha256": "928a13804c7532463dca610ca65dab7d6666c6504993cc397434d68b36ca55bd",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/history_tracker.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/history_tracker.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/market_breadth_analyzer.py",
-          "sha256": "9fa2cda35bf3a64cec9ba6809c39c2f1479d20028728be2e942e3499582dfab6",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/market_breadth_analyzer.py",
+          "sha256": "8dc1acbc20b95f6d0ca8b1eb013f3ad402da6527961ef8d32853905f18008e91",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/market_breadth_analyzer.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/report_generator.py",
           "sha256": "a6d7adda4cdb7bd3703c27ed9f146cf9c943cea7c182d11020e489ea40b4803e",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/report_generator.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/report_generator.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/scripts/scorer.py",
           "sha256": "aa59b22b3879bab60c8accb3d9e76e0408eaddb4e73049ec3e771b760bcc28f0",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/market-breadth-analyzer/scripts/scorer.py",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/scripts/scorer.py",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         },
         {
           "path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt",
           "sha256": "87c93cde8c3a000c19b0c790cd4f7a4e4cb8da5bc6b11e0939bf6df99e245d15",
-          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/LICENSE",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt",
           "license": "MIT",
           "license_path": "09-verticals/market-breadth-analyzer/UPSTREAM-LICENSE.txt"
         }
       ],
       "dependencies": [
-        "Python 3",
-        "requests; read-only remote market CSV retrieval requires network access"
+        "Python3.9+",
+        "requests",
+        "Authorized read-only CSV sources; preexisting output directory"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "Original upstream snapshot: tradermonty/claude-trading-skills@c5d3e5d6d10276bf149db8108a253de22e141252 / skills/market-breadth-analyzer. Attribution and original license retained. Current source snapshot includes repository fixes.",
+        "真实loopback全流程修复空CSV IndexError与freshness错误源HEAD；明确Python3.9+/requests和输出覆盖。",
+        "Source snapshot is the integrated local-resource commit that must be published before release; it is not the historical adaptation origin."
       ],
       "audit_references": [
         {
@@ -2350,10 +2373,11 @@
         },
         {
           "path": "09-verticals/trade-position-sizer/scripts/position_sizer.py",
-          "sha256": "3519b6f2c841da6a974395b730177153bf41a1b3bdf2b0c1b2422ec6992a2de9",
+          "sha256": "5589d66dee6b138843baaaee3e54235cfb9551f556b9c472107f16e50a13e061",
           "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/position-sizer/scripts/position_sizer.py",
           "license": "MIT",
-          "license_path": "09-verticals/trade-position-sizer/UPSTREAM-LICENSE.txt"
+          "license_path": "09-verticals/trade-position-sizer/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "3519b6f2c841da6a974395b730177153bf41a1b3bdf2b0c1b2422ec6992a2de9"
         },
         {
           "path": "09-verticals/trade-position-sizer/UPSTREAM-LICENSE.txt",
@@ -2367,8 +2391,9 @@
         "Python 3 (standard library)"
       ],
       "notes": [
-        "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
-        "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation."
+        "拒绝stop+ATR冲突、非有限值、无效ATR倍数/止损和组合百分比；零止损分支一致。",
+        "已实测51股集中度约束、331.50风险与冲突参数拒绝；不取行情、不交易。",
+        "Fixed resource snapshot does not establish original adaptation revision."
       ],
       "audit_references": [
         {
@@ -2724,6 +2749,2645 @@
           "reference": "RUNBOOK.md",
           "original_line": 646,
           "audit_list": "missing-resources-classified.json",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "ad-creative-generator",
+      "skill_path": "05-business/ad-creative-generator",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "必跑校验器缺失；补逐字段字符口径/实际平台复核、逐项编辑规则及0–100内部评分，区分历史规格、建议和确认禁项。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "agent-skill-security-scanner",
+      "skill_path": "08-security/agent-skill-security-scanner",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "engineering/skills/skill-security-auditor",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/skill-security-auditor/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "08-security/agent-skill-security-scanner/scripts/skill_security_auditor.py",
+          "sha256": "22e95d80deb9596af044fc8b731e9daab72e6ec44a8f75561ffa098b8bccde8f",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/skill-security-auditor/scripts/skill_security_auditor.py",
+          "license": "MIT",
+          "license_path": "08-security/agent-skill-security-scanner/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/agent-skill-security-scanner/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "08-security/agent-skill-security-scanner/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes.",
+        "Local correctness/safety changes: 恢复扫描器；普通/危险fixture实际扫描。真实NTFS junction证明目录外内容进入报告，修复所有内容读取边界和路径前缀误判；PASS不再等同可安装或已证明安全。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/skill_security_auditor.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "agent-workflow-builder",
+      "skill_path": "07-productivity/agent-workflow-builder",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "scaffold/validate/intake未分发；保留拓扑/API模板并明确项目变量、meta/schema手核与node语法检查的范围，必须核对外部Workflow运行时再做真实恢复验收。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "agile-product-owner",
+      "skill_path": "07-productivity/agile-product-owner",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "故事/INVEST/GWT/依赖/容量表替代缺失生成器，修正27容量的85%整数承诺上限为22。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/user_story_generator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 62
+        }
+      ]
+    },
+    {
+      "name": "ai-ml-security-assessor",
+      "skill_path": "08-security/ai-ml-security-assessor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "移除缺失扫描器与虚构上线退出码，提供五类静态输入筛查、架构风险证据表、ATLAS现行ID核对及真实应用链验证；静态命中不证明防御效果。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "ai-system-security-audit",
+      "skill_path": "08-security/ai-system-security-audit",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "engineering-team/skills/ai-security",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/ai-security/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "08-security/ai-system-security-audit/scripts/ai_threat_scanner.py",
+          "sha256": "8daccd1d8ffc35d8b6d18acffee5c7b3f80bdb3e7145c07ea9fed76312d43473",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/ai-security/scripts/ai_threat_scanner.py",
+          "license": "MIT",
+          "license_path": "08-security/ai-system-security-audit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/ai-system-security-audit/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "08-security/ai-system-security-audit/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/ai_threat_scanner.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "andreessen-vc-lens",
+      "skill_path": "05-business/andreessen-vc-lens",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "productivity/andreessen/skills/andreessen",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/productivity/andreessen/skills/andreessen/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "05-business/andreessen-vc-lens/scripts/anti_todo_card.py",
+          "sha256": "f8c9d6d09c024e7c0857fabce773b3b285eb70f00ad9e0794bd18fe5e43a1c9a",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/productivity/andreessen/skills/andreessen/scripts/anti_todo_card.py",
+          "license": "MIT",
+          "license_path": "05-business/andreessen-vc-lens/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/andreessen-vc-lens/scripts/market_first_evaluator.py",
+          "sha256": "7f395b13f7c8936fa7913a8d864b1fe03c9110de5ff6a672f036b337e3a82729",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/productivity/andreessen/skills/andreessen/scripts/market_first_evaluator.py",
+          "license": "MIT",
+          "license_path": "05-business/andreessen-vc-lens/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/andreessen-vc-lens/scripts/pmf_signal_scorer.py",
+          "sha256": "862fbfcfceff3f8c4f2f99d86a54f0275c2ad9a66f80f951a474314e816005bd",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/productivity/andreessen/skills/andreessen/scripts/pmf_signal_scorer.py",
+          "license": "MIT",
+          "license_path": "05-business/andreessen-vc-lens/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/andreessen-vc-lens/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "05-business/andreessen-vc-lens/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/anti_todo_card.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/market_first_evaluator.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/pmf_signal_scorer.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "api-design-reviewer",
+      "skill_path": "02-engineering/api-design-reviewer",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "OpenAPI版本/$ref/path+method对账、请求/响应兼容方向、客户端证据、评分与迁移记录替代缺失CI工具。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/api_linter.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 61
+        },
+        {
+          "reference": "scripts/api_scorecard.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 65
+        },
+        {
+          "reference": "scripts/breaking_change_detector.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 63
+        }
+      ]
+    },
+    {
+      "name": "burpsuite-project-parser",
+      "skill_path": "08-security/burpsuite-project-parser",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "原生Java入口替代缺失wrapper，纠正JVM参数、wc列序与输出截断，明确Burp客户端/扩展前提。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/burp-search.sh",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 56
+        }
+      ]
+    },
+    {
+      "name": "business-process-mapper",
+      "skill_path": "07-productivity/business-process-mapper",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "business-operations/skills/process-mapper",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/business-operations/skills/process-mapper/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "07-productivity/business-process-mapper/assets/process_template.md",
+          "sha256": "bd2e6e58503f79bbf1f322cff8105b15bd3fca8eec04a160d4f3919f680b8739",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/business-operations/skills/process-mapper/assets/process_template.md",
+          "license": "MIT",
+          "license_path": "07-productivity/business-process-mapper/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "07-productivity/business-process-mapper/scripts/bottleneck_detector.py",
+          "sha256": "c4e8046ec5f671775186f9070019f1eaafa2aa3e28f2f1eeecd08bccf4272512",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/business-operations/skills/process-mapper/scripts/bottleneck_detector.py",
+          "license": "MIT",
+          "license_path": "07-productivity/business-process-mapper/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "07-productivity/business-process-mapper/scripts/cycle_time_analyzer.py",
+          "sha256": "050841bb233e1c09ac4794457d60cf026d992ffa34f39cd61589c72c6246f446",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/business-operations/skills/process-mapper/scripts/cycle_time_analyzer.py",
+          "license": "MIT",
+          "license_path": "07-productivity/business-process-mapper/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "07-productivity/business-process-mapper/scripts/process_documenter.py",
+          "sha256": "2cbf8c6cc7d11ac25d42dc5053770d1eefe4b339c516b9226e72999744ee144d",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/business-operations/skills/process-mapper/scripts/process_documenter.py",
+          "license": "MIT",
+          "license_path": "07-productivity/business-process-mapper/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "07-productivity/business-process-mapper/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "07-productivity/business-process-mapper/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/bottleneck_detector.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/cycle_time_analyzer.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/process_documenter.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "campaign-attribution-analytics",
+      "skill_path": "05-business/campaign-attribution-analytics",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "marketing-skill/skills/campaign-analytics",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/campaign-analytics/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "05-business/campaign-attribution-analytics/scripts/attribution_analyzer.py",
+          "sha256": "cc01b84dcd0d2d0659dbb4603ea8499a129d43c38ea5bcf727d12399af74f3e5",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/campaign-analytics/scripts/attribution_analyzer.py",
+          "license": "MIT",
+          "license_path": "05-business/campaign-attribution-analytics/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/campaign-attribution-analytics/scripts/campaign_roi_calculator.py",
+          "sha256": "503809b68fc7754cc903e633dbcc8da87d147e8b61160f1b399c445cb94f5782",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/campaign-analytics/scripts/campaign_roi_calculator.py",
+          "license": "MIT",
+          "license_path": "05-business/campaign-attribution-analytics/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/campaign-attribution-analytics/scripts/funnel_analyzer.py",
+          "sha256": "c9d31b4142512aa31e5965ebe7d6222893e78b19f653fbcc3f404e4122fe0463",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/campaign-analytics/scripts/funnel_analyzer.py",
+          "license": "MIT",
+          "license_path": "05-business/campaign-attribution-analytics/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/campaign-attribution-analytics/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "05-business/campaign-attribution-analytics/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/attribution_analyzer.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/campaign_roi_calculator.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/funnel_analyzer.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "capa-root-cause-officer",
+      "skill_path": "09-verticals/capa-root-cause-officer",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "ra-qm-team/skills/capa-officer",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/capa-officer/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/capa-root-cause-officer/scripts/capa_tracker.py",
+          "sha256": "3c5e90d454773c127cdfb72e1daaaefe679486cc13c8b4dca0e0f8320a71689a",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/capa-officer/scripts/capa_tracker.py",
+          "license": "MIT",
+          "license_path": "09-verticals/capa-root-cause-officer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/capa-root-cause-officer/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "09-verticals/capa-root-cause-officer/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/capa_tracker.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "cfo-financial-advisor",
+      "skill_path": "05-business/cfo-financial-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "现金滚动/跑道/分cohort单位经济/融资稀释公式及零分母/缺项边界替代3个缺失财务helper。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/burn_rate_calculator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 47
+        },
+        {
+          "reference": "scripts/fundraising_model.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 53
+        },
+        {
+          "reference": "scripts/unit_economics_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 50
+        }
+      ]
+    },
+    {
+      "name": "chief-ai-officer-advisor",
+      "skill_path": "04-ai/chief-ai-officer-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "用输入表、36月TCO、成本拐点/回本公式与风险路由替代3个缺失helper；不把历史价格/统一token阈值当当前事实。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/ai_cost_economics.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 56
+        },
+        {
+          "reference": "scripts/ai_risk_classifier.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 52
+        },
+        {
+          "reference": "scripts/model_buildvsbuy_calculator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 48
+        }
+      ]
+    },
+    {
+      "name": "chief-data-officer-advisor",
+      "skill_path": "03-data/chief-data-officer-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "逐源权利证据、架构TCO、现金流估值和角色路线图替代3个缺失helper及参考。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/ai_training_data_audit.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 51
+        },
+        {
+          "reference": "scripts/data_asset_valuator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 59
+        },
+        {
+          "reference": "scripts/data_product_strategy_picker.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 55
+        }
+      ]
+    },
+    {
+      "name": "ci-cd-pipeline-builder",
+      "skill_path": "02-engineering/ci-cd-pipeline-builder",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "技术栈证据JSON、锁文件/真实命令、平台结构与权限门禁替代缺失生成器/模板；禁止零退出占位。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/pipeline_generator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 58
+        },
+        {
+          "reference": "scripts/stack_detector.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 49
+        }
+      ]
+    },
+    {
+      "name": "citation-management",
+      "skill_path": "01-documents/citation-management",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "固定快照没有六个引用脚本；替换为数据库原生检索/导出、DOI协商、Zotero逐字段去重及真实LaTeX构建，保留元数据/校验报告功能。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "cloud-misconfig-auditor",
+      "skill_path": "08-security/cloud-misconfig-auditor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "IAM/S3/网络证据表替代缺失扫描器，纠正BPA覆盖/权限组合误判，去掉不可执行的CI门禁。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/cloud_posture_check.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 54
+        }
+      ]
+    },
+    {
+      "name": "cmo-marketing-advisor",
+      "skill_path": "05-business/cmo-marketing-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "两个模型替换为可复算渠道MQL→机会→新客→MRR/CAC/回本与逐月MRR情景，补定位/增长/组织表，缺分母不造0。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "codebase-onboarding-doc",
+      "skill_path": "07-productivity/codebase-onboarding-doc",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "原生git/rg只读文件盘点、语言/配置/目录/大小facts与完整上手模板替代缺失分析器；修正Notion反向转换误用，发布依赖真实连接与回读。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "codebase-to-prd",
+      "skill_path": "01-documents/codebase-to-prd",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "保留三阶段源码逆向PRD流程，移除缺失的可选辅助命令，补输出保护与路由/接口逐项对账。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/codebase_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 99
+        },
+        {
+          "reference": "scripts/prd_scaffolder.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 103
+        }
+      ]
+    },
+    {
+      "name": "content-humanizer",
+      "skill_path": "01-documents/content-humanizer",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "marketing-skill/skills/content-humanizer",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/content-humanizer/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "01-documents/content-humanizer/references/ai-tells-checklist.md",
+          "sha256": "6684df9debf207c6cdf15451da387297a24f7feef713c3733d633e9f48dfaee2",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/content-humanizer/references/ai-tells-checklist.md",
+          "license": "MIT",
+          "license_path": "01-documents/content-humanizer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "01-documents/content-humanizer/references/voice-techniques.md",
+          "sha256": "dbd1ef6ede95f67fb551a7cd3b6092c87ab977c3f0e37df0b32e2ab42160318d",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/content-humanizer/references/voice-techniques.md",
+          "license": "MIT",
+          "license_path": "01-documents/content-humanizer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "01-documents/content-humanizer/scripts/humanizer_scorer.py",
+          "sha256": "0a25759afcb9d951af616b7c8c2ba69d82008caa3e85613831d1944166a1c294",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/marketing-skill/skills/content-humanizer/scripts/humanizer_scorer.py",
+          "license": "MIT",
+          "license_path": "01-documents/content-humanizer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "01-documents/content-humanizer/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "01-documents/content-humanizer/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/humanizer_scorer.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "coo-operations-advisor",
+      "skill_path": "07-productivity/coo-operations-advisor",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "c-level-advisor/skills/coo-advisor",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/c-level-advisor/skills/coo-advisor/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "07-productivity/coo-operations-advisor/scripts/okr_tracker.py",
+          "sha256": "a9fa517416e16f56ddd0e2b624e622f257e39143e47c0ed992f25559d30ead25",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/c-level-advisor/skills/coo-advisor/scripts/okr_tracker.py",
+          "license": "MIT",
+          "license_path": "07-productivity/coo-operations-advisor/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "07-productivity/coo-operations-advisor/scripts/ops_efficiency_analyzer.py",
+          "sha256": "e145a92aa8dd3a89a3d16fd3963b1a94f9932254e4da6600be6d552a332b96e7",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/c-level-advisor/skills/coo-advisor/scripts/ops_efficiency_analyzer.py",
+          "license": "MIT",
+          "license_path": "07-productivity/coo-operations-advisor/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "07-productivity/coo-operations-advisor/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "07-productivity/coo-operations-advisor/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/okr_tracker.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/ops_efficiency_analyzer.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "cpo-product-advisor",
+      "skill_path": "07-productivity/cpo-product-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "补四维归一化PMF记分卡、阈值/权重/敏感度、BCG相对份额与投养砍证据，缺数不出总分，源延伸参考不假定本地存在。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "cro-revenue-advisor",
+      "skill_path": "05-business/cro-revenue-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "补管线、情景、ARR瀑布、同队列NRR/GRR及AE产能表；修正ARR→月回本的12因子和Magic Number量纲。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "customer-health-scorer",
+      "skill_path": "05-business/customer-health-scorer",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "独立表格规则完整定义健康/风险五维/扩展机会字段、尺度、权重与阈值，缺数保留unknown、空机会有效；明确不复现未分发原脚本分数。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "dataset-quality-auditor",
+      "skill_path": "03-data/dataset-quality-auditor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "完整CSV/schema/行号/统计/离群/DQS/监控表替代3个缺失helper；缺规则不得默认高分，缺失机制只作假设。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/data_profiler.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 64
+        },
+        {
+          "reference": "scripts/missing_value_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 70
+        },
+        {
+          "reference": "scripts/outlier_detector.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 75
+        }
+      ]
+    },
+    {
+      "name": "decision-log-recorder",
+      "skill_path": "07-productivity/decision-log-recorder",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "c-level-advisor/skills/decision-logger",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/c-level-advisor/skills/decision-logger/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "07-productivity/decision-log-recorder/scripts/decision_tracker.py",
+          "sha256": "6b83287475b973931eddf95e48d441255398bde3c7609bbaa7d8dbfd142570ba",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/c-level-advisor/skills/decision-logger/scripts/decision_tracker.py",
+          "license": "MIT",
+          "license_path": "07-productivity/decision-log-recorder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "07-productivity/decision-log-recorder/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "07-productivity/decision-log-recorder/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/decision_tracker.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "docker-container-optimizer",
+      "skill_path": "10-platform/docker-container-optimizer",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "逐指令审阅、原生Compose解析、同条件构建测量与隔离运行验收替代缺失分析器。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/compose_validator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 64
+        },
+        {
+          "reference": "scripts/dockerfile_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 61
+        }
+      ]
+    },
+    {
+      "name": "docker-development-optimizer",
+      "skill_path": "02-engineering/docker-development-optimizer",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "engineering/docker-development/skills/docker-development",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/docker-development/skills/docker-development/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "02-engineering/docker-development-optimizer/scripts/compose_validator.py",
+          "sha256": "6360aec1e01681a081c2f9bdfec990616f4382d2f19e18d96fa0ac8796d0d89e",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/docker-development/skills/docker-development/scripts/compose_validator.py",
+          "license": "MIT",
+          "license_path": "02-engineering/docker-development-optimizer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/docker-development-optimizer/scripts/dockerfile_analyzer.py",
+          "sha256": "dafb015d72ba08751da6e28d8dfb182989d3f4a0a8ab4f5e0a2df7e9093faf44",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/docker-development/skills/docker-development/scripts/dockerfile_analyzer.py",
+          "license": "MIT",
+          "license_path": "02-engineering/docker-development-optimizer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/docker-development-optimizer/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "02-engineering/docker-development-optimizer/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/compose_validator.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/dockerfile_analyzer.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "enterprise-project-manager",
+      "skill_path": "07-productivity/enterprise-project-manager",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "组合健康/风险/产能表替代缺失工具，区分概率等级和0–1概率修复EMV定义，保留模拟与情景边界。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/project_health_dashboard.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 31
+        },
+        {
+          "reference": "scripts/resource_capacity_planner.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 45
+        },
+        {
+          "reference": "scripts/risk_matrix_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 38
+        }
+      ]
+    },
+    {
+      "name": "eu-ai-act-compliance",
+      "skill_path": "09-verticals/eu-ai-act-compliance",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "User-provided evidence/data and runtime described in SKILL.md"
+      ],
+      "notes": [
+        "将3个缺失法律分类helper替换为系统事实表、逐条适用性判断、评估路线与角色义务矩阵；透明度和GPAI单独核对，新增Art6(1)产品路径和未知项停止条件。",
+        "New repository-authored procedural replacement; original provenance remains unchanged."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/ai_act_obligation_tracker.py",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/ai_system_risk_classifier.py",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/conformity_assessment_planner.py",
+          "resolution": "native-rewrite"
+        }
+      ]
+    },
+    {
+      "name": "executive-adversarial-mentor",
+      "skill_path": "00-meta/executive-adversarial-mentor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "可选决策/相关方脚本缺失；补SUMPRODUCT、逐权重±30%重归一化敏感度与四象限输入/动作/输出，保留五动作业务流程。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "fda-device-consultant",
+      "skill_path": "09-verticals/fda-device-consultant",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "跟踪器/质量/HIPAA脚本替换为三张字段明确台账；据FDA官方更新QMSR生效边界，撤除无财年费用和过度简化路径，实际提交/批准必须有回执。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "feature-flags-architect",
+      "skill_path": "02-engineering/feature-flags-architect",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "调用清单/Git历史核实/放量表/预发kill-switch正负例替代缺失工具/模板/slash命令。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/flag_debt_scanner.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 70
+        },
+        {
+          "reference": "scripts/kill_switch_audit.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 78
+        },
+        {
+          "reference": "scripts/rollout_planner.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 74
+        }
+      ]
+    },
+    {
+      "name": "financial-analysis-toolkit",
+      "skill_path": "03-data/financial-analysis-toolkit",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "finance/skills/financial-analyst",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "03-data/financial-analysis-toolkit/assets/dcf_analysis_template.md",
+          "sha256": "07593113bc953a5c3d6010daeb2a0cfa9e427d02ca5a0f1b453a5ce25bd47500",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/assets/dcf_analysis_template.md",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/assets/forecast_report_template.md",
+          "sha256": "8683aef2844e510075cd1c0fc08d85c8656480d7fd494b3b4dd9e396e3b4a227",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/assets/forecast_report_template.md",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/assets/sample_financial_data.json",
+          "sha256": "1e7f486e62e9de2b585a10a6b0ace771cfed26bd02575e305234c3e3a54a902c",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/assets/sample_financial_data.json",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/assets/variance_report_template.md",
+          "sha256": "428aa3e407b8f15b08b460e0523d97d90a9bb82cb151600aea3f14b3d8847c33",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/assets/variance_report_template.md",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/scripts/budget_variance_analyzer.py",
+          "sha256": "4f8b9f566b36685bdbcb28889886397eb7d4c7a94324df49f0a5027d688c47ee",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/scripts/budget_variance_analyzer.py",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/scripts/dcf_valuation.py",
+          "sha256": "54b471ccff7a38d750009905fc507b74592b2af97875a31da8a6f63c4db24958",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/scripts/dcf_valuation.py",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/scripts/forecast_builder.py",
+          "sha256": "ed3cfecdf2f70cc288b0d6452626baee0bb3cada02f77720221ec3d0fcbc102d",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/scripts/forecast_builder.py",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/scripts/ratio_calculator.py",
+          "sha256": "c217dbfae287e74aee376fb4efe785fb34df954e0899cbe8b927ddac854120da",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/finance/skills/financial-analyst/scripts/ratio_calculator.py",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "03-data/financial-analysis-toolkit/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/budget_variance_analyzer.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/dcf_valuation.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/forecast_builder.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/ratio_calculator.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "finviz-screener-builder",
+      "skill_path": "09-verticals/finviz-screener-builder",
+      "resolution": "bundle",
+      "source": {
+        "repository": "tradermonty/claude-trading-skills",
+        "commit": "c5d3e5d6d10276bf149db8108a253de22e141252",
+        "path": "skills/finviz-screener",
+        "url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/finviz-screener/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/finviz-screener-builder/scripts/open_finviz_screener.py",
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/finviz-screener/scripts/open_finviz_screener.py",
+          "license": "MIT",
+          "license_path": "09-verticals/finviz-screener-builder/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "32543c175a1dba4d243f0725bde09e96b77980a665f5a4daa282fb9068f1dffc",
+          "sha256": "151cb569f8cc1721dc25a80c5b2933e9746ed602bd467e500c43185bdf166d6c"
+        },
+        {
+          "path": "09-verticals/finviz-screener-builder/references/finviz_screener_filters.md",
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/finviz-screener/references/finviz_screener_filters.md",
+          "license": "MIT",
+          "license_path": "09-verticals/finviz-screener-builder/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "cfd34fb113daa74b43a8a791e0cdac6bd5aaebc7c71bdc95432d573edd5f40fb",
+          "sha256": "cfd34fb113daa74b43a8a791e0cdac6bd5aaebc7c71bdc95432d573edd5f40fb"
+        },
+        {
+          "path": "09-verticals/finviz-screener-builder/UPSTREAM-LICENSE.txt",
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/LICENSE",
+          "license": "MIT",
+          "license_path": "09-verticals/finviz-screener-builder/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "87c93cde8c3a000c19b0c790cd4f7a4e4cb8da5bc6b11e0939bf6df99e245d15",
+          "sha256": "87c93cde8c3a000c19b0c790cd4f7a4e4cb8da5bc6b11e0939bf6df99e245d15"
+        }
+      ],
+      "dependencies": [
+        "Python 3 standard library"
+      ],
+      "notes": [
+        "显式--elite；不读取FINVIZ_API_KEY，--url-only不打开浏览器。",
+        "已实测公共URL、主题编码、注入拒绝；真实FinViz过滤效果、Elite权限和浏览器打开未验收。",
+        "Fixed resource snapshot does not establish original adaptation revision."
+      ]
+    },
+    {
+      "name": "fullstack-project-scaffolder",
+      "skill_path": "02-engineering/fullstack-project-scaffolder",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "engineering-team/skills/senior-fullstack",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/profiles/enterprise-scale.json",
+          "sha256": "c3e0d1c552db34b3bad3f7c3dc59fd71935348403d9b5a828b2932d4f5fb74fb",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/profiles/enterprise-scale.json",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/profiles/internal-tool.json",
+          "sha256": "b42c82e3600e54085c3483087f8c06f1293dc7f717c01d37252526f59237d6d6",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/profiles/internal-tool.json",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/profiles/marketing-site.json",
+          "sha256": "d62fc0504be74a5236ec09a9e30bef3b1fe3f8a0aca1ee0021d7f0340c65858b",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/profiles/marketing-site.json",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/profiles/saas-startup.json",
+          "sha256": "8e737e187af3bb00b04d2c09c4453962281d05070c3ebb85e751532a382406be",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/profiles/saas-startup.json",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/scripts/code_quality_analyzer.py",
+          "sha256": "639f06b86f78192c3a03923762332ea868766d0309291ae73211faddd301be1d",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/scripts/code_quality_analyzer.py",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/scripts/fullstack_decision_engine.py",
+          "sha256": "674817fcfb9746c10e8832c35b9e25e4dad515da4068b04867faffb1010da712",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/scripts/fullstack_decision_engine.py",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/scripts/project_scaffolder.py",
+          "sha256": "f3ce8d348e15b6043e953ce4e08ecefd69b5985d83539bb99a3b0a230c0f12f0",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering-team/skills/senior-fullstack/scripts/project_scaffolder.py",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "02-engineering/fullstack-project-scaffolder/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes.",
+        "Local correctness/safety changes: 恢复3脚本及4profiles；真实修复四模板str路径拼接异常、拒绝越界目录名及既有目录；修正cd后技能路径；只证明生成文件未证明四栈安装启动。",
+        "交叉复核修复：按template与完整相对路径生成依赖/入口/配置，拒绝引号等不安全项目名；修正Vite入口和样式、Django依赖/内置用户/配置、Python Dockerfile、MERN依赖及MongoDB服务示例。初次文件数验收不足已在TDD承认。真实Next/Vite/MERN编译、Django check/migrate和匿名负例、FastAPI ASGI、MERN有界HTTP补证通过。生产鉴权/数据库集成/容器与浏览器未验收。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/code_quality_analyzer.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/fullstack_decision_engine.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/project_scaffolder.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "gene-set-enrichment-analysis",
+      "skill_path": "09-verticals/gene-set-enrichment-analysis",
+      "resolution": "bundle",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "commit": "93124850ef08487e423165554c54f0b333d5631d",
+        "path": "skills/pathway-enrichment",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/pathway-enrichment/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/gene-set-enrichment-analysis/scripts/run_enrichment.py",
+          "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/skills/pathway-enrichment/scripts/run_enrichment.py",
+          "license": "MIT",
+          "license_path": "09-verticals/gene-set-enrichment-analysis/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "cad916bd1ac630a9cf7570bb71df4a495f57f18565c336b524e0144b2f1596ed",
+          "sha256": "db44cda7902f8a07d3c36f308a8321857a0f6f6a6923b43fa16810b17c7790de"
+        },
+        {
+          "path": "09-verticals/gene-set-enrichment-analysis/UPSTREAM-LICENSE.txt",
+          "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/93124850ef08487e423165554c54f0b333d5631d/LICENSE.md",
+          "license": "MIT",
+          "license_path": "09-verticals/gene-set-enrichment-analysis/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+          "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+        }
+      ],
+      "dependencies": [
+        "Python; gseapy, pandas, numpy, matplotlib"
+      ],
+      "notes": [
+        "默认本地GMT、显式联网开关、完整背景、有效排序与不覆盖输出约束。",
+        "实际本地GMT ORA/GSEA合成运行与非法路径负例；在线库、真实样本生物学解释和物种ID映射未验收。",
+        "Fixed resource snapshot does not establish original adaptation revision."
+      ]
+    },
+    {
+      "name": "general-counsel-advisor",
+      "skill_path": "09-verticals/general-counsel-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "合同12类逐条原文/例外/附件核对、反提案及term-sheet字段/权重/退出瀑布替代缺失两工具；slash命令不假定已安装。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "html-animated-slides",
+      "skill_path": "01-documents/html-animated-slides",
+      "resolution": "bundle",
+      "source": {
+        "repository": "sickn33/agentic-awesome-skills",
+        "commit": "df309ba1c51f7aefddfb0cdc3457c7345595e281",
+        "path": "skills/frontend-slides",
+        "url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/frontend-slides/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "01-documents/html-animated-slides/scripts/extract-pptx.py",
+          "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/frontend-slides/scripts/extract-pptx.py",
+          "license": "MIT",
+          "license_path": "01-documents/html-animated-slides/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "4f5e7603c99b8b53e20c5b2a65abdf5edf9422b4c490dca9f2b872a752c17d2a",
+          "sha256": "0817d721e5c25354075b123b5e943a37368f90607c6e7e2b8bc027298236ca11"
+        },
+        {
+          "path": "01-documents/html-animated-slides/viewport-base.css",
+          "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/frontend-slides/viewport-base.css",
+          "license": "MIT",
+          "license_path": "01-documents/html-animated-slides/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "dab42c1a556a0fa51d3c39f7edfb93d8303e5c29625ade479a18ba97f2640734",
+          "sha256": "dab42c1a556a0fa51d3c39f7edfb93d8303e5c29625ade479a18ba97f2640734"
+        },
+        {
+          "path": "01-documents/html-animated-slides/UPSTREAM-LICENSE.txt",
+          "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/LICENSE",
+          "license": "MIT",
+          "license_path": "01-documents/html-animated-slides/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d",
+          "sha256": "af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d"
+        }
+      ],
+      "dependencies": [
+        "Python 3; python-pptx"
+      ],
+      "notes": [
+        "提取器补分组/表格、备注空值和未支持对象警告；拒绝已有输出目录。",
+        "已实测合成PPTX分组文字/表格/备注与覆盖拒绝；图表/媒体渲染、完整HTML视觉验收属于具体交付。",
+        "Fixed resource snapshot does not establish original adaptation revision."
+      ]
+    },
+    {
+      "name": "i18n-localization-patterns",
+      "skill_path": "02-engineering/i18n-localization-patterns",
+      "resolution": "bundle",
+      "source": {
+        "repository": "sickn33/agentic-awesome-skills",
+        "commit": "df309ba1c51f7aefddfb0cdc3457c7345595e281",
+        "path": "skills/i18n-localization",
+        "url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/i18n-localization/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "02-engineering/i18n-localization-patterns/scripts/i18n_checker.py",
+          "sha256": "2f43ed789364e9594a1d182eef1630f691630d42226f3ef4304cee505d4c8e70",
+          "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/i18n-localization/scripts/i18n_checker.py",
+          "license": "MIT",
+          "license_path": "02-engineering/i18n-localization-patterns/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/i18n-localization-patterns/UPSTREAM-LICENSE.txt",
+          "sha256": "af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d",
+          "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/LICENSE",
+          "license": "MIT",
+          "license_path": "02-engineering/i18n-localization-patterns/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+"
+      ],
+      "notes": [
+        "Fixed Git blob checked; local changes are recorded in RESOURCES.md. No claim about original adaptation revision.",
+        "Local correctness/safety changes: 恢复检查器；真实修复平铺JSON语言误分组、无效JSON静默跳过、无locale/50文件截断假通过；注明PO未实现和正则英文覆盖局限。",
+        "交叉复核修复：按每个应用locale资源根分别对比，避免同语言/namespace在不同应用间覆盖；同根重复namespace报错。a/locales缺键与z/locales完整的负例实际从0改为1。"
+      ]
+    },
+    {
+      "name": "ib-deck-quality-check",
+      "skill_path": "05-business/ib-deck-quality-check",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "逐页实体/指标/期间/币种/口径台账及归一/对账公式替代缺失提取器，保留真实视觉QC。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/extract_numbers.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 66
+        }
+      ]
+    },
+    {
+      "name": "incident-commander-framework",
+      "skill_path": "02-engineering/incident-commander-framework",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "完整分级证据、UTC时间线、PIR/行动项原生流程替代3个缺失helper；补闭合runbook围栏和样例输入边界。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/incident_classifier.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 396
+        },
+        {
+          "reference": "scripts/pir_generator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 402
+        },
+        {
+          "reference": "scripts/timeline_reconstructor.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 399
+        }
+      ]
+    },
+    {
+      "name": "institutional-flow-tracker",
+      "skill_path": "09-verticals/institutional-flow-tracker",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "User-provided evidence/data and runtime described in SKILL.md"
+      ],
+      "notes": [
+        "缺失的FMP自动化改为有字段/修订处理/机构交集/股数变化/集中度公式的离线13F对账与报告；不使用真实凭证或收费API，期权与披露局限对照SEC官方说明。",
+        "New repository-authored procedural replacement; original provenance remains unchanged."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/analyze_single_stock.py",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/track_institutional_flow.py",
+          "resolution": "native-rewrite"
+        }
+      ]
+    },
+    {
+      "name": "iso13485-qms-audit",
+      "skill_path": "09-verticals/iso13485-qms-audit",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "ra-qm-team/skills/qms-audit-expert",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/qms-audit-expert/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/iso13485-qms-audit/scripts/audit_schedule_optimizer.py",
+          "sha256": "2ace9b9f864ad65aa8c61c5a9fa768a7d69dbe11026ab6a65803264684748eed",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/qms-audit-expert/scripts/audit_schedule_optimizer.py",
+          "license": "MIT",
+          "license_path": "09-verticals/iso13485-qms-audit/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/iso13485-qms-audit/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "09-verticals/iso13485-qms-audit/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/audit_schedule_optimizer.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "iso27001-isms-implementer",
+      "skill_path": "08-security/iso27001-isms-implementer",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "ra-qm-team/skills/information-security-manager-iso27001",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/information-security-manager-iso27001/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "08-security/iso27001-isms-implementer/references/incident-response.md",
+          "sha256": "266db8e691d501512b60fdf948332601b44ce45577f13c284fef64507ec5b9a1",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/information-security-manager-iso27001/references/incident-response.md",
+          "license": "MIT",
+          "license_path": "08-security/iso27001-isms-implementer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/iso27001-isms-implementer/references/iso27001-controls.md",
+          "sha256": "6a43451521d4d438dde3f7d1fc6338d9f312e49212291c460998aa2061f2a1c2",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/information-security-manager-iso27001/references/iso27001-controls.md",
+          "license": "MIT",
+          "license_path": "08-security/iso27001-isms-implementer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/iso27001-isms-implementer/references/risk-assessment-guide.md",
+          "sha256": "618090fcb9c94b0705bd0f89cc3fe9014f15fac79dac23edc0714354b86b3af1",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/information-security-manager-iso27001/references/risk-assessment-guide.md",
+          "license": "MIT",
+          "license_path": "08-security/iso27001-isms-implementer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/iso27001-isms-implementer/scripts/compliance_checker.py",
+          "sha256": "cdef6b2dda8eaeb5d35f53e26f7ec9921077bddea6937335b5f4ee0daf0d653d",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/information-security-manager-iso27001/scripts/compliance_checker.py",
+          "license": "MIT",
+          "license_path": "08-security/iso27001-isms-implementer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/iso27001-isms-implementer/scripts/risk_assessment.py",
+          "sha256": "9e8adf14ae3a157667d40f8a6d3c77a9113a39be6485ba76c527d8da30850bd7",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/information-security-manager-iso27001/scripts/risk_assessment.py",
+          "license": "MIT",
+          "license_path": "08-security/iso27001-isms-implementer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/iso27001-isms-implementer/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "08-security/iso27001-isms-implementer/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/compliance_checker.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/risk_assessment.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "iso42001-aims-specialist",
+      "skill_path": "08-security/iso42001-aims-specialist",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "三脚本替为完整差距/风险/12月审计台账；明确字段、进度分、风险积、控制关联、残余接受与独立性/容量检查，不把内部评分当认证。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "mcp-builder",
+      "skill_path": "10-platform/mcp-builder",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "缺失评估脚本本会启动服务器并调用模型；改为实际MCP客户端只读评估、权限负例、逐题轨迹、精确答案比较及预算，输出XML/CSV。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "medchem-compound-triage",
+      "skill_path": "09-verticals/medchem-compound-triage",
+      "resolution": "bundle",
+      "source": {
+        "repository": "findscripter/everything-skills",
+        "commit": "81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb",
+        "path": "09-verticals/medchem-compound-triage",
+        "url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/09-verticals/medchem-compound-triage/SKILL.md",
+        "role": "local-original-resource"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/medchem-compound-triage/scripts/filter_molecules.py",
+          "sha256": "acfc5613d6659486ea5268b4d9b0a5c19c2454d4582889918d97f913d6fff950",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/09-verticals/medchem-compound-triage/scripts/filter_molecules.py",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/medchem-compound-triage/RESOURCE-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/medchem-compound-triage/RESOURCE-LICENSE.txt",
+          "sha256": "94228f01b234ed4ccb86c118ac41ae379f3c3be28824bf650053ba38ccd4bcf5",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/09-verticals/medchem-compound-triage/RESOURCE-LICENSE.txt",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/medchem-compound-triage/RESOURCE-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3; medchem, datamol, RDKit, pandas"
+      ],
+      "notes": [
+        "本仓独立实现适配器，不复制存在歧义的上游代码；保留无效分子行、明确过滤组合和原始输出。",
+        "medchem 2.1.1 + datamol 0.12.5实际规则/PAINS/NIBR合成测试、无效SMILES保留和未知规则拒绝；Lilly等可选二进制与科学有效性未验收。",
+        "Bind to a publicly reachable integration commit before publication; do not infer origin.",
+        "This source commit is local until integration/push. If cherry-picked, replace it with the publicly reachable integrated source-file commit before publishing the manifest.",
+        "交叉复核修复：先解析规则列表及清理query空白，再验证至少一个有效过滤选项，拒绝只有逗号/空白的空选择。",
+        "Source snapshot is the integrated local-resource commit that must be published before release; it is not the historical adaptation origin."
+      ]
+    },
+    {
+      "name": "monorepo-navigator",
+      "skill_path": "02-engineering/monorepo-navigator",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "工作区清单、包依赖表、反向遍历与dry-run对账替代缺失分析器，保留项目配置归属。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/monorepo_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 49
+        }
+      ]
+    },
+    {
+      "name": "nih-grant-finder",
+      "skill_path": "09-verticals/nih-grant-finder",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "User-provided evidence/data and runtime described in SKILL.md"
+      ],
+      "notes": [
+        "发现额外3个未冻结helper及Office validator缺失；用财年边界算法、当前公告逐项匹配、可追溯计数、9节DOCX及真实渲染验收替代；修正R21/R03套R01日期错误。",
+        "New repository-authored procedural replacement; original provenance remains unchanged."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/office/validate.py",
+          "resolution": "native-rewrite"
+        }
+      ]
+    },
+    {
+      "name": "notebooklm-source-grounded-qa",
+      "skill_path": "00-meta/notebooklm-source-grounded-qa",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "用授权笔记本选择、来源勾选、逐引用原文核验、有限追问和项目CSV登记替代缺失run/auth/notebook/ask/cleanup链；不安装浏览器、不读cookie、不写账户状态。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "observability-strategy-designer",
+      "skill_path": "02-engineering/observability-strategy-designer",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "SLI/SLO/错误预算/燃尽、告警历史核验与Grafana面板规格/导出替代缺失生成器及样例。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/alert_optimizer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 51
+        },
+        {
+          "reference": "scripts/dashboard_generator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 56
+        },
+        {
+          "reference": "scripts/slo_designer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 46
+        }
+      ]
+    },
+    {
+      "name": "operator-audit-review",
+      "skill_path": "05-business/operator-audit-review",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "engineering/skills/kubernetes-operator",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/kubernetes-operator/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "05-business/operator-audit-review/scripts/crd_validator.py",
+          "sha256": "b70d3e64f7c2a15ecf34313d35a1b6ab2d5f149446d00994d9db53d92d5143c2",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/kubernetes-operator/scripts/crd_validator.py",
+          "license": "MIT",
+          "license_path": "05-business/operator-audit-review/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/operator-audit-review/scripts/operator_capability_audit.py",
+          "sha256": "7ce49cb8d0347f5a8c121c9370361007019a71787141316900136a145b092221",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/kubernetes-operator/scripts/operator_capability_audit.py",
+          "license": "MIT",
+          "license_path": "05-business/operator-audit-review/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/operator-audit-review/scripts/reconcile_lint.py",
+          "sha256": "e90c3c1d5317bbacb4d82b22b46cc2ec1fc7f7fcf1fc4c97383d92e1ef61523f",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/kubernetes-operator/scripts/reconcile_lint.py",
+          "license": "MIT",
+          "license_path": "05-business/operator-audit-review/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/operator-audit-review/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "05-business/operator-audit-review/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes.",
+        "Local correctness/safety changes: 恢复3检查器；修复JSON模式吞FAIL退出码及空CRD通过；正文移除||true吞错、修正技能路径及不存在的strict，限定静态启发式，未安装CRD或运行集群。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/crd_validator.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/operator_capability_audit.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/reconcile_lint.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "options-strategy-advisor",
+      "skill_path": "09-verticals/options-strategy-advisor",
+      "resolution": "bundle",
+      "source": {
+        "repository": "tradermonty/claude-trading-skills",
+        "commit": "c5d3e5d6d10276bf149db8108a253de22e141252",
+        "path": "skills/options-strategy-advisor",
+        "url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/options-strategy-advisor/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/options-strategy-advisor/scripts/black_scholes.py",
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/options-strategy-advisor/scripts/black_scholes.py",
+          "license": "MIT",
+          "license_path": "09-verticals/options-strategy-advisor/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "3d1a79286fd9cbe4342212aa1c21ed5cb3f3df8691a6181da160ba3aaf79b191",
+          "sha256": "762a11ad1972b272b005e4a03ce4b4dd664e6687e4d45c9b86e212473949bf4e"
+        },
+        {
+          "path": "09-verticals/options-strategy-advisor/references/black_scholes_methodology.md",
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/skills/options-strategy-advisor/references/black_scholes_methodology.md",
+          "license": "MIT",
+          "license_path": "09-verticals/options-strategy-advisor/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "75d0054746ef9411be918af80df88df08b4aa6ecc38735bd82f10569e4fc02b9",
+          "sha256": "75d0054746ef9411be918af80df88df08b4aa6ecc38735bd82f10569e4fc02b9"
+        },
+        {
+          "path": "09-verticals/options-strategy-advisor/UPSTREAM-LICENSE.txt",
+          "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/c5d3e5d6d10276bf149db8108a253de22e141252/LICENSE",
+          "license": "MIT",
+          "license_path": "09-verticals/options-strategy-advisor/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "87c93cde8c3a000c19b0c790cd4f7a4e4cb8da5bc6b11e0939bf6df99e245d15",
+          "sha256": "87c93cde8c3a000c19b0c790cd4f7a4e4cb8da5bc6b11e0939bf6df99e245d15"
+        }
+      ],
+      "dependencies": [
+        "Python 3.9+ standard library"
+      ],
+      "notes": [
+        "实际实现显式离线定价CLI、标准库公式与有限值校验；已去除硬编码演示和未使用联网函数。",
+        "已实测指定参数、已知欧式价格、put-call parity与非有限/到期负例；真实报价、美国式提前行权和多腿交易执行未验收。",
+        "Fixed resource snapshot does not establish original adaptation revision."
+      ]
+    },
+    {
+      "name": "pair-trade-screener",
+      "skill_path": "09-verticals/pair-trade-screener",
+      "resolution": "bundle",
+      "source": {
+        "repository": "findscripter/everything-skills",
+        "commit": "81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb",
+        "path": "09-verticals/pair-trade-screener",
+        "url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/09-verticals/pair-trade-screener/SKILL.md",
+        "role": "local-original-resource"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/pair-trade-screener/scripts/analyze_prices.py",
+          "sha256": "6befe2eb14947218d19b24f5f6ced28d01f4300f066d2f8c026896eb836bf024",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/09-verticals/pair-trade-screener/scripts/analyze_prices.py",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/pair-trade-screener/RESOURCE-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/pair-trade-screener/RESOURCE-LICENSE.txt",
+          "sha256": "94228f01b234ed4ccb86c118ac41ae379f3c3be28824bf650053ba38ccd4bcf5",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/09-verticals/pair-trade-screener/RESOURCE-LICENSE.txt",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/pair-trade-screener/RESOURCE-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3; pandas, numpy, statsmodels, scipy"
+      ],
+      "notes": [
+        "本仓独立实现离线价格CSV筛选，Engle-Granger与BH校正、股数对冲比、显式探索范围。",
+        "statsmodels 0.15.0实际合成协整价格、beta与异常数据测试；不请求FMP，不证明真实交易收益/借券权限。",
+        "Bind to a publicly reachable integration commit before publication; do not infer origin.",
+        "This source commit is local until integration/push. If cherry-picked, replace it with the publicly reachable integrated source-file commit before publishing the manifest.",
+        "Source snapshot is the integrated local-resource commit that must be published before release; it is not the historical adaptation origin."
+      ]
+    },
+    {
+      "name": "parallel-agent-hub",
+      "skill_path": "04-ai/parallel-agent-hub",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "用宿主Agent+Git原生状态机/派工/排名/归档协议替代缺失hub命令与helper，说明worktree不隔离权限。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/dag_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 77
+        },
+        {
+          "reference": "scripts/result_ranker.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 98
+        }
+      ]
+    },
+    {
+      "name": "performance-profiler",
+      "skill_path": "02-engineering/performance-profiler",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "engineering/skills/performance-profiler",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/performance-profiler/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "02-engineering/performance-profiler/references/profiling-recipes.md",
+          "sha256": "ca15101b4771e69680c8968e905cfa7ecd223f6e33b0ce39811b1360a61520e6",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/performance-profiler/references/profiling-recipes.md",
+          "license": "MIT",
+          "license_path": "02-engineering/performance-profiler/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/performance-profiler/scripts/performance_profiler.py",
+          "sha256": "fb189779003b1151d55d598722223619638644f0db56f4418f4bdb3f8d7d857f",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/performance-profiler/scripts/performance_profiler.py",
+          "license": "MIT",
+          "license_path": "02-engineering/performance-profiler/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/performance-profiler/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "02-engineering/performance-profiler/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/performance_profiler.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "pipecat-voice-assistant",
+      "skill_path": "04-ai/pipecat-voice-assistant",
+      "resolution": "bundle",
+      "source": {
+        "repository": "findscripter/everything-skills",
+        "commit": "81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb",
+        "path": "04-ai/pipecat-voice-assistant",
+        "url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/04-ai/pipecat-voice-assistant/SKILL.md",
+        "role": "local-derivative-resource"
+      },
+      "resources": [
+        {
+          "path": "04-ai/pipecat-voice-assistant/scripts/friday_agent.py",
+          "sha256": "ee7082c9e680304bfb08ec9c6bd9e399e120811d1ab7029f1f8f26a125fe5815",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/04-ai/pipecat-voice-assistant/scripts/friday_agent.py",
+          "license": "BSD-2-Clause",
+          "license_path": "04-ai/pipecat-voice-assistant/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "04-ai/pipecat-voice-assistant/UPSTREAM-LICENSE.txt",
+          "sha256": "e31a733ecb79cbffafd5474e964e5eca15e0a0876a42b1d7253b51b198eb61aa",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/81fb3132a6f94dc8f9658980f7ac3ec66dcaa3bb/04-ai/pipecat-voice-assistant/UPSTREAM-LICENSE.txt",
+          "license": "BSD-2-Clause",
+          "license_path": "04-ai/pipecat-voice-assistant/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python >=3.11; pinned Pipecat revision with openai/google/silero/local extras; PortAudio/PyAudio; authorized provider access"
+      ],
+      "notes": [
+        "基于官方固定示例适配通用context/worker API；检查模式与live开关分离，不加载.env或猜设备。",
+        "仅实测CLI、缺依赖报告及无模型参数拒绝；Pipecat完整安装、真实设备和云模型往返尚未验收。",
+        "Bind to a publicly reachable integration commit before publication; do not infer origin.",
+        "This source commit is local until integration/push. If cherry-picked, replace it with the publicly reachable integrated source-file commit before publishing the manifest.",
+        "Source snapshot is the integrated local-resource commit that must be published before release; it is not the historical adaptation origin."
+      ]
+    },
+    {
+      "name": "product-discovery-process",
+      "skill_path": "07-productivity/product-discovery-process",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "补CSV字段、impact×(1−confidence)、同分排序、四类实验匹配及预注册通过/停止门槛，保留OST及探索冲刺功能。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "product-manager-toolkit",
+      "skill_path": "07-productivity/product-manager-toolkit",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "RICE约束/敏感性/产能依赖、访谈证据编码与原生PRD模板替代缺失helper和模板。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/customer_interview_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 89
+        },
+        {
+          "reference": "scripts/rice_prioritizer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 70
+        }
+      ]
+    },
+    {
+      "name": "quality-documentation-control",
+      "skill_path": "09-verticals/quality-documentation-control",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "编号/主清单/审批/版本/DMS实证核对表替代缺失validator；布尔元数据不证明Part11合规。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/document_validator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 60
+        }
+      ]
+    },
+    {
+      "name": "rag-clarity-gate",
+      "skill_path": "04-ai/rag-clarity-gate",
+      "resolution": "bundle",
+      "resources": [
+        {
+          "path": "04-ai/rag-clarity-gate/scripts/claim_id.py",
+          "sha256": "7858b6aee4a32dcc382e0b670185ebf23a817127016ac4e7e6ed123c145aa619",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/04-ai/rag-clarity-gate/scripts/claim_id.py",
+          "license": "CC-BY-4.0",
+          "license_path": "04-ai/rag-clarity-gate/NATIVE-LICENSE.txt"
+        },
+        {
+          "path": "04-ai/rag-clarity-gate/scripts/document_hash.py",
+          "sha256": "19438b7ed33e94bb210eb5dc5e0d7f5b3a9201f8d5923667b16310f720b9281f",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/04-ai/rag-clarity-gate/scripts/document_hash.py",
+          "license": "CC-BY-4.0",
+          "license_path": "04-ai/rag-clarity-gate/NATIVE-LICENSE.txt"
+        },
+        {
+          "path": "04-ai/rag-clarity-gate/NATIVE-LICENSE.txt",
+          "sha256": "23ad53ec71354436b8dede9ef555fa03b25eb07322363e4a67d5f5ee86271853",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/04-ai/rag-clarity-gate/NATIVE-LICENSE.txt",
+          "license": "CC-BY-4.0",
+          "license_path": "04-ai/rag-clarity-gate/NATIVE-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python3 standard library",
+        "External compatible complete CGD ingestion validator"
+      ],
+      "notes": [
+        "Native helpers follow repository original-code license CC-BY-4.0, with attribution in NATIVE-LICENSE.txt. Adapted SKILL retains its upstream license. No upstream helper restored; local profiles explicit.",
+        "Root integrator will use a new correctly licensed source commit created from the controlled final patch; do not publish earlier temporary MIT snapshot.",
+        "Source snapshot is the integrated local-resource commit that must be published before release; it is not the historical adaptation origin."
+      ],
+      "source": {
+        "repository": "findscripter/everything-skills",
+        "commit": "7bf7b57e187c29c0595365cdb72da516ca7003f9",
+        "path": "04-ai/rag-clarity-gate",
+        "url": "https://github.com/findscripter/everything-skills/blob/7bf7b57e187c29c0595365cdb72da516ca7003f9/04-ai/rag-clarity-gate/SKILL.md",
+        "role": "repository-native-repair-snapshot"
+      }
+    },
+    {
+      "name": "security-audit-toolkit",
+      "skill_path": "08-security/security-audit-toolkit",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "六阶段原生审计补调用链/威胁/评分/覆盖率证据表，替代10个缺失扫描器；分数不能独立授权上线。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/full_audit.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 137
+        },
+        {
+          "reference": "scripts/hardening_advisor.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 141
+        },
+        {
+          "reference": "scripts/quick_scan.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 136
+        },
+        {
+          "reference": "scripts/scanners/dependency_scanner.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 144
+        },
+        {
+          "reference": "scripts/scanners/injection_scanner.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 145
+        },
+        {
+          "reference": "scripts/scanners/secrets_scanner.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 143
+        },
+        {
+          "reference": "scripts/score_calculator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 142
+        },
+        {
+          "reference": "scripts/security_checklist.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 140
+        },
+        {
+          "reference": "scripts/surface_mapper.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 138
+        },
+        {
+          "reference": "scripts/threat_modeler.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 139
+        }
+      ]
+    },
+    {
+      "name": "security-incident-response",
+      "skill_path": "08-security/security-incident-response",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "完整分诊记录替代缺失分类器/退出码，明确误报证据、未知项、人审与授权处置，保留取证与升级流程。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/incident_triage.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 96
+        }
+      ]
+    },
+    {
+      "name": "skill-ecosystem-auditor",
+      "skill_path": "08-security/skill-ecosystem-auditor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "冻结清单、7维控制项、覆盖率、跨技能任务比较、成本/趋势JSON契约替代缺失数据库/分析器。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/db.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 87
+        },
+        {
+          "reference": "scripts/governance.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 86
+        },
+        {
+          "reference": "scripts/run_audit.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 67
+        },
+        {
+          "reference": "scripts/scanner.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 85
+        }
+      ]
+    },
+    {
+      "name": "soc2-compliance-preparer",
+      "skill_path": "08-security/soc2-compliance-preparer",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "ra-qm-team/skills/soc2-compliance",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/soc2-compliance/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "08-security/soc2-compliance-preparer/references/evidence_collection_guide.md",
+          "sha256": "ad448c21b8b8a7e340a12cba4827a5bf5e22bef5a1334895ff7a8da5ac845c8b",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/soc2-compliance/references/evidence_collection_guide.md",
+          "license": "MIT",
+          "license_path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/soc2-compliance-preparer/references/trust_service_criteria.md",
+          "sha256": "89789508f7a0d64b6a69a3663c5edaac5a71dca7543e6093baaa5c0cb793618b",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/soc2-compliance/references/trust_service_criteria.md",
+          "license": "MIT",
+          "license_path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/soc2-compliance-preparer/references/type1_vs_type2.md",
+          "sha256": "4c437f3caeea0d9259a1af0cd0dc6a43e59cc31c05b74323e61c4b84c963ba8e",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/soc2-compliance/references/type1_vs_type2.md",
+          "license": "MIT",
+          "license_path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/soc2-compliance-preparer/scripts/control_matrix_builder.py",
+          "sha256": "a09d4dba6f297b1733f82d011d1ea90e3ca2a57a66569dd0199f794f031068c6",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/soc2-compliance/scripts/control_matrix_builder.py",
+          "license": "MIT",
+          "license_path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/soc2-compliance-preparer/scripts/evidence_tracker.py",
+          "sha256": "6ea76e61354090ffe47ac8f605833714cc1ebc3d674ca5debdd98081c7077e86",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/soc2-compliance/scripts/evidence_tracker.py",
+          "license": "MIT",
+          "license_path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/soc2-compliance-preparer/scripts/gap_analyzer.py",
+          "sha256": "11719f37d54f8cce1b0508fccca4fdd63e15d977b3a94d1abd72018886723268",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/ra-qm-team/skills/soc2-compliance/scripts/gap_analyzer.py",
+          "license": "MIT",
+          "license_path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "08-security/soc2-compliance-preparer/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/control_matrix_builder.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/evidence_tracker.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/gap_analyzer.py",
+          "resolution": "bundled"
+        }
+      ]
+    },
+    {
+      "name": "social-media-performance-analyzer",
+      "skill_path": "05-business/social-media-performance-analyzer",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "补分母/缺数、逐帖加权汇总、真实ROAS和假设价值分离、排序输出；修正示例为8.27%/1.41%，无营收不报真实ROI。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "tech-stack-evaluator",
+      "skill_path": "02-engineering/tech-stack-evaluator",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "User-provided evidence/data and runtime described in SKILL.md"
+      ],
+      "notes": [
+        "5个固定源库文件--help实际静默退出0，未伪装成可用CLI；用显式加权评分、5年TCO/NPV、生态/安全证据和迁移工作量表替代全部五项功能。",
+        "New repository-authored procedural replacement; original provenance remains unchanged."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/ecosystem_analyzer.py",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/migration_analyzer.py",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/security_assessor.py",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/stack_comparator.py",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/tco_calculator.py",
+          "resolution": "native-rewrite"
+        }
+      ]
+    },
+    {
+      "name": "threat-detection-hunting",
+      "skill_path": "08-security/threat-detection-hunting",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Required user-project inputs and the native tools named in SKILL.md; no bundled executable"
+      ],
+      "notes": [
+        "用三张完整hunt/IOC/anomaly工作表补原分析器功能；IOC需要last_seen，固定as_of，零标准差有明确分支，高z不等于已确认威胁。",
+        "Instruction review only; real client/account/platform acceptance remains task-specific."
+      ]
+    },
+    {
+      "name": "value-dividend-screener",
+      "skill_path": "09-verticals/value-dividend-screener",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "User-provided evidence/data and runtime described in SKILL.md"
+      ],
+      "notes": [
+        "缺失自动化改为离线两段筛选、完整阈值与100分公式、缺值/负分母边界、可复算示例和JSON/Markdown交付；不再承诺旧套餐额度或静默降级付费抓取。",
+        "New repository-authored procedural replacement; original provenance remains unchanged."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/screen_dividend_stocks.py",
+          "resolution": "native-rewrite"
+        }
+      ]
+    },
+    {
+      "name": "videodb-perception-editing",
+      "skill_path": "06-creative/videodb-perception-editing",
+      "resolution": "bundle",
+      "source": {
+        "repository": "sickn33/agentic-awesome-skills",
+        "commit": "df309ba1c51f7aefddfb0cdc3457c7345595e281",
+        "path": "skills/videodb",
+        "url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/videodb/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "06-creative/videodb-perception-editing/scripts/ws_listener.py",
+          "sha256": "a28596fd1690e91d24915fab1d17d168e3c2e5f03eed12bca8e8dcb3d58b0d23",
+          "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/videodb/scripts/ws_listener.py",
+          "license": "MIT",
+          "license_path": "06-creative/videodb-perception-editing/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "06-creative/videodb-perception-editing/UPSTREAM-LICENSE.txt",
+          "sha256": "af98370a7edc0f00ec46979d049517833c9a7fa2ba74e3cf8cc42f7db557299d",
+          "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/df309ba1c51f7aefddfb0cdc3457c7345595e281/LICENSE",
+          "license": "MIT",
+          "license_path": "06-creative/videodb-perception-editing/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+",
+        "videodb and python-dotenv; user-authorized VideoDB service and macOS capture"
+      ],
+      "notes": [
+        "Fixed Git blob checked; local changes are recorded in RESOURCES.md. No claim about original adaptation revision.",
+        "Local correctness/safety changes: 恢复监听器；真实硬链接fixture证实先截断后拒绝的数据损坏并修复。增加无SDK的--help，修正/tmp输出误述为显式目录；实际SDK/录屏仍待授权环境验证。",
+        "交叉复核修复：输出目录及父路径拒绝符号链接/NTFS reparse point；清理PID前检查文件仍属于当前进程，保留后来监听者标记。真实NTFS junction与PID替换负例通过；私有独立会话目录仍为前提，不声称抵抗恶意并发路径替换的完整沙箱。"
+      ]
+    },
+    {
+      "name": "vp-engineering-advisor",
+      "skill_path": "02-engineering/vp-engineering-advisor",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "Host read/write/search tools; user-provided project inputs and documented domain tools"
+      ],
+      "notes": [
+        "完整原生流程替代未随包helper/模板；无上游资源新导入。",
+        "DORA窗口/分母、招聘cohort转化/零转化与组织责任表替代3个缺失分析器，输出90天行动记录。"
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/delivery_throughput_analyzer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 68
+        },
+        {
+          "reference": "scripts/eng_hiring_funnel_calculator.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 72
+        },
+        {
+          "reference": "scripts/eng_team_structure_designer.py",
+          "audit_list": "prose-resources-c-20261204",
+          "resolution": "replaced-workflow",
+          "original_line": 76
+        }
+      ]
+    },
+    {
+      "name": "web-artifacts-builder",
+      "skill_path": "02-engineering/web-artifacts-builder",
+      "resolution": "native-rewrite",
+      "source": null,
+      "resources": [],
+      "dependencies": [
+        "User-provided evidence/data and runtime described in SKILL.md"
+      ],
+      "notes": [
+        "原依赖2 shell及shadcn压缩包不随包且隐式全局安装/动态依赖；改为项目本地Vite+singlefile原生链，明确版本/组件来源/离线浏览器验收；未安装或构建真实项目。",
+        "New repository-authored procedural replacement; original provenance remains unchanged."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/bundle-artifact.sh",
+          "resolution": "native-rewrite"
+        },
+        {
+          "reference": "scripts/init-artifact.sh",
+          "resolution": "native-rewrite"
+        }
+      ]
+    },
+    {
+      "name": "zero-downtime-migration-architect",
+      "skill_path": "02-engineering/zero-downtime-migration-architect",
+      "resolution": "bundle",
+      "source": {
+        "repository": "alirezarezvani/claude-skills",
+        "commit": "56d41613d1ca1e2b0614a19c3816ec97a6159ec2",
+        "path": "engineering/skills/migration-architect",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/migration-architect/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "02-engineering/zero-downtime-migration-architect/scripts/compatibility_checker.py",
+          "sha256": "b78ed4ba2d954f38f5fb5f52ebb1cd9819ca7824f60021ef8d2dfeb89687d565",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/migration-architect/scripts/compatibility_checker.py",
+          "license": "MIT",
+          "license_path": "02-engineering/zero-downtime-migration-architect/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/zero-downtime-migration-architect/scripts/migration_planner.py",
+          "sha256": "cc8a1b1042b9e87fb0ad1ab42fb5fead90175b69d34bfa5d14ad025e539d7aaf",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/engineering/skills/migration-architect/scripts/migration_planner.py",
+          "license": "MIT",
+          "license_path": "02-engineering/zero-downtime-migration-architect/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "02-engineering/zero-downtime-migration-architect/UPSTREAM-LICENSE.txt",
+          "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+          "source_url": "https://github.com/alirezarezvani/claude-skills/blob/56d41613d1ca1e2b0614a19c3816ec97a6159ec2/LICENSE",
+          "license": "MIT",
+          "license_path": "02-engineering/zero-downtime-migration-architect/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Python 3.10+ (standard library)"
+      ],
+      "notes": [
+        "Fixed source commit/tree and every Git blob were checked before restoration. This is not proof of the original adaptation revision.",
+        "Isolated synthetic CLI checks are recorded in the batch review; they do not certify legal, financial, production or model-security outcomes."
+      ],
+      "audit_references": [
+        {
+          "reference": "scripts/compatibility_checker.py",
+          "resolution": "bundled"
+        },
+        {
+          "reference": "scripts/migration_planner.py",
           "resolution": "bundled"
         }
       ]

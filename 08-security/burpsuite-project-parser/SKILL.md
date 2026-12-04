@@ -37,7 +37,7 @@ source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; origi
 
 1. 安装 **Burp Suite Professional**（portswigger.net/burp/pro）。
 2. 安装 **burpsuite-project-file-parser** 扩展：从 github.com/BuffaloWill/burpsuite-project-file-parser 下载 JAR，在 Burp 中 `Extender > Extensions > Add` 选中该 JAR。
-3. 配置两个环境变量供包装脚本定位 Burp 自带的 Java 与 JAR：
+3. 配置两个环境变量定位 Burp 自带的 Java 与 JAR：
 
 ```bash
 # macOS
@@ -53,16 +53,17 @@ $env:BURP_JAVA = "C:\Program Files\BurpSuiteProfessional\jre\bin\java.exe"
 $env:BURP_JAR  = "C:\Program Files\BurpSuiteProfessional\burpsuite_pro.jar"
 ```
 
-调用形式：`scripts/burp-search.sh /path/to/project.burp [FLAGS]`。不用包装脚本可直接调：
+本条不分发 shell 包装器。以下使用 Burp 的原生 Java 入口；先确认已安装的扩展版本、已启用的导出参数和 JSON schema，参数不兼容时停止。对用户授权的工程副本操作，避免占用或改变原工程：
 ```bash
-"$BURP_JAVA" -jar -Djava.awt.headless=true "$BURP_JAR" --project-file=/path/to/project.burp [FLAGS]
+"$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file=/path/to/project.burp [FLAGS]
 ```
 
 ## 步骤
 
-1. **先量体积，再取数**（最关键）。任何检索前用 `wc -cl` 同时看字节数与行数，**两者都要过关**才取：
+1. **先量体积，再取数**（最关键）。先按最小过滤器将输出保存在权限受限的本地临时文件；用 `wc -lc` 检查行数与字节数，**两者都要过关**才向会话显示。过滤和截断限制显示量，不能限制扩展读取工程的内存/运行时间：
    ```bash
-   scripts/burp-search.sh project.burp proxyHistory | wc -cl   # 输出：<字节> <行>
+   "$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file="/absolute/path/project-copy.burp" auditItems > audit-items.jsonl
+   wc -lc audit-items.jsonl   # 输出：<行> <字节>；这里只显示计数
    ```
    判据：安全 < 50 行 / < 50KB；200+ 行或 200KB+ 偏大需收窄；1000+ 行或 1MB+ 必须停手收窄。注意单条 10MB 响应只占 1 行——字节检查专门兜这种。
 2. **优先审计项**。`auditItems` 小且无正文，安全检索，是漏洞分诊起点。
@@ -85,18 +86,18 @@ $env:BURP_JAR  = "C:\Program Files\BurpSuiteProfessional\burpsuite_pro.jar"
 
 正则检索响应头（输出 `{"url":...,"header":...}`）：
 ```bash
-scripts/burp-search.sh project.burp "responseHeader='.*(nginx|Apache|Servlet).*'" | head -c 50000
+"$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file="/absolute/path/project-copy.burp" "responseHeader='.*(nginx|Apache|Servlet).*'" | head -c 50000
 ```
 
 正则检索响应体——**必须把 .body 截断到 1000 字符**：
 ```bash
-scripts/burp-search.sh project.burp "responseBody='.*password.*'" | \
-  head -n 10 | jq -c '.body = (.body[:1000] + "...[TRUNCATED]")'
+"$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file="/absolute/path/project-copy.burp" "responseBody='.*password.*'" | \
+  head -n 10 | jq -c 'if (.body | type) == "string" then .body = (.body[:1000] + "...[TRUNCATED]") else del(.body) end' | head -c 50000
 ```
 
 抽取审计发现（含 name/severity/confidence/host/port/protocol/url）：
 ```bash
-scripts/burp-search.sh project.burp auditItems | jq -c 'select(.severity=="High")' | head -n 100
+"$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file="/absolute/path/project-copy.burp" auditItems | jq -c 'select(.severity=="High")' | head -n 100 | head -c 50000
 ```
 
 **硬规则：**
@@ -109,29 +110,30 @@ scripts/burp-search.sh project.burp auditItems | jq -c 'select(.severity=="High"
 调查工作流（审计项 → 置信度 → URL → 原始流量 → 人工验证）：
 ```bash
 # 1. 先看高危发现
-scripts/burp-search.sh project.burp auditItems | jq 'select(.severity=="High")'
+"$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file="/absolute/path/project-copy.burp" auditItems | jq -c 'select(.severity=="High")' | head -c 50000
 # 2. 只留可行动置信度
-... | jq 'select(.confidence=="Certain" or .confidence=="Firm")'
+jq -c 'select(.confidence=="Certain" or .confidence=="Firm")' audit-items.jsonl | head -c 50000
 # 3. 抽受影响 URL（攻击面）
-... | jq -r '.url' | sort -u
+jq -r '.url' audit-items.jsonl | sort -u | head -c 50000
 # 4. 定向取响应头里某类内容
-scripts/burp-search.sh project.burp proxyHistory.response.headers | \
-  jq -c 'select(.url | test("/api/"))' | head -n 50
+"$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file="/absolute/path/project-copy.burp" proxyHistory.response.headers | \
+  jq -c 'select(.url | test("/api/"))' | head -n 50 | head -c 50000
 ```
 
 找 CORS 头：
 ```bash
-scripts/burp-search.sh project.burp "responseHeader='.*Access-Control.*'" | head -c 50000
+"$BURP_JAVA" -Djava.awt.headless=true -jar "$BURP_JAR" --project-file="/absolute/path/project-copy.burp" "responseHeader='.*Access-Control.*'" | head -c 50000
 ```
 
 ## 注意事项
 
-- **严防上下文溢出**：先 `wc -cl` 计数、用子组件过滤器、截断 body 到 1000、总输出 ≤50KB。这是本技能的核心纪律。
+- **严防上下文溢出**：先 `wc -lc` 计数、用子组件过滤器、截断 body 到 1000、总输出 ≤50KB。这是本技能的核心纪律。
 - **审计项需双维度分诊**：同时看 severity（High/Medium/Low）与 confidence（Certain/Firm/Tentative）。「High + Tentative」常是误报，不要只凭严重度上报。
 - **代理历史可能不完整**：受 scope 过滤、Intercept 丢包、浏览器未走代理影响，只反映 Burp 实际捕获到的流量；缺料时回原工程查 scope/proxy 设置。
 - **响应体编码坑**：可能 gzip/分块/非 UTF-8，明文正则会静默失配；结果偏少时先检查是否压缩、改搜 headers，或回 GUI 看原始响应。
 - **要拒绝的偷懒理由**：「正则看着没问题」（先在样本上验，转义/编码会静默失败）、「High 就得修」（查置信度）、「Burp 报了就是漏洞」（须人工验证，发现只是线索）。
-- 输出均为 JSON、每行一对象，配 `jq` 格式化或 `grep -i` 过滤。
+- 确认扩展实际输出为一行一对象 JSON 后才能用上述 jq 过滤；head 按字节截断可能形成不完整 JSON，仅用于有截断标记的人工预览，不得作为下游有效 JSON。请求头可能含 Cookie/Authorization，显示前按本次数据策略脱敏。
+- Burp Pro、解析扩展、Java、bash/jq 均为外部运行前提；本条未提供这些工具或许可证。没有客户端时只能审阅命令，不能报告工程解析已通过。Windows 原生命令需用 PowerShell 调用运算符 `&` 并按实际已安装工具调整管道，不直接复制 Bash 管道。
 
 ## 互见
 

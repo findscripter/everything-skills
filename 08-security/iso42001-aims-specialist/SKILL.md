@@ -8,7 +8,7 @@ tags: [安全, compliance, iso42001, aims, ai治理, 内审, 风险管理, iso23
 level: 精通
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [aims_gap_analyzer.py, ai_risk_register_builder.py, aims_audit_scheduler.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [iso27001-isms-implementer, compliance-readiness-review, ai-system-security-audit, eu-ai-act-compliance]
 combines_with: [ai-system-security-audit, compliance-readiness-review, iso27001-isms-implementer]
@@ -29,40 +29,27 @@ source_license: MIT
 **不该用（负边界）：**
 - **不是高管 AI 战略技能**：是否自建/采购模型、可接受多少业务风险，属首席 AI 官顾问（chief-ai-officer-advisor）范畴；本技能只把这些决策固化为审计就绪证据。
 - **不是欧盟 AI 法案合规技能**：42001 是自愿性管理体系标准，AI 法案是强制性产品安全法规。两者有重叠（按 Art.6(2) 的高风险 AI 系统通常需要 Art.17 的 QMS，42001 可部分满足），但产物不同，条款级符合性评估请用 compliance-team-eu-ai-act。
-- **不替代 ISO 23894 + 38507**：42001 是管理体系，23894 是喂给条款 6.1 的 AI 风险方法学，38507 是治理视角。`ai_risk_register_builder.py` 实现 23894 流程。
+- **不替代 ISO 23894 + 38507**：42001 是管理体系，23894 是喂给条款 6.1 的 AI 风险方法学，38507 是治理视角。风险登记册应按组织采用的 ISO 23894 方法填写；辅助计算本身不证明标准符合性。
 
 ## 步骤
 
-**工作流 1：认证前差距闭环（4-8 周）**
-```bash
-# 1. 盘点现有 AIMS 证据（政策、程序、记录）后跑差距分析
-python scripts/aims_gap_analyzer.py aims_evidence.json
-# 2. 审阅差距矩阵，按条款分组
-# 3. 每个差距指定责任人 + 截止日（目标：第一阶段审核前关闭）
-# 4. 对照已有 ISO 27001 / 13485 工件——大量可复用
-# 5. 对照欧盟 AI 法案义务（用 compliance-team-eu-ai-act）
-# 6. 产出：带责任人 + 日期的优先级整改计划
-```
+本包不提供原项目的三个辅助脚本。用下面三张台账执行相同的差距、风险与排程任务，标准条款须来自组织合法持有的适用版本，不把示例清单当标准全文。
 
-**工作流 2：AI 风险登记册构建（1-2 周）**
-```bash
-# 1. 按 ISO 23894 跨 AI 生命周期识别风险（数据/模型/部署/退役）
-# 2. 每条风险记录：来源、事件、后果、可能性、影响
-python scripts/ai_risk_register_builder.py risks.json
-# 3. 每条 高/严重 风险确认 ≥1 个附录 A 控制作为处置手段
-# 4. 残余风险接受需管理层签字
-# 5. 「容忍」类决策与 CAIO 顾问交叉确认高管层风险接受
-# 6. 经管理评审（条款 9.3）留档
-```
+**工作流 1：差距闭环**
+- 输入 `clause_id,requirement,applicability,evidence_link,evidence_date,owner`，逐条覆盖条款4–10及适用控制。
+- 审查设计存在、实际运行、记录完整性；分别标 covered / partial / missing / not_applicable / unknown。not_applicable须理由，unknown不能计为已覆盖。
+- 内部进度分：covered=2、partial=1、missing/unknown=0，完成率=得分/(2×适用项数)；适用项数为0则NA。它只表示该清单进度，不是认证分。
+- 对每个缺口记录影响、整改、负责人、期限和独立复核证据。输出 `aims-gaps.csv`。
 
-**工作流 3：年度内审计划（1 天）**
-```bash
-# 1. 拉取上一年审计发现 + 认证周期状态（第 1/2/3 年）
-python scripts/aims_audit_scheduler.py audit_scope.json
-# 2. 逐项确认审计员独立性
-# 3. 确认覆盖滚动 3 年内每个条款 + 每个适用附录 A 控制
-# 4. 提交管理评审审批（条款 9.3 输入）
-```
+**工作流 2：AI 风险登记册**
+- 输入系统/生命周期、风险来源、事件、后果、受影响群体、可能性1–5、影响1–5及证据；先固定等级定义。
+- 固有风险=L×I；风险分档和接受阈值由组织批准。逐项关联经核验的适用控制ID、处置动作与责任人；控制未验证有效前不下调残余风险。
+- 重新评估残余L/I，保存接受人、批准日期、复查触发条件。缺评估/签字标待处理，输出 `ai-risk-register.csv`。
+
+**工作流 3：12个月内审计划**
+- 输入适用条款/控制全集、上次审计日、历史发现、系统变更、风险等级、审核员专长/责任范围/容量。
+- 组织先固定频率：高风险/重大变更优先，其他按批准的审计周期。按到期日排序分配月份与审核员；不得审自己的工作，超容量与无合格审核员须显式列缺口。
+- 对照输入全集核对无漏项/重复安排，记录范围、抽样证据、预计工时、责任人和复核日，输出 `aims-audit-plan.csv`；提交管理评审，不自动生成批准。
 
 **工作流 4：跨框架复用映射（每纳入一个系统）**
 逐个比对既有 ISO 27001 附录 A 控制 / 13485 程序是否已满足某 42001 控制（如 27001 A.8.16 监控可扩展到 AI 系统监控），仅对未覆盖处加 AI 专属补丁，并在 AIMS 范围声明（条款 4.3）中留档。
@@ -74,10 +61,10 @@ python scripts/aims_audit_scheduler.py audit_scope.json
 - AI 政策（条款 5.2）是否同时承诺：合法使用 **且** 有益目的 **且** 人类监督 **且** 持续改进？缺一即认证时不符合项。
 - AI 风险评估（条款 6.1.2）自上次重大模型变更后是否重跑过？概念漂移不是一次性事件。
 - 高影响系统的 AI 影响评估（附录 A.5.4）谁签字？无签字担责即控制缺失。
-- 内审节奏（条款 9.2）？管理体系标准期望每 3 年周期内每条款 ≥1 次，成熟团队做年度。
+- 内审节奏（条款 9.2）？按组织风险、变化和上次结果制定审计计划；不能将本条建议周期冒充标准统一强制期限。
 - 是否有 AI 事件处置书面程序（附录 A.9.3）？部署后监控缺失是早期采用者的头号不符合项。
 
-**附录 A 控制 10 大类（A.2-A.10，共 38 控制）：** A.2 AI 政策 / A.3 内部组织 / A.4 AI 系统资源 / A.5 影响评估 / A.6 AI 系统生命周期 / A.7 AI 数据 / A.8 面向相关方的信息 / A.9 AI 系统使用 / A.10 第三方与客户关系。风险登记册必须显示每条风险关联 ≥1 个处置它的控制。
+**附录 A 控制分组（A.2-A.10）：** A.2 AI 政策 / A.3 内部组织 / A.4 AI 系统资源 / A.5 影响评估 / A.6 AI 系统生命周期 / A.7 AI 数据 / A.8 面向相关方的信息 / A.9 AI 系统使用 / A.10 第三方与客户关系。风险登记册必须显示每条风险关联 ≥1 个处置它的控制。
 
 **条款 4-10 常见差距速查：** 4 范围漏第三方 AI；5 把「AI 伦理」当营销文案而非承诺；6 风险登记册不关联控制；7 未定义 ML 工程师胜任力要求；8 生命周期阶段未映射到附录 A 控制；9 漂移监控只在代码里、未进管理评审输入；10 CAPA 环与既有 13485/9001 重复。
 
@@ -85,27 +72,15 @@ python scripts/aims_audit_scheduler.py audit_scope.json
 ```
 **结论：** [一句话——差距严重度 + 最先要关闭的那一件]
 **决策类型：** [gap-closure | risk-treatment | audit-scope 三选一]
-**证据：** [条款号 + 控制 ID，用工具产出，不用形容词]
+**证据：** [经核验的条款号 + 控制 ID + 实际证据链接/缺口]
 **如何行动：** [3 个带责任人 + 日期的具体下一步]
 **你的决策：** [只有合规官或 CAIO 能拍板的——风险接受、范围扩展、认证就绪]
 ```
 
 ## 示例
 
-三个决策的快速入口（不带参数跑内置样例，带参数跑你的数据）：
-```bash
-# 决策 A：对照条款 4-10 的 AIMS 差距分析
-python scripts/aims_gap_analyzer.py                    # 内置样例（中期 AI SaaS）
-python scripts/aims_gap_analyzer.py path/to/aims_evidence.json
+最小验证样例：三个适用要求分别 covered、partial、unknown，则内部进度=(2+1+0)/6=50%，同时明确1项unknown。风险L=4、I=5得20；控制仅有计划时残余风险仍为20。若生命周期负责人同时被安排审该过程，排程标独立性冲突并换审核员；不能输出“已就绪”。
 
-# 决策 B：AI 风险登记册 + 附录 A 控制映射
-python scripts/ai_risk_register_builder.py             # 内置 7 风险样例
-python scripts/ai_risk_register_builder.py path/to/risks.json
-
-# 决策 C：条款 9.2 内审 12 个月计划
-python scripts/aims_audit_scheduler.py                 # 内置 4 域样例
-python scripts/aims_audit_scheduler.py path/to/scope.json
-```
 
 ## 注意事项
 

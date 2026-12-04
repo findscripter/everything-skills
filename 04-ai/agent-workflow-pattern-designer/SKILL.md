@@ -22,7 +22,7 @@ source_license: MIT
 
 - 文档中的资源相对路径指**本技能目录**；执行时保持目标项目所需的工作目录，用资源的绝对路径调用。项目输入/输出也使用绝对路径，不能把技能库误当成被操作的项目。
 - 环境依赖：Python 3 (standard library)。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
-- 上游脚本在本仓仅做静态核对；使用前审查实际参数、输出位置及外部调用，按用户已授权范围运行。
+- 本次对正文调用契约及本地合成输入做了隔离核对；具体已验证分支与未完成外部验收见资源说明。使用前仍须核对目标输入、依赖与写入路径，不能把本地fixture通过当真实项目成功。
 
 采编自 alirezarezvani/claude-skills（MIT），适配重写为中文版本。
 
@@ -47,7 +47,7 @@ source_license: MIT
 2. 用脚手架脚本生成 JSON 骨架配置。
 3. 为「每一条边」定义交接契约字段（见交接最小契约）。
 4. 补齐重试、超时与输出校验门。
-5. 用小上下文预算先 dry-run，验证通过再扩容。
+5. 生成器只写JSON，不启动智能体，也不验证运行时。将配置映射到选定编排框架后，用小预算测试交接、错误/超时与重试，再扩容。
 
 脚手架命令（脚本 `scripts/workflow_scaffolder.py`，参数 `pattern` 取值 `sequential|parallel|router|orchestrator|evaluator`）：
 
@@ -55,7 +55,7 @@ source_license: MIT
 # 生成顺序工作流骨架并打印到 stdout
 python3 scripts/workflow_scaffolder.py sequential --name content-pipeline
 
-# 生成编排器工作流并落盘保存
+# 生成编排器工作流并落盘保存（使用新路径，脚本会覆盖同名输出）
 python3 scripts/workflow_scaffolder.py orchestrator --name incident-triage --output workflows/incident-triage.json
 ```
 

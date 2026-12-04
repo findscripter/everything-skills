@@ -34,10 +34,10 @@ source_license: MIT
 1. 定义配对全集：按板块筛选（推荐）、自定义 ticker 列表，或细分行业（如「Software」「Regional Banks」）。过滤条件：市值 ≥ $2B、日均量 ≥ 100 万股、活跃未退市、尽量同交易所。
 2. 取历史价格：2 年（≥ 252 交易日）日收盘价，复权（拆股/分红），剔除缺失 >10% 的标的，小缺口前向填充，对齐各标的日期范围。
 3. 算相关性与 beta：对每对算 Pearson 相关系数 ρ，保留 ρ ≥ 0.70；用 90 日滚动相关检查稳定性；对冲比 `beta = Cov(A,B) / Var(B)`。剔除近 6 个月相关性较历史下滑 >0.15 的对。
-4. 协整检验：构造价差 `Spread = Price_A − beta × Price_B`，对价差跑 ADF 检验；p < 0.05 即协整（拒绝单位根原假设），p < 0.01 为强协整。算半衰期 `Half-Life = −log(2) / log(mean_reversion_coef)`，<30 天快回归、30–60 中等、>60 慢。
+4. 协整检验：估计带截距OLS价差 `Spread = Price_A − alpha − beta×Price_B`；用Engle-Granger检验而不是直接读取普通残差ADF的p值，多对筛选同时控制多重检验。AR(1)系数0<phi<1时半衰期为 `−log(2)/log(phi)`，其他情况不报告有限半衰期。
 5. 价差与 z-score：`Z = (当前价差 − 均值) / 标准差`（均值/标准差用 90 日滚动窗）。价差也可用价比 `Price_A / Price_B`（价位差异大时更直观）。
 6. 进出场信号：保守阈值 |Z| ≥ 2.0、激进 |Z| ≥ 1.5。Z < −2.0 → 多 A 空 B（按对冲比 beta）；Z > +2.0 → 空 A 多 B。出场：Z 回到 0 平双腿（或 Z=±1.0 减半、Z=0 清剩余）。止损：|Z| > 3.0（疑似结构性破裂）或持有 90 天未回归则时间止损。
-7. 仓位与风控（市场中性）：等额美元敞口，`多 $X 的 A，空 $X × beta 的 B`（beta=1.2 → 多 $5000 A、空 $6000 B，组合 beta≈0）。单对占组合 10–20%，同时活跃 5–8 对且彼此低相关；单对最大亏损 2–3%，组合层风险 ≤ 10%。
+7. 仓位与风控：价格回归beta是股数比，B股数=beta×A股数，美元敞口再乘各自价格；它不保证美元中性或市场beta中性。单对/组合预算由用户风险约束和样本外证据确定，不把示例比例当固定建议。
 8. 出报告：执行摘要（分析对数/协整对数/Top5）+ 协整对表（相关、p 值、z-score、信号、半衰期）+ Top10 明细 + 文本价差图 + 风险预警。文件名 `pair_trade_analysis_[板块]_[YYYY-MM-DD].md`。
 
 ## 指令
@@ -54,61 +54,24 @@ source_license: MIT
 
 ## 示例
 
-ADF 协整检验核心（保留源实现）：
+### 随包离线筛选入口
 
-```python
-from statsmodels.tsa.stattools import adfuller
+原FMP联网脚本未随包；本仓独立实现 `scripts/analyze_prices.py`，从用户已准备的CSV计算所有配对或指定两列，不读取凭据、不取行情、不下单。资源路径相对本技能目录，执行用绝对路径，许可见[RESOURCES.md](RESOURCES.md)。
 
-# 构造价差（beta 为对冲比）
-spread = price_a - (beta * price_b)
-
-# ADF 检验
-result = adfuller(spread)
-adf_stat = result[0]
-p_value  = result[1]
-
-is_cointegrated = p_value < 0.05
-```
-
-筛选脚本（板块或自定义列表，需 FMP API key 或 FMP_API_KEY 环境变量）：
+输入首列名 `date`，其余列为ticker的复权收盘价；日期升序且唯一，至少252行，价格必须有限、正数、无缺失。不得把缺失/不同交易日填成未来价格；先完成可追溯清洗。
 
 ```bash
-# 板块筛选
-python scripts/find_pairs.py --sector Technology --min-correlation 0.70
-
-# 自定义列表 + 更严相关门槛
-python scripts/find_pairs.py --symbols AAPL,MSFT,GOOGL,META --min-correlation 0.75
-
-# 全参数
-python scripts/find_pairs.py \
-  --sector Financials \
-  --min-correlation 0.70 \
-  --min-market-cap 2000000000 \
-  --lookback-days 730 \
-  --output pairs_analysis.json
+python scripts/analyze_prices.py adjusted_prices.csv --symbols AAPL,MSFT --output pair.json
+python scripts/analyze_prices.py sector_prices.csv --min-correlation 0.75 --window 90 --output screen.json
 ```
 
-单对价差分析与信号：
+依赖：pandas、numpy、statsmodels（及其scipy依赖）。输出JSON含每对相关、OLS截距、股数对冲比、Engle-Granger p值、全体配对BH校正p值、AR(1)半衰期、当前z-score及观察信号；无法定义的半衰期/z记null。输出文件必须不存在。
 
-```bash
-python scripts/analyze_spread.py --stock-a JPM --stock-b BAC \
-  --lookback-days 365 --entry-zscore 2.0 --exit-zscore 0.5
-```
+先核对单序列的整合阶数与参考区间；Engle-Granger假设输入为I(1)，脚本未自动证明该前提。实现使用[statsmodels coint](https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.coint.html)的协整检验临界值，不能将拟合残差的普通ADF p值直接冒充协整p值。z使用当前点之前的90个价差建立基线；全期估计beta仍属于样本内探索，必须另做样本外/滚动验证后才讨论交易可用性。
 
-筛选输出（JSON，每对一项）：
+默认信号需校正p<0.05、相关≥门槛、正beta、半衰期<90天且|z|≥2；其他为WAIT。这并不证明无市场风险。报告同时列样本区间、价格调整来源、参数、检验数、成本/借券假设和未做的结构破裂测试。
 
-```json
-{
-  "pair": "AAPL/MSFT", "stock_a": "AAPL", "stock_b": "MSFT",
-  "correlation": 0.87, "beta": 1.15,
-  "cointegration_pvalue": 0.012, "adf_statistic": -3.45,
-  "half_life_days": 42, "current_zscore": -2.3,
-  "signal": "LONG", "strength": "Strong"
-}
-```
-
-委托提示词（给 Agent 调用时）：
-> 在科技板块筛选市值 >$10B 的配对：算两两相关，保留 ρ≥0.75，跑 ADF 协整（p<0.05），找 |z|>2.0 的极值对，按协整强度排序输出 Top10，并对每对给对冲比、进出场阈值与等额市场中性仓位。
+股数对冲例：A=$100、B=$50、beta=1.2，100股A对应120股B，美元敞口分别$10,000/$6,000；不能把$10,000直接乘beta当B美元头寸。
 
 ## 注意事项
 
@@ -117,7 +80,7 @@ python scripts/analyze_spread.py --stock-a JPM --stock-b BAC \
 - 数据质量决定一切：必须复权、对齐、点对点真实可得；垃圾进垃圾出。
 - 多指标交叉确认：相关、协整 p 值、半衰期、z-score 须同时满足门槛，单一指标不足为据。
 - 排障：找不到协整对 → 降市值门槛 / 放宽 p 至 0.10 / 换板块（公用事业常协整好）/ 回看期延至 3 年；z-score 普遍接近 0 → 市场处均衡，降阈值至 ±1.5 或换池子；相关性突然破裂 → 查公司事件/并购，确认结构破裂则移出观察名单，观察 30 天再议。
-- 依赖 FMP API key（免费档约 250 请求/日，每标的 2 年史约 2 请求）；Python 依赖 pandas、numpy、scipy、statsmodels。
+- 随包CLI不依赖FMP或任何API key；行情取得与授权另行处理，不能把数据计划额度当固定事实。
 - 注意常见偏差：幸存者偏差、前视偏差、过拟合（参考协整理论 Engle & Granger 1987）。
 
 ## 互见

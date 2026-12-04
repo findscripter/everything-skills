@@ -21,8 +21,8 @@ source_license: MIT
 本目录的脚本、参考文档和模板已随技能分发；固定来源、SHA-256 与许可见 [RESOURCES.md](RESOURCES.md) 及 [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt)。新增资源取自核验时的固定上游快照，不表示这是原正文采编时的版本。
 
 - 文档中的资源相对路径指**本技能目录**；执行时保持目标项目所需的工作目录，用资源的绝对路径调用。项目输入/输出也使用绝对路径，不能把技能库误当成被操作的项目。
-- 环境依赖：Python 3 (standard library)。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
-- 上游脚本在本仓仅做静态核对；使用前审查实际参数、输出位置及外部调用，按用户已授权范围运行。
+- 环境依赖：Python 3.10+ (standard library)。本技能不自动安装这些依赖；缺失时先报告具体缺项，使用正文可行的人工流程，不能声称已完成脚本验证。
+- 本次已完成正文调用契约与本地隔离合成输入验证，具体分支见RESOURCES.md及测试证据；真实业务/外部环境验收仍需按任务执行，不能扩大解释fixture通过。
 
 ## 何时使用
 
@@ -50,7 +50,7 @@ source_license: MIT
 
 ## 指令
 
-三个确定性脚本，纯标准库实现，`--help` 与 `--sample` 均可用：
+三个脚本使用标准库，`--sample` 是运行内置样例，并非输出可填JSON模板。生产输入使用 `--input`，先按实际字段核对类型、范围与必填项。脚本无参会运行样例，不能把它的结果当用户数据。本仓修复后的 `joint_gtm_planner.py` 与 `revshare_modeler.py` 在 `validation_errors` 非空时退出1，有效结果退出0；JSON诊断仍保留。也须复核warnings，不能只看退出码批准决策。
 
 ```bash
 # 1. 伙伴分层判定（profile: saas | api | enterprise-software | marketplace | services | hardware）
@@ -65,6 +65,10 @@ python3 scripts/revshare_modeler.py --input revshare.json --output markdown
 ```
 
 `--profile` 行业档只调默认值，**不覆盖你的数据**。"Partner-sourced（伙伴主导）"要求对方既引入交易又拥有主关系；"Partner-influenced（伙伴影响）"按更低区间付——归因（attribution）比 PPT 上的说辞更重要。
+
+**输入与输出补充**：intake至少核对伙伴类型、具名客户数、承诺期限与专职资源；GTM须有 partner_tier、sales_motion、joint_value_proposition、target_segments、deal_avg_size_usd；分润须核对 partner_tier、partner_contribution、deal_avg_size_usd、直销/伙伴支持成本、MDF、项目年限及预测单量，缺省0不可当实测。先输出JSON留证，再生成Markdown。
+
+**财务复核**：上游分润脚本的 `*_npv_*` 字段是未折现的多年合计，不是真正NPV；`breakeven_partner_sourced_deals` 采用直销与伙伴毛利差的启发式，不能直接作为项目盈亏平衡。独立增量伙伴业务应另算 `ceil(年度项目固定成本/每单伙伴净贡献)`，净贡献≤0时无有限盈亏平衡；直销替代情景应逐单比较增量利润，保持相同收入范围。按实际折现率另算NPV，财务负责人核对前不得据这些字段批准分润。
 
 **逼问清单（深度优先、逐题问、不打包；先锁 1-3 再开 4-7）**：
 

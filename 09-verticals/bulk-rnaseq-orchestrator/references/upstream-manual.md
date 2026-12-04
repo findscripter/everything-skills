@@ -1,5 +1,7 @@
 # Path B — Standalone tools (reads → quant)
 
+Modified by Everything Skills: explicit output directories and valid shell continuation in the featureCounts example. External tools/real data are separate prerequisites.
+
 Run each stage yourself when you want transparency, have only a few samples, or can't use Nextflow/containers. Results are equivalent to Path A when tools, versions, reference, and parameters match. Quantify **every sample identically**.
 
 Install (bioconda): `conda create -n rnaseq -c bioconda -c conda-forge fastqc fastp trim-galore "star=2.7.11b" "salmon=1.10.3" subread multiqc rseqc`.
@@ -47,6 +49,7 @@ Aggressive quality trimming is usually unnecessary for modern data and for STAR 
 Build the index once per genome+annotation+read-length. `--sjdbOverhang` = read length − 1 (100 is a safe default). Human needs ~30 GB RAM.
 
 ```bash
+mkdir -p star_index star counts
 STAR --runMode genomeGenerate --runThreadN 12 \
   --genomeDir star_index \
   --genomeFastaFiles genome.fa \
@@ -93,11 +96,12 @@ Each `quant/<sample>/quant.sf` is transcript-level; aggregate to gene level with
 ## 3c. featureCounts — counts from a STAR BAM (alternative to STAR GeneCounts)
 
 ```bash
+# strandedness: 0 unstranded, 1 forward, 2 reverse
 featureCounts -T 8 -p --countReadPairs \
   -a annotation.gtf -g gene_id \
-  -s 2 \                       # strandedness: 0 unstranded, 1 forward, 2 reverse
+  -s 2 \
   -o counts/featurecounts.txt \
-  star/s1.Aligned.sortedByCoord.out.bam star/s2.Aligned.sortedByCoord.out.bam ...
+  star/s1.Aligned.sortedByCoord.out.bam star/s2.Aligned.sortedByCoord.out.bam
 ```
 
 Pass all sample BAMs at once to get one matrix. Parse it with `scripts/build_counts_matrix.py --from featurecounts`.

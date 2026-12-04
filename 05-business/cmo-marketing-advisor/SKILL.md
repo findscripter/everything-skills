@@ -8,7 +8,7 @@ tags: [商业, marketing, cmo, 品牌定位, 增长模型, 营销预算, 单位�
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [marketing_budget_modeler.py, growth_model_simulator.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [cro-revenue-advisor, cfo-financial-advisor, product-marketing-gtm-strategy, content-marketing-strategist]
 combines_with: [pricing-strategy, product-marketing-gtm-strategy, paid-ads-strategist]
@@ -49,15 +49,11 @@ C-suite 中只有 CMO 能拥有这四题的答案：
    - 这是品牌工作还是效果营销？（时间线与指标不同）
    - 产品内激活率多少？（PLG 信号）
    - 客户不买的原因？（赢单/丢单数据）
-3. **跑模型**（按需）：
-
-```bash
-# 跨渠道预算分配建模，按情景预测 MQL 产出
-python scripts/marketing_budget_modeler.py
-
-# 按增长模型预测 MRR，展示渠道组合调整的影响
-python scripts/growth_model_simulator.py
-```
+3. **建两张可复算模型表**（不依赖未随包的源项目脚本）：
+   - 渠道表输入 `channel,spend,cost_per_mql,mql_to_opportunity,win_rate,monthly_arpa,gross_margin`；金额统一币种、期间，比例用 0–1；spend≥0，成本和 ARPA>0。每行 `MQL=spend/cost_per_mql`，`新客=MQL×转机会率×赢率`，`新增MRR=新客×monthly_arpa`，`CAC=spend/新客`，`回本月数=CAC/(monthly_arpa×gross_margin)`；零新客/零毛利时标“不可计算”，不填 0。
+   - 按总预算和每渠道上下限分配支出，检查总额相等。基准使用历史转化；保守/乐观分别改明确列出的转化假设。输出每情景的渠道预算、MQL、新客、CAC 与回本月数，不把情景当统计置信区间。
+   - 增长表按月输入 `opening_mrr,new_mrr,expansion_mrr,contraction_mrr,churn_mrr`，计算 `closing_mrr=opening+new+expansion-contraction-churn`，下月 opening 等于本月 closing。PLG/SLG/CLG 分列建漏斗，交叉渠道客户去重；用同一期间现有客户计算留存。
+   - 保存 `channel-budget.csv`、`mrr-scenarios.csv` 和假设说明。模型不读取 CRM、不改预算、不投放广告。
 
 4. **预算从营收目标倒推**：所需新客 → 各阶段转化率 → 所需 MQL → 按 CAC 分配各渠道支出。
 5. **组织随增长模型走**：按序招聘 —— 先通才 → 再在有效渠道补专才 → 再 PMM → 再营销运营。
@@ -66,7 +62,7 @@ python scripts/growth_model_simulator.py
 
 ## 指令
 
-- 需要时按需加载参考文档（源仓库 references/）：品牌定位（品类设计、信息架构、battlecard、改名框架）、增长框架（PLG/SLG/CLG playbook、增长飞轮、模型切换）、营销组织（按阶段的团队结构、招聘序列、外包 vs 自建）。
+- 配套策略表在本次输出中直接建立：定位表列 ICP/替代方案/差异/客户证据；增长表列获客→激活→付费→留存的分母、转化率与来源；组织表列当前瓶颈/责任角色/招聘先后/成本/验收。源项目延伸读物未随包，不是必需输入。
 - **推理技巧（思维递归）**：先起草营销战略 → 从客户视角批判它 → 据批判修订 → 重复，直到战略经得起推敲。
 - **输出格式**：结论先行 → 是什么（带置信度）→ 为什么 → 如何行动 → 你的决策。每条结论标注：🟢 已验证、🟡 中等、🔴 假设。
 - 可向其他角色请求输入：`[INVOKE:role|question]`。

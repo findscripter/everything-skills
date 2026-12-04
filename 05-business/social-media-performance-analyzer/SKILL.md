@@ -8,7 +8,7 @@ tags: [商业, marketing, 社媒分析, 互动率, roi, 广告投放, 数据对�
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python, calculate_metrics.py, analyze_performance.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [social-media-content-creator, campaign-attribution-analytics, marketing-analytics-tracker, social-media-multi-publisher]
 combines_with: [social-media-content-creator, data-storyteller, campaign-attribution-analytics]
@@ -39,7 +39,7 @@ source_license: MIT
 5. 与对应平台基准对标，给出 excellent/good/average/poor 评级。
 6. 排出 Top / Bottom 表现帖。
 7. 输出优化建议。
-8. **结果校验：** 互动率 < 100%；ROI 与花费数据自洽。
+8. **结果校验：** 分子/分母同口径；同一人可有多次互动，互动率可能超过100%，不得直接裁剪；ROI与真实花费/价值数据自洽。
 
 ### 必填 / 选填字段
 
@@ -93,21 +93,20 @@ CPC 基准（均值 / 良好）：Facebook $0.97 / <$0.50；Instagram $1.20 / <$
 
 ROI 解读：>500% 优秀（大幅扩预算）、200–500% 良好（适度加预算）、100–200% 可接受（先优化再扩）、0–100% 保本（复盘定向与创意）、<0% 负回报（暂停重构）。
 
-完整基准见 `references/platform-benchmarks.md`（含分行业基准、内容类型表现、最佳发布时段）。
+上方平台基准为历史示例，未附日期/样本方法，不能直接据此加预算。正式对标须由用户提供同平台、版位、行业、地区、时期和分母口径的基准，记录来源；缺基准时只报告实测指标。
 
-### 计算脚本
+### 原生计算与汇总
 
-```bash
-# 逐帖 + 活动级互动率/CTR/触达率
-python scripts/calculate_metrics.py assets/sample_input.json
+原项目的两个脚本及样例文件未随包。将下节JSON保存为用户项目输入，或导入电子表格，逐帖按上方公式计算；无需把示例路径当随包资产。
 
-# 完整绩效分析：ROI + 基准对标 + 建议
-python scripts/analyze_performance.py assets/sample_input.json
-```
+- 缺可选字段记 NA，只有确认实际为0时才填0；CTR须有正曝光，CPC须有正点击，CPE须有正互动；分母0时输出NA和原因，禁止除零或填伪零。
+- 活动级CTR=Σ点击/Σ曝光；互动率按Σ互动/Σ逐帖触达计算时必须标“逐帖触达加权”，不能说是去重人数。没有跨帖去重数据，不报告独立活动触达率。
+- ROAS仅用可归因营收/广告费；毛利ROI应说明收入、变动成本与营销费范围。没有营收时输出不可计算。上方互动估值若被使用，只能单列“假设价值”，列出每项单价与敏感度，不能当真实收入。
+- 按预先选定主指标排序Top/Bottom，附样本量和最低分母门槛，避免小样本赢家。输出 `post-metrics.csv`（原值+派生指标）、`campaign-summary.csv` 和结论/证据/下一实验表；不自动改变投放。
 
 ## 示例
 
-输入（`assets/sample_input.json`，Instagram，花费 $500，单帖示例）：
+输入（将以下内联JSON另存为项目的 `sample_input.json`，Instagram，花费 $500，单帖示例）：
 
 ```json
 {
@@ -121,7 +120,7 @@ python scripts/analyze_performance.py assets/sample_input.json
 }
 ```
 
-输出要点：互动率 8.36%（基准 1.22%，约 6.8 倍）= 优秀；CTR 1.55%（基准 0.22%，约 7 倍）= 优秀；ROI 660%（$500 花费）= 出色。建议：扩量预算，复制成功要素。
+输出要点：互动数342+28+15+45=430，互动率430/5200=8.27%；CTR=120/8500=1.41%。没有可归因营收，ROAS与真实ROI均为NA。若仅按上方假设单价，价值=171+56+75+135+180=$617，假设价值ROI=23.4%；必须标为假设，不能凭它扩大预算。
 
 ## 注意事项
 

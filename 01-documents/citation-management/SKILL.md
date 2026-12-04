@@ -8,7 +8,7 @@ tags: [文书, misc, 学术写作, 引文管理, bibtex, 文献检索, 元数据
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [search_google_scholar.py, search_pubmed.py, extract_metadata.py, doi_to_bibtex.py, format_bibtex.py, validate_citations.py]
+tools: [browser, Zotero, curl, LaTeX]
 requires: []
 related: [scientific-database-lookup, academic-paper-writer, scientific-manuscript-writing, fact-checking]
 combines_with: [academic-paper-writer, scientific-manuscript-writing]
@@ -47,51 +47,23 @@ source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; origi
 
 ## 指令
 
-检索（Google Scholar / PubMed）：
+### 原生检索、导出与核验
+
+六个源项目脚本未在固定参考版本中分发，本条改用数据库原生导出、DOI协商及文献管理器；不会承诺不存在的批量自动修复器。
+
+1. 在 PubMed Advanced Search 输入明确查询与日期/文献类型过滤，记录查询、检索日、结果数；用界面的引用导出/Send to Citation manager导出所选条目。Scholar使用界面检索与Cite导出BibTeX；受限时停止，不绕过反爬，不假定能按引用量自动排序。
+2. DOI优先通过出版商页面核对，再用[DOI内容协商](https://www.crossref.org/documentation/retrieve-metadata/content-negotiation/)取BibTeX。例如：
 
 ```bash
-# 主题检索 + 年份过滤
-python scripts/search_google_scholar.py "machine learning protein folding" \
-  --year-start 2020 --year-end 2024 --limit 100 --output ml.json
-
-# 按被引量排序找奠基性论文
-python scripts/search_google_scholar.py "AlphaFold protein structure" \
-  --sort-by citations --limit 20 --output seminal.json
-
-# PubMed 用 MeSH 词 + 文献类型过滤
-python scripts/search_pubmed.py \
-  --query '"Alzheimer Disease"[MeSH] AND "Drug Therapy"[MeSH]' \
-  --date-start 2020 --date-end 2024 \
-  --publication-types "Clinical Trial,Review" --output trials.json
+curl --fail --location --max-time 30 --header 'Accept: application/x-bibtex'   'https://doi.org/10.1038/s41586-021-03819-2' --output citation.bib
 ```
 
-元数据提取与 DOI 转换：
-
-```bash
-# 通用提取：支持 --doi / --pmid / --arxiv / --url
-python scripts/extract_metadata.py --doi 10.1038/s41586-021-03819-2
-python scripts/extract_metadata.py --pmid 34265844
-python scripts/extract_metadata.py --arxiv 2103.14030
-
-# 批量（文件混合标识符，每行一个）
-python scripts/extract_metadata.py --input ids.txt --output citations.bib
-
-# 快速 DOI 转 BibTeX
-python scripts/doi_to_bibtex.py 10.1038/s41586-021-03819-2
-python scripts/doi_to_bibtex.py --input dois.txt --output references.bib
-```
-
-格式化与校验：
-
-```bash
-# 去重 + 按年份倒序排序
-python scripts/format_bibtex.py refs.bib \
-  --deduplicate --sort year --descending --output sorted.bib
-
-# 校验并自动修复，输出报告
-python scripts/validate_citations.py refs.bib \
-  --auto-fix --report validation.json --output final_references.bib
-```
+先写独立新文件，确认响应是BibTeX而非HTML/错误页后再导入；DOI解析成功只证明标识符存在，不证明它支持正文论断。批量时保留每个标识符的成功/失败状态，勿把失败响应拼入.bib。
+3. 在 Zotero 新建本次集合，将 DOI/PMID/arXiv ID 用“Add Item by Identifier”导入，或导入数据库导出的引用文件；逐条核对题名、作者顺序、年份、期刊、卷期页码/文章号、DOI、版本。预印本与正式版关联但不要无条件合并。
+4. 在[Duplicate Items](https://www.zotero.org/support/duplicate_detection)逐组比较题名、作者与DOI，选择正确字段后合并；不同文献不得只因标题相近合并。缺DOI的记录用题名/作者/年份人工判重。
+5. 导出所选集合为BibTeX，保存新文件 `final_references.bib`；如需阅读顺序，在管理器按年份排序输出清单。BibTeX最终引用排序由文档样式决定，不能承诺文件顺序决定排版顺序。
+6. 建 `citation-validation.csv`：`key,identifier,metadata_source,checked_at,issue,action,status`，区分字段错误、疑似重复、无法解析和引文不支持论断。卷期可含补刊字母，页码也可为文章号，不能强制纯数字。
+7. 在目标LaTeX最小稿件中引用所有key，运行其实际BibTeX/Biber构建链，检查未定义引用、重复key、转义与编码错误；编译成功仍不证明论断正确。缺工具时记录未完成的编译验收。
 
 Google Scholar 高级算符：`"exact phrase"`、`author:lastname`、`intitle:keyword`、`source:Nature`、`-exclude`、`OR`、`2020..2024`。
 PubMed 字段标签：`[Title]`、`[Title/Abstract]`、`[Author]`、`[Journal]`、`[Publication Date]`、`[Publication Type]`、`[MeSH]`。
@@ -111,32 +83,7 @@ BibTeX 常见条目类型：`@article`（期刊）、`@book`、`@inproceedings`�
 
 ## 示例
 
-为一篇论文构建参考文献库的端到端流程：
-
-```bash
-# 1. 检索主题论文
-python scripts/search_pubmed.py \
-  '"CRISPR-Cas Systems"[MeSH] AND "Gene Editing"[MeSH]' \
-  --date-start 2020 --limit 200 --output crispr.json
-
-# 2. 从结果提取元数据为 BibTeX
-python scripts/extract_metadata.py --input crispr.json --output crispr_refs.bib
-
-# 3. 追加已知关键论文
-python scripts/doi_to_bibtex.py 10.1038/nature12345 >> crispr_refs.bib
-
-# 4. 去重 + 排序
-python scripts/format_bibtex.py crispr_refs.bib \
-  --deduplicate --sort year --descending --output references.bib
-
-# 5. 校验 + 自动修复
-python scripts/validate_citations.py references.bib \
-  --auto-fix --report validation.json --output final_references.bib
-
-# 6. 审阅报告并在 LaTeX 中引用 \bibliography{final_references}
-```
-
-校验报告（JSON）会按 `errors`（如缺字段 missing_field、无效 DOI invalid_doi）与 `warnings`（如疑似重复 possible_duplicate）分级输出，便于定位修复。
+为CRISPR综述建库：在PubMed保存查询与日期 → 导出所选记录并导入本次Zotero集合 → 用已核实DOI补入关键论文 → 逐组核对重复并合并 → 导出 `final_references.bib` → 生成逐条校验表 → 在目标文稿实际编译并核对引用内容。未获取的记录单列，不填示例DOI冒充真实论文。
 
 ## 注意事项
 
@@ -144,7 +91,7 @@ python scripts/validate_citations.py references.bib \
 - 不要盲信提取的元数据：关键论文需抽查作者名、刊名、年份、卷期页码是否与原文一致。
 - 优先用 DOI 作为标识符；预印本已正式发表时改引期刊版本，避免引用过期预印本。
 - 提交前务必跑一次完整校验；手动改过 .bib 后需重新校验。
-- 永远用脚本从元数据源生成条目，不要手敲 BibTeX。
+- 优先用数据库/文献管理器导出条目；必要的手工更正必须有出版商或原文证据并记录变更。
 - 标题大小写用 `{}` 保护，页码用 `--`，特殊字符正确转义以免 LaTeX 编译失败。
 - 多库交叉检索（Scholar + PubMed + arXiv）避免单一来源偏倚。
 - 本技能输出不能替代环境内的实际验证、测试或专家评审；仅在任务明确落在上述范围内时使用。

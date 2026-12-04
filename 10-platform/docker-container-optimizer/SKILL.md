@@ -8,7 +8,7 @@ tags: [docker, dockerfile, docker-compose, container, multi-stage-build, image-o
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [Docker, Dockerfile, docker-compose, BuildKit, distroless, alpine, dockerfile_analyzer.py, compose_validator.py]
+tools: [Docker, Dockerfile, docker-compose, BuildKit, distroless, alpine]
 requires: []
 related: [docker-expert, docker-development-optimizer, container-security-hardening, kubernetes-architect]
 combines_with: [kubernetes-architect, github-actions-author, container-security-hardening]
@@ -26,7 +26,7 @@ source_license: MIT
 
 三条主线，按需求选其一或组合。
 
-1. 优化 Dockerfile：读取现有文件 → 识别基础镜像及体积 → 数层（每个 RUN/COPY/ADD 算 1 层）→ 对照反模式 → 套用「基础镜像 / 层优化 / 构建缓存 / 多阶段」四项清单 → 输出带注释的新 Dockerfile 并估算体积降幅 → 用分析脚本校验。
+1. 优化 Dockerfile：读取现有文件 → 识别基础镜像及体积 → 数层（每个 RUN/COPY/ADD 算 1 层）→ 对照反模式 → 套用「基础镜像 / 层优化 / 构建缓存 / 多阶段」四项清单 → 输出带注释的新 Dockerfile 并估算体积降幅 → 按下方本地验证流程核验。
 2. 编排 compose：梳理服务（应用、数据库、缓存、队列、反向代理）→ 套用「服务 / 网络 / 环境 / 开发vs生产」清单 → 产出含 healthcheck、显式网络、命名卷的 compose 文件，并生成 `.env.example`。
 3. 安全审计：分别做 Dockerfile 静态审计与运行时审计 → 按严重级（Critical/High/Medium/Low）汇总 → 输出安全报告与修复建议。
 
@@ -55,14 +55,15 @@ source_license: MIT
 └── 终镜像不含构建工具、源码、dev 依赖
 ```
 
-校验脚本（来自源仓库 scripts/）：
+### 本地验证流程（不分发分析器）
 
-```bash
-python3 scripts/dockerfile_analyzer.py Dockerfile            # 层数与反模式
-python3 scripts/dockerfile_analyzer.py Dockerfile --security # 安全聚焦
-python3 scripts/dockerfile_analyzer.py Dockerfile --output json
-python3 scripts/compose_validator.py docker-compose.yml --strict
-```
+记录目标项目commit、Docker/Compose版本和构建上下文。逐条读取 Dockerfile 的 FROM、RUN、COPY/ADD、ARG/ENV、USER、HEALTHCHECK 与多阶段引用，形成 `行号 | 指令 | 缓存/体积/安全问题 | 修复 | 验证` 表；多行指令与条件分支必须完整读，不用简单行数当真实镜像层数。
+
+- Compose用已安装的 `docker compose -f docker-compose.yml config --quiet` 验证解析与插值，避免把展开后的敏感值打印到会话。还要人工核对镜像/构建上下文、网络、卷、端口、secret引用、资源限制、健康依赖及生产覆盖配置；语法通过不等于安全。
+- 在已授权、无生产凭据的本地构建环境，按相同上下文分别构建前后镜像，记录基础digest、构建时间、镜像大小和实际层；缓存热/冷条件分开。构建会执行项目代码并可能访问网络，先审构建命令、依赖与secret挂载范围。
+- 运行验收使用隔离端口与临时卷，验证有效用户、只读文件系统、必需写目录、健康检查、启动/停止和应用关键请求；无Docker运行环境时交静态报告并明确镜像体积、运行权限与服务可用性尚未验证。不要把估算降幅报成实测。
+
+
 
 安全高频项与修复：以 root 运行 → 建用户后 `USER nonroot`（Critical）；ENV/ARG 藏密钥 → 改 BuildKit `--mount=type=secret`（Critical）；保留全部能力 → `cap_drop: [ALL]` 仅按需加回（High）；可写根文件系统 → compose `read_only: true`（Medium）；缺 HEALTHCHECK → 补上（Medium）。绝不在生产挂载 `/etc`、`/var/run/docker.sock`。
 

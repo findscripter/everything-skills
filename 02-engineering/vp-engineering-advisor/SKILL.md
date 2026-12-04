@@ -8,7 +8,7 @@ tags: [研发管理, 交付效能, dora, 工程招聘, 团队结构, 生产纪�
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [delivery_throughput_analyzer.py, eng_hiring_funnel_calculator.py, eng_team_structure_designer.py]
+tools: [Read, Write, spreadsheet]
 requires: []
 related: [coo-operations-advisor, cpo-product-advisor, org-health-diagnostic, developer-experience-optimizer]
 combines_with: [deployment-engineer, enterprise-project-manager, developer-experience-optimizer]
@@ -33,13 +33,13 @@ source_license: MIT
 
 ### 决策 A：交付吞吐健康度复盘（约 4 小时）
 1. 拉取 sprint 指标：部署频率、变更前置时间、MTTR、变更失败率。
-2. 运行分析器得出每项 DORA 评级，并定位最长等待段（瓶颈）。
+2. 按本地交付表计算每项 DORA 指标，并定位最长等待段（瓶颈）。
 3. 与 CTO 顾问交叉核对架构层面的成因。
 4. 产出 90 天整改计划：单一瓶颈、单一负责人。
 
 ### 决策 B：招聘漏斗诊断（约 1 天）
 1. 从 ATS 拉取近 90 天漏斗数据。
-2. 运行计算器，得出每级转化率、time-to-fill 与流水线缺口。
+2. 按本地招聘表计算每级转化率、time-to-fill 与流水线缺口。
 3. 找出转化最差的一级（漏点就是答案）。
 4. 计算下季度招聘目标所需的漏斗顶部候选人量。
 5. 与 CHRO（薪酬/职级竞争力）、CFO（单位招聘成本上限）交叉核对。
@@ -47,7 +47,7 @@ source_license: MIT
 
 ### 决策 C：团队结构审计（约 1 天）
 1. 构建 team.json：人数、工作流、经理数、IC 分布。
-2. 运行设计器得出结构建议 + 扩编触发判断。
+2. 按本地结构表给出结构建议 + 扩编触发判断。
 3. 核对 manager-trigger 阈值（5-7 IC 规则）与 squad 规模（5-9 人区间）。
 4. 与 CTO 交叉核对 Conway 定律对齐。
 5. 产出结构建议 + 经理招聘计划。
@@ -61,21 +61,15 @@ source_license: MIT
 
 ## 指令
 
-三个分析脚本，均可零参数跑内置样本，或传入自有 JSON：
+### 本地计算与输出
 
-```bash
-# 决策 A：DORA 四指标 + 瓶颈定位
-python scripts/delivery_throughput_analyzer.py                      # 内置 sprint 样本
-python scripts/delivery_throughput_analyzer.py path/to/sprint_metrics.json
+本条不分发分析脚本，用目标项目的 CSV/表格和下列公式完成三份记录；不连接 ATS 或发布组织变更。
 
-# 决策 B：招聘漏斗健康度 + 流水线缺口
-python scripts/eng_hiring_funnel_calculator.py                     # 内置 3 季度样本
-python scripts/eng_hiring_funnel_calculator.py path/to/funnel.json
+- **交付表**：固定观察窗口和服务范围，列每次 commit/PR 创建、首次 review、批准、合并、部署的时间，以及失败部署、事故开始/恢复时间。部署频率=成功生产部署数/窗口天数；变更前置时间取每次 commit→生产的中位数并另列 P90；恢复时间取可核实事故的均值；变更失败率=引发失败的部署数/部署总数。零部署时失败率为 N/A，不是 0%。按各等待段中位数排序找瓶颈，缺时间的样本单列，不填 0。
+- **招聘表**：对同一候选人 cohort 列每级进入人数、离开/拒绝人数、时间和渠道，转化率=下级人数/上级人数；上级为0时 N/A。目标招聘 N 人所需顶部数量=`ceil(N/各级转化率乘积)`，任一级为0则先修该阶段，不能给出有限数量。time-to-fill 使用岗位开放→接受 offer 的实际天数中位数，同时列尚未关闭岗位。输出每级转化、目标差额和 top-3 整改项。
+- **结构表**：列每位成员的主归属、角色、经理、服务/产品域、跨队依赖和值班负担；按下表检查 squad 规模与管理跨度，记录例外的业务理由。先验证每个服务有唯一责任团队，再拟经理缺口与招聘顺序，不由人数机械拆队。
 
-# 决策 C：团队结构建议 + 扩编触发
-python scripts/eng_team_structure_designer.py                      # 内置 25 人样本
-python scripts/eng_team_structure_designer.py path/to/team.json
-```
+交付 `engineering-review.md`：窗口与原始表、公式结果、缺失样本数、单一瓶颈/负责人/验收指标、90 天计划。下列历史评级仅是比较框架；本次须记录采用的基准版本，重叠区间或缺数据不强行给等级。
 
 先问的关键问题（开场即问）：
 - 周期时间是多少？活儿主要卡在哪一段等待？（不知道就无法改进。）
@@ -122,14 +116,14 @@ manager-trigger 阈值：5-7 名 IC 无经理 = 首位 EM（招或内部晋升�
 ```
 结论：[一句话——决策与依据]
 决策类型：[吞吐 | 招聘 | 结构 | 生产 之一]
-证据：[来自工具的数字，而非形容词]
+证据：[来自证据表和公式的数字，而非形容词]
 如何行动：[3 个具体下一步]
 你的拍板：[只有创始人/CTO 能做的那个决定]
 ```
 
 ## 注意事项
 
-- 用数字说话，不用形容词。每条结论都应能追溯到工具输出的具体指标。
+- 用数字说话，不用形容词。每条结论都应能追溯到证据表与公式计算的具体指标。
 - 「变更前置时间」是团队整体健康度的最佳单一预测指标，优先盯它。
 - 逃逸率 >15% 说明质量纪律已破，先修质量而非堆速度。
 - 90 天整改计划务必「单一瓶颈、单一负责人」，避免战线铺开导致无人负责。
