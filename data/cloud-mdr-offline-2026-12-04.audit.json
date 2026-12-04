@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "baseline_head": "824d53661e7e645e35c41f68e5673000eb523ddf",
+  "source_materials_commit": "bde5e69c181463f67900de1846ce385feb111830",
+  "scope": "Three cloud/regulatory skills: offline compiler/schema and synthetic evidence-organizer verification only.",
+  "skills": [
+    "azure-cloud-architect",
+    "eu-mdr-745-specialist",
+    "gcp-cloud-architect"
+  ],
+  "official_tool_artifacts": {
+    "assets": [
+      {
+        "name": "bicep-win-x64.exe",
+        "url": "https://github.com/Azure/bicep/releases/download/v0.49.2/bicep-win-x64.exe",
+        "sha256": "acfff0453c9bcf442aa97103acbcd845ef366634e6ea2a2ba5734514409ce9c3",
+        "limit": 140000000,
+        "bytes": 126668256
+      },
+      {
+        "name": "terraform_1.17.3_windows_amd64.zip",
+        "url": "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_windows_amd64.zip",
+        "sha256": "21755094fca331f6e29c07f8cb43fbf2827416ed35798eea32fcf6dade10b1b9",
+        "limit": 80000000,
+        "bytes": 38727577
+      }
+    ],
+    "versions": {
+      "bicep": "Bicep CLI version 0.49.2 (b34271ac51)",
+      "terraform": "{\n  \"format_version\": \"1.0\",\n  \"terraform_version\": \"1.17.3\",\n  \"platform\": \"windows_amd64\",\n  \"provider_selections\": {},\n  \"terraform_outdated\": false\n}"
+    },
+    "scope": "Official temporary binaries only; no global installation or account login."
+  },
+  "cloud": {
+    "bicep": {
+      "tool": "Bicep CLI version 0.49.2 (b34271ac51)",
+      "source_sha256": "8e737a09041442a9854adc6b2b76a449a5386152f7fe37c031f01307faa39adb",
+      "results": [
+        {
+          "case": "version",
+          "exit_code": 0,
+          "stdout_sha256": "f4378a2be41b3bcadf7e5cd12ce891b0d835662bfbdddea297a0bd8dbc42f528",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "valid-template",
+          "exit_code": 0,
+          "stdout_sha256": "6480f71f9d75f53b74549b542297f3c555f5c4a58572c21cde49860d671baaed",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "invalid-template",
+          "exit_code": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "af971349d50480d102800ef4f3e3352e5806c82b4dea19b2f1037088aad52e08"
+        }
+      ],
+      "resource_types": [
+        "Microsoft.Storage/storageAccounts"
+      ],
+      "account_operations": false,
+      "scope": "Standalone compilation with --no-restore, empty profile and failing HTTP proxies. No Azure account, provider-side validation, what-if, deployment, actual network or pricing validation."
+    },
+    "terraform": {
+      "tool": {
+        "format_version": "1.0",
+        "terraform_version": "1.17.3",
+        "platform": "windows_amd64",
+        "provider_selections": {},
+        "terraform_outdated": false
+      },
+      "provider": "hashicorp/google/8.12.0",
+      "source_sha256": "45179d384a231bea07e0cf134d5132d59662a12ab19218858837d49e1825a7dc",
+      "provider_lock_sha256": "642cba7eddda849839da2aeac649a5352b4f8a9a2fde360216264edb1367578c",
+      "results": [
+        {
+          "case": "version",
+          "exit_code": 0,
+          "stdout_sha256": "4ec6bff7139366eccba6c5cc490c3541072a84ea9a7b46e71df746eb9c870245",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "fmt",
+          "exit_code": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "dependency-preparation",
+          "exit_code": 0,
+          "stdout_sha256": "e652add4424e61b0f68ae20ccc1b2d5e8c6176165a69a33de50c103033532656",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "valid-schema",
+          "exit_code": 0,
+          "stdout_sha256": "4cd9eddc4d07c5aff74dadb6b3544f98186f6705ac60e0d94d545fc42b45b9b6",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "invalid-schema",
+          "exit_code": 1,
+          "stdout_sha256": "acfce23b3dd76231d559566da97bc3ce4528e4cc8266d39beba8fa10adf82205",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "valid_result": {
+        "format_version": "1.0",
+        "valid": true,
+        "error_count": 0,
+        "warning_count": 0,
+        "diagnostics": []
+      },
+      "invalid_result": {
+        "format_version": "1.0",
+        "valid": false,
+        "error_count": 1,
+        "warning_count": 0,
+        "diagnostics": [
+          {
+            "severity": "error",
+            "summary": "Unsupported argument",
+            "detail": "An argument named \"definitely_invalid_attribute\" is not expected here.",
+            "range": {
+              "filename": "main.tf",
+              "start": {
+                "line": 42,
+                "column": 3,
+                "byte": 815
+              },
+              "end": {
+                "line": 42,
+                "column": 31,
+                "byte": 843
+              }
+            },
+            "snippet": {
+              "context": "resource \"google_cloud_run_v2_service\" \"example\"",
+              "code": "  definitely_invalid_attribute = true",
+              "start_line": 42,
+              "highlight_start_offset": 2,
+              "highlight_end_offset": 30,
+              "values": []
+            }
+          }
+        ]
+      },
+      "account_operations": false,
+      "scope": "Dependency preparation downloaded a pinned provider. Validation used an empty profile and failing HTTP proxies; this is configuration/schema validation, not IAM, quota, network, plan or deployment validation.",
+      "packaged_lock_replay": {
+        "init_exit": 0,
+        "lock_bytes_unchanged": true,
+        "validate": {
+          "format_version": "1.0",
+          "valid": true,
+          "error_count": 0,
+          "warning_count": 0,
+          "diagnostics": []
+        }
+      }
+    }
+  },
+  "mdr": {
+    "command": "node --test --test-name-pattern=\"the MDR inline workflow\" tests/declared-resources.test.mjs",
+    "passed": 1,
+    "failed": 0,
+    "inline_program_sha256": "286af8690d4bbb11d1270764d608bada3f95b54e2f08c1f6557f27da4db509b1"
+  },
+  "review": {
+    "verdict": "pass-with-external-gates",
+    "blocking_findings": [],
+    "checks": [
+      "bicep source hash matches current working tree",
+      "bicep all recorded raw stdout/stderr hashes match",
+      "terraform source hash matches current working tree",
+      "terraform all recorded raw stdout/stderr hashes match",
+      "packaged provider lock hash matches proof",
+      "temporary official CLI download bytes match recorded hashes and sizes",
+      "actual ARM output has declared resource type/API and restrictive configuration values",
+      "actual Terraform positive/negative schema results agree with proof"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-cli",
+      "scope": "Standalone/az command syntax and no-restore behavior"
+    },
+    {
+      "url": "https://developer.hashicorp.com/terraform/cli/commands/validate",
+      "scope": "Configuration/provider-schema checks do not validate remote services"
+    },
+    {
+      "url": "https://github.com/hashicorp/terraform-provider-google/blob/5d2ae61997230ec12262ca575657308dbcbfa70b/website/docs/r/cloud_run_v2_service.html.markdown",
+      "scope": "Fixed Cloud Run v2 provider field reference"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/745/2025-01-10",
+      "scope": "Historical consolidated page and version navigation only; not accepted as current governing text",
+      "observed_current_version": "2026-11-09"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng",
+      "scope": "Current-version body unavailable to this verification session; robot verification page returned",
+      "accepted_as_current_controlled_text": false
+    },
+    {
+      "url": "https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en?filename=mdcg_2021-24_en.pdf",
+      "scope": "MDCG2021-24rev1 classification-method/intended-purpose sections; guidance is not binding law"
+    }
+  ],
+  "limitations": [
+    "No account login, cloud resource read/write, plan/apply, live IAM/network/quota/pricing or production validation.",
+    "Dependency and compiler downloads were network preparation; validation results must not be presented as complete OS network-isolation proof.",
+    "No real device dossier supplied. Real product classification/conformity assessment was not performed.",
+    "Current governing legal text must be controlled and reviewed before any actual product conclusion; the accessible historical page was not substituted."
+  ]
+}
