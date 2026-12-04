@@ -161,6 +161,23 @@ test('the MDR inline workflow produces a review matrix without claiming complian
   const invalid = run();
   assert.notEqual(invalid.status, 0);
   assert.equal(invalid.stdout, '');
+
+  const demonstration = JSON.parse(await fs.readFile(new URL('../09-verticals/eu-mdr-745-specialist/examples/synthetic-requirements.json', import.meta.url), 'utf8'));
+  await fs.writeFile(path.join(sandbox, 'input.json'), JSON.stringify(demonstration));
+  const sample = run();
+  assert.equal(sample.status, 0, sample.stderr);
+  const decoded = spawnSync(locate.stdout.trim(), ['-c', 'import csv, io, json, sys; sys.stdin.reconfigure(newline=""); print(json.dumps(list(csv.DictReader(io.StringIO(sys.stdin.read(), newline="")))))'],
+    { cwd: sandbox, env, input: sample.stdout, encoding: 'utf8', timeout: 5000 });
+  assert.equal(decoded.status, 0, decoded.stderr);
+  const sampleRows = JSON.parse(decoded.stdout);
+  assert.deepEqual(sampleRows.map(row => row.review_status), ['needs-review', 'missing-evidence', 'needs-applicability-review', 'needs-applicability-review']);
+  assert.equal(sampleRows[2].evidence_refs, demonstration[2].evidence_refs[0]);
+  for (const change of [{ owner: '' }, { applicability: 'compliant' }]) {
+    await fs.writeFile(path.join(sandbox, 'input.json'), JSON.stringify([{ ...demonstration[0], ...change }]));
+    const refused = run();
+    assert.notEqual(refused.status, 0);
+    assert.equal(refused.stdout, '');
+  }
 });
 
 test('the design-token skill runs from its own folder and exports the documented formats', async t => {

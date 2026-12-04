@@ -1036,11 +1036,11 @@
     },
     {
       "name": "azure-cloud-architect",
-      "sha256": "238fd43c110b38510bae92275453230297aca29707b48c2323070f6f1908dd34",
+      "sha256": "37532e80c34c43de16d9ad635bce07522327e7af6151def5cfa0a92eb9d19715",
       "task": "设计 Azure 架构、成本与 Bicep/ARM IaC",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "Azure 基础设施为边界，应用业务代码和跨云比较明确排除。",
+      "reason": "Azure 基础设施的独立任务边界；已区分独立 Bicep 离线编译与授权后账号验收，模板编译不证明部署/网络可用。",
       "compared_with": []
     },
     {
@@ -3692,11 +3692,11 @@
     },
     {
       "name": "eu-mdr-745-specialist",
-      "sha256": "357254c86d643290ae55c7ed3a7e6974beece7d2baca76ffa0de89095405be1a",
+      "sha256": "c360763f93cc87523f42b6bfabafc1cfd3d8b0ad46abbb5ab1b16c66ac407bff",
       "task": "整理欧盟 MDR 医疗器械法规证据与合规工作底稿",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留欧盟 MDR 证据整理的独立任务边界；不适用于 FDA、IVDR 或患者诊疗，分类、符合性与申报结论由合格人员复核。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "MDR 证据整理的独立任务边界；缺产品事实保持待核，虚构样例仅验证工作底稿，不输出分类或符合性结论。",
       "compared_with": []
     },
     {
@@ -4148,11 +4148,11 @@
     },
     {
       "name": "gcp-cloud-architect",
-      "sha256": "2e84e34ffe38044edf9eb492a7b82c22b147f12488f9994edeacc6725b16021b",
+      "sha256": "d7c56feedffc386fd4a447f1d28f704b131307f706bbbe5bb0d882142585ef03",
       "task": "设计 GCP 托管架构、服务选型与 IaC",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "基础设施层而非单独 Cloud Run 应用实现；AWS/Azure 不属相同指定平台。",
+      "reason": "GCP 基础设施的独立任务边界；离线 provider schema 验证与项目/IAM/plan验收分开，未泛化为已验证云架构。",
       "compared_with": []
     },
     {

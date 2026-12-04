@@ -2115,12 +2115,53 @@
     {
       "name": "eu-mdr-745-specialist",
       "skill_path": "09-verticals/eu-mdr-745-specialist",
-      "resolution": "native-rewrite",
-      "source": null,
-      "resources": [],
+      "resolution": "bundle",
+      "source": {
+        "repository": "findscripter/everything-skills",
+        "commit": "bde5e69c181463f67900de1846ce385feb111830",
+        "path": "09-verticals/eu-mdr-745-specialist",
+        "url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/09-verticals/eu-mdr-745-specialist/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/eu-mdr-745-specialist/LOCAL-LICENSE.txt",
+          "sha256": "954d9dcb31256243424f7258c3d753a6079667700d445616cd48c4741860fd48",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/09-verticals/eu-mdr-745-specialist/LOCAL-LICENSE.txt",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/eu-mdr-745-specialist/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/eu-mdr-745-specialist/RESOURCES.md",
+          "sha256": "cd7b211529a913f0526a38e8a8fff65324401b8bfa5426b17640f9f55430dd05",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/09-verticals/eu-mdr-745-specialist/RESOURCES.md",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/eu-mdr-745-specialist/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/eu-mdr-745-specialist/examples/synthetic-requirements.json",
+          "sha256": "6759795b73bd69313bb1b94f564ef0a7526462d76784846ba3731ffec54791ee",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/09-verticals/eu-mdr-745-specialist/examples/synthetic-requirements.json",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/eu-mdr-745-specialist/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/eu-mdr-745-specialist/references/offline-validation.md",
+          "sha256": "5921c352cea4969e63acf361769c66daa5623f7a817193c5090bbf1ee4ca22f0",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/09-verticals/eu-mdr-745-specialist/references/offline-validation.md",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/eu-mdr-745-specialist/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/eu-mdr-745-specialist/templates/device-facts.json",
+          "sha256": "4a4c7bbccc6d9fc514563419c7ebc36e932aef8961f2a6fa20ccff7ab72e082d",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/09-verticals/eu-mdr-745-specialist/templates/device-facts.json",
+          "license": "CC-BY-4.0",
+          "license_path": "09-verticals/eu-mdr-745-specialist/LOCAL-LICENSE.txt"
+        }
+      ],
       "dependencies": [
-        "Python 3 for the complete inline evidence organizer",
-        "Qualified regulatory and clinical reviewers with controlled source documents"
+        "Python 3 standard library for the complete inline organizer",
+        "Controlled legal/product evidence and qualified regulatory/clinical review for real assessments"
       ]
     },
     {
@@ -2371,23 +2412,98 @@
     {
       "name": "azure-cloud-architect",
       "skill_path": "10-platform/azure-cloud-architect",
-      "resolution": "native-rewrite",
-      "source": null,
-      "resources": [],
+      "resolution": "bundle",
+      "source": {
+        "repository": "findscripter/everything-skills",
+        "commit": "bde5e69c181463f67900de1846ce385feb111830",
+        "path": "10-platform/azure-cloud-architect",
+        "url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/azure-cloud-architect/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "10-platform/azure-cloud-architect/LOCAL-LICENSE.txt",
+          "sha256": "954d9dcb31256243424f7258c3d753a6079667700d445616cd48c4741860fd48",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/azure-cloud-architect/LOCAL-LICENSE.txt",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/azure-cloud-architect/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/azure-cloud-architect/RESOURCES.md",
+          "sha256": "ad69f7d3b469fcd0e61bec9ae7b10ef0f843794b78437a32d6c8abb73f59a115",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/azure-cloud-architect/RESOURCES.md",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/azure-cloud-architect/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/azure-cloud-architect/examples/offline-storage/main.bicep",
+          "sha256": "8e737a09041442a9854adc6b2b76a449a5386152f7fe37c031f01307faa39adb",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/azure-cloud-architect/examples/offline-storage/main.bicep",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/azure-cloud-architect/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/azure-cloud-architect/references/offline-validation.md",
+          "sha256": "121e6ab6fa9cdcf1518a4c3ba80242d629b2823bed229177cd3e5af399f33c2e",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/azure-cloud-architect/references/offline-validation.md",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/azure-cloud-architect/LOCAL-LICENSE.txt"
+        }
+      ],
       "dependencies": [
-        "Azure CLI and Bicep",
-        "Authorized subscription and target-scope access for cloud validation"
+        "Verified standalone Bicep CLI for offline compilation",
+        "Azure CLI and explicitly authorized subscription access only for account validation"
       ]
     },
     {
       "name": "gcp-cloud-architect",
       "skill_path": "10-platform/gcp-cloud-architect",
-      "resolution": "native-rewrite",
-      "source": null,
-      "resources": [],
+      "resolution": "bundle",
+      "source": {
+        "repository": "findscripter/everything-skills",
+        "commit": "bde5e69c181463f67900de1846ce385feb111830",
+        "path": "10-platform/gcp-cloud-architect",
+        "url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/gcp-cloud-architect/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "10-platform/gcp-cloud-architect/LOCAL-LICENSE.txt",
+          "sha256": "954d9dcb31256243424f7258c3d753a6079667700d445616cd48c4741860fd48",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/gcp-cloud-architect/LOCAL-LICENSE.txt",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/gcp-cloud-architect/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/gcp-cloud-architect/RESOURCES.md",
+          "sha256": "86674208e0cfc37ac4fe6b44b75f3d56759b8873f2241ecb51ccf50ca0ab3b19",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/gcp-cloud-architect/RESOURCES.md",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/gcp-cloud-architect/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/gcp-cloud-architect/examples/offline-cloud-run/main.tf",
+          "sha256": "45179d384a231bea07e0cf134d5132d59662a12ab19218858837d49e1825a7dc",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/gcp-cloud-architect/examples/offline-cloud-run/main.tf",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/gcp-cloud-architect/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/gcp-cloud-architect/examples/offline-cloud-run/provider-lock.hcl",
+          "sha256": "642cba7eddda849839da2aeac649a5352b4f8a9a2fde360216264edb1367578c",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/gcp-cloud-architect/examples/offline-cloud-run/provider-lock.hcl",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/gcp-cloud-architect/LOCAL-LICENSE.txt"
+        },
+        {
+          "path": "10-platform/gcp-cloud-architect/references/offline-validation.md",
+          "sha256": "95d7c00cee69bcf1942e102f009c630d3af5576796843c4b0f0960e0498d6043",
+          "source_url": "https://github.com/findscripter/everything-skills/blob/bde5e69c181463f67900de1846ce385feb111830/10-platform/gcp-cloud-architect/references/offline-validation.md",
+          "license": "CC-BY-4.0",
+          "license_path": "10-platform/gcp-cloud-architect/LOCAL-LICENSE.txt"
+        }
+      ],
       "dependencies": [
-        "Google Cloud CLI and Terraform",
-        "Reviewed providers/modules and authorized project access"
+        "Terraform and reviewed pinned providers/modules; preparation can download dependencies",
+        "Google Cloud CLI and authorized project access only for account validation"
       ]
     },
     {
