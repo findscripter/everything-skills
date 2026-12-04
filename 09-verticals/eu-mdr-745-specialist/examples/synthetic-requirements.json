@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DEMO-001",
+    "source_reference": "Fictional workflow checklist v1 / A; not an MDR clause",
+    "applicability": "applicable",
+    "evidence_refs": ["SYNTHETIC description v1 / section 1"],
+    "owner": "Demo reviewer"
+  },
+  {
+    "id": "DEMO-002",
+    "source_reference": "Fictional workflow checklist v1 / B; not an MDR clause",
+    "applicability": "applicable",
+    "evidence_refs": [],
+    "owner": "Demo reviewer"
+  },
+  {
+    "id": "DEMO-003",
+    "source_reference": "Fictional workflow checklist v1 / C; not an MDR clause",
+    "applicability": "unknown",
+    "evidence_refs": ["SYNTHETIC note, \"unreviewed\" / section 2"],
+    "owner": "Demo reviewer"
+  },
+  {
+    "id": "DEMO-004",
+    "source_reference": "Fictional workflow checklist v1 / D; not an MDR clause",
+    "applicability": "not-applicable",
+    "evidence_refs": [],
+    "owner": "Demo reviewer"
+  }
+]

@@ -27405,7 +27405,7 @@
     {
       "name": "eu-mdr-745-specialist",
       "local_path": "09-verticals/eu-mdr-745-specialist/SKILL.md",
-      "local_sha256": "357254c86d643290ae55c7ed3a7e6974beece7d2baca76ffa0de89095405be1a",
+      "local_sha256": "c360763f93cc87523f42b6bfabafc1cfd3d8b0ad46abbb5ab1b16c66ac407bff",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -36064,7 +36064,7 @@
     {
       "name": "azure-cloud-architect",
       "local_path": "10-platform/azure-cloud-architect/SKILL.md",
-      "local_sha256": "238fd43c110b38510bae92275453230297aca29707b48c2323070f6f1908dd34",
+      "local_sha256": "37532e80c34c43de16d9ad635bce07522327e7af6151def5cfa0a92eb9d19715",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -36520,7 +36520,7 @@
     {
       "name": "gcp-cloud-architect",
       "local_path": "10-platform/gcp-cloud-architect/SKILL.md",
-      "local_sha256": "2e84e34ffe38044edf9eb492a7b82c22b147f12488f9994edeacc6725b16021b",
+      "local_sha256": "d7c56feedffc386fd4a447f1d28f704b131307f706bbbe5bb0d882142585ef03",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -37915,5 +37915,5 @@
       }
     }
   ],
-  "refreshed_at": "2026-12-03T17:59:42.681Z"
+  "refreshed_at": "2026-12-04T07:04:23.724Z"
 }

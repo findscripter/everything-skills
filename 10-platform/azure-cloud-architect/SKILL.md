@@ -31,18 +31,26 @@ source_license: MIT
 
 ## 指令
 
-以下命令使用 Bash/POSIX 变量写法，变量必须替换为用户已确认的对象；不要求本技能目录包含额外脚本：
+离线编译只需要经核验的独立 Bicep CLI。先在任务目录运行；`--no-restore` 禁止隐式恢复外部模块，缺缓存会失败：
+
+```bash
+bicep --version
+bicep build infra/main.bicep --no-restore --stdout > compiled-template.json
+```
+
+随包的 [离线编译样例](examples/offline-storage/main.bicep) 和 [验收步骤](references/offline-validation.md) 可用于验证工具链；它们不是用户工作负载的部署方案。完整资源与许可见 [RESOURCES.md](RESOURCES.md)。
+
+以下账号内步骤另需 Azure CLI、用户确认的订阅/资源组及读取或验证权限。命令使用 Bash/POSIX 变量写法；离线验收不执行这一段：
 
 ```bash
 az version
 az account show --query '{subscription:id,tenant:tenantId}' -o json
 az resource list --subscription "$AZURE_SUBSCRIPTION_ID" --resource-group "$RESOURCE_GROUP" -o json > current-resources.json
-az bicep build --file infra/main.bicep
 az deployment group validate --subscription "$AZURE_SUBSCRIPTION_ID" --resource-group "$RESOURCE_GROUP" --template-file infra/main.bicep --parameters @infra/parameters.json
 az deployment group what-if --subscription "$AZURE_SUBSCRIPTION_ID" --resource-group "$RESOURCE_GROUP" --template-file infra/main.bicep --parameters @infra/parameters.json
 ```
 
-`az account show` 与资源读取使用当前已授权会话；不要静默改订阅或自动登录另一个租户。validate/what-if 也需要目标权限及服务能力；通过不代表部署、网络路径或应用健康已经验证。工具缺失时按 [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)与 [Bicep CLI](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-cli)官方安装/版本说明准备环境，并记录实际版本。
+`az account show` 与资源读取使用当前已授权会话；不要静默改订阅或自动登录另一个租户。validate/what-if 也需要目标权限及服务能力；通过不代表部署、网络路径或应用健康已经验证。若使用 Azure CLI 管理的编译器，等价形状是 `az bicep build --file infra/main.bicep --no-restore`，不要混用独立 CLI 的位置参数与 Azure CLI 的 `--file`。工具缺失时按 [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)与 [Bicep CLI](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-cli)官方说明准备环境，并记录实际版本。
 
 设计矩阵至少考虑：托管 Web 的运维负担、AKS 的集群运维责任、事件方案的重试/幂等、数据平台的吞吐/保留。身份默认按最小权限设计，密钥不进入模板；网络开放、服务注册、权限授予和费用承诺均须落到具体批准范围。不要把宽泛 Contributor、公共入口或所有区域可用当成默认事实。
 
