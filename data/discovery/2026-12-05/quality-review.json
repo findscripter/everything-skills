@@ -1,0 +1,2187 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "checked": [
+      {
+        "full_name": "dralgroup/mlatom-skills",
+        "repository_id": 1299980402,
+        "commit": "94e7e9eea67435dc05cf8d336ab0d1d1570e3303",
+        "reference_count": 4
+      },
+      {
+        "full_name": "scottmreed/chemillusion-chemistry-mcp",
+        "repository_id": 1484023682,
+        "commit": "3ba46a5e9aed68682effde035bf8995c95d05119",
+        "reference_count": 5
+      },
+      {
+        "full_name": "yutacar/xangi-cardputer-sensors",
+        "repository_id": 1483446286,
+        "commit": "6a08071ea963d2be77862f1eaf9a1de9f9f2a0bd",
+        "reference_count": 3
+      },
+      {
+        "full_name": "larskarbo/karbolabs-sdk",
+        "repository_id": 1483832016,
+        "commit": "26f541191a86575eeefb3cd00c0a130b39bdbfcb",
+        "reference_count": 3
+      },
+      {
+        "full_name": "moritztng/tt-microscopy",
+        "repository_id": 1339764297,
+        "commit": "d7c7ae4bad2ff997d79b2cc48ebfdd3a41ff34a9",
+        "reference_count": 4
+      },
+      {
+        "full_name": "KuangshiAi/SciVisAgentSkills",
+        "repository_id": 1213045618,
+        "commit": "f1a89ca95db4e9b8926b0577b5fc801b24c16faf",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Hugo-build/autoGSA",
+        "repository_id": 1479544352,
+        "commit": "5e8a0f0f146e3b4cf0ec8d65155ab69ccf352ff8",
+        "reference_count": 5
+      },
+      {
+        "full_name": "rishibagale/sci_verifier_mcp",
+        "repository_id": 1470560329,
+        "commit": "020a98e0f854f98f57190bfdd9fdca36ddf084d9",
+        "reference_count": 3
+      },
+      {
+        "full_name": "crystalidiot/Cairystal-public",
+        "repository_id": 1468506960,
+        "commit": "bb2b1313451fa28c1a35cc33a68e3df0f0a8269b",
+        "reference_count": 7
+      },
+      {
+        "full_name": "Nilove2018/engineer-kb-skill",
+        "repository_id": 1483197330,
+        "commit": "10b4732daf803ff35cce88a5edf206f94724bdaa",
+        "reference_count": 6
+      },
+      {
+        "full_name": "ghchinoy/cellgemma",
+        "repository_id": 1482970106,
+        "commit": "c94ce4e1c6264314b964d252e48b968f8d1a70d1",
+        "reference_count": 2
+      },
+      {
+        "full_name": "alncat/opusTomo",
+        "repository_id": 765533181,
+        "commit": "965f0a67083d8debe01cd393ad32e7a2cea69bd5",
+        "reference_count": 5
+      },
+      {
+        "full_name": "Taikin12/raraiya",
+        "repository_id": 1473806340,
+        "commit": "b9477ec6313eb70b9e7d72ea7bf17b5dd75367df",
+        "reference_count": 5
+      },
+      {
+        "full_name": "novainsilico/jinko-skills",
+        "repository_id": 1271334140,
+        "commit": "ca6ed89c7902e5c4387d98eab2226a7db571181b",
+        "reference_count": 5
+      },
+      {
+        "full_name": "OuterSpacee/tinyeda",
+        "repository_id": 1484042681,
+        "commit": "f6aee5940e282e40054db8679f1165d9021bf063",
+        "reference_count": 4
+      },
+      {
+        "full_name": "scotthartley/chem-svg-cdxml",
+        "repository_id": 1434432591,
+        "commit": "a4dd44564b716fc50b8b46d1e53074f620b943ad",
+        "reference_count": 5
+      },
+      {
+        "full_name": "vova5049/plc-workbench",
+        "repository_id": 1461812660,
+        "commit": "6f4f044ea80eb90f1139d10bb58542ae15d3160b",
+        "reference_count": 4
+      },
+      {
+        "full_name": "JVSDutra/digital-fabrication-agent",
+        "repository_id": 1483443348,
+        "commit": "b53c16676bc4cbfc41115b4f50134eb93ff4d404",
+        "reference_count": 3
+      },
+      {
+        "full_name": "wdcjx/easyesp",
+        "repository_id": 1448091443,
+        "commit": "b79c7b65b1bb15b1d37dd06b98b5ed98b76761f7",
+        "reference_count": 3
+      },
+      {
+        "full_name": "blaiszik/mintmatter",
+        "repository_id": 1477193989,
+        "commit": "8f7a1d5efb1679cc2c875adea18cef4a647c4632",
+        "reference_count": 5
+      },
+      {
+        "full_name": "blaiszik/mintfig",
+        "repository_id": 1469664299,
+        "commit": "b495f37402c59d2243ecea962713899d9fe59351",
+        "reference_count": 5
+      },
+      {
+        "full_name": "blaiszik/mintchip",
+        "repository_id": 1472500586,
+        "commit": "0cc380b6726eab2a60d99ecb4981d9aecbdefcea",
+        "reference_count": 5
+      },
+      {
+        "full_name": "Mistletoe-git/protein-binder-design-skills",
+        "repository_id": 1482868925,
+        "commit": "bc369dad26c4929417cc1d1b88696654c225436f",
+        "reference_count": 18
+      },
+      {
+        "full_name": "MuizZer07/Bio-STEWARD",
+        "repository_id": 1472575437,
+        "commit": "ab6735200e05dab353d01e4e2823e262cae6a57f",
+        "reference_count": 6
+      },
+      {
+        "full_name": "elparko/cuvette",
+        "repository_id": 1415726695,
+        "commit": "b7d94cf163380b8a40586ac261785de120f34670",
+        "reference_count": 6
+      },
+      {
+        "full_name": "IGVF-DACC/igvf-portal-mcp",
+        "repository_id": 1166120062,
+        "commit": "7869a90798c3cfc2992a78be35d6f8a128349b36",
+        "reference_count": 3
+      },
+      {
+        "full_name": "petroni-lab/librarian",
+        "repository_id": 1301725592,
+        "commit": "62490871bda6c45ccd32ea96d3227afe6eeb5438",
+        "reference_count": 5
+      },
+      {
+        "full_name": "seqscope/cartoagent-lite",
+        "repository_id": 1476199688,
+        "commit": "0cb6bdc27f1f701256c7043c4308f500188ba19b",
+        "reference_count": 11
+      },
+      {
+        "full_name": "roseengineering/nina_planner_mcp_server",
+        "repository_id": 1368480718,
+        "commit": "298d6196da0c8ab8927ee20aaa976ee90c7edabb",
+        "reference_count": 3
+      },
+      {
+        "full_name": "monitoreo-obsnev/monitoreo",
+        "repository_id": 1436906012,
+        "commit": "29fd69018a0f320a1fee094b40695312fa843ac7",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Dirac4pi/TRESC",
+        "repository_id": 888589181,
+        "commit": "e26b6930bef9156668dfc3e5121fe6494a042003",
+        "reference_count": 3
+      },
+      {
+        "full_name": "grafana/gcx",
+        "repository_id": 1189576423,
+        "commit": "314e07dd11e9a0df57ec90995367b072c9e224c4",
+        "reference_count": 6
+      },
+      {
+        "full_name": "postgres-ai/postgresai",
+        "repository_id": 1047209888,
+        "commit": "8e727e791d5ceeb028ade5760f9d3f4e45dba10b",
+        "reference_count": 5
+      },
+      {
+        "full_name": "AntelopeJS/agent-skills",
+        "repository_id": 1267395667,
+        "commit": "5e3fb401a5cff2921aeb7bd9b8ca0530683dba98",
+        "reference_count": 5
+      },
+      {
+        "full_name": "dif-sh/dif",
+        "repository_id": 1247018809,
+        "commit": "86e34bdd6fdfbb340e4c3913b2aafe7cedd6feb0",
+        "reference_count": 3
+      },
+      {
+        "full_name": "seedcord/seedcord",
+        "repository_id": 1019755745,
+        "commit": "8b697861e7c56ed7d146f55de3a58f2854da5805",
+        "reference_count": 5
+      },
+      {
+        "full_name": "adcontextprotocol/adcp-client",
+        "repository_id": 1041731072,
+        "commit": "30ecf97bcb43f25d99320de2509f6207faa08c0d",
+        "reference_count": 3
+      },
+      {
+        "full_name": "veryfront/veryfront-code",
+        "repository_id": 1101259327,
+        "commit": "34798927af82d5b7f076d306bf01eb4d298f62c3",
+        "reference_count": 5
+      },
+      {
+        "full_name": "catapultjs/deploy",
+        "repository_id": 1194060859,
+        "commit": "5c820f2cd2652a912a845c28e93a5719e04f7ef7",
+        "reference_count": 3
+      },
+      {
+        "full_name": "diagridio/diagrid-ai",
+        "repository_id": 1342598007,
+        "commit": "17c869c0254ed87375176d4af2e036ed13de4d3b",
+        "reference_count": 5
+      },
+      {
+        "full_name": "execsumo/harness-asset-manager",
+        "repository_id": 1312400445,
+        "commit": "8270427c5b4bc271b57ae402acf766ed7a98675b",
+        "reference_count": 5
+      },
+      {
+        "full_name": "jscraik/skills-sdk",
+        "repository_id": 1345531189,
+        "commit": "ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed",
+        "reference_count": 4
+      },
+      {
+        "full_name": "plantonhq/skills",
+        "repository_id": 1358990710,
+        "commit": "239db635a411baa95d6ab798f78b35562cd20368",
+        "reference_count": 3
+      },
+      {
+        "full_name": "kubuszok/agent-skills",
+        "repository_id": 1462643387,
+        "commit": "a6e86a21e8896beb253c98535b58047071ae6446",
+        "reference_count": 3
+      },
+      {
+        "full_name": "cipherstash/skills",
+        "repository_id": 1380654987,
+        "commit": "fba2f44f08a3d2315a0c3f9f2b2a9deacc92ccbf",
+        "reference_count": 11
+      },
+      {
+        "full_name": "thunderphone/skills",
+        "repository_id": 1372324791,
+        "commit": "ac638aac92df303854b0c00a7ae2ad0ee1291eea",
+        "reference_count": 4
+      },
+      {
+        "full_name": "QuickDeployAI/agent-skills",
+        "repository_id": 1288875640,
+        "commit": "57d162507ad6361c3ac5134c597f9d6c8a3031ce",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Physion-Labs/nextron-python",
+        "repository_id": 1455858907,
+        "commit": "05e2d1466fcfb0e5ace60218455aa75512606094",
+        "reference_count": 3
+      },
+      {
+        "full_name": "spellwarden-ai/spellwarden",
+        "repository_id": 1422184339,
+        "commit": "ce94661d09890ab0343ead62a937f86b794c7971",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Prathyum/skill-scanner",
+        "repository_id": 1481369405,
+        "commit": "89caa6e5381269916838d7a82188bab5090b6330",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Mac-Labs-AI/hidden-char-scan",
+        "repository_id": 1483005123,
+        "commit": "2e31dc819309474dce86026f9c19997a8609d56d",
+        "reference_count": 3
+      },
+      {
+        "full_name": "blaktron/agentry-mcp",
+        "repository_id": 1437629870,
+        "commit": "cc09061f201a6135be423447f9930587bcd89a86",
+        "reference_count": 3
+      },
+      {
+        "full_name": "mecio/ai-evo-skills",
+        "repository_id": 1364631411,
+        "commit": "22d5c7043e8298271e7f647d7b20f736914a1823",
+        "reference_count": 4
+      },
+      {
+        "full_name": "otaviobarros/seatrial",
+        "repository_id": 1466043545,
+        "commit": "5c588ae21cb201d3e60177b2070ea62562c6dbb4",
+        "reference_count": 3
+      },
+      {
+        "full_name": "qdrddr/chunk-your-skills",
+        "repository_id": 1301868281,
+        "commit": "2a97a2cc4eab1c996e1bf41524bab6391f3c4828",
+        "reference_count": 6
+      },
+      {
+        "full_name": "Trajectorylabs/skills",
+        "repository_id": 1460752378,
+        "commit": "8b8823085d85310c788b3b060a11c8596575bf77",
+        "reference_count": 6
+      },
+      {
+        "full_name": "beachside-compute/beachside",
+        "repository_id": 1388434225,
+        "commit": "91f4acacd16d3878bc1aae5a9b42e56cc4d37f45",
+        "reference_count": 3
+      },
+      {
+        "full_name": "ly-solutions/agent-skills",
+        "repository_id": 1426185716,
+        "commit": "25f98a1f2c7d08f6e2cbc2a8c60657bde9ff6542",
+        "reference_count": 4
+      },
+      {
+        "full_name": "rizonesoft/Conclave-SDK",
+        "repository_id": 1419631156,
+        "commit": "c33fed5ab1432639ee6bf7979e3463aee4c8f626",
+        "reference_count": 3
+      },
+      {
+        "full_name": "PeepSick/usbplus",
+        "repository_id": 1421230598,
+        "commit": "41fd4641621ae3c39a98139ece0e547a92b91b71",
+        "reference_count": 5
+      },
+      {
+        "full_name": "toniantunovi/lucidshark",
+        "repository_id": 1115390312,
+        "commit": "a467c760dce2f7decfad78f14ff03a08d5255306",
+        "reference_count": 3
+      },
+      {
+        "full_name": "mollendorff-ai/forge",
+        "repository_id": 1125019887,
+        "commit": "0a3f05c7ac50a55fce72ce4ad6837ff71a37fdda",
+        "reference_count": 6
+      },
+      {
+        "full_name": "skydoves/compose-hotswan",
+        "repository_id": 1186964662,
+        "commit": "4e92b56a315bc529aed7b7a12f6f0288de1df48a",
+        "reference_count": 5
+      },
+      {
+        "full_name": "paragbentiya/gmail-auto-organizer",
+        "repository_id": 1480410776,
+        "commit": "fc8523b2c3eb71ef3dd74dc950a92215dd9753fb",
+        "reference_count": 3
+      },
+      {
+        "full_name": "decisionbits/plugins",
+        "repository_id": 1398491944,
+        "commit": "80c1df9cd3252cc564a847f83c299ef9c90fb8ba",
+        "reference_count": 5
+      },
+      {
+        "full_name": "andreak3779/job-o-matic-assistant",
+        "repository_id": 1453098145,
+        "commit": "612d1f889ebc661a9d7fdf050db72af0985e03b8",
+        "reference_count": 3
+      },
+      {
+        "full_name": "mtharshanan/tax-intake-organizer-US",
+        "repository_id": 1477280980,
+        "commit": "6ac6a733d91c839af704b2ba30b3f4ee9c6581c2",
+        "reference_count": 6
+      },
+      {
+        "full_name": "realtyjuggler/realty-juggler-ai-skills",
+        "repository_id": 1483987998,
+        "commit": "e165f984f21f2072051baea30ffe984f26c8e122",
+        "reference_count": 3
+      },
+      {
+        "full_name": "kilianvivien/skill-legistique-fr",
+        "repository_id": 1374228035,
+        "commit": "48443fe6653c0fcc3ee85bcfca4392d7fe7498ce",
+        "reference_count": 4
+      },
+      {
+        "full_name": "NusaAI/quizclap-mcp",
+        "repository_id": 1483837248,
+        "commit": "c91bd20c255023863f4767998bdea51065b21604",
+        "reference_count": 4
+      },
+      {
+        "full_name": "sergebulaev/roofing-social-media-skills",
+        "repository_id": 1464841363,
+        "commit": "2b57225c7de6404515c6165b8ed89e4c9d4cbe82",
+        "reference_count": 5
+      },
+      {
+        "full_name": "sergebulaev/mortgage-social-media-skills",
+        "repository_id": 1464818466,
+        "commit": "c8750373767014e7a2bad6d349d84f2c01e1fc4c",
+        "reference_count": 5
+      },
+      {
+        "full_name": "GrazianoGuiducci/maios-meta-skill",
+        "repository_id": 1426083118,
+        "commit": "b4e8346572e29e052751505be5787c3f34775143",
+        "reference_count": 4
+      },
+      {
+        "full_name": "ThoseGormans/web-style-system",
+        "repository_id": 1479763503,
+        "commit": "6f10b61408b5a3595c7e1e51bf4683e80d9b3930",
+        "reference_count": 5
+      },
+      {
+        "full_name": "etleba/skills-for-motion",
+        "repository_id": 1480503380,
+        "commit": "ed71534696b510d0a74c34de36289bc45d84e09e",
+        "reference_count": 6
+      },
+      {
+        "full_name": "karenya-lin/design-workflow-skills",
+        "repository_id": 1370859791,
+        "commit": "4ba5de02adcdef532978caefc1bffb45317fca7c",
+        "reference_count": 4
+      },
+      {
+        "full_name": "soreavis/property-deep-dive",
+        "repository_id": 1221590076,
+        "commit": "50dc345ff17c9ad37e55d861d8c660761731327a",
+        "reference_count": 6
+      },
+      {
+        "full_name": "h3ro-dev/book-skills-civilization-worldviews",
+        "repository_id": 1482103217,
+        "commit": "13c8cdcd887a44b78ed011bbc011c24f10e65bc5",
+        "reference_count": 3
+      },
+      {
+        "full_name": "fahim-foysal/bd-income-tax-2026-27",
+        "repository_id": 1472244678,
+        "commit": "6e99e9e896eef56acc269a69e6e6037735d81957",
+        "reference_count": 3
+      },
+      {
+        "full_name": "djariella/safa-foresight-skills",
+        "repository_id": 1473986444,
+        "commit": "3a0949d7abe1fec02d70b9030709f461186f05dd",
+        "reference_count": 13
+      },
+      {
+        "full_name": "daichunghy/vietnamese-traditional-colors-patterns",
+        "repository_id": 1476944561,
+        "commit": "cb5ddd3b1e9b3e1b419bed7808b079287ba17845",
+        "reference_count": 3
+      },
+      {
+        "full_name": "ahmadelhendawy1/ai4edutech-video-skill",
+        "repository_id": 1479115547,
+        "commit": "8a31a7e1ee8ad8a7a1211074c54a3a1e5f7991fe",
+        "reference_count": 3
+      },
+      {
+        "full_name": "cardososampaio/slides-impecaveis",
+        "repository_id": 1449744732,
+        "commit": "b17d0ee69e2678a3af108992b0eab76e25668032",
+        "reference_count": 19
+      },
+      {
+        "full_name": "The-Baltimore-Banner/tbb-ai-skills",
+        "repository_id": 1427409969,
+        "commit": "e7d9d3319065b6340c127dc8cb2873148ad7b085",
+        "reference_count": 9
+      },
+      {
+        "full_name": "yaswanth8/trip-planner-skill",
+        "repository_id": 1482528096,
+        "commit": "5cfb2efba99bf1a95fa28f854475c5ff7194f09d",
+        "reference_count": 3
+      },
+      {
+        "full_name": "bustacell/ut99-ai-toolkit",
+        "repository_id": 1474689245,
+        "commit": "abb901302a93a2b4bcffa8b5503bf066bdee3b86",
+        "reference_count": 5
+      }
+    ],
+    "review_scope": "Parent read admission summaries, counts, licensing scopes and distribution rationale across all three completed streams; checked selected-set closure, stable identities, fixed reference structure and exact-body copy candidates. Full-text independent samples are separately listed. Independent official object re-fetch is in fixed-object-verification.json.",
+    "samples": [
+      {
+        "full_name": "yutacar/xangi-cardputer-sensors",
+        "commit": "6a08071ea963d2be77862f1eaf9a1de9f9f2a0bd",
+        "read_paths": [
+          {
+            "path": "README.md",
+            "blob_sha": "a1ffe88f1cc73c5b0d5c84487a80d7a365497de9",
+            "sha256": "2d826ebd7b7405393fc5db1ea7ced3cefd3b32ed07807b5c105b7055bb8b70eb",
+            "url": "https://github.com/yutacar/xangi-cardputer-sensors/blob/6a08071ea963d2be77862f1eaf9a1de9f9f2a0bd/README.md",
+            "bytes": 3973
+          },
+          {
+            "path": "skill/SKILL.md",
+            "blob_sha": "ab50c1bc79f864b1a0702e0ec57608d94e411e4e",
+            "sha256": "ca20d51fa3cb764921e57ed1f3e9949cc9855838e82abd881151d5f17989ec44",
+            "url": "https://github.com/yutacar/xangi-cardputer-sensors/blob/6a08071ea963d2be77862f1eaf9a1de9f9f2a0bd/skill/SKILL.md",
+            "bytes": 6794
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "542edcd4bf6f1e816216e5ab4b44becd85cf2ebc",
+            "sha256": "58d147efbf399885119df65142c926d9a52375ddaac5384e1d63e064ed986d8b",
+            "url": "https://github.com/yutacar/xangi-cardputer-sensors/blob/6a08071ea963d2be77862f1eaf9a1de9f9f2a0bd/LICENSE",
+            "bytes": 1064
+          }
+        ],
+        "finding": "One public skill deployed alongside a sensor/actuator CLI. Instructions cover SSH environment sourcing, I2C/GPIO probing, protected hardware addresses, installing generated drivers and explicit authorization for physical actuators. Static collection cannot certify driver containment, hardware protection or test claims; retain SSH/hardware dependencies and no-execution boundary.",
+        "reviewer": "parent",
+        "independent_of_collector": true
+      },
+      {
+        "full_name": "jscraik/skills-sdk",
+        "commit": "ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed",
+        "read_paths": [
+          {
+            "path": "README.md",
+            "blob_sha": "44419f772666c2c511b76b459aaed1c9b0cdcfc9",
+            "sha256": "b2ba116b5205b4dc1221e9d07e76fbd6c92f621535a1f3316f2fb6a1d1494276",
+            "url": "https://github.com/jscraik/skills-sdk/blob/ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed/README.md",
+            "bytes": 3313
+          },
+          {
+            "path": "src/skills_sdk/validation/plugin_manifest.py",
+            "blob_sha": "808fe44acc83bf0f43af815b6c9ef7dcdc999c45",
+            "sha256": "efd15c6f678da4d91a896229128fffb0908d61cdeb5a2ad29eab0689e730df5e",
+            "url": "https://github.com/jscraik/skills-sdk/blob/ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed/src/skills_sdk/validation/plugin_manifest.py",
+            "bytes": 6453
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "04c6f9a4be5e870a2e55ec8684ed1263cd7b6911",
+            "sha256": "ab3f819f736d73aebe950a903d730124ddf649e45e038de3903869a859891f30",
+            "url": "https://github.com/jscraik/skills-sdk/blob/ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed/LICENSE",
+            "bytes": 11341
+          }
+        ],
+        "finding": "Root README/Apache license fully read. Both detected SKILL files are internal stage test/synthetic fixture; admission must be infrastructure with 0 public leaf skills and representative real SDK implementation. Collector notified and reported corrected representative plus pyproject. End-to-end registry/host installation remains in development.",
+        "reviewer": "parent",
+        "independent_of_collector": true
+      },
+      {
+        "full_name": "daichunghy/vietnamese-traditional-colors-patterns",
+        "commit": "cb5ddd3b1e9b3e1b419bed7808b079287ba17845",
+        "read_paths": [
+          {
+            "path": "README.md",
+            "blob_sha": "08e88bcfcb0c23290605d97767d57eb21032524e",
+            "sha256": "de62c1c5dfd783f9fe7f74375ec2fc26f74ac9e0b852f86027c378e40077f1a3",
+            "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/README.md",
+            "bytes": 5765
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "5aa1aef280ee14c73f60f3c522c3390a3929cea2",
+            "sha256": "8c9784ce6b1d3a6e248318be07717e4da063aed2a91448b964a90f56bd2ecb1c",
+            "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/SKILL.md",
+            "bytes": 2791
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "89f36d117865f8b048ca029a7df87bf477136b2a",
+            "sha256": "f8f2a698c47517fbb0e21eae16cf4180780fc72da1570c0dab64db5f65d5fb65",
+            "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/LICENSE",
+            "bytes": 1224
+          }
+        ],
+        "finding": "Complete README/root SKILL/license read. One public skill uses five cultural reference groups, tokens and SVGs; five groups are not five skills. License is MIT despite GitHub NOASSERTION, with explicit trademark exclusions. README states all HEX values remain unverified approximations; no heritage, measurement or cultural-authenticity certification.",
+        "reviewer": "parent",
+        "independent_of_collector": true
+      }
+    ],
+    "collector_assistance_not_independent_samples": [
+      "alncat/opusTomo",
+      "odvcencio/gosx",
+      "execsumo/harness-asset-manager",
+      "seqscope/cartoagent-lite",
+      "Dirac4pi/TRESC",
+      "spellwarden-ai/spellwarden"
+    ],
+    "copy_check": {
+      "baseline_records_with_representative_blob": 3522,
+      "new_repositories_checked": 86,
+      "exact_representative_or_readme_matches": [],
+      "limits": "No exact match among available fixed hashes does not rule out edited mirrors or copied content. Collectors also checked public distribution and provenance."
+    },
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "blaiszik/mintchip",
+        "field_updates": {
+          "summary_zh": "数字报告技能，生成行内图、统一刻度表格与基准差异。",
+          "summary_en": "Numeric-reporting skill for inline charts, shared-scale tables and benchmark diffs."
+        },
+        "reason": "Avoid translating zero third-party dependencies as absence of any runtime requirement."
+      }
+    ],
+    "resolved_during_collection": [
+      {
+        "full_name": "thunderphone/skills",
+        "finding": "Parent found skill_count 22 with count_basis spelling twenty-three; collector checked canonical paths and corrected the explanation to twenty-two without changing the count."
+      },
+      {
+        "full_name": "jscraik/skills-sdk",
+        "finding": "Internal test/fixture SKILL files excluded; real implementation chosen as representative; infrastructure scope retains incomplete registry/host installation."
+      }
+    ],
+    "limits": [
+      "Metadata indexing only; no candidate execution, installation, paid model call or external messaging.",
+      "Parent-assisted admissions need the separate peer metadata review; their collection work is not counted as independent full-text sampling.",
+      "Publication, precise-head CI and public deployment are separate gates, not established by this report."
+    ]
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "reviewer": "breadth-stream independent reviewer",
+    "reviewed_stream": "science",
+    "reviewed_report_sha256": "4157e017a0eb26801a0f9a9b6300b7b0a581ff7d4da1f2a198700cf30f98c317",
+    "checked": [
+      {
+        "full_name": "dralgroup/mlatom-skills",
+        "repository_id": 1299980402,
+        "commit": "94e7e9eea67435dc05cf8d336ab0d1d1570e3303",
+        "tree": "3bcee0dd2154353fd8113c70347e9cc4d1067aef",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; complete boundary source reading",
+        "finding": "Full README, actual omni-p3x-single-point representative, Apache-2.0 and NOTICE read. Public list contains exactly three catalog recipes; skill-template is excluded. Version/backend and model-download dependencies are kept as unexecuted requirements."
+      },
+      {
+        "full_name": "scottmreed/chemillusion-chemistry-mcp",
+        "repository_id": 1484023682,
+        "commit": "3ba46a5e9aed68682effde035bf8995c95d05119",
+        "tree": "338bfd30b72b005840172666d99ed91038453aad",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "yutacar/xangi-cardputer-sensors",
+        "repository_id": 1483446286,
+        "commit": "6a08071ea963d2be77862f1eaf9a1de9f9f2a0bd",
+        "tree": "0b56f0bcbb5b5527036309151a7e55d5f905441c",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "larskarbo/karbolabs-sdk",
+        "repository_id": 1483832016,
+        "commit": "26f541191a86575eeefb3cd00c0a130b39bdbfcb",
+        "tree": "77443e606b157df60388db4f8a5d3a20c1a645b5",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "moritztng/tt-microscopy",
+        "repository_id": 1339764297,
+        "commit": "d7c7ae4bad2ff997d79b2cc48ebfdd3a41ff34a9",
+        "tree": "9aa3ce77b7c86c4f2257a268c40edab65f67ed20",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "KuangshiAi/SciVisAgentSkills",
+        "repository_id": 1213045618,
+        "commit": "f1a89ca95db4e9b8926b0577b5fc801b24c16faf",
+        "tree": "93ac1e0bb220ae4d540be57d5e938993636a8b8d",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "Hugo-build/autoGSA",
+        "repository_id": 1479544352,
+        "commit": "5e8a0f0f146e3b4cf0ec8d65155ab69ccf352ff8",
+        "tree": "5ff09660a72536f8ce3ef48e5f46bfdc5d10c06b",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "rishibagale/sci_verifier_mcp",
+        "repository_id": 1470560329,
+        "commit": "020a98e0f854f98f57190bfdd9fdca36ddf084d9",
+        "tree": "72d03dc0228ce5687b0aeccc61dc3372a2fc233d",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "crystalidiot/Cairystal-public",
+        "repository_id": 1468506960,
+        "commit": "bb2b1313451fa28c1a35cc33a68e3df0f0a8269b",
+        "tree": "ea5103c3cf4025ae1886ff61335d910d4539f2de",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; complete boundary source reading",
+        "finding": "Full Chinese README/representative, bilingual controlling restrictive license and third-party notices read. Chinese/English paths are variants of one capability. Source is not OSI-open; scientific programs/services/data remain separate and no protected body is republished."
+      },
+      {
+        "full_name": "Nilove2018/engineer-kb-skill",
+        "repository_id": 1483197330,
+        "commit": "10b4732daf803ff35cce88a5edf206f94724bdaa",
+        "tree": "311add12e1ddb7d5617ae5110a2825bd2beb159f",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "ghchinoy/cellgemma",
+        "repository_id": 1482970106,
+        "commit": "c94ce4e1c6264314b964d252e48b968f8d1a70d1",
+        "tree": "c19443be244d4f1edcd67c115c68b5099bda82a7",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; complete boundary source reading",
+        "finding": "Full README and full representative read. Apache-2.0 occurs in this SKILL frontmatter; root tree has no license file and README names only external model license. Accepted label is correctly scoped to the skill declaration, not all repository code/models/data."
+      },
+      {
+        "full_name": "alncat/opusTomo",
+        "repository_id": 765533181,
+        "commit": "965f0a67083d8debe01cd393ad32e7a2cea69bd5",
+        "tree": "c9a075da58cf63d6e505adc75c9a1680400de76d",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; additional mixed-license source review",
+        "finding": "Additional independent metadata/permission review: README AI Skills section lists both whole-directory installs; full root GPLv3, full warp-opus-et Apache-2.0 license and setup.py read. Public tree has two actual skills; analysis has no nearer license. This is scoped mixed licensing, not blanket Apache or a dual-license choice."
+      },
+      {
+        "full_name": "Taikin12/raraiya",
+        "repository_id": 1473806340,
+        "commit": "b9477ec6313eb70b9e7d72ea7bf17b5dd75367df",
+        "tree": "9f04842fe830a879d9a71c8f64f0e8605dd8786f",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "novainsilico/jinko-skills",
+        "repository_id": 1271334140,
+        "commit": "ca6ed89c7902e5c4387d98eab2226a7db571181b",
+        "tree": "b360e68af9ed83e2ea4339b49c0eb341628a2890",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "OuterSpacee/tinyeda",
+        "repository_id": 1484042681,
+        "commit": "f6aee5940e282e40054db8679f1165d9021bf063",
+        "tree": "e9070fd88d99bf9c10308cb694a9aa325cc9747a",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "scotthartley/chem-svg-cdxml",
+        "repository_id": 1434432591,
+        "commit": "a4dd44564b716fc50b8b46d1e53074f620b943ad",
+        "tree": "9da253428d4ad7480cb967af8518d05e4e78d730",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "vova5049/plc-workbench",
+        "repository_id": 1461812660,
+        "commit": "6f4f044ea80eb90f1139d10bb58542ae15d3160b",
+        "tree": "191542d28e1ae69ee9b3feb8c7e16d17d6157ea0",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "JVSDutra/digital-fabrication-agent",
+        "repository_id": 1483443348,
+        "commit": "b53c16676bc4cbfc41115b4f50134eb93ff4d404",
+        "tree": "40ad69451c7b46a9488dfa767748b49d55a6e3d9",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "wdcjx/easyesp",
+        "repository_id": 1448091443,
+        "commit": "b79c7b65b1bb15b1d37dd06b98b5ed98b76761f7",
+        "tree": "9f75f410d508375a235ccba21afce455ca0cda10",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "blaiszik/mintmatter",
+        "repository_id": 1477193989,
+        "commit": "8f7a1d5efb1679cc2c875adea18cef4a647c4632",
+        "tree": "05023b848ca1afdb3d40c2f4212467cb03360ecc",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "blaiszik/mintfig",
+        "repository_id": 1469664299,
+        "commit": "b495f37402c59d2243ecea962713899d9fe59351",
+        "tree": "05dd912e46a37172e6a88fb4459144e3d9b6abda",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "blaiszik/mintchip",
+        "repository_id": 1472500586,
+        "commit": "0cc380b6726eab2a60d99ecb4981d9aecbdefcea",
+        "tree": "c6811a2bd0bc9f2c9806b7d119f0ecfa8157eb6f",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; complete boundary source reading",
+        "finding": "Full README/representative/MIT read. Canonical and plugin SKILL blobs are identical; one capability, not two. README ties skill to product CLI/MCP. Numerical/rendering claims not executed."
+      },
+      {
+        "full_name": "Mistletoe-git/protein-binder-design-skills",
+        "repository_id": 1482868925,
+        "commit": "bc369dad26c4929417cc1d1b88696654c225436f",
+        "tree": "71a61292d145770ba6de48f918f3425d3ca8df20",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "MuizZer07/Bio-STEWARD",
+        "repository_id": 1472575437,
+        "commit": "ab6735200e05dab353d01e4e2823e262cae6a57f",
+        "tree": "28541fc9c0b9158eb4c4e0cc6e3ecbf1bdb51f06",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "elparko/cuvette",
+        "repository_id": 1415726695,
+        "commit": "b7d94cf163380b8a40586ac261785de120f34670",
+        "tree": "2f4965b791e1de618b870fb12893f370bbd3dcdd",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "IGVF-DACC/igvf-portal-mcp",
+        "repository_id": 1166120062,
+        "commit": "7869a90798c3cfc2992a78be35d6f8a128349b36",
+        "tree": "5d2682de989bebb7eb85afb98514e000459d0825",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "petroni-lab/librarian",
+        "repository_id": 1301725592,
+        "commit": "62490871bda6c45ccd32ea96d3227afe6eeb5438",
+        "tree": "cd424f4c414c3936623a842f2da652b9ee685dee",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "seqscope/cartoagent-lite",
+        "repository_id": 1476199688,
+        "commit": "0cb6bdc27f1f701256c7043c4308f500188ba19b",
+        "tree": "7637fb61ffc0d2c7543c71e75cbe3fd5721e321e",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "roseengineering/nina_planner_mcp_server",
+        "repository_id": 1368480718,
+        "commit": "298d6196da0c8ab8927ee20aaa976ee90c7edabb",
+        "tree": "a4117c26430569f8ee07fd868ed97decf8805b27",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "monitoreo-obsnev/monitoreo",
+        "repository_id": 1436906012,
+        "commit": "29fd69018a0f320a1fee094b40695312fa843ac7",
+        "tree": "0be5c75867198da5b12d888af4e8ed0f8d3fb4ff",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      },
+      {
+        "full_name": "Dirac4pi/TRESC",
+        "repository_id": 888589181,
+        "commit": "e26b6930bef9156668dfc3e5121fe6494a042003",
+        "tree": "54e7219f275266e89a71979b606904d84baff2d7",
+        "scope": "All admission metadata, public-path inventory, fixed-reference linkage and stated license/runtime limits; metadata review only",
+        "finding": "Metadata scope and canonical public paths agree with fixed tree; no additional blocking objection within index-only admission scope."
+      }
+    ],
+    "boundary_samples": [
+      {
+        "full_name": "dralgroup/mlatom-skills",
+        "review": "Full README, actual omni-p3x-single-point representative, Apache-2.0 and NOTICE read. Public list contains exactly three catalog recipes; skill-template is excluded. Version/backend and model-download dependencies are kept as unexecuted requirements.",
+        "fixed_evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "1756f5eaad45c09941439b57d5898ecc33bc27db",
+            "sha256": "fe5e53fae180399962ee0375f77befd4338cc98333ec92c7550a2c27aff6b25a",
+            "url": "https://github.com/dralgroup/mlatom-skills/blob/94e7e9eea67435dc05cf8d336ab0d1d1570e3303/README.md",
+            "bytes": 2933
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "205d155081bf0a4f309cb6c5431ba3f0e06cf14e",
+            "sha256": "f211435a4c2d57dd23f9d0c9226f70cc4674fe100256c7d731c6edb81c74363c",
+            "url": "https://github.com/dralgroup/mlatom-skills/blob/94e7e9eea67435dc05cf8d336ab0d1d1570e3303/LICENSE",
+            "bytes": 11360
+          },
+          {
+            "path": "skills/omni-p3x-single-point/SKILL.md",
+            "blob_sha": "d5b080e70f05434461e97bfcfe377c70e032cbe7",
+            "sha256": "4b867d459f82b1f7d20bfb06e73dbc06010f78b32d2a786815f563ef2e8c9240",
+            "url": "https://github.com/dralgroup/mlatom-skills/blob/94e7e9eea67435dc05cf8d336ab0d1d1570e3303/skills/omni-p3x-single-point/SKILL.md",
+            "bytes": 3027
+          },
+          {
+            "path": "NOTICE",
+            "blob_sha": "a24521ad281c7e9cc98185d3ac89ba648aceee43",
+            "sha256": "343b2f4e175a36069252c6d7f646ca185ac30fd35159ed64df410e96493f1e86",
+            "url": "https://github.com/dralgroup/mlatom-skills/blob/94e7e9eea67435dc05cf8d336ab0d1d1570e3303/NOTICE",
+            "bytes": 131
+          }
+        ]
+      },
+      {
+        "full_name": "crystalidiot/Cairystal-public",
+        "review": "Full Chinese README/representative, bilingual controlling restrictive license and third-party notices read. Chinese/English paths are variants of one capability. Source is not OSI-open; scientific programs/services/data remain separate and no protected body is republished.",
+        "fixed_evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "b0b75bf1b5fea356f326918457e81ca2e9db5017",
+            "sha256": "0e2e072ecd9645ea79997be8d158b81bd8e4907f098881dca0541925c310a567",
+            "url": "https://github.com/crystalidiot/Cairystal-public/blob/bb2b1313451fa28c1a35cc33a68e3df0f0a8269b/README.md",
+            "bytes": 5915
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "d9e95061a52dcf9652d9ec7a93b6c254b689e0bb",
+            "sha256": "cf76a533f7e499e235e598a7792417d63b6c586458c7e47316ce4693bfcc2bcb",
+            "url": "https://github.com/crystalidiot/Cairystal-public/blob/bb2b1313451fa28c1a35cc33a68e3df0f0a8269b/LICENSE",
+            "bytes": 8083
+          },
+          {
+            "path": "Cairystal/Chinese/small-molecule-crystal/SKILL.md",
+            "blob_sha": "2fccea25603fce2e5deb202e440695a7d5092aeb",
+            "sha256": "470c3c9c7b10e053e9e3015c9fb89616e24ded5be807d80b6ea02f60792469db",
+            "url": "https://github.com/crystalidiot/Cairystal-public/blob/bb2b1313451fa28c1a35cc33a68e3df0f0a8269b/Cairystal/Chinese/small-molecule-crystal/SKILL.md",
+            "bytes": 6952
+          },
+          {
+            "path": "Cairystal/Chinese/small-molecule-crystal/LICENSE",
+            "blob_sha": "d9e95061a52dcf9652d9ec7a93b6c254b689e0bb",
+            "sha256": "cf76a533f7e499e235e598a7792417d63b6c586458c7e47316ce4693bfcc2bcb",
+            "url": "https://github.com/crystalidiot/Cairystal-public/blob/bb2b1313451fa28c1a35cc33a68e3df0f0a8269b/Cairystal/Chinese/small-molecule-crystal/LICENSE",
+            "bytes": 8083
+          },
+          {
+            "path": "Cairystal/LICENSE",
+            "blob_sha": "d9e95061a52dcf9652d9ec7a93b6c254b689e0bb",
+            "sha256": "cf76a533f7e499e235e598a7792417d63b6c586458c7e47316ce4693bfcc2bcb",
+            "url": "https://github.com/crystalidiot/Cairystal-public/blob/bb2b1313451fa28c1a35cc33a68e3df0f0a8269b/Cairystal/LICENSE",
+            "bytes": 8083
+          },
+          {
+            "path": "THIRD_PARTY_NOTICES.md",
+            "blob_sha": "1fae82b388b8af864a14c6f08e1cab3a64daac3b",
+            "sha256": "3a62b2c58f3855540f38277db301df92458e172d1a8c0d27b12d4c1993563339",
+            "url": "https://github.com/crystalidiot/Cairystal-public/blob/bb2b1313451fa28c1a35cc33a68e3df0f0a8269b/THIRD_PARTY_NOTICES.md",
+            "bytes": 1379
+          },
+          {
+            "path": "Cairystal/Chinese/small-molecule-crystal/THIRD_PARTY_NOTICES.md",
+            "blob_sha": "7a5b14674f57c80c24aea8beeda579b0001a3129",
+            "sha256": "ca2bc613e3e6f03533f8a944bff20555cd5f24d91499c8d0123c2ce1adca0eb2",
+            "url": "https://github.com/crystalidiot/Cairystal-public/blob/bb2b1313451fa28c1a35cc33a68e3df0f0a8269b/Cairystal/Chinese/small-molecule-crystal/THIRD_PARTY_NOTICES.md",
+            "bytes": 4012
+          }
+        ]
+      },
+      {
+        "full_name": "ghchinoy/cellgemma",
+        "review": "Full README and full representative read. Apache-2.0 occurs in this SKILL frontmatter; root tree has no license file and README names only external model license. Accepted label is correctly scoped to the skill declaration, not all repository code/models/data.",
+        "fixed_evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "7ea57172cd8ea703ab049c7aa04ff8d9ca73604b",
+            "sha256": "d16845d404d53a54adfd80b29b886aafde699aa9beae932549f3580bb43fbdd7",
+            "url": "https://github.com/ghchinoy/cellgemma/blob/c94ce4e1c6264314b964d252e48b968f8d1a70d1/README.md",
+            "bytes": 11416
+          },
+          {
+            "path": "skills/cellgemma-analyst/SKILL.md",
+            "blob_sha": "eafd4a05ce455544899f350e750e86b17172fc22",
+            "sha256": "b434d03c4e2305986cf7e496450a7ca29dc0a1eb4c5ca460bba6caf5205a45b5",
+            "url": "https://github.com/ghchinoy/cellgemma/blob/c94ce4e1c6264314b964d252e48b968f8d1a70d1/skills/cellgemma-analyst/SKILL.md",
+            "bytes": 14890
+          }
+        ]
+      },
+      {
+        "full_name": "blaiszik/mintchip",
+        "review": "Full README/representative/MIT read. Canonical and plugin SKILL blobs are identical; one capability, not two. README ties skill to product CLI/MCP. Numerical/rendering claims not executed.",
+        "fixed_evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "5e679082dacf1f0930df088e046ddc07469e9a7a",
+            "sha256": "af16cb1a2b19686d5f4d0f7c31241e8595ff8f559174f6de22fb77cc16e9302a",
+            "url": "https://github.com/blaiszik/mintchip/blob/0cc380b6726eab2a60d99ecb4981d9aecbdefcea/README.md",
+            "bytes": 33037
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "1433cf8ae0367cb9815592bda4fc8f7b1aeae3a6",
+            "sha256": "27868a4a1daa1b9ca8bc198a82e5114bd2a3e2b275a54480a4d6e3f0dd195f89",
+            "url": "https://github.com/blaiszik/mintchip/blob/0cc380b6726eab2a60d99ecb4981d9aecbdefcea/LICENSE",
+            "bytes": 1069
+          },
+          {
+            "path": "skills/mintchip/SKILL.md",
+            "blob_sha": "4bf0c374a4864597ab7f192f040975a6a5f3850c",
+            "sha256": "eff2f4a360cbb3cf2b04a5eb7c3e3b3b39441e7b8eb642f4368117008a279fba",
+            "url": "https://github.com/blaiszik/mintchip/blob/0cc380b6726eab2a60d99ecb4981d9aecbdefcea/skills/mintchip/SKILL.md",
+            "bytes": 7123
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "2db3eb90132703658f13a91b6b084c0ab4b4e01d",
+            "sha256": "c9b6bdddc1410e94dc152a40643919092592a5f901541397719bbd5ec10dfc28",
+            "url": "https://github.com/blaiszik/mintchip/blob/0cc380b6726eab2a60d99ecb4981d9aecbdefcea/.claude-plugin/marketplace.json",
+            "bytes": 1007
+          },
+          {
+            "path": "plugins/claude-code/.claude-plugin/plugin.json",
+            "blob_sha": "5cad5c480b6b8d82b63794d795be0793be2cd4d1",
+            "sha256": "2b095520eab665f2197d2ee198553ac6fc7a2640447f3a8905209e4980fb827d",
+            "url": "https://github.com/blaiszik/mintchip/blob/0cc380b6726eab2a60d99ecb4981d9aecbdefcea/plugins/claude-code/.claude-plugin/plugin.json",
+            "bytes": 553
+          }
+        ]
+      },
+      {
+        "full_name": "alncat/opusTomo",
+        "review": "Additional independent metadata/permission review: README AI Skills section lists both whole-directory installs; full root GPLv3, full warp-opus-et Apache-2.0 license and setup.py read. Public tree has two actual skills; analysis has no nearer license. This is scoped mixed licensing, not blanket Apache or a dual-license choice.",
+        "fixed_evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "b0140735fd42ce05ec41cbae81e6d8369f94457d",
+            "sha256": "1bfc2cdd16c18455e532245c858efef995e645831383b4fe2f08590e5f5a1a4e",
+            "url": "https://github.com/alncat/opusTomo/blob/965f0a67083d8debe01cd393ad32e7a2cea69bd5/README.md",
+            "bytes": 53440
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+            "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+            "url": "https://github.com/alncat/opusTomo/blob/965f0a67083d8debe01cd393ad32e7a2cea69bd5/LICENSE",
+            "bytes": 35149
+          },
+          {
+            "path": "opus-et-analysis/SKILL.md",
+            "blob_sha": "f834088df1bcffb192fc129b734660405a6efb37",
+            "sha256": "818fc88543e91b65d6a8611ce0aaffef26a9728cffddc377995d15b34a81e4eb",
+            "url": "https://github.com/alncat/opusTomo/blob/965f0a67083d8debe01cd393ad32e7a2cea69bd5/opus-et-analysis/SKILL.md",
+            "bytes": 22970
+          },
+          {
+            "path": "warp-opus-et/LICENSE",
+            "blob_sha": "aa389caab41873d634160c0d63329d8c87f21af6",
+            "sha256": "203e67e1dc07a1c9da5d5f01b24d2f38486e7680f3297196957d08b825ea5d3b",
+            "url": "https://github.com/alncat/opusTomo/blob/965f0a67083d8debe01cd393ad32e7a2cea69bd5/warp-opus-et/LICENSE",
+            "bytes": 10751
+          },
+          {
+            "path": "setup.py",
+            "blob_sha": "f4f64e46140775e452194ef2c768b2a6e3bc288c",
+            "sha256": "13e349973c84aed0b9a6a6d7927c54c57cb83eb96eac24c60a2ba092af372728",
+            "url": "https://github.com/alncat/opusTomo/blob/965f0a67083d8debe01cd393ad32e7a2cea69bd5/setup.py",
+            "bytes": 2498
+          }
+        ]
+      }
+    ],
+    "mirror_counts": [
+      {
+        "full_name": "blaiszik/mintchip",
+        "same_blob": [
+          {
+            "path": "plugins/claude-code/skills/mintchip/SKILL.md",
+            "blob_sha": "4bf0c374a4864597ab7f192f040975a6a5f3850c"
+          },
+          {
+            "path": "skills/mintchip/SKILL.md",
+            "blob_sha": "4bf0c374a4864597ab7f192f040975a6a5f3850c"
+          }
+        ],
+        "distinct_capabilities": 1
+      },
+      {
+        "full_name": "blaiszik/mintfig",
+        "same_blob": [
+          {
+            "path": "plugins/claude-code/skills/mintfig/SKILL.md",
+            "blob_sha": "cb075014b1a4651df13668611febddb63b0185dc"
+          },
+          {
+            "path": "skills/mintfig/SKILL.md",
+            "blob_sha": "cb075014b1a4651df13668611febddb63b0185dc"
+          },
+          {
+            "path": "src/mintfig/assets/SKILL.md",
+            "blob_sha": "cb075014b1a4651df13668611febddb63b0185dc"
+          }
+        ],
+        "distinct_capabilities": 1
+      },
+      {
+        "full_name": "blaiszik/mintmatter",
+        "same_blob": [
+          {
+            "path": "plugins/claude-code/skills/mintmatter/SKILL.md",
+            "blob_sha": "d6212d0d6c8d717f33a3e78aff0a8ccdccf0b5c8"
+          },
+          {
+            "path": "skills/mintmatter/SKILL.md",
+            "blob_sha": "d6212d0d6c8d717f33a3e78aff0a8ccdccf0b5c8"
+          }
+        ],
+        "distinct_capabilities": 1
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limits": [
+      "All 31 admitted repositories received metadata/path review; four selected samples received complete README/representative/license readings and opusTomo received additional licensing/distribution review.",
+      "This is independent admission review, not exhaustive body audit of all repositories, external scientific/legal validation, installation or execution.",
+      "No credentials, model inference, scientific jobs, hardware actions or external messaging were used."
+    ]
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "reviewer": "science stream independent cross-review of product stream",
+    "source_report_sha256": "489b152e1fc61c7e42cc75e6e92459a2df7f1cac69d507e3471830ac1bff2d28",
+    "checked": [
+      {
+        "full_name": "grafana/gcx",
+        "repository_id": 1189576423,
+        "commit": "314e07dd11e9a0df57ec90995367b072c9e224c4",
+        "tree": "9d77b0f211a3e05753f643cfdfb161a2696492f1",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "postgres-ai/postgresai",
+        "repository_id": 1047209888,
+        "commit": "8e727e791d5ceeb028ade5760f9d3f4e45dba10b",
+        "tree": "dda315b45bf925036f41e634a94c1af26f8de4a3",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "AntelopeJS/agent-skills",
+        "repository_id": 1267395667,
+        "commit": "5e3fb401a5cff2921aeb7bd9b8ca0530683dba98",
+        "tree": "da26c2b3775828632575b4414c52ddf84ab84ef3",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "dif-sh/dif",
+        "repository_id": 1247018809,
+        "commit": "86e34bdd6fdfbb340e4c3913b2aafe7cedd6feb0",
+        "tree": "4333549c760c463b1503429518cbb84c4a01a043",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "seedcord/seedcord",
+        "repository_id": 1019755745,
+        "commit": "8b697861e7c56ed7d146f55de3a58f2854da5805",
+        "tree": "8c8e3d51b5bf7bd634a20911ca1b5b8a0eb32d8b",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "adcontextprotocol/adcp-client",
+        "repository_id": 1041731072,
+        "commit": "30ecf97bcb43f25d99320de2509f6207faa08c0d",
+        "tree": "7e2ea6d013e746b205ef2a04becf89d4b6ad15a2",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "veryfront/veryfront-code",
+        "repository_id": 1101259327,
+        "commit": "34798927af82d5b7f076d306bf01eb4d298f62c3",
+        "tree": "3ec65c3f68047f15a68f644313535c030c76b5dd",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "catapultjs/deploy",
+        "repository_id": 1194060859,
+        "commit": "5c820f2cd2652a912a845c28e93a5719e04f7ef7",
+        "tree": "e723b8b02632b007557f8ceba183af88c5b15217",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "diagridio/diagrid-ai",
+        "repository_id": 1342598007,
+        "commit": "17c869c0254ed87375176d4af2e036ed13de4d3b",
+        "tree": "1db5a8027615b874508046e01e9982a3fa27b827",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "execsumo/harness-asset-manager",
+        "repository_id": 1312400445,
+        "commit": "8270427c5b4bc271b57ae402acf766ed7a98675b",
+        "tree": "5faa66dd88e3b88f22846a02da43bbdb3ccd681d",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "jscraik/skills-sdk",
+        "repository_id": 1345531189,
+        "commit": "ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed",
+        "tree": "f2b5bddcce9f355870c452db69906398e8e03034",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "plantonhq/skills",
+        "repository_id": 1358990710,
+        "commit": "239db635a411baa95d6ab798f78b35562cd20368",
+        "tree": "a4ce063967b52e7ed56242b550ed1b9e22ada896",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "kubuszok/agent-skills",
+        "repository_id": 1462643387,
+        "commit": "a6e86a21e8896beb253c98535b58047071ae6446",
+        "tree": "27168c8eb5f218381590764b2de5a816da3cafa5",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "cipherstash/skills",
+        "repository_id": 1380654987,
+        "commit": "fba2f44f08a3d2315a0c3f9f2b2a9deacc92ccbf",
+        "tree": "eb3573a6a488dc9c730f0e39be7c1ee6528753d6",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "thunderphone/skills",
+        "repository_id": 1372324791,
+        "commit": "ac638aac92df303854b0c00a7ae2ad0ee1291eea",
+        "tree": "35edb3493b943c9b2711f91539e2996e59c0a823",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "QuickDeployAI/agent-skills",
+        "repository_id": 1288875640,
+        "commit": "57d162507ad6361c3ac5134c597f9d6c8a3031ce",
+        "tree": "19133cdfb4176dd4370feb231ba964dd8ab21fef",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "Physion-Labs/nextron-python",
+        "repository_id": 1455858907,
+        "commit": "05e2d1466fcfb0e5ace60218455aa75512606094",
+        "tree": "d9f42b2fe46110ca7a1a8bb7b3fc62b03f9d42f0",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "spellwarden-ai/spellwarden",
+        "repository_id": 1422184339,
+        "commit": "ce94661d09890ab0343ead62a937f86b794c7971",
+        "tree": "de6f35446122b01f28333b2c151210d1b941440c",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "Prathyum/skill-scanner",
+        "repository_id": 1481369405,
+        "commit": "89caa6e5381269916838d7a82188bab5090b6330",
+        "tree": "74e98bb7d4509179b368ac9fa899fe9c0cf8e37c",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "Mac-Labs-AI/hidden-char-scan",
+        "repository_id": 1483005123,
+        "commit": "2e31dc819309474dce86026f9c19997a8609d56d",
+        "tree": "83d11b2d12159b00c0f19d65f17231f4e3c522f1",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "blaktron/agentry-mcp",
+        "repository_id": 1437629870,
+        "commit": "cc09061f201a6135be423447f9930587bcd89a86",
+        "tree": "3aa165777c4466db45ff2c8bcfce10189adf0dab",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "mecio/ai-evo-skills",
+        "repository_id": 1364631411,
+        "commit": "22d5c7043e8298271e7f647d7b20f736914a1823",
+        "tree": "795d338a6875d5b7d446b8ca03d35c4b8744ead4",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "otaviobarros/seatrial",
+        "repository_id": 1466043545,
+        "commit": "5c588ae21cb201d3e60177b2070ea62562c6dbb4",
+        "tree": "22a221bd972627a28a3eba7b203a47bb39211185",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "qdrddr/chunk-your-skills",
+        "repository_id": 1301868281,
+        "commit": "2a97a2cc4eab1c996e1bf41524bab6391f3c4828",
+        "tree": "015fdeba22df6c066fb4fa7202d54441b12ab751",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "Trajectorylabs/skills",
+        "repository_id": 1460752378,
+        "commit": "8b8823085d85310c788b3b060a11c8596575bf77",
+        "tree": "d0700a4eb541a3f11b5af90681ad0c1e520198ff",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "beachside-compute/beachside",
+        "repository_id": 1388434225,
+        "commit": "91f4acacd16d3878bc1aae5a9b42e56cc4d37f45",
+        "tree": "681245e4633c53f549a676436ea6bb79ccc5c6d6",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "ly-solutions/agent-skills",
+        "repository_id": 1426185716,
+        "commit": "25f98a1f2c7d08f6e2cbc2a8c60657bde9ff6542",
+        "tree": "1162aa1051383a704ead257d75bfd59e9fb0ef75",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "rizonesoft/Conclave-SDK",
+        "repository_id": 1419631156,
+        "commit": "c33fed5ab1432639ee6bf7979e3463aee4c8f626",
+        "tree": "498b97eb80ff4eb2d545b3f25f1a10b56ade8d62",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "PeepSick/usbplus",
+        "repository_id": 1421230598,
+        "commit": "41fd4641621ae3c39a98139ece0e547a92b91b71",
+        "tree": "7d6b5a48496a4dc1a77b98670f5eaad271c5297d",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "toniantunovi/lucidshark",
+        "repository_id": 1115390312,
+        "commit": "a467c760dce2f7decfad78f14ff03a08d5255306",
+        "tree": "977c5f997ea853ae843537d2af12e3d4b707a5a1",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "mollendorff-ai/forge",
+        "repository_id": 1125019887,
+        "commit": "0a3f05c7ac50a55fce72ce4ad6837ff71a37fdda",
+        "tree": "7e6a60c713472b758aa62a8740c37231bb4d4d75",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      },
+      {
+        "full_name": "skydoves/compose-hotswan",
+        "repository_id": 1186964662,
+        "commit": "4e92b56a315bc529aed7b7a12f6f0288de1df48a",
+        "tree": "242de42cb801698245eadb29ad93c6f668666bd9",
+        "scope": "Metadata, fixed reference/tree alignment, public distribution/count classification and explicit limitations. Full-body samples listed separately."
+      }
+    ],
+    "full_read_samples": [
+      {
+        "full_name": "jscraik/skills-sdk",
+        "repository_id": 1345531189,
+        "commit": "ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed",
+        "result": "pass-metadata-admission",
+        "review": "Full README, real plugin_manifest.py parser, root Apache-2.0 and pyproject reviewed. Root fixtures/template are not admitted as leaf skills; 0.x install/registry limits retained.",
+        "fixed_references": [
+          {
+            "path": "README.md",
+            "blob_sha": "44419f772666c2c511b76b459aaed1c9b0cdcfc9",
+            "sha256": "b2ba116b5205b4dc1221e9d07e76fbd6c92f621535a1f3316f2fb6a1d1494276",
+            "url": "https://github.com/jscraik/skills-sdk/blob/ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed/README.md",
+            "bytes": 3313
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "04c6f9a4be5e870a2e55ec8684ed1263cd7b6911",
+            "sha256": "ab3f819f736d73aebe950a903d730124ddf649e45e038de3903869a859891f30",
+            "url": "https://github.com/jscraik/skills-sdk/blob/ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed/LICENSE",
+            "bytes": 11341
+          },
+          {
+            "path": "src/skills_sdk/validation/plugin_manifest.py",
+            "blob_sha": "808fe44acc83bf0f43af815b6c9ef7dcdc999c45",
+            "sha256": "efd15c6f678da4d91a896229128fffb0908d61cdeb5a2ad29eab0689e730df5e",
+            "url": "https://github.com/jscraik/skills-sdk/blob/ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed/src/skills_sdk/validation/plugin_manifest.py",
+            "bytes": 6453
+          },
+          {
+            "path": "pyproject.toml",
+            "blob_sha": "73d34b645b942e8118b77016f8750146b85169fd",
+            "sha256": "246e27f137fc9e6cc6a5099164d2c19fbacd1d86fdccd25fdf84d7a5635dc319",
+            "url": "https://github.com/jscraik/skills-sdk/blob/ee641dbbac74b0b610d7ace0a341f6b9fba9f4ed/pyproject.toml",
+            "bytes": 1550
+          }
+        ]
+      },
+      {
+        "full_name": "QuickDeployAI/agent-skills",
+        "repository_id": 1288875640,
+        "commit": "57d162507ad6361c3ac5134c597f9d6c8a3031ce",
+        "result": "pass-metadata-admission",
+        "review": "Full README, deployment SKILL, qdai guidance, root MIT and registry reviewed. Four public entries include CLI availability research rather than a nonexistent CLI implementation. Deployment scope/approvals and secret references retained.",
+        "fixed_references": [
+          {
+            "path": "README.md",
+            "blob_sha": "fcc8e14cb0d1b05c01dd344342feb275d36ab67c",
+            "sha256": "dc23d67dfd90546a88371c909fb36b10323449085cf24c190872acb33fd40948",
+            "url": "https://github.com/QuickDeployAI/agent-skills/blob/57d162507ad6361c3ac5134c597f9d6c8a3031ce/README.md",
+            "bytes": 1915
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "ea5859a3be73931148a8b2ffd53914d484dcfe00",
+            "sha256": "ba8b44aafb71947ef057d770aea4322af8cb808f7e6d50645ef6f580fdd3ce8a",
+            "url": "https://github.com/QuickDeployAI/agent-skills/blob/57d162507ad6361c3ac5134c597f9d6c8a3031ce/LICENSE",
+            "bytes": 1070
+          },
+          {
+            "path": "skills/quickdeploy-deployments/SKILL.md",
+            "blob_sha": "f45741580f8bf502e3ff562ce0c6915fcde85318",
+            "sha256": "46ce8fc1184b49ead0bf32be6e1debf4d100f7334ed0dc50ea4a31d36c7a417f",
+            "url": "https://github.com/QuickDeployAI/agent-skills/blob/57d162507ad6361c3ac5134c597f9d6c8a3031ce/skills/quickdeploy-deployments/SKILL.md",
+            "bytes": 2456
+          },
+          {
+            "path": "registry/index.json",
+            "blob_sha": "86721ddbfeabe97af154c3e2a171d3a27839a194",
+            "sha256": "80faf3eb9e6d6da91996f78f0be342dc895790d5c03835d029a23503a8422bfc",
+            "url": "https://github.com/QuickDeployAI/agent-skills/blob/57d162507ad6361c3ac5134c597f9d6c8a3031ce/registry/index.json",
+            "bytes": 3735
+          }
+        ]
+      },
+      {
+        "full_name": "veryfront/veryfront-code",
+        "repository_id": 1101259327,
+        "commit": "34798927af82d5b7f076d306bf01eb4d298f62c3",
+        "result": "pass-metadata-admission",
+        "review": "Full README, deploy-safely SKILL, core/local skills loader and root Apache/NOTICE reviewed. Eight packaged core skills distinct from .claude maintenance, documentation and template paths. Deploy/revert side effects remain explicitly untested.",
+        "fixed_references": [
+          {
+            "path": "README.md",
+            "blob_sha": "e8e901df1c4722096bbcf15e1b01ec4df649922a",
+            "sha256": "951b6e2d4facbbb65653df556197d8ef47e9758cf30f8303c9eb4a7fea531567",
+            "url": "https://github.com/veryfront/veryfront-code/blob/34798927af82d5b7f076d306bf01eb4d298f62c3/README.md",
+            "bytes": 8620
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "url": "https://github.com/veryfront/veryfront-code/blob/34798927af82d5b7f076d306bf01eb4d298f62c3/LICENSE",
+            "bytes": 11358
+          },
+          {
+            "path": "cli/mcp/skills/deploy-safely/SKILL.md",
+            "blob_sha": "73bad78ba29e1c34ee21b52b053a6110cc5ff70f",
+            "sha256": "3b730c17a402832382cd38a0124f7ac8cbd4a1b48e0d2f40dd85faaadf5fa1a9",
+            "url": "https://github.com/veryfront/veryfront-code/blob/34798927af82d5b7f076d306bf01eb4d298f62c3/cli/mcp/skills/deploy-safely/SKILL.md",
+            "bytes": 1742
+          },
+          {
+            "path": "cli/skills/loader.ts",
+            "blob_sha": "901f70deaf5445f733f1669898c74c308f51eb00",
+            "sha256": "5de3bbd4cbfbb1ac82e5fe063c1effc1caf6910ff1498fe628ed66bc76213da5",
+            "url": "https://github.com/veryfront/veryfront-code/blob/34798927af82d5b7f076d306bf01eb4d298f62c3/cli/skills/loader.ts",
+            "bytes": 4856
+          },
+          {
+            "path": "NOTICE",
+            "blob_sha": "eb990bba80cd80fbe0b7bf6455808725a585a724",
+            "sha256": "871a48ac7bd18f4892cf61a2e663254bd61248af5da7548cf3a39821ae3dbbe5",
+            "url": "https://github.com/veryfront/veryfront-code/blob/34798927af82d5b7f076d306bf01eb4d298f62c3/NOTICE",
+            "bytes": 2309
+          }
+        ]
+      },
+      {
+        "full_name": "seedcord/seedcord",
+        "repository_id": 1019755745,
+        "commit": "8b697861e7c56ed7d146f55de3a58f2854da5805",
+        "result": "pass-metadata-admission",
+        "review": "Full README, generated public skill source, discovery/index/response source, static route and root Apache reviewed. One web-generated skill; internal .agents context excluded. Scaffold install/commit and live Discord side effects retained.",
+        "fixed_references": [
+          {
+            "path": "README.md",
+            "blob_sha": "1dca723ce1436b5c14d2878fc643a0be61681fc5",
+            "sha256": "a398dd81473c5065bae28c5835b9307449cc48e59ba8cf3201f739bab868f818",
+            "url": "https://github.com/seedcord/seedcord/blob/8b697861e7c56ed7d146f55de3a58f2854da5805/README.md",
+            "bytes": 15116
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "56c7ec7eaedc734847d2c8eb3f241c1134bf1570",
+            "sha256": "62fc7c2cf2b812cead0258e2f1d00319acd3dd189a45c72da1e0c4e8bd3c7245",
+            "url": "https://github.com/seedcord/seedcord/blob/8b697861e7c56ed7d146f55de3a58f2854da5805/LICENSE",
+            "bytes": 10366
+          },
+          {
+            "path": "tooling/ui/src/skills/seedcord.ts",
+            "blob_sha": "0bcf1f39d172fef3ff2ea0a07aa0c1a673963a40",
+            "sha256": "09de514aa321a2f4d858bc6f130656bda88ae564f5207ec82a1c9ea533a03711",
+            "url": "https://github.com/seedcord/seedcord/blob/8b697861e7c56ed7d146f55de3a58f2854da5805/tooling/ui/src/skills/seedcord.ts",
+            "bytes": 4305
+          },
+          {
+            "path": "tooling/ui/src/skills.ts",
+            "blob_sha": "378e9283b698ae12747ca552565484febd89764f",
+            "sha256": "0d65ba0226b5f0c13df4652f7ba88b50b59be07438e525d4ac4ccf02e06892f2",
+            "url": "https://github.com/seedcord/seedcord/blob/8b697861e7c56ed7d146f55de3a58f2854da5805/tooling/ui/src/skills.ts",
+            "bytes": 2040
+          },
+          {
+            "path": "apps/home/src/app/.well-known/agent-skills/seedcord/SKILL.md/route.ts",
+            "blob_sha": "b20d4adf5cc09a42bbb9d77c1f599f85fb45d3d0",
+            "sha256": "7168ac81a26a9ea1d5a92ab77a535101ed0ec17b191fd67fb4c92ab059cd0dee",
+            "url": "https://github.com/seedcord/seedcord/blob/8b697861e7c56ed7d146f55de3a58f2854da5805/apps/home/src/app/.well-known/agent-skills/seedcord/SKILL.md/route.ts",
+            "bytes": 235
+          }
+        ]
+      }
+    ],
+    "additional_boundary_reviews": [
+      {
+        "full_name": "execsumo/harness-asset-manager",
+        "scope": "Independent metadata, root MIT, template exclusion and real-source path alignment only; parent full-content decision explicitly attributed, no false full-body claim."
+      },
+      {
+        "full_name": "spellwarden-ai/spellwarden",
+        "scope": "Independent metadata, 62 fixture/example path classification and full bounded frontmatter parser. Long README was read collaboratively by product/parent; not repeated or falsely represented as independent full README read."
+      }
+    ],
+    "disposition_review": [
+      {
+        "full_name": "savestatedev/savestate",
+        "disposition": "held",
+        "reason_reviewed": "Complete README and skill disagree on recovery-critical key handling: skill says init creates a stored encryption key and calls KDF Argon2id, while README and fixed src/encryption.ts/init.ts show passphrase-derived scrypt and no stored key. Its backup example also indexes list JSON as an array while README documents an object. Hold the skill distribution until instructions align; cryptography/restore execution was not performed.",
+        "scope": "Reviewed recorded attribution and reason, not a second full-content review."
+      },
+      {
+        "full_name": "odvcencio/gosx",
+        "disposition": "rejected",
+        "reason_reviewed": "The complete 96,806-byte README describes a Go-native web/platform runtime. Its Agent Skills section links two skills in a separate canonical m31labs-skills repository; the complete fixed tree contains zero SKILL.md and no skill-installation/discovery implementation. This product-only referral is not an independent skill distribution or skill infrastructure admission.",
+        "scope": "Reviewed recorded attribution and reason, not a second full-content review."
+      }
+    ],
+    "objections": [],
+    "corrections": [],
+    "limitations": [
+      "Review is for metadata admission and count/license/distribution boundaries; no third-party installation, source execution, billed API, host credentials or runtime/security certification.",
+      "All 32 accepted metadata records checked; four full-body samples do not imply exhaustive full review of every skill or code file."
+    ]
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "reviewer": "product stream independent reviewer (no breadth collection authorship)",
+    "reviewed_stream": "breadth",
+    "checked": [
+      {
+        "full_name": "paragbentiya/gmail-auto-organizer",
+        "repository_id": 1480410776,
+        "commit": "fc8523b2c3eb71ef3dd74dc950a92215dd9753fb",
+        "tree": "30c8ac764abb6961b9e896244d798086d1593d71",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "decisionbits/plugins",
+        "repository_id": 1398491944,
+        "commit": "80c1df9cd3252cc564a847f83c299ef9c90fb8ba",
+        "tree": "8484df8a5cc10bbabe23f6c1cad45f6999d5f118",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 5
+      },
+      {
+        "full_name": "andreak3779/job-o-matic-assistant",
+        "repository_id": 1453098145,
+        "commit": "612d1f889ebc661a9d7fdf050db72af0985e03b8",
+        "tree": "a7c4c98d64fd4a10f92ef4fd4e2947b99d039c07",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "mtharshanan/tax-intake-organizer-US",
+        "repository_id": 1477280980,
+        "commit": "6ac6a733d91c839af704b2ba30b3f4ee9c6581c2",
+        "tree": "a0647ff88db6cfe0d107408c92e067b64d30dca0",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 6
+      },
+      {
+        "full_name": "realtyjuggler/realty-juggler-ai-skills",
+        "repository_id": 1483987998,
+        "commit": "e165f984f21f2072051baea30ffe984f26c8e122",
+        "tree": "40f1c51a48329742ff078d5e7814c5b8bf0700b8",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "kilianvivien/skill-legistique-fr",
+        "repository_id": 1374228035,
+        "commit": "48443fe6653c0fcc3ee85bcfca4392d7fe7498ce",
+        "tree": "fd534ff51533f7cb2b8f200f8ce4417351821762",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 4
+      },
+      {
+        "full_name": "NusaAI/quizclap-mcp",
+        "repository_id": 1483837248,
+        "commit": "c91bd20c255023863f4767998bdea51065b21604",
+        "tree": "ee13936b03a5f7353868e4b7fdc4fc9b047de3a6",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 4
+      },
+      {
+        "full_name": "sergebulaev/roofing-social-media-skills",
+        "repository_id": 1464841363,
+        "commit": "2b57225c7de6404515c6165b8ed89e4c9d4cbe82",
+        "tree": "07ee1d7f5d4fc62a0106c0dcb7aff716d1560540",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 5
+      },
+      {
+        "full_name": "sergebulaev/mortgage-social-media-skills",
+        "repository_id": 1464818466,
+        "commit": "c8750373767014e7a2bad6d349d84f2c01e1fc4c",
+        "tree": "b368420e7310bc949fb5c65f4904d9e36e0d71f5",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 5
+      },
+      {
+        "full_name": "GrazianoGuiducci/maios-meta-skill",
+        "repository_id": 1426083118,
+        "commit": "b4e8346572e29e052751505be5787c3f34775143",
+        "tree": "7d967c594bf41cfe9394ecca76f03093a1df9221",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 4
+      },
+      {
+        "full_name": "ThoseGormans/web-style-system",
+        "repository_id": 1479763503,
+        "commit": "6f10b61408b5a3595c7e1e51bf4683e80d9b3930",
+        "tree": "3725d203cac379867b8477196390f94d7ebd26f3",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 5
+      },
+      {
+        "full_name": "etleba/skills-for-motion",
+        "repository_id": 1480503380,
+        "commit": "ed71534696b510d0a74c34de36289bc45d84e09e",
+        "tree": "26fd51895586ba982d6998e38a89feab187e12d2",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 6
+      },
+      {
+        "full_name": "karenya-lin/design-workflow-skills",
+        "repository_id": 1370859791,
+        "commit": "4ba5de02adcdef532978caefc1bffb45317fca7c",
+        "tree": "f63b2dfbc4cbc6fe157d4f1c31448b3c8e51c377",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 4
+      },
+      {
+        "full_name": "soreavis/property-deep-dive",
+        "repository_id": 1221590076,
+        "commit": "50dc345ff17c9ad37e55d861d8c660761731327a",
+        "tree": "d39836955fb457a73de96f041cb08784fea07b96",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 6
+      },
+      {
+        "full_name": "h3ro-dev/book-skills-civilization-worldviews",
+        "repository_id": 1482103217,
+        "commit": "13c8cdcd887a44b78ed011bbc011c24f10e65bc5",
+        "tree": "4607ae0d2f5be616e38ff839ef80ad16fd778c48",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "fahim-foysal/bd-income-tax-2026-27",
+        "repository_id": 1472244678,
+        "commit": "6e99e9e896eef56acc269a69e6e6037735d81957",
+        "tree": "e546f9b737441d80951b52523cc9679eff3052fc",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "djariella/safa-foresight-skills",
+        "repository_id": 1473986444,
+        "commit": "3a0949d7abe1fec02d70b9030709f461186f05dd",
+        "tree": "e9e8258631d87aae48896eb470fbd491832abc96",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 13
+      },
+      {
+        "full_name": "daichunghy/vietnamese-traditional-colors-patterns",
+        "repository_id": 1476944561,
+        "commit": "cb5ddd3b1e9b3e1b419bed7808b079287ba17845",
+        "tree": "d94fcfb111ea82187fb2735ba412fc158f5ef285",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "ahmadelhendawy1/ai4edutech-video-skill",
+        "repository_id": 1479115547,
+        "commit": "8a31a7e1ee8ad8a7a1211074c54a3a1e5f7991fe",
+        "tree": "c2840aa9fc221469ec2d291161e6dd491237b7d8",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "cardososampaio/slides-impecaveis",
+        "repository_id": 1449744732,
+        "commit": "b17d0ee69e2678a3af108992b0eab76e25668032",
+        "tree": "959c92ac0e3d8f9aebeb80039d33a02ea1d5746e",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 19
+      },
+      {
+        "full_name": "The-Baltimore-Banner/tbb-ai-skills",
+        "repository_id": 1427409969,
+        "commit": "e7d9d3319065b6340c127dc8cb2873148ad7b085",
+        "tree": "a338765b86a3f0e4a7b8f695b603c620443eb881",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 9
+      },
+      {
+        "full_name": "yaswanth8/trip-planner-skill",
+        "repository_id": 1482528096,
+        "commit": "5cfb2efba99bf1a95fa28f854475c5ff7194f09d",
+        "tree": "c285520f035dd1fa75b9e657730cd252c560617b",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 3
+      },
+      {
+        "full_name": "bustacell/ut99-ai-toolkit",
+        "repository_id": 1474689245,
+        "commit": "abb901302a93a2b4bcffa8b5503bf066bdee3b86",
+        "tree": "ac19a2458c826c6c1b9ebdc30ce79976abbd50fc",
+        "scope": "All admission metadata, public/fixture/copy count basis, license scope, limitations and every recorded reference against frozen tree; not full body audit.",
+        "references_checked": 5
+      }
+    ],
+    "complete_content_samples": [
+      {
+        "full_name": "djariella/safa-foresight-skills",
+        "repository_id": 1473986444,
+        "commit": "3a0949d7abe1fec02d70b9030709f461186f05dd",
+        "readme": {
+          "path": "README.md",
+          "blob_sha": "390f5da355c951a1034a9c0e3cffdcdff0564dc1",
+          "sha256": "a74d55028ce321b19c7da209e249847dc49c06f373b89f1d531bb8c33cccd2b6",
+          "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/README.md",
+          "bytes": 8340
+        },
+        "representative": {
+          "path": "dist/compatibility-matrix.zip",
+          "blob_sha": "78e4f1a7170c105608234ddbd37270b3bdc1572f",
+          "sha256": "006cfbe3c9a60160fadb403e68684da8a696152e548f800373a838f172b995ef",
+          "bytes": 372640,
+          "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/compatibility-matrix.zip"
+        },
+        "license": {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/LICENSE",
+          "bytes": 11358
+        },
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "390f5da355c951a1034a9c0e3cffdcdff0564dc1",
+            "sha256": "a74d55028ce321b19c7da209e249847dc49c06f373b89f1d531bb8c33cccd2b6",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/README.md",
+            "bytes": 8340
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/LICENSE",
+            "bytes": 11358
+          },
+          {
+            "path": "dist/compatibility-matrix.zip",
+            "blob_sha": "78e4f1a7170c105608234ddbd37270b3bdc1572f",
+            "sha256": "006cfbe3c9a60160fadb403e68684da8a696152e548f800373a838f172b995ef",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/compatibility-matrix.zip",
+            "bytes": 372640
+          },
+          {
+            "path": "dist/day1-capture-to-end-states.zip",
+            "blob_sha": "48e94b7b661377c2996846457ab7cf1e800f181f",
+            "sha256": "d58b840eb78bcfbd33f58db325cb439a901fdf7749c37368e9ae8f28f1007815",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/day1-capture-to-end-states.zip",
+            "bytes": 346407
+          },
+          {
+            "path": "dist/foresight-workshop-materials.zip",
+            "blob_sha": "c5156473a4008eeb7dcbc3e776f8df74225e2265",
+            "sha256": "a0c18f94321faba47a0ea6624136b4bef9d58773a617908ff3c25c4461d9c25d",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/foresight-workshop-materials.zip",
+            "bytes": 2493974
+          },
+          {
+            "path": "dist/foresight-workshop-setup.zip",
+            "blob_sha": "923db48afc24073d53ce0071d34c9a7bf6f72532",
+            "sha256": "5e1af116f7aeb0fa8ae79673fcc7b1c9aa1d772685354fe7af8c98a9200856d7",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/foresight-workshop-setup.zip",
+            "bytes": 347265
+          },
+          {
+            "path": "dist/morphological-analysis.zip",
+            "blob_sha": "e3630ee23524abfdf48b31b7a6c6a73c61a58f7e",
+            "sha256": "2a79b110f38773e641208fb8f42befd6614bf7d6cc58792c60cb9160ee4dd09e",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/morphological-analysis.zip",
+            "bytes": 369008
+          },
+          {
+            "path": "dist/scenario-day2-materials.zip",
+            "blob_sha": "4f36cb0447279b160a322f916dc2caba3e8d707f",
+            "sha256": "964d4858e0f5d9a6c710abfc6f0c9a4a9cdde729b8650599201a0f503330b9f0",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/scenario-day2-materials.zip",
+            "bytes": 2501661
+          },
+          {
+            "path": "dist/scenario-families.zip",
+            "blob_sha": "ce61b9f002c7f15ecc7bb4ec0ec00b5275f781a0",
+            "sha256": "e52fe3015d6398f0bd619fc4a2b1fae700373e6ebad57aed7a745bf84d4d1112",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/scenario-families.zip",
+            "bytes": 368681
+          },
+          {
+            "path": "dist/scenario-set-selection.zip",
+            "blob_sha": "82c9b5a91f316cf4690ae0ca87bbdf052f5e7800",
+            "sha256": "562f4f2625cb32c54e603d8ba79d8c5d0511cc5a84c28e2ac5ff35f8cdc9b58e",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/scenario-set-selection.zip",
+            "bytes": 374565
+          },
+          {
+            "path": "dist/scenarios-vision-writeup.zip",
+            "blob_sha": "e84353eee297822118e333a5ef7214de654ef537",
+            "sha256": "47bccfa0acb7b396961531a7a0ee0f781177786a784b4a50192373a6b236f4cf",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/dist/scenarios-vision-writeup.zip",
+            "bytes": 347387
+          },
+          {
+            "path": "LICENSE-docs.md",
+            "blob_sha": "6a12a26ce20c3a9e631129acb0010fb798692e2b",
+            "sha256": "f448077a3a310ca7a29fc383863fd310d34e20726c96676e2973e49a574004b9",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/LICENSE-docs.md",
+            "bytes": 1517
+          },
+          {
+            "path": "NOTICE",
+            "blob_sha": "a2769ec36048c30e4205ec089ec76843cd00869c",
+            "sha256": "c1e1c8fc1fe996da923ed27999e00ed44a557c537d204858db43b1b9d5272356",
+            "url": "https://github.com/djariella/safa-foresight-skills/blob/3a0949d7abe1fec02d70b9030709f461186f05dd/NOTICE",
+            "bytes": 944
+          }
+        ],
+        "scope": "Complete README and compatibility-matrix ZIP-member body read; root Apache terms compared substantively with previously fully read Apache text; complete LICENSE-docs/NOTICE read. Independently fetched all nine fixed ZIP Git blobs, verified Git hash, path structure, exactly one SKILL.md each and each member SHA-256/byte length without extracting or executing. CC-BY-4.0 text versus Apache program scope is retained; not nine full-body reviews."
+      },
+      {
+        "full_name": "daichunghy/vietnamese-traditional-colors-patterns",
+        "repository_id": 1476944561,
+        "commit": "cb5ddd3b1e9b3e1b419bed7808b079287ba17845",
+        "readme": {
+          "path": "README.md",
+          "blob_sha": "08e88bcfcb0c23290605d97767d57eb21032524e",
+          "sha256": "de62c1c5dfd783f9fe7f74375ec2fc26f74ac9e0b852f86027c378e40077f1a3",
+          "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/README.md",
+          "bytes": 5765
+        },
+        "representative": {
+          "path": "SKILL.md",
+          "blob_sha": "5aa1aef280ee14c73f60f3c522c3390a3929cea2",
+          "sha256": "8c9784ce6b1d3a6e248318be07717e4da063aed2a91448b964a90f56bd2ecb1c",
+          "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/SKILL.md",
+          "bytes": 2791
+        },
+        "license": {
+          "path": "LICENSE",
+          "blob_sha": "89f36d117865f8b048ca029a7df87bf477136b2a",
+          "sha256": "f8f2a698c47517fbb0e21eae16cf4180780fc72da1570c0dab64db5f65d5fb65",
+          "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/LICENSE",
+          "bytes": 1224
+        },
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "08e88bcfcb0c23290605d97767d57eb21032524e",
+            "sha256": "de62c1c5dfd783f9fe7f74375ec2fc26f74ac9e0b852f86027c378e40077f1a3",
+            "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/README.md",
+            "bytes": 5765
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "89f36d117865f8b048ca029a7df87bf477136b2a",
+            "sha256": "f8f2a698c47517fbb0e21eae16cf4180780fc72da1570c0dab64db5f65d5fb65",
+            "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/LICENSE",
+            "bytes": 1224
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "5aa1aef280ee14c73f60f3c522c3390a3929cea2",
+            "sha256": "8c9784ce6b1d3a6e248318be07717e4da063aed2a91448b964a90f56bd2ecb1c",
+            "url": "https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/cb5ddd3b1e9b3e1b419bed7808b079287ba17845/SKILL.md",
+            "bytes": 2791
+          }
+        ],
+        "scope": "Complete README, root SKILL and root MIT-with-trademark-exclusion read. Source status, origin status and unverified HEX limitations remain distinct; no heritage, source bibliography, color accuracy or gallery execution certification."
+      },
+      {
+        "full_name": "karenya-lin/design-workflow-skills",
+        "repository_id": 1370859791,
+        "commit": "4ba5de02adcdef532978caefc1bffb45317fca7c",
+        "readme": {
+          "path": "README.md",
+          "blob_sha": "ef40f439206a09dc23d57489baa28d77d978adc0",
+          "sha256": "15bb3baf8d0ca53f38bde57599487099575ce80defbf5f1671239449f18b2017",
+          "url": "https://github.com/karenya-lin/design-workflow-skills/blob/4ba5de02adcdef532978caefc1bffb45317fca7c/README.md",
+          "bytes": 42733
+        },
+        "representative": {
+          "path": "a11y-review/SKILL.md",
+          "blob_sha": "d3e112d201aebdc47e2ef6d50906794915fb20e7",
+          "sha256": "c4231227811d562955f477d590e9da6555dd85c62d63df8619de2dddc84931e2",
+          "url": "https://github.com/karenya-lin/design-workflow-skills/blob/4ba5de02adcdef532978caefc1bffb45317fca7c/a11y-review/SKILL.md",
+          "bytes": 2298
+        },
+        "license": {
+          "path": "LICENSE",
+          "blob_sha": "439c8fd587cca04dfbc7cd59caa0fdb964f713bc",
+          "sha256": "97f1162917cf5f16d9902ba80b621712233bc6723e576c59e2db99d4a926609c",
+          "url": "https://github.com/karenya-lin/design-workflow-skills/blob/4ba5de02adcdef532978caefc1bffb45317fca7c/LICENSE",
+          "bytes": 2546
+        },
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "ef40f439206a09dc23d57489baa28d77d978adc0",
+            "sha256": "15bb3baf8d0ca53f38bde57599487099575ce80defbf5f1671239449f18b2017",
+            "url": "https://github.com/karenya-lin/design-workflow-skills/blob/4ba5de02adcdef532978caefc1bffb45317fca7c/README.md",
+            "bytes": 42733
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "439c8fd587cca04dfbc7cd59caa0fdb964f713bc",
+            "sha256": "97f1162917cf5f16d9902ba80b621712233bc6723e576c59e2db99d4a926609c",
+            "url": "https://github.com/karenya-lin/design-workflow-skills/blob/4ba5de02adcdef532978caefc1bffb45317fca7c/LICENSE",
+            "bytes": 2546
+          },
+          {
+            "path": "a11y-review/SKILL.md",
+            "blob_sha": "d3e112d201aebdc47e2ef6d50906794915fb20e7",
+            "sha256": "c4231227811d562955f477d590e9da6555dd85c62d63df8619de2dddc84931e2",
+            "url": "https://github.com/karenya-lin/design-workflow-skills/blob/4ba5de02adcdef532978caefc1bffb45317fca7c/a11y-review/SKILL.md",
+            "bytes": 2298
+          },
+          {
+            "path": "THIRD_PARTY.md",
+            "blob_sha": "a8e6706962262c1e84710490a3a12651662a2bc1",
+            "sha256": "bff880af2136a3d28d504ba88271c7c0ce13a6ebfc02d5c21dd80911b0278356",
+            "url": "https://github.com/karenya-lin/design-workflow-skills/blob/4ba5de02adcdef532978caefc1bffb45317fca7c/THIRD_PARTY.md",
+            "bytes": 3473
+          }
+        ],
+        "scope": "Complete README, full a11y-review representative, current full MIT plus Commons Clause 1.0 and complete THIRD_PARTY disclosure read. Source-available/no-Sell restriction and exclusion of Nielsen/TWG content accurately preserved. Workflow is technical evidence review, no legal conformance certification."
+      },
+      {
+        "full_name": "mtharshanan/tax-intake-organizer-US",
+        "repository_id": 1477280980,
+        "commit": "6ac6a733d91c839af704b2ba30b3f4ee9c6581c2",
+        "readme": {
+          "path": "README.md",
+          "blob_sha": "03aa3b5bdb9157f782c1e7bb463d0df462c6d97d",
+          "sha256": "a70a6aa0b46f1d7c40628f8a0c231deece83e25d30ece2002b97fc098a881b01",
+          "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/README.md",
+          "bytes": 18771
+        },
+        "representative": {
+          "path": "plugins/tax-intake-organizer-us/skills/tax-intake-organizer/SKILL.md",
+          "blob_sha": "1bec206ab6e4190f32c6b5dc6bb2e857002304c5",
+          "sha256": "a5c6948fd9846d04cfea556e2a8664be22fdd8483b381deb59c7021f283db09a",
+          "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/plugins/tax-intake-organizer-us/skills/tax-intake-organizer/SKILL.md",
+          "bytes": 14241
+        },
+        "license": {
+          "path": "LICENSE",
+          "blob_sha": "67acae4cb026355ca119ab30971ce93fc87053d8",
+          "sha256": "ba657205f6d01b8f190a52d035d7a199af083677ff9b873111fdd9c24d68bde5",
+          "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/LICENSE",
+          "bytes": 1068
+        },
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "03aa3b5bdb9157f782c1e7bb463d0df462c6d97d",
+            "sha256": "a70a6aa0b46f1d7c40628f8a0c231deece83e25d30ece2002b97fc098a881b01",
+            "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/README.md",
+            "bytes": 18771
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "67acae4cb026355ca119ab30971ce93fc87053d8",
+            "sha256": "ba657205f6d01b8f190a52d035d7a199af083677ff9b873111fdd9c24d68bde5",
+            "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/LICENSE",
+            "bytes": 1068
+          },
+          {
+            "path": "plugins/tax-intake-organizer-us/skills/tax-intake-organizer/SKILL.md",
+            "blob_sha": "1bec206ab6e4190f32c6b5dc6bb2e857002304c5",
+            "sha256": "a5c6948fd9846d04cfea556e2a8664be22fdd8483b381deb59c7021f283db09a",
+            "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/plugins/tax-intake-organizer-us/skills/tax-intake-organizer/SKILL.md",
+            "bytes": 14241
+          },
+          {
+            "path": "plugins/tax-intake-organizer-us/LICENSE",
+            "blob_sha": "67acae4cb026355ca119ab30971ce93fc87053d8",
+            "sha256": "ba657205f6d01b8f190a52d035d7a199af083677ff9b873111fdd9c24d68bde5",
+            "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/plugins/tax-intake-organizer-us/LICENSE",
+            "bytes": 1068
+          },
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "1b55c42e52ddbc95a5af9eb2330ee2ec59a8da04",
+            "sha256": "c1e100e38f71f425758b9889f775d7dc61e6b80a3b54a928d71ef1afce19e94c",
+            "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/.claude-plugin/marketplace.json",
+            "bytes": 768
+          },
+          {
+            "path": "plugins/tax-intake-organizer-us/.claude-plugin/plugin.json",
+            "blob_sha": "5485d204fcb3758ff90bd1d45ce383422413b8c9",
+            "sha256": "ae4fa3e90fa2d5eae234b900693cecbf7068e209593ad712ca77543cf12fcdbe",
+            "url": "https://github.com/mtharshanan/tax-intake-organizer-US/blob/6ac6a733d91c839af704b2ba30b3f4ee9c6581c2/plugins/tax-intake-organizer-us/.claude-plugin/plugin.json",
+            "bytes": 1352
+          }
+        ],
+        "scope": "Complete README and representative, root/plugin-local MIT, marketplace and plugin manifests read. One published instruction/data-only skill, built-in xlsx and authorized connectors are explicit dependencies. Tax-year values pending verification, no tax calculation/advice, privacy/confirmation boundaries accurately retained; no fiscal claims or host integration independently tested."
+      }
+    ],
+    "additional_scoped_review": [
+      {
+        "full_name": "kilianvivien/skill-legistique-fr",
+        "commit": "48443fe6653c0fcc3ee85bcfca4392d7fe7498ce",
+        "evidence": [
+          {
+            "path": "README.md",
+            "blob_sha": "0bb0d0507a2f11643361eb8f54e38b00ff86f13c",
+            "sha256": "45ca5548f9301bd7ed48ff52c16abda5da20eb0b083e683a75dc83bcdfe0cb32",
+            "url": "https://github.com/kilianvivien/skill-legistique-fr/blob/48443fe6653c0fcc3ee85bcfca4392d7fe7498ce/README.md",
+            "bytes": 21341
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "77adedadeaf130aed0162371116b29b33294ecc5",
+            "sha256": "f1498a0dae473ba4b1ee1311f7180151b8fb2df9720ca1a0853c41fec7aa5136",
+            "url": "https://github.com/kilianvivien/skill-legistique-fr/blob/48443fe6653c0fcc3ee85bcfca4392d7fe7498ce/LICENSE",
+            "bytes": 1070
+          }
+        ],
+        "scope": "Read full root MIT and README licensing/source tail. Confirmed MIT original material excludes converted official guide text attributed Etalab-2.0; this is licensing-scope review, not another full README/representative sample or legal validation."
+      }
+    ],
+    "archive_revalidation": {
+      "repository": "djariella/safa-foresight-skills",
+      "containers_checked": 9,
+      "members": [
+        {
+          "path": "compatibility-matrix/SKILL.md",
+          "container_path": "dist/compatibility-matrix.zip",
+          "sha256": "74a4bb8247fb2fed1ffd974f70a163a620e8b23e128d58ed6f69b8249e9961f9",
+          "bytes": 6578,
+          "entries": 16
+        },
+        {
+          "path": "day1-capture-to-end-states/SKILL.md",
+          "container_path": "dist/day1-capture-to-end-states.zip",
+          "sha256": "ac30b65f480cae863eefd271b0aab73bf78697ac894732f822290340ff21dcee",
+          "bytes": 5113,
+          "entries": 14
+        },
+        {
+          "path": "foresight-workshop-materials/SKILL.md",
+          "container_path": "dist/foresight-workshop-materials.zip",
+          "sha256": "824bd260591543a34d0e4ec628d81b8149ba6b98d67ad31f74ae4c27d20e4b55",
+          "bytes": 5220,
+          "entries": 28
+        },
+        {
+          "path": "foresight-workshop-setup/SKILL.md",
+          "container_path": "dist/foresight-workshop-setup.zip",
+          "sha256": "35165088bf888ef6be5732bd806665b9f8d41da10f3f44ee915efc848277f0ef",
+          "bytes": 5106,
+          "entries": 14
+        },
+        {
+          "path": "morphological-analysis/SKILL.md",
+          "container_path": "dist/morphological-analysis.zip",
+          "sha256": "83e68f454304fb5b903d18a002649b579d5541d839b86a5903419120e681a20c",
+          "bytes": 5252,
+          "entries": 16
+        },
+        {
+          "path": "scenario-day2-materials/SKILL.md",
+          "container_path": "dist/scenario-day2-materials.zip",
+          "sha256": "edf3389a0a0bea6ed3d28dfd922028aea6e3a640ea2e633b75ed2872fca8b0bd",
+          "bytes": 5293,
+          "entries": 31
+        },
+        {
+          "path": "scenario-families/SKILL.md",
+          "container_path": "dist/scenario-families.zip",
+          "sha256": "41a61df4b8fc7b9838801cca7e86e0e6a28fc4df4b09192cb7f8d2941975b464",
+          "bytes": 6455,
+          "entries": 15
+        },
+        {
+          "path": "scenario-set-selection/SKILL.md",
+          "container_path": "dist/scenario-set-selection.zip",
+          "sha256": "2363366ddea710e8700b2dcc7322e1ddcb6cfefa66c8fb2929909d09a43bffb6",
+          "bytes": 7841,
+          "entries": 18
+        },
+        {
+          "path": "scenarios-vision-writeup/SKILL.md",
+          "container_path": "dist/scenarios-vision-writeup.zip",
+          "sha256": "87a3517ca1c27ac62b9ba974d847cd53a9e7632ba07b59125d78e29c881bdf04",
+          "bytes": 4229,
+          "entries": 13
+        }
+      ],
+      "method": "Official Git blob bytes independently refetched; Git hash, canonical ZIP structure and member SHA-256/byte size checked in memory; no extraction or execution."
+    },
+    "objections": [],
+    "corrections": [],
+    "limitations": [
+      "All 23 accepted identities received metadata/tree-reference review; only the four named samples received complete README/representative/license-content review by this reviewer.",
+      "Independent Git-object freshness verification for all admissions is separately performed by parent; frozen caches were used for cross-review context.",
+      "No candidate installed or executed; no external messages, account operations, paid calls, legal/tax/financial validation or runtime effectiveness certification."
+    ]
+  },
+  "integration_application": [
+    {
+      "full_name": "blaiszik/mintchip",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "summary_zh": "数字报告技能，生成行内图、统一刻度表格与基准差异。",
+        "summary_en": "Numeric-reporting skill for inline charts, shared-scale tables and benchmark diffs."
+      }
+    }
+  ]
+}
