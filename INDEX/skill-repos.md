@@ -8,7 +8,7 @@
 
 - 编制日期：2026-10-25（Asia/Shanghai）；分支整合至 part74，范围扩展增量至 part90
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：6281 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：6344 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 范围扩展与本轮候选核验见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[今日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[今日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -123,6 +123,8 @@ part127（2026-12-03）新增 96 个独立仓库身份；覆盖科研行业、�
 part128（2026-12-04）新增 87 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定ID去重准入，不设收录上限。
 
 part129（2026-12-05）新增 86 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定ID去重准入，不设收录上限。
+
+part130（2026-12-06）新增 63 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定ID去重准入，不设收录上限。
 
 ## 1. 官方与权威
 
@@ -986,6 +988,7 @@ part129（2026-12-05）新增 86 个独立仓库身份；覆盖科研行业、�
 | [toniantunovi/lucidshark](https://github.com/toniantunovi/lucidshark) | 20 | 代码质量 CLI 与 MCP 集成，可生成 LucidShark 技能用于选择扫描范围和读取结果。 | Apache-2.0 | 1 generated skill | 仅索引 · 上游可访问 |
 | [Trajectorylabs/skills](https://github.com/Trajectorylabs/skills) | 0 | Trajectory 平台技能，覆盖基准准备、评测、训练、诊断、报告及经授权的产品反馈。 | Apache-2.0 | 16 | 仅索引 · 上游可访问 |
 | [veryfront/veryfront-code](https://github.com/veryfront/veryfront-code) | 20 | TypeScript/React AI 应用框架，支持项目技能发现，并内置脚手架、排错、部署和贡献流程 CLI 技能。 | Apache-2.0 | 8 | 仅索引 · 上游可访问 |
+| [cyanheads/pubchem-mcp-server](https://github.com/cyanheads/pubchem-mcp-server) | 13 | PubChem MCP 服务，含一项 Agent 技能，指导化合物标识符、性质、安全性、生物活性与交叉引用流程。 | Apache-2.0 | 1 public skill | 仅索引 · 上游可访问 |
 
 ## 2. 精选列表 / 大集合
 
@@ -2027,6 +2030,14 @@ part129（2026-12-05）新增 86 个独立仓库身份；覆盖科研行业、�
 | [GrazianoGuiducci/maios-meta-skill](https://github.com/GrazianoGuiducci/maios-meta-skill) | 0 | 提供作者表达保真、项目连续性、协作与媒体创作方法的英意双语技能集合。 | Apache-2.0 | 51 | 仅索引 · 上游可访问 |
 | [h3ro-dev/book-skills-civilization-worldviews](https://github.com/h3ro-dev/book-skills-civilization-worldviews) | 0 | 为创业者及小企业工作流提供十四个受书籍启发的战略、治理和叙事协议。 | MIT | 14 | 仅索引 · 上游可访问 |
 | [karenya-lin/design-workflow-skills](https://github.com/karenya-lin/design-workflow-skills) | 0 | 涵盖设计审查、无障碍、RTL界面和证据式工作协作的源码可见技能集合。 | MIT + Commons Clause 1.0 | 19 | 仅索引 · 上游可访问 |
+| [111x-SAS/skills](https://github.com/111x-SAS/skills) | 0 | Reusable AI agent skills for Claude Code, Codex, Antigravity, and Grok. | MIT | 7 public skills (1 template excluded) | 仅索引 · 上游可访问 |
+| [ARBOR69/design-research-hub](https://github.com/ARBOR69/design-research-hub) | 0 | Design-research collection covering AI workflow, app development, design engineering, motion, UI, UX research and web development. | MIT | 7 public skills | 仅索引 · 上游可访问 |
+| [cknzraposo/pineview](https://github.com/cknzraposo/pineview) | 1 | Pineview collection of UX, quality-gate, capability-mapping and transformation workflows. | MIT | 7 public skills | 仅索引 · 上游可访问 |
+| [hushrun/skills](https://github.com/hushrun/skills) | 0 | hushrun's skill for coding agents, for skills marketplaces. Written by hushrun's releases from hushrun/hushrun: don't edit it here. | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [Kikstartai/skills](https://github.com/Kikstartai/skills) | 0 | Generic agent workflow skills for Claude Code and other agents, as a plugin marketplace | MIT | 12 public skills | 仅索引 · 上游可访问 |
+| [markmorbid/toolskin-rebuild](https://github.com/markmorbid/toolskin-rebuild) | 0 | Toolskin rebuild collection of software-engineering, browser-QA, architecture, accessibility and productivity workflows. | MIT | 29 public skills | 仅索引 · 上游可访问 |
+| [masakakinoki/gws-skills-ja](https://github.com/masakakinoki/gws-skills-ja) | 0 | Japanese-localized Google Workspace CLI skills for Grok / Claude Code / Codex agents (Apache-2.0) | Apache-2.0 | 38 public skills | 仅索引 · 上游可访问 |
+| [umarrasydan/skills](https://github.com/umarrasydan/skills) | 0 | Agent skills for Claude Code, Codex, Cursor, and other agents | MIT | 3 public skills | 仅索引 · 上游可访问 |
 
 ## 3. 垂直领域技能包
 
@@ -5002,6 +5013,43 @@ part129（2026-12-05）新增 86 个独立仓库身份；覆盖科研行业、�
 | [wdcjx/easyesp](https://github.com/wdcjx/easyesp) | 5 | ESP32 固件开发技能，包含 ESP-IDF 与 Arduino 工作流、外设参考及静态工程纪律检查。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [yaswanth8/trip-planner-skill](https://github.com/yaswanth8/trip-planner-skill) | 0 | 包含行程、预算分类、行李清单辅助以及可选私人面板和票价跟踪的旅行规划技能。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [yutacar/xangi-cardputer-sensors](https://github.com/yutacar/xangi-cardputer-sensors) | 1 | CardputerZero 传感器接入技能，围绕 cpz-sensor CLI 和 SSH 操作，注明执行器动作授权规则。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | 852 | 交互式离线可视化讲解技能，提供确定性的 3D CAD、2D 触觉引擎、模拟检查、无头 Chrome QA 和双重复核门禁。 | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [admini991/personal-space](https://github.com/admini991/personal-space) | 0 | Personal-space workflow skill for organized project and productivity operations. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [aicell-lab/bioengine](https://github.com/aicell-lab/bioengine) | 9 | BioEngine 维护与工作集群技能，用于部署和运行分布式生物医学分析平台。 | MIT | 2 public skills | 仅索引 · 上游可访问 |
+| [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | 2,117 | 大型医学研究技能集合，覆盖学术写作、证据综合、生物医学分析与科研运营。 | MIT | 605 public skills | 仅索引 · 上游可访问 |
+| [bilal-/junk-drawer](https://github.com/bilal-/junk-drawer) | 1 | Where useful agent skills end up. Works with Claude Code, Codex, Gemini, and most other harnesses. | MIT | 5 public skills | 仅索引 · 上游可访问 |
+| [bkocdur/lighthouse-md](https://github.com/bkocdur/lighthouse-md) | 1 | Free tool to fix PageSpeed Insights issues with AI. Claude Code skill + CLI that turns a Lighthouse audit into a fix plan for coding agents (Claude Code, Codex, Cursor, Copilot). | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [Claude-Booster/logo-forge](https://github.com/Claude-Booster/logo-forge) | 0 | Logo-forge skill for generating and reviewing brand logo assets with an agent workflow. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [CLR-Technologies-Inc/foames](https://github.com/CLR-Technologies-Inc/foames) | 22 | 制造执行与设备观测技能，覆盖设备复杂度、工厂发现和受监管的只读生产流程。 | Apache-2.0 | 25 public skills | 仅索引 · 上游可访问 |
+| [DARSHAN120806/production-readiness-skill](https://github.com/DARSHAN120806/production-readiness-skill) | 0 | An open-source skill for Claude Code and Codex to build safer web apps and APIs, fix security gaps, and verify launch readiness. | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [dhanninacs/foamWin](https://github.com/dhanninacs/foamWin) | 8 | Windows OpenFOAM 技能包，包含 CPU、耦合和 GPU 求解器，并覆盖 MPI、CUDA 与网格/求解检查。 | GPL-3.0-or-later | 3 public skills | 仅索引 · 上游可访问 |
+| [docsor1212/academic-figures](https://github.com/docsor1212/academic-figures) | 1 | Academic-figure generation workflow for reproducible scientific charts and publication-oriented outputs. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [DojoCodingLabs/remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) | 198 | Remotion video-production skill suite for captions, voiceover, music, footage, transitions and review loops. | MIT | 15 public skills | 仅索引 · 上游可访问 |
+| [georgeantonopoulos/batiq-skill](https://github.com/georgeantonopoulos/batiq-skill) | 0 | BATIQ headless node-compositor workflow skill for graph editing, parameter discovery, animation and rendering. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [GhazaGG/Game-Sound-Effect-for-Claude](https://github.com/GhazaGG/Game-Sound-Effect-for-Claude) | 6 | Game sound-effect generation workflow for Claude with local asset and rendering guidance. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [ghost-guest/pstack-any](https://github.com/ghost-guest/pstack-any) | 0 | 把 Cursor 的 pstack 方法论提炼成一个跨 harness 的入口 skill 包，可在 Claude Code、Codex、pi、eta、CodeBuddy、opencode 中使用。 \| Cursor's pstack methodology distilled into one harness-neutral skill pack for Claude Code, Codex, pi, eta, CodeBuddy and opencode. | MIT | 3 public skills | 仅索引 · 上游可访问 |
+| [Grolla05/Generate-bambu](https://github.com/Grolla05/Generate-bambu) | 0 | Bambu 3D-printer generation workflow skill for model preparation and output handling. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [Henry-19/appsec-security-auditor](https://github.com/Henry-19/appsec-security-auditor) | 0 | Defensive AppSec, DevSecOps, OWASP Web/API/Agentic Top 10 & AI Supply-Chain Auditor Skill | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65,822 | DeepTutor learning and research assistant skills for guided study, document workflows and educational tooling. | Apache-2.0 | 9 public skills | 仅索引 · 上游可访问 |
+| [Insilico-org/plsi](https://github.com/Insilico-org/plsi) | 98 | PLSI 生命科学 Agent 技能，覆盖假设生成、生物信息学、临床、化学与证据流程。 | MIT | 102 public skills | 仅索引 · 上游可访问 |
+| [insurance-panda/skills](https://github.com/insurance-panda/skills) | 0 | US auto-insurance shopping, state-minimum lookup and high-risk/teen-driver guidance with disclosure boundaries. | MIT | 3 public skills | 仅索引 · 上游可访问 |
+| [jaredchu/agents-collab](https://github.com/jaredchu/agents-collab) | 5 | Experimental Codex skill for AI agent collaboration and independent code review with Claude Code, Gemini via Antigravity, and Grok Build. | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [JeanBaptisteDurand/Agentic_Market_2026](https://github.com/JeanBaptisteDurand/Agentic_Market_2026) | 1 | Sealy: private AI for coding. Claude Code and OpenCode on a sealed model, through Intel TDX machines admitted on Hedera; sealed agent skills and agents paid per call in USDC (x402). ETHGlobal Agentic Markets, Hedera testnet. | MIT | 2 public skills | 仅索引 · 上游可访问 |
+| [Jeelo-byte/fisd-hac-mcp](https://github.com/Jeelo-byte/fisd-hac-mcp) | 0 | Local-first AI-first MCP server, CLI, and Agent Skills for Frisco ISD Home Access Center (HAC) | MIT | 3 public skills | 仅索引 · 上游可访问 |
+| [keyframery/keyframery](https://github.com/keyframery/keyframery) | 39 | Keyframery workflow skill for animation/keyframe production and project operations. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [kriefgeoffroy-fra/kit-montage-reels](https://github.com/kriefgeoffroy-fra/kit-montage-reels) | 0 | French short-form reel editing workflow with montage planning and media handoff guidance. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [LcpMarvel/motion-director](https://github.com/LcpMarvel/motion-director) | 0 | Motion-director skill for planning and implementing animation/motion design workflows. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [lis022892-dot/promptforge-ai](https://github.com/lis022892-dot/promptforge-ai) | 1 | Local-first AI short-video storyboard generator + Agent Skill validator + MCP server. No API key required. | MIT | 2 public skills | 仅索引 · 上游可访问 |
+| [mehulsingh721/nestjs-microservices-skill](https://github.com/mehulsingh721/nestjs-microservices-skill) | 0 | A Claude skill for building scalable NestJS microservices: Nest CLI monorepo, typed gRPC contracts from one zod registry, owner-side Redis caching, BullMQ jobs, strict TypeScript, DRY, Docker, and a hardened API gateway. Write the rules once; Claude follows them in every project. | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [MostafaTabiefar/grafana-dashboard-workflow](https://github.com/MostafaTabiefar/grafana-dashboard-workflow) | 0 | Safe dashboards-as-code workflow for live Grafana dashboards, from scripts or an AI agent (Claude Code skill): validate every SQL query via /api/ds/query, test ECharts and Business Text panel JavaScript on empty data, stage a [PREVIEW] copy and promote with a version guard. ویرایش امن داشبورد Grafana | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [Nayan/kasturi-design-system](https://github.com/Nayan/kasturi-design-system) | 0 | Kasturi design-system skill for consistent UI design and implementation guidance. | Apache-2.0 | 1 public skill | 仅索引 · 上游可访问 |
+| [nsasoft/nsauditor-ai-agent-skill](https://github.com/nsasoft/nsauditor-ai-agent-skill) | 4 | AI Agent Skill for NSAuditor AI — gives any AI coding agent built-in knowledge of NSAuditor's MCP tools, schemas, plugins, and security audit workflows. Works with Claude Code, Cursor, Windsurf, and any MCP-aware agent. | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [realarmaansidhu/xpilot-mcp](https://github.com/realarmaansidhu/xpilot-mcp) | 0 | XPilot by Realize Labs: Official Remote MCP Server (19 tools) & Universal Agent Skill for Claude Code, OpenCode, Codex, and Cursor | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [rm-rf-enjoyer163/agent-scrub](https://github.com/rm-rf-enjoyer163/agent-scrub) | 0 | 1 MB offline Rust CLI + Browser Scanner + Agent Skill to find & safely redact leaked API keys in local AI coding agent logs (Claude Code, Codex, Cursor, Antigravity, Aider). | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [run-spot/Weft](https://github.com/run-spot/Weft) | 0 | Architecture guidance, agent skills, and a project harness for KMP and Compose Multiplatform. | Apache-2.0 | 10 public skills | 仅索引 · 上游可访问 |
+| [siyuan307/mono-flow](https://github.com/siyuan307/mono-flow) | 1 | Cross-agent black-and-white wireframe flowchart Skill with editable PPTX output for Qoder, Claude Code, Codex, and other Agent Skills clients. | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [swapagrawal14/Motion-field](https://github.com/swapagrawal14/Motion-field) | 0 | Motion-field skill for motion design and animation workflows. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [Xinhui-Luo/research-lets-go](https://github.com/Xinhui-Luo/research-lets-go) | 30 | 「AI 深度读论文 × Obsidian 本地知识库」共同管理方法与开源 Agent Skill \| Paper Reading × Obsidian Vault Co-Management (Antigravity · Claude Code · Codex · ChatGPT) | MIT | 1 public skills | 仅索引 · 上游可访问 |
 
 ## 4. 安装器 / 注册表 / 基础设施
 
@@ -6200,6 +6248,23 @@ part129（2026-12-05）新增 86 个独立仓库身份；覆盖科研行业、�
 | [rizonesoft/Conclave-SDK](https://github.com/rizonesoft/Conclave-SDK) | 0 | 项目覆盖套件，将 Agent 技能、规则、审查和 TODO 工作流复制到 Claude、Codex 与 Antigravity 项目。 | Apache-2.0 | 20 | 仅索引 · 上游可访问 |
 | [spellwarden-ai/spellwarden](https://github.com/spellwarden-ai/spellwarden) | 3 | 面向技能、MCP 配置及 A2A 卡片的内容扫描引擎与 CLI，提供有界元数据检查和策略导出。 | Apache-2.0 | Skill infrastructure; no public leaf skills counted | 仅索引 · 上游可访问 |
 | [Taikin12/raraiya](https://github.com/Taikin12/raraiya) | 0 | 围绕 mi 计算研究框架的运行与规划技能，包含来源记录和按预算约束的审批流程。 | MIT | 3 | 仅索引 · 上游可访问 |
+| [AI-ModCon/dsagt](https://github.com/AI-ModCon/dsagt) | 11 | 科研 Agent 项目管理工具，提供 MCP 工具、可复现代码执行追踪、按需技能发现与 AI 就绪检查。 | Apache-2.0 | 3 public skills | 仅索引 · 上游可访问 |
+| [alexschlessinger/polly](https://github.com/alexschlessinger/polly) | 3 | agent harness tui, cli, and api. "there are many like it, but this one is mine." | MIT | 6 public skills | 仅索引 · 上游可访问 |
+| [ccoalm/ccl-skills](https://github.com/ccoalm/ccl-skills) | 6 | Routed delivery system for coding agents: 33 skills covering requirement to release, for Claude Code, Codex, and OpenCode | Apache-2.0 | 33 public skills | 仅索引 · 上游可访问 |
+| [coco-research/coco](https://github.com/coco-research/coco) | 371 | 跨客户端可移植工作流层，提供239项技能、斜杠命令、编排流水线和本地专家角色路由。 | Apache-2.0 | 239 public skills | 仅索引 · 上游可访问 |
+| [douglaz/skills](https://github.com/douglaz/skills) | 0 | Shared agent skills for Claude Code and OpenAI Codex: review loops, beads workflows, rb-lite orchestration, Lightning ops, and writing/code cleanup. | MIT | 27 public skills | 仅索引 · 上游可访问 |
+| [eerraa/refinery-kit](https://github.com/eerraa/refinery-kit) | 0 | Harness-agnostic agentskills.io kit for Zero-Edit Lead multi-agent Git worktree workflows, isolated gates, and atomic CAS promotion. | MIT | 3 public skills | 仅索引 · 上游可访问 |
+| [ferdousbhai/cloud-mail](https://github.com/ferdousbhai/cloud-mail) | 1 | CloudMail MCP/agent skill for email workflow operations and faster CI support. | MIT | 1 public skill | 仅索引 · 上游可访问 |
+| [gribeiro/skill-pm](https://github.com/gribeiro/skill-pm) | 0 | SkillPM: an autonomous project manager for Claude Code, OpenAI Codex and Antigravity. Plans a goal into sprints, delegates to worker agents, reviews and merges their work, with a local board to watch and steer. | Apache-2.0 | 1 public skills | 仅索引 · 上游可访问 |
+| [jinhx128/agentmesh](https://github.com/jinhx128/agentmesh) | 2 | AgentMesh 是一个本地优先的 AI coding workflow 编排工具。它把你电脑里的 Codex CLI、Claude Code CLI、Antigravity CLI、OpenCode CLI 等工具注册成可复用的 agents，然后用稳定的 workflow、packet、events 和 artifacts 把一次协作过程落成 可追踪、可交接、可复盘的本地文件。  一句话说：AgentMesh 不替代任何一个 coding agent，它负责把多个入口和 worker 接到同一套本地协议里。 | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [linnoff88-dev/arckhe-claudeclaw-os](https://github.com/linnoff88-dev/arckhe-claudeclaw-os) | 0 | ClaudeClaw OS skills for Gmail, Calendar, memory hygiene/sharing, Slack, timezone and video meeting workflows. | MIT | 8 public skills | 仅索引 · 上游可访问 |
+| [manucohenyashar/agentic-evaluation-harness-for-education](https://github.com/manucohenyashar/agentic-evaluation-harness-for-education) | 0 | Education-oriented agent evaluation harness with planning, issue, test-plan and backlog workflows. | MIT | 7 public skills | 仅索引 · 上游可访问 |
+| [mr-arbab/agent-skill-lab](https://github.com/mr-arbab/agent-skill-lab) | 0 | A zero-dependency, local-first Agent Skills inspector and lightweight evaluation toolkit for Claude Code, Codex and skill-aware AI agents. | MIT | 8 public skills | 仅索引 · 上游可访问 |
+| [openma-ai/open-managed-agents](https://github.com/openma-ai/open-managed-agents) | 385 | OpenMA handles sessions, execution and recovery, so you can build and run agents with any model, any harness, any sandbox, on any cloud. An open-source, self-hostable alternative to Claude Managed Agents and OpenAI Agents API. | Apache-2.0 | 3 public skills | 仅索引 · 上游可访问 |
+| [sciagent-ai/sciagent-cli](https://github.com/sciagent-ai/sciagent-cli) | 10 | 科研 Agent CLI，提供服务构建、服务使用和代码审查技能，用于工具驱动的研究工作流。 | Apache-2.0 | 3 canonical public skills | 仅索引 · 上游可访问 |
+| [shmilycore/skillguard](https://github.com/shmilycore/skillguard) | 0 | Security & quality auditor for Agent Skills (SKILL.md packages) — finds credential leakage, dangerous commands, prompt-injection patterns and description/code mismatches. Zero-dependency Python CLI. | MIT | 0 public leaf skills; scanner infrastructure (5 fixture SKILL.md files) | 仅索引 · 上游可访问 |
+| [urmzd/saige](https://github.com/urmzd/saige) | 6 | Go SDK, CLI and MCP server for streaming agents, tools, memory, retrieval and evaluations, with pluggable model providers and durable execution. | Apache-2.0 | 17 public skills | 仅索引 · 上游可访问 |
+| [yangyizhu8/apprentice-leads-master](https://github.com/yangyizhu8/apprentice-leads-master) | 0 | Teacher-student browser collaboration workflow using AgentLimb with explicit safety and approval boundaries. | MIT | 1 public skill | 仅索引 · 上游可访问 |
 
 ## 5. 其他值得索引的技能库
 
