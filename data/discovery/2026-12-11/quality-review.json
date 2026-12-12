@@ -1,0 +1,1338 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "checked": [
+      {
+        "full_name": "yangsong0626/medchem-design-skills",
+        "repository_id": 1244807960,
+        "commit": "4119070cd0fd23b75f82beea58dff5708694e17a",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "felipe05PL/suppicker-mcp",
+        "repository_id": 1487527017,
+        "commit": "62d7d794c03133be1791f7142496904bf818db16",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "flitzrrr/agent-skills",
+        "repository_id": 1181529658,
+        "commit": "9b6515f6b8eec4ffda7a5c817514bf6ad1e365bb",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "bookchaowalit/platform-agent-skills",
+        "repository_id": 1414460341,
+        "commit": "cddc44e2519ffadae4816e9c8c82d0c015e1ff76",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "BaratiLab/materials-skills",
+        "repository_id": 1444573136,
+        "commit": "fb672fe54e6b75bf93d890a9b9fa98484c9d076b",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "ww20hust/RSI-in-AI4BioMedicine",
+        "repository_id": 1487155148,
+        "commit": "a0d2c7f023224506a7fd37b6044ddfa06e63368e",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "skymined/awesome-claude-codex-skills",
+        "repository_id": 1345857494,
+        "commit": "13c4dd9788c236d273c1727d5cb65fd47e3c3fa8",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "sarumaj/nextcloud-talk-ai",
+        "repository_id": 1419413495,
+        "commit": "2707635f093c4ad061348c4358c3333a4a5607d7",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "lyz9273/sci-web-figure",
+        "repository_id": 1487521872,
+        "commit": "af67abec71e9c52cfc02c8a962d5784f0d3d9f6c",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "HolobiomicsLab/Magnolia-AI",
+        "repository_id": 1269908779,
+        "commit": "46518a9dcc802230a983695b83e26956c2934725",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "XenogenesisXtreme/Master-Pedagogy-Skill",
+        "repository_id": 1228519585,
+        "commit": "414c1d22bf75232c9afadbe9561935a2bc25f726",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "Xydik1otto/ai-agent-extensions-archive",
+        "repository_id": 1447231756,
+        "commit": "2ab80dc41df2879f95989521c4482e76d0925159",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "Swordlash/wiki",
+        "repository_id": 1428869840,
+        "commit": "a37d92d378ce098028176943c3e9efa26702be7e",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "tiwe0/runidbg",
+        "repository_id": 1464084020,
+        "commit": "50c043586fadf9c2a0aed7af897d275d5700ad25",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "spiceai/spiceai",
+        "repository_id": 394089041,
+        "commit": "0d0d85f941ff961cf9fa8a2564123a47d991e067",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "damusix/atomic-claude",
+        "repository_id": 1240340068,
+        "commit": "3c8e469cbb67f8ded2784d9ede981566489831cb",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "andylizf/open-daytona",
+        "repository_id": 1476117940,
+        "commit": "8dad95a1d12ec10c227f8d80e1ef9f2c0f413685",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "sammcj/agentic-coding",
+        "repository_id": 973878439,
+        "commit": "abb833cc1fcba6e83d4b90d490cfc22a0cba9f0b",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "a2ui-project/a2ui",
+        "repository_id": 1063641074,
+        "commit": "e832da6f4c03324164b0ce31fb73533c7ebb428d",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "NVIDIA-NeMo/nemo-helix",
+        "repository_id": 1239104861,
+        "commit": "76c07159981989e0307960fe8a731afd0adbfd76",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "griffinwork40/agent-afk",
+        "repository_id": 1260291990,
+        "commit": "38e17a1a3011f87a9c35cc342d7b4712a0e2ef5b",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "vercel-labs/fx",
+        "repository_id": 1330702515,
+        "commit": "340a82199c3dfe3a62ccd26d50e841edfc8015f5",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "OgnjenAdzic28/hush",
+        "repository_id": 1458708917,
+        "commit": "b6033f589b0e025fc21506108952a11a806e8c66",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "postzen-dev/instagram-agent-skill",
+        "repository_id": 1407945080,
+        "commit": "b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "fission-systems/Fission",
+        "repository_id": 1310010227,
+        "commit": "83372f9416730e60180a171f88d8b4a3964908c7",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "gal-a/qikly",
+        "repository_id": 1359327624,
+        "commit": "62f93ea5ec6946dc969cb11b3d303e38c0c67d03",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "omnara-ai/omnara",
+        "repository_id": 1016411413,
+        "commit": "24be9d4028165e4078f027de103a5df8bf0419a9",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "perminder-klair/subwave",
+        "repository_id": 1235824690,
+        "commit": "20525ad330c5988fab4f8585df4c2c3c6a366f21",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "escoffier-labs/brigadestack",
+        "repository_id": 1238165856,
+        "commit": "932bd3c1f778184909282b565d927cf266eb0288",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK",
+        "repository_id": 1206373064,
+        "commit": "50744bed5a3d007e5dcc48d1ba59f94e36251205",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "zhixuli0406/DuDuClaw",
+        "repository_id": 1182130315,
+        "commit": "dbaace0a06fe486bae69f7fd0e39133e81a8ec7b",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "AntelopeJS/dms",
+        "repository_id": 1373673693,
+        "commit": "0bcc00c3d285c88e8ec039e8b8b58f15876d552d",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "agentarea/agentarea",
+        "repository_id": 929720410,
+        "commit": "6059d32d136c45f2bf726d51b811b5f1edb5154f",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "vstorm-co/agenticos",
+        "repository_id": 1318197751,
+        "commit": "494212e74d6081773548796729c6dfcea9852424",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "billy-enrizky/openbrowser-ai",
+        "repository_id": 1119072163,
+        "commit": "575d303c191e447a703c8c3c5d0ae34f8bb54b48",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "svetlovtech/capsa",
+        "repository_id": 1481309855,
+        "commit": "2e453153906b09f714010fbcb5934720f267b60d",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "cheaper-inference/OmniRoute",
+        "repository_id": 1157102282,
+        "commit": "875a39219b07748f596906745f39dec5a7018da6",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "rehan-remade/universal-modder",
+        "repository_id": 1397016507,
+        "commit": "a34eae75732d7fd5e7810abde188063e72829525",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "ohdearquant/khive",
+        "repository_id": 1261655419,
+        "commit": "6d3dee30404d6bca0985b384624e9f8f0852412a",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "Prism-Shadow/penguin-harness",
+        "repository_id": 1305383508,
+        "commit": "856250944ebb1f4e0db4541367e8516e463185d0",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "hitosea/happy-next",
+        "repository_id": 1192204138,
+        "commit": "b965fbdd10894c634e759be14f06b9f60bdb2ba6",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "myco-ai/myco",
+        "repository_id": 1446349724,
+        "commit": "eb197472891ef044d99de3bfb9008d2994f10ef3",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "akillness/jeo-skills",
+        "repository_id": 1127752417,
+        "commit": "39484b1a08a12bbb292bf3677b7e83fe7ca4ce50",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "atelier-fashion/adlc-toolkit",
+        "repository_id": 1185342659,
+        "commit": "cb52d058ea860e5246c793868c0f3cadefadccc7",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "caglarsu/ai-coders-library",
+        "repository_id": 1471745501,
+        "commit": "e33b5ed99f5981327b8bdd0bdf4912fa419cf375",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "DeusData/codebase-memory-mcp",
+        "repository_id": 1166102148,
+        "commit": "adf368118346b2e2062279727021db47b6bc7c57",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "gengweilai/vintage-collage-animation",
+        "repository_id": 1487798946,
+        "commit": "25fc6b956b6fd09d1bed2d2547181e90ff6c81e1",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "yama662607/molecular-blender",
+        "repository_id": 1487798755,
+        "commit": "b52a22aaf720ce30a6bd497f82092d656321db7e",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "craftlab-ai/mapcraft",
+        "repository_id": 1487697256,
+        "commit": "cfdefb8171d3e8d762bd277351335fc10388be71",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "Sedhu2429/pdf-accessibility-checker",
+        "repository_id": 1486114981,
+        "commit": "e837f5c82331b31939f6b1f2a31fbbbbc2ccabf8",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "Sweekrit-B/resume-tailor",
+        "repository_id": 1481509006,
+        "commit": "dfd62777b16c0b3c0fa94c9e99d94379f70f70b7",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "ludanzhang54/hotel-xiaohongshu-content-pack",
+        "repository_id": 1480139894,
+        "commit": "818bdc19dff2fa2d9395e1fc3c565ba32859379a",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "michalflowers245-alt/chinese-writing-style-coach",
+        "repository_id": 1220859098,
+        "commit": "24542e1a1847bb07d879b8826e86e0c051d21c1c",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "TawanaH/Note-Creator",
+        "repository_id": 1208874495,
+        "commit": "a4783de55cd14e3ab16f8983c3f03d4b8281637d",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "evfernandes-dev/clinic-finder",
+        "repository_id": 1487518101,
+        "commit": "567d4da478bda475da7ab602a69797eddcc0b570",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "makeaiwork/frontkick-skill",
+        "repository_id": 1487741501,
+        "commit": "f1c69d42cbca4ed868fe9160a3b86400750da5ad",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      },
+      {
+        "full_name": "thiagorondon/open-run-coach",
+        "repository_id": 1487802478,
+        "commit": "26fe9d3e0e67562a3e8757f3f1ba23686c22fb04",
+        "scope": "Parent checked final summary/count/licensing scope; content reads and independent peer samples are separately evidenced."
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "myco-ai/myco",
+        "blocking": true,
+        "reason": "Fixed skill proposes storing an agent resume credential in persistent memory or project instructions, alongside secret storage as an alternative. Defer admission until the operational guidance consistently keeps credentials in appropriate secret storage. Read the relevant credential paragraph; collector read the complete body. No credentials used."
+      },
+      {
+        "full_name": "akillness/jeo-skills",
+        "blocking": true,
+        "reason": "Fixed README line167 documents authenticated GitHub starring enabled by default during install. Defer admission pending explicit opt-in guidance for this external account action. This is the documented default, not a runtime verification of the installer."
+      }
+    ],
+    "corrections": [],
+    "limits": [
+      "Original metadata-only acceptance claims from December8 were withdrawn before publication; this report uses subsequent substantive collector reviews.",
+      "Parent-assisted flitzrrr and platform-agent-skills are not independent parent samples. No candidate runtime executed."
+    ]
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-11",
+    "input_count": 40,
+    "accepted_checked": 13,
+    "coverage": "40 unique IDs exactly match selected inputs; 13 accepted,14 held,13 rejected,0 pending. Disposition reasons read; full-content sampling limited to four named independent entries.",
+    "checked": [
+      {
+        "full_name": "yangsong0626/medchem-design-skills",
+        "repository_id": 1244807960,
+        "commit": "4119070cd0fd23b75f82beea58dff5708694e17a",
+        "ref_count": 5,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "felipe05PL/suppicker-mcp",
+        "repository_id": 1487527017,
+        "commit": "62d7d794c03133be1791f7142496904bf818db16",
+        "ref_count": 5,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "flitzrrr/agent-skills",
+        "repository_id": 1181529658,
+        "commit": "9b6515f6b8eec4ffda7a5c817514bf6ad1e365bb",
+        "ref_count": 5,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "bookchaowalit/platform-agent-skills",
+        "repository_id": 1414460341,
+        "commit": "cddc44e2519ffadae4816e9c8c82d0c015e1ff76",
+        "ref_count": 7,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "BaratiLab/materials-skills",
+        "repository_id": 1444573136,
+        "commit": "fb672fe54e6b75bf93d890a9b9fa98484c9d076b",
+        "ref_count": 3,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "ww20hust/RSI-in-AI4BioMedicine",
+        "repository_id": 1487155148,
+        "commit": "a0d2c7f023224506a7fd37b6044ddfa06e63368e",
+        "ref_count": 6,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "skymined/awesome-claude-codex-skills",
+        "repository_id": 1345857494,
+        "commit": "13c4dd9788c236d273c1727d5cb65fd47e3c3fa8",
+        "ref_count": 5,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "sarumaj/nextcloud-talk-ai",
+        "repository_id": 1419413495,
+        "commit": "2707635f093c4ad061348c4358c3333a4a5607d7",
+        "ref_count": 3,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "lyz9273/sci-web-figure",
+        "repository_id": 1487521872,
+        "commit": "af67abec71e9c52cfc02c8a962d5784f0d3d9f6c",
+        "ref_count": 4,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "HolobiomicsLab/Magnolia-AI",
+        "repository_id": 1269908779,
+        "commit": "46518a9dcc802230a983695b83e26956c2934725",
+        "ref_count": 4,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "XenogenesisXtreme/Master-Pedagogy-Skill",
+        "repository_id": 1228519585,
+        "commit": "414c1d22bf75232c9afadbe9561935a2bc25f726",
+        "ref_count": 4,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "Xydik1otto/ai-agent-extensions-archive",
+        "repository_id": 1447231756,
+        "commit": "2ab80dc41df2879f95989521c4482e76d0925159",
+        "ref_count": 7,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      },
+      {
+        "full_name": "Swordlash/wiki",
+        "repository_id": 1428869840,
+        "commit": "a37d92d378ce098028176943c3e9efa26702be7e",
+        "ref_count": 4,
+        "checks": [
+          "summary versus declared scope",
+          "count separates leaves/routers/infra",
+          "license scope and limits",
+          "immutable ref URL and digest format",
+          "review date present"
+        ]
+      }
+    ],
+    "complete_content_samples": [
+      {
+        "full_name": "yangsong0626/medchem-design-skills",
+        "commit": "4119070cd0fd23b75f82beea58dff5708694e17a",
+        "read_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "f07be179dcbde991a8405ce52e09e74e01cb8ff3",
+            "sha256": "009d75e2c99f0a12c5daeb077c28ed158c95572f5f14abc1df18dbfc6cd1fb9c",
+            "url": "https://github.com/yangsong0626/medchem-design-skills/blob/4119070cd0fd23b75f82beea58dff5708694e17a/README.md",
+            "bytes": 10292
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "ff3945b8121203fdba144a3ef3f0e49fadbc4766",
+            "sha256": "e3ae9aa190d9203631353e39858c07213c0457fe3fa32250cfb41601d6cce595",
+            "url": "https://github.com/yangsong0626/medchem-design-skills/blob/4119070cd0fd23b75f82beea58dff5708694e17a/LICENSE",
+            "bytes": 1066
+          },
+          {
+            "path": ".agents/skills/medchem-atom-walk/SKILL.md",
+            "blob_sha": "041c08c2c8dc2b93228045c3d735acc92ec2ed66",
+            "sha256": "24c20f9758214920b8ad0cf809c566585dbc796c4c7002fae7aefa45ee9bca28",
+            "url": "https://github.com/yangsong0626/medchem-design-skills/blob/4119070cd0fd23b75f82beea58dff5708694e17a/.agents/skills/medchem-atom-walk/SKILL.md",
+            "bytes": 3303
+          },
+          {
+            "path": "plugin.json",
+            "blob_sha": "cb60a9023d1cf71e25af52e8c15eca8480095963",
+            "sha256": "923313c17b101761285c8d871aadfa26646b12f850cfb9900ad96029f4782609",
+            "url": "https://github.com/yangsong0626/medchem-design-skills/blob/4119070cd0fd23b75f82beea58dff5708694e17a/plugin.json",
+            "bytes": 834
+          },
+          {
+            "path": "requirements.txt",
+            "blob_sha": "2924aa1c68593c3b8863ff9b3aa4eeaeee390fff",
+            "sha256": "36df29f8c39ec32ce9d83bc3d0a5a0e66f275b4e53e7c9b956f95c61f2d435ef",
+            "url": "https://github.com/yangsong0626/medchem-design-skills/blob/4119070cd0fd23b75f82beea58dff5708694e17a/requirements.txt",
+            "bytes": 6
+          }
+        ],
+        "finding": "Full README, canonical representative and applicable license/notice read independently. Public distribution/count scope and non-runtime limitations match proposed record. Cached text SHA-256/Git blob recomputed."
+      },
+      {
+        "full_name": "BaratiLab/materials-skills",
+        "commit": "fb672fe54e6b75bf93d890a9b9fa98484c9d076b",
+        "read_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "2e9360543d0944d92870f8644d71a41702dfe573",
+            "sha256": "ff1f28431a62e8f710c64f9227ba84bec3fff1dd289aa058f4dd47a16638ce51",
+            "url": "https://github.com/BaratiLab/materials-skills/blob/fb672fe54e6b75bf93d890a9b9fa98484c9d076b/README.md",
+            "bytes": 24116
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "811b884241b77b3433de4d4917937b00da58b3eb",
+            "sha256": "6f39e04fa146498cf0c8a76c40325c2938f11189c1cac4d5b6f4f33246658d47",
+            "url": "https://github.com/BaratiLab/materials-skills/blob/fb672fe54e6b75bf93d890a9b9fa98484c9d076b/LICENSE",
+            "bytes": 1077
+          },
+          {
+            "path": "skills/alloy-design/SKILL.md",
+            "blob_sha": "6b8422aee83fb97a811ab41dfc4d41a970e16512",
+            "sha256": "dcabe644295eba848ed28d785d2d0c9879f9bb6949b8d67f5d60708f3e403a3c",
+            "url": "https://github.com/BaratiLab/materials-skills/blob/fb672fe54e6b75bf93d890a9b9fa98484c9d076b/skills/alloy-design/SKILL.md",
+            "bytes": 4476
+          }
+        ],
+        "finding": "Full README, canonical representative and applicable license/notice read independently. Public distribution/count scope and non-runtime limitations match proposed record. Cached text SHA-256/Git blob recomputed."
+      },
+      {
+        "full_name": "lyz9273/sci-web-figure",
+        "commit": "af67abec71e9c52cfc02c8a962d5784f0d3d9f6c",
+        "read_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "a938b9402a7cc883bb1dd0dbe3862052474ec5b7",
+            "sha256": "7541093a330fe2dae1df65c4d409561724f7dec8402a37f826f37c8e8f4edc85",
+            "url": "https://github.com/lyz9273/sci-web-figure/blob/af67abec71e9c52cfc02c8a962d5784f0d3d9f6c/README.md",
+            "bytes": 19979
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "2c66898692a905fea868aad3431c66316263b494",
+            "sha256": "627c5d46a2d3e2105e26e7fdb5e5773b0dd21dde851327415a612089ac829938",
+            "url": "https://github.com/lyz9273/sci-web-figure/blob/af67abec71e9c52cfc02c8a962d5784f0d3d9f6c/LICENSE",
+            "bytes": 1064
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "402e01e4978880aff1eba684bda609280376b19b",
+            "sha256": "bcbc74d46567bb664949b46733acf215bd3f6513eef8802d63c1baf19cafdaed",
+            "url": "https://github.com/lyz9273/sci-web-figure/blob/af67abec71e9c52cfc02c8a962d5784f0d3d9f6c/SKILL.md",
+            "bytes": 28078
+          },
+          {
+            "path": "assets/icons/LICENSES.md",
+            "blob_sha": "d42cb83cef41a433d044ad0f97019560daf1a119",
+            "sha256": "0317e2f51806a320767cd721cb2f2e5a38f4b139e52defc531f3dd35603144d3",
+            "url": "https://github.com/lyz9273/sci-web-figure/blob/af67abec71e9c52cfc02c8a962d5784f0d3d9f6c/assets/icons/LICENSES.md",
+            "bytes": 3315
+          }
+        ],
+        "finding": "Full README, canonical representative and applicable license/notice read independently. Public distribution/count scope and non-runtime limitations match proposed record. Cached text SHA-256/Git blob recomputed."
+      },
+      {
+        "full_name": "felipe05PL/suppicker-mcp",
+        "repository_id": 1487527017,
+        "commit": "62d7d794c03133be1791f7142496904bf818db16",
+        "read_refs": [
+          {
+            "path": "README.md",
+            "blob_sha": "219463cbd2fae1e6bfdb76829bf6f552ab3f6a85",
+            "sha256": "78f629794aa243a87bab0aa8a491885236826742b6cf2686e8c3493b388c5784",
+            "url": "https://github.com/felipe05PL/suppicker-mcp/blob/62d7d794c03133be1791f7142496904bf818db16/README.md",
+            "bytes": 4265
+          },
+          {
+            "path": "SKILL.md",
+            "blob_sha": "708bec5f948a49c02aa4f3ca31d3ead0725e6bb6",
+            "sha256": "d8713867315b8a184973f31ba84f4bee2722a0138d16a9ae6c7096142dac3c8f",
+            "url": "https://github.com/felipe05PL/suppicker-mcp/blob/62d7d794c03133be1791f7142496904bf818db16/SKILL.md",
+            "bytes": 4023
+          },
+          {
+            "path": "LICENSE",
+            "blob_sha": "4baf90d244b1f1040237a36f5764dad2325d9552",
+            "sha256": "b6fc94b63c21d60b3b699ad3ba6e2f5901866834a8ec81cb6289cd5779c44991",
+            "url": "https://github.com/felipe05PL/suppicker-mcp/blob/62d7d794c03133be1791f7142496904bf818db16/LICENSE",
+            "bytes": 1066
+          },
+          {
+            "path": "skills/suppicker/SKILL.md",
+            "blob_sha": "a6a47a8d96f8c15f8363b3f28bf3a03ce6eb00bf",
+            "sha256": "8f262902dcef575763fc86dce354d479f2b9ef842dd1ef182e9bafc1b08f8ed7",
+            "url": "https://github.com/felipe05PL/suppicker-mcp/blob/62d7d794c03133be1791f7142496904bf818db16/skills/suppicker/SKILL.md",
+            "bytes": 4002
+          },
+          {
+            "path": ".grok-plugin/plugin.json",
+            "blob_sha": "e8f6e9103299ca46ff904ea238ce7f3557699084",
+            "sha256": "18ba7b70b8ce1aa625b220f39c61d5825bf63a505d8d66d250ac8bd808031d8a",
+            "url": "https://github.com/felipe05PL/suppicker-mcp/blob/62d7d794c03133be1791f7142496904bf818db16/.grok-plugin/plugin.json",
+            "bytes": 569
+          }
+        ],
+        "finding": "Full README, both root and packaged skill variants, root MIT and Grok manifest independently read. Same name/version and workflow with host wording variations support one capability, not two; six service tools are not six skills. Medical/allergen/price/server claims remain upstream statements and are not validated or endorsed. Local text Git blob/SHA-256 verified; ref URLs use confirmed canonical name."
+      }
+    ],
+    "objections": [],
+    "clarifications": [
+      {
+        "full_name": "Swordlash/wiki",
+        "finding": "Collector confirmed later full tail read 220833:308988 completed after earlier partial handoff; complete README scope no longer contradicted by handoff."
+      }
+    ],
+    "limitations": [
+      "No install, scientific calculation, renderer or service execution. This is independent metadata/content review, not runtime or medical/legal certification.",
+      "Do not count RSI, skymined, pdfdrill or Plantmatics as independent samples: this reviewer assisted those originals.",
+      "All accepted ref bindings/formats checked; only named content samples had local text hashes recomputed in this pass. Parent performs live fixed-object verification."
+    ],
+    "resolved_corrections": [
+      {
+        "full_name": "yangsong0626/medchem-design-skills",
+        "issue": "reviewed_at missing",
+        "resolution": "Collector restored actual first review date 2026-12-09; re-read confirmed."
+      }
+    ],
+    "corrections": []
+  },
+  "quality-product.json": {
+    "reviewed_at": "2026-12-11",
+    "report_sha256": "536bf4c10c43c4e4da86ae5e737aafbbb9bd9323f418c9d77462af4c6f2983a7",
+    "scope": "Independent metadata admission quality check; four full-content samples not authored by reviewer. Cache byte verification is not a fresh network re-fetch or runtime validation.",
+    "input_count": 36,
+    "disposition_count": 36,
+    "unique_disposition_count": 36,
+    "missing_ids": [],
+    "extra_ids": [],
+    "accepted": 33,
+    "held": 3,
+    "pending": 0,
+    "reference_checks": [
+      {
+        "full_name": "tiwe0/runidbg",
+        "repository_id": 1464084020,
+        "references": 4,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "spiceai/spiceai",
+        "repository_id": 394089041,
+        "references": 4,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "damusix/atomic-claude",
+        "repository_id": 1240340068,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "andylizf/open-daytona",
+        "repository_id": 1476117940,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "sammcj/agentic-coding",
+        "repository_id": 973878439,
+        "references": 7,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "a2ui-project/a2ui",
+        "repository_id": 1063641074,
+        "references": 3,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "NVIDIA-NeMo/nemo-helix",
+        "repository_id": 1239104861,
+        "references": 7,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "griffinwork40/agent-afk",
+        "repository_id": 1260291990,
+        "references": 8,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "vercel-labs/fx",
+        "repository_id": 1330702515,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "OgnjenAdzic28/hush",
+        "repository_id": 1458708917,
+        "references": 4,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "postzen-dev/instagram-agent-skill",
+        "repository_id": 1407945080,
+        "references": 8,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "fission-systems/Fission",
+        "repository_id": 1310010227,
+        "references": 8,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "gal-a/qikly",
+        "repository_id": 1359327624,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "omnara-ai/omnara",
+        "repository_id": 1016411413,
+        "references": 3,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "perminder-klair/subwave",
+        "repository_id": 1235824690,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "escoffier-labs/brigadestack",
+        "repository_id": 1238165856,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK",
+        "repository_id": 1206373064,
+        "references": 4,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "zhixuli0406/DuDuClaw",
+        "repository_id": 1182130315,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "AntelopeJS/dms",
+        "repository_id": 1373673693,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "agentarea/agentarea",
+        "repository_id": 929720410,
+        "references": 4,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "vstorm-co/agenticos",
+        "repository_id": 1318197751,
+        "references": 7,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "billy-enrizky/openbrowser-ai",
+        "repository_id": 1119072163,
+        "references": 3,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "svetlovtech/capsa",
+        "repository_id": 1481309855,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "cheaper-inference/OmniRoute",
+        "repository_id": 1157102282,
+        "references": 7,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "rehan-remade/universal-modder",
+        "repository_id": 1397016507,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "ohdearquant/khive",
+        "repository_id": 1261655419,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "Prism-Shadow/penguin-harness",
+        "repository_id": 1305383508,
+        "references": 6,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "hitosea/happy-next",
+        "repository_id": 1192204138,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "myco-ai/myco",
+        "repository_id": 1446349724,
+        "references": 3,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "akillness/jeo-skills",
+        "repository_id": 1127752417,
+        "references": 7,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "atelier-fashion/adlc-toolkit",
+        "repository_id": 1185342659,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "caglarsu/ai-coders-library",
+        "repository_id": 1471745501,
+        "references": 5,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      },
+      {
+        "full_name": "DeusData/codebase-memory-mcp",
+        "repository_id": 1166102148,
+        "references": 4,
+        "missing_cached_text": [],
+        "hash_mismatches": []
+      }
+    ],
+    "issues": [],
+    "samples": [
+      {
+        "full_name": "tiwe0/runidbg",
+        "result": "pass for bounded metadata admission",
+        "review_scope": "Complete README, canonical skills/runidbg/SKILL.md, migration pointer, MIT and fixed-tree entry classification.",
+        "notes": "One canonical public skill; no installed/runtime validation. Missing original review date was corrected by author to2026-12-10."
+      },
+      {
+        "full_name": "damusix/atomic-claude",
+        "result": "pass for bounded metadata admission",
+        "review_scope": "Complete README, atomic-bus SKILL, MIT, skills reference and credits; all23 skill paths classified.",
+        "notes": "11 public context entries,2 internal,10 fixture. Credits limit third-party license claims; no outbound messaging performed."
+      },
+      {
+        "full_name": "andylizf/open-daytona",
+        "result": "pass for bounded metadata admission",
+        "review_scope": "Complete README, connect-sdk SKILL, Apache, NOTICE and skills README.",
+        "notes": "2 skills; sandbox mutations and trusted HTTP limitations explicit;21/22 SDK count discrepancy recorded by author."
+      },
+      {
+        "full_name": "NVIDIA-NeMo/nemo-helix",
+        "result": "pass for bounded metadata admission",
+        "review_scope": "Complete README, nemo-status canonical representative, Apache, NOTICE, privacy disclosure, pyproject and Data Designer extra body.",
+        "notes": "15 core entries bounded by package; other plugins/vendor/internal inventory not counted. .venv assumption limitation already present. No inference executed."
+      }
+    ],
+    "self_authored_excluded_from_samples": [
+      "cheaper-inference/OmniRoute",
+      "svetlovtech/capsa",
+      "caglarsu/ai-coders-library",
+      "DeusData/codebase-memory-mcp"
+    ],
+    "status": "passed",
+    "date_correction": "Author added runidbg reviewed_at=2026-12-10, original substantive review date; cross-review on2026-12-11.",
+    "stage": "complete",
+    "objections": [],
+    "corrections": []
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-11",
+    "reviewer": "product_20261208",
+    "independence": "Reviewer did not author these11 breadth admissions; independently read all11 final metadata and four complete source samples. No reuse of prior quality verdicts.",
+    "source_report": "breadth-results.json",
+    "source_report_sha256": "7fc8752b411c190a101baadbab7d26e9dd69a9e7d75e3b9e05bd8ec051ecdd8d",
+    "metadata_count": 11,
+    "unique_repository_ids": 11,
+    "live_metadata": [
+      {
+        "name": "gengweilai/vintage-collage-animation",
+        "id": 1487798946,
+        "full_name": "gengweilai/vintage-collage-animation",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "yama662607/molecular-blender",
+        "id": 1487798755,
+        "full_name": "yama662607/molecular-blender",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "craftlab-ai/mapcraft",
+        "id": 1487697256,
+        "full_name": "craftlab-ai/mapcraft",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "Sedhu2429/pdf-accessibility-checker",
+        "id": 1486114981,
+        "full_name": "Sedhu2429/pdf-accessibility-checker",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "Sweekrit-B/resume-tailor",
+        "id": 1481509006,
+        "full_name": "Sweekrit-B/resume-tailor",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "ludanzhang54/hotel-xiaohongshu-content-pack",
+        "id": 1480139894,
+        "full_name": "ludanzhang54/hotel-xiaohongshu-content-pack",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "michalflowers245-alt/chinese-writing-style-coach",
+        "id": 1220859098,
+        "full_name": "michalflowers245-alt/chinese-writing-style-coach",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "TawanaH/Note-Creator",
+        "id": 1208874495,
+        "full_name": "TawanaH/Note-Creator",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "evfernandes-dev/clinic-finder",
+        "id": 1487518101,
+        "full_name": "evfernandes-dev/clinic-finder",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "makeaiwork/frontkick-skill",
+        "id": 1487741501,
+        "full_name": "makeaiwork/frontkick-skill",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      },
+      {
+        "name": "thiagorondon/open-run-coach",
+        "id": 1487802478,
+        "full_name": "thiagorondon/open-run-coach",
+        "fork": false,
+        "archived": false,
+        "private": false,
+        "id_matches": true
+      }
+    ],
+    "fixed_reference_checks": [
+      {
+        "repository": "gengweilai/vintage-collage-animation",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "gengweilai/vintage-collage-animation",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "gengweilai/vintage-collage-animation",
+        "path": "SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "gengweilai/vintage-collage-animation",
+        "path": "THIRD_PARTY_NOTICES.md",
+        "ok": true
+      },
+      {
+        "repository": "yama662607/molecular-blender",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "yama662607/molecular-blender",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "yama662607/molecular-blender",
+        "path": "skills/molecular-blender/SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "craftlab-ai/mapcraft",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "craftlab-ai/mapcraft",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "craftlab-ai/mapcraft",
+        "path": "SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "Sedhu2429/pdf-accessibility-checker",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "Sedhu2429/pdf-accessibility-checker",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "Sedhu2429/pdf-accessibility-checker",
+        "path": "skills/pdf-accessibility-checker/SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "Sweekrit-B/resume-tailor",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "Sweekrit-B/resume-tailor",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "Sweekrit-B/resume-tailor",
+        "path": "skills/cover-letter/SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "ludanzhang54/hotel-xiaohongshu-content-pack",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "ludanzhang54/hotel-xiaohongshu-content-pack",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "ludanzhang54/hotel-xiaohongshu-content-pack",
+        "path": "SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "michalflowers245-alt/chinese-writing-style-coach",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "michalflowers245-alt/chinese-writing-style-coach",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "michalflowers245-alt/chinese-writing-style-coach",
+        "path": "SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "michalflowers245-alt/chinese-writing-style-coach",
+        "path": "LICENSE-SCOPE.md",
+        "ok": true
+      },
+      {
+        "repository": "TawanaH/Note-Creator",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "TawanaH/Note-Creator",
+        "path": "LICENSE.txt",
+        "ok": true
+      },
+      {
+        "repository": "TawanaH/Note-Creator",
+        "path": "skill/SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "evfernandes-dev/clinic-finder",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "evfernandes-dev/clinic-finder",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "evfernandes-dev/clinic-finder",
+        "path": "SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "makeaiwork/frontkick-skill",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "makeaiwork/frontkick-skill",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "makeaiwork/frontkick-skill",
+        "path": "SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "thiagorondon/open-run-coach",
+        "path": "README.md",
+        "ok": true
+      },
+      {
+        "repository": "thiagorondon/open-run-coach",
+        "path": "LICENSE",
+        "ok": true
+      },
+      {
+        "repository": "thiagorondon/open-run-coach",
+        "path": "skills/open-run-coach/SKILL.md",
+        "ok": true
+      },
+      {
+        "repository": "thiagorondon/open-run-coach",
+        "path": "THIRD_PARTY.md",
+        "ok": true
+      }
+    ],
+    "samples": [
+      {
+        "repository": "yama662607/molecular-blender",
+        "result": "pass_metadata_scope",
+        "read": "Complete Japanese README, complete canonical SKILL.md and complete root MIT.",
+        "boundary": "One dedicated molecular skill with uv/Blender processing and client-specific distribution. README says extracted from same-author agent-tools with retained history. Live GitHub confirms public/nonfork ID1487798755; parent reports old/new names absent from frozen baseline. Treat as new dedicated distribution identity, not new authored skill invention. PDB/AlphaFold coordinates and models remain separately licensed; scale/motion biological validity not tested."
+      },
+      {
+        "repository": "Sedhu2429/pdf-accessibility-checker",
+        "result": "pass_metadata_scope",
+        "read": "Complete README, canonical SKILL.md and root MIT.",
+        "boundary": "Canonical plus dist copy count once. Clear runtime auto-install dependencies and privacy limitations: screenshots unredacted unless strict mode. Full guide explicitly requires manual review and forbids declaring PDF/UA compliance from clean automation. No legal, standard certification or actual PDF execution performed."
+      },
+      {
+        "repository": "thiagorondon/open-run-coach",
+        "result": "pass_metadata_scope",
+        "read": "Complete README, complete SKILL.md, root MIT and THIRD_PARTY.md.",
+        "boundary": "One skill, not six coaches or16YAML workouts. Deterministic CLI separate from skill; plaintext athlete data, single-writer and nontransactional multi-file limitations documented. Garmin SDK separately licensed, OAuth/device validation pending. Fictional profiles and exercise heuristics are not medical advice or independently validated training."
+      },
+      {
+        "repository": "evfernandes-dev/clinic-finder",
+        "result": "pass_metadata_scope",
+        "read": "Complete README, complete19K SKILL.md and rootMIT.",
+        "boundary": "Public business-directory research only, expressly excludes patient/health/private-person data and contacting clinics. WhatsApp means source evidence, never account verification. Source-detail URLs, no-block-bypass, new outputs and formula-neutralization described; actual spreadsheet/security behavior not executed."
+      }
+    ],
+    "verdict": "pass_for_metadata_admission_with_recorded_scope",
+    "findings": [
+      {
+        "severity": "scope_note",
+        "repository": "yama662607/molecular-blender",
+        "issue": "Retain prior agent-tools lineage in published receipt; count dedicated repository distribution only after parent baseline check, not original skill innovation."
+      },
+      {
+        "severity": "scope_note",
+        "repository": "michalflowers245-alt/chinese-writing-style-coach",
+        "issue": "Canonical rename and repositoryID preserved; MIT metadata does not grant excluded personal/client/thirdparty samples reuse."
+      }
+    ],
+    "limitations": [
+      "Hash checks prove retained fixed bytes, not human reading of unsampled seven source bodies. All11 metadata reviewed; only named4 source samples independently full-read.",
+      "No candidate installation/execution, paid service, credential use, external message, runtime/client compatibility, medical or accessibility certification.",
+      "No publication, main/zh consistency or CI claim; parent owns final baseline, publication and exact-head validation."
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "integration_application": []
+}
