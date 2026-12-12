@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-12",
+  "backend": "GitHub official API via gh; parallel read-only discovery streams",
+  "search_windows": {
+    "science": {
+      "queries": [
+        {
+          "query": "skill chemistry in:name,description fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_date": "2026-12-12",
+          "observed_at": "2026-12-12T00:58:15.484545+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 316,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "skill bioinformatics in:name,description fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_date": "2026-12-12",
+          "observed_at": "2026-12-12T00:58:28.549417+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 531,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "skill geospatial in:name,description fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_date": "2026-12-12",
+          "observed_at": "2026-12-12T00:58:41.164029+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 234,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "skill robotics in:name,description fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_date": "2026-12-12",
+          "observed_at": "2026-12-12T00:58:54.357949+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 2047,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "skill CAD in:name,description fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_date": "2026-12-12",
+          "observed_at": "2026-12-12T00:59:07.758410+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 1080,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "skill scientific in:name,description fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_date": "2026-12-12",
+          "observed_at": "2026-12-12T00:59:19.653667+00:00",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 1931,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        }
+      ],
+      "retrieved_new_unique_candidates": 527,
+      "baseline_duplicate_hits": 69
+    },
+    "product": {
+      "queries": [
+        {
+          "query": "\"skills\" \"SDK\" in:name,description fork:false archived:false size:<1000",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:58:47.611914+00:00",
+          "observed_date": "2026-12-12",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 1622,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"agent-skills\" \"API\" in:name,description fork:false archived:false size:<1000",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:00.463752+00:00",
+          "observed_date": "2026-12-12",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 2651,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"SKILL.md\" \"CLI\" in:readme fork:false archived:false size:<300",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:13.260223+00:00",
+          "observed_date": "2026-12-12",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 131133,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skills\" \"official\" in:name,description fork:false archived:false size:<1000",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:25.965914+00:00",
+          "observed_date": "2026-12-12",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 4464,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" \"registry\" in:name,description fork:false archived:false size:<1000",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:38.658515+00:00",
+          "observed_date": "2026-12-12",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 1606,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skills\" \"plugin\" in:name,description fork:false archived:false size:<500",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:51.621236+00:00",
+          "observed_date": "2026-12-12",
+          "page": 1,
+          "per_page": 100,
+          "sort": "updated",
+          "total": 15849,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        }
+      ],
+      "retrieved_new_unique_candidates": 544,
+      "baseline_duplicate_hits": 24
+    },
+    "breadth": {
+      "queries": [
+        {
+          "query": "\"skill\" education in:name,description size:<1000 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:02.334222+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 12538,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" accessibility in:name,description size:<1000 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:14.456771+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 2543,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" history in:name,description size:<1000 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:26.546458+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 4887,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" writing in:name,description size:<1000 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:38.790427+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 8976,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" teacher in:name,description size:<1000 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T00:59:50.380484+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 988,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" agriculture in:name,description size:<1000 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T01:00:03.404510+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 178,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" design in:name,description size:<500 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T01:00:18.157226+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 50026,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        },
+        {
+          "query": "\"skill\" translation in:name,description size:<1000 fork:false archived:false",
+          "backend": "GitHub official repository search API",
+          "observed_at": "2026-12-12T01:00:30.383369+00:00",
+          "observed_date": "2026-12-12",
+          "sort": "updated",
+          "page": 1,
+          "per_page": 100,
+          "total": 1630,
+          "retrieved": 100,
+          "incomplete_results": false,
+          "truncated": true
+        }
+      ],
+      "retrieved_new_unique_candidates": 762,
+      "baseline_duplicate_hits": 25
+    }
+  },
+  "policy": "No success-count early stop or numeric acceptance cap. Selected review sets and unreviewed query results are separate."
+}
