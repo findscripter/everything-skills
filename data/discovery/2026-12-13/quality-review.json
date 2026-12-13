@@ -1,0 +1,2203 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-13",
+    "scope": "Independent check of initial science and civic admissions against fixed README distribution passages, representative headers, license claims, supporting paths and limits. All streams were checked for stable identity, public path counts, repeated README or representative Git blobs, notice paths and cached byte hashes. The catalog counts published entries. Parsing a header does not establish client support.",
+    "checked": [
+      {
+        "full_name": "sheziqiangsb26-design/ClimPlate",
+        "repository_id": 1483619756,
+        "commit": "1e0a44e3031629fbb32c524282692a000766fa04",
+        "review_stream": "science",
+        "representative_path": "skills/clim-plate/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "longyanwang4-cell/forest-compartment-gis",
+        "repository_id": 1361045082,
+        "commit": "2f7a8423edf7d8abdbbd1d2d0184cd954fbf074e",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "libishm1/computational-design-skill",
+        "repository_id": 1192642200,
+        "commit": "fab8754d6a3c64a57fe120784b722905a581fd1d",
+        "review_stream": "science",
+        "representative_path": "skills/conversation-handoff/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "commit": "01c4a5d95ef6cdaf27d323472a534e1f85f39d4a",
+        "review_stream": "science",
+        "representative_path": "maplibre-from-stac/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "Brad-zqh/shap-figures",
+        "repository_id": 1273477691,
+        "commit": "6f93c1107ce63f5cbd705033ef48ec66f28e8632",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "aaronspring/sports-events-climate-skill",
+        "repository_id": 1292795410,
+        "commit": "fd6ce801f45b8b6a5c7d497d753e32dbda13dcea",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "held"
+      },
+      {
+        "full_name": "xnchu/ads-paper-search",
+        "repository_id": 1304151567,
+        "commit": "dcef75de3fe8277d20057b1af87783f2c4e48dc4",
+        "review_stream": "science",
+        "representative_path": "skills/ads-paper-search/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "nuasense/skills",
+        "repository_id": 1452389493,
+        "commit": "c61634b73efa2d6a20972f92720f3adc32a38744",
+        "review_stream": "science",
+        "representative_path": "skills/nuasense/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "Yohann1024/zhunong-copywriter-skills",
+        "repository_id": 1281057304,
+        "commit": "e6605a7e11cdbeff416f6d762c5e3abff170fc04",
+        "review_stream": "science",
+        "representative_path": "skills/yixin-zhunong-copywriter/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "Eric-meiyan/chapter-quiz-html",
+        "repository_id": 1468360063,
+        "commit": "5e55215de1f1aad2ad7c226184461ae42ece8492",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "david-amakye/teachcode",
+        "repository_id": 1465729085,
+        "commit": "f3e91436872969961c1820cd0df97427258d84f7",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "Hyggetxc/general-skills",
+        "repository_id": 1336581229,
+        "commit": "f4d362dbebd9089b201799cacf2eff93712ffc3e",
+        "review_stream": "science",
+        "representative_path": "skill-design/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "95moon/ai-technical-writing-studio",
+        "repository_id": 1471789501,
+        "commit": "70334394ab0d16a5c2bb55907f577bdedd169344",
+        "review_stream": "science",
+        "representative_path": "skills/reverse-tech-doc-writing/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "rd3n-ai/claude-code-mechanical-concept",
+        "repository_id": 1326344092,
+        "commit": "41d251ae9b6ac0fc289db15f89791bf0553e851f",
+        "review_stream": "science",
+        "representative_path": "skills/mechanical-concept-brief/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "sirleech/cadquery-skill",
+        "repository_id": 1486730514,
+        "commit": "dd9d0cfd7b8dc7154a1148ccb0fca61a3a6ba80f",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "kalkanozgur/fusion-kickstarter",
+        "repository_id": 1470158684,
+        "commit": "3594e0c55572e37afcfecdc4cc44d0b5a6010742",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "vbachev/bg-cadastre",
+        "repository_id": 1491209946,
+        "commit": "111975d2f0e8c504b77692114c36d2635a90c43f",
+        "review_stream": "science",
+        "representative_path": "skills/bg-cadastre/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "moustafamagdi/cad-details-to-revit-skill",
+        "repository_id": 1461358758,
+        "commit": "44bf84a97e14c9838c8d6c6ea4816ba8a98babb8",
+        "review_stream": "science",
+        "representative_path": "cad-details-to-revit/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "71ng3an/ArtiosCAD-skill",
+        "repository_id": 1449885324,
+        "commit": "bfc4accda9427b5a6294f9c4c6808e4fe6454e8d",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "FlashCat-Jordan/shanmao1-otto-camera-skill",
+        "repository_id": 1458536368,
+        "commit": "53dd236875217222c6839c91d4b9b1416558898d",
+        "review_stream": "science",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "egethropic/product-document",
+        "repository_id": 1450944219,
+        "commit": "f247b1bc79260268dc96ce0d83ad6859e3eb4c8b",
+        "review_stream": "science",
+        "representative_path": "skills/product-document/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "CareerVillage/coach-plugin-claude",
+        "repository_id": 1356367149,
+        "commit": "f984c4cd502d4369dc33006130a95b9ac0cc369b",
+        "review_stream": "civic",
+        "representative_path": "skills/career-coaching/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "pgallagher-nsi/partner-briefing",
+        "repository_id": 1488993059,
+        "commit": "67721b718435e111122879c37585cf27991807cf",
+        "review_stream": "civic",
+        "representative_path": "partner-briefing/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "chakkritte/orst-coined-word-mcp",
+        "repository_id": 1287875599,
+        "commit": "ce5d0d36c8ac59172b4726ecfcc879386034aaa1",
+        "review_stream": "civic",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "japan-opendata-lab/japan-opendata-plugin",
+        "repository_id": 1492455583,
+        "commit": "10adeb97afd4439893b7b380f74a233816d41b2c",
+        "review_stream": "civic",
+        "representative_path": "skills/japan-opendata-cross-search/SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "cdrum/singapore-haze-skill",
+        "repository_id": 1412605765,
+        "commit": "ff9b068146f148426b1fc15f7ebea1e56c566480",
+        "review_stream": "civic",
+        "representative_path": "SKILL.md",
+        "disposition": "accepted"
+      },
+      {
+        "full_name": "Beresol-BV/eu-data-manager",
+        "repository_id": 1488384630,
+        "commit": "953a69835a306d1e19c1d1ad7917b94573a8bf07",
+        "review_stream": "civic",
+        "representative_path": "skills/eu-data-portal/SKILL.md",
+        "disposition": "accepted"
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "aaronspring/sports-events-climate-skill",
+        "reason": "The only instruction file has an unquoted colon followed by a space in its description. The pinned YAML parser rejects the frontmatter. Defer until the public entry parses without edits.",
+        "blocking": true
+      }
+    ],
+    "corrections": [
+      {
+        "full_name": "libishm1/computational-design-skill",
+        "reason": "Public folder counts and client acceptance are separate. A secondary file has a long description.",
+        "field_updates": {
+          "limitations": [
+            "The computational-design entry has a 1,374-character description. Clients enforcing a 1,024-character limit may reject that entry. The count describes published paths only.",
+            "No transcripts were accessed and no engineering tool was tested. Validate upstream attribution before redistribution.",
+            "Static metadata review only. No candidate was installed or run."
+          ]
+        }
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "reason": "Keep the original named categories and clarify that only the sampled workflow was examined end to end as text.",
+        "field_updates": {
+          "section": "collections",
+          "count_basis": "The README and catalog list 21 GIS skills, each with a distinct top-level entry and parseable header. Supporting references and validation tools add no skills. Only the STAC imagery workflow received a full body review."
+        }
+      },
+      {
+        "full_name": "95moon/ai-technical-writing-studio",
+        "reason": "Clarify which materials the author released.",
+        "field_updates": {
+          "license_scope": "The root MIT license covers the published instructions, methods and blank templates. It does not include private project materials or third-party sources."
+        }
+      },
+      {
+        "full_name": "chakkritte/orst-coined-word-mcp",
+        "reason": "Preserve the measured client compatibility caveat alongside the documented clone path discrepancy.",
+        "field_updates": {
+          "limitations": [
+            "At this commit the parsed skill description is 1,038 characters. Hosts enforcing a 1,024-character description limit may reject the entry.",
+            "The README clone example omits the final e in the owner name and that alternate API lookup returned 404. The connector relies on undocumented web interfaces. No access permission, parser, completeness or translation quality was verified.",
+            "Static metadata review only. No candidate was installed or executed."
+          ]
+        }
+      }
+    ],
+    "entry_audit": [
+      {
+        "full_name": "sheziqiangsb26-design/ClimPlate",
+        "repository_id": 1483619756,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "longyanwang4-cell/forest-compartment-gis",
+        "repository_id": 1361045082,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "libishm1/computational-design-skill",
+        "repository_id": 1192642200,
+        "public_paths": 4,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "public_paths": 21,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Brad-zqh/shap-figures",
+        "repository_id": 1273477691,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "aaronspring/sports-events-climate-skill",
+        "repository_id": 1292795410,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": false
+      },
+      {
+        "full_name": "xnchu/ads-paper-search",
+        "repository_id": 1304151567,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "nuasense/skills",
+        "repository_id": 1452389493,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Yohann1024/zhunong-copywriter-skills",
+        "repository_id": 1281057304,
+        "public_paths": 2,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Eric-meiyan/chapter-quiz-html",
+        "repository_id": 1468360063,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "david-amakye/teachcode",
+        "repository_id": 1465729085,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Hyggetxc/general-skills",
+        "repository_id": 1336581229,
+        "public_paths": 4,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "95moon/ai-technical-writing-studio",
+        "repository_id": 1471789501,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "rd3n-ai/claude-code-mechanical-concept",
+        "repository_id": 1326344092,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "sirleech/cadquery-skill",
+        "repository_id": 1486730514,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "kalkanozgur/fusion-kickstarter",
+        "repository_id": 1470158684,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "vbachev/bg-cadastre",
+        "repository_id": 1491209946,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "moustafamagdi/cad-details-to-revit-skill",
+        "repository_id": 1461358758,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "71ng3an/ArtiosCAD-skill",
+        "repository_id": 1449885324,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "FlashCat-Jordan/shanmao1-otto-camera-skill",
+        "repository_id": 1458536368,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "egethropic/product-document",
+        "repository_id": 1450944219,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "thomas-tahk/apply",
+        "repository_id": 1453160072,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "aimerfeng/omniboard-museum-exhibition",
+        "repository_id": 1339685057,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "happycloudwtf/accessibility-blueprint",
+        "repository_id": 1481005285,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "justcallmelightt/browser-language-web-skill",
+        "repository_id": 1449649811,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "GregoryBiondo/skill-claude-falc",
+        "repository_id": 1448208418,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "vishant-art/knowledge-base-discipline",
+        "repository_id": 1479715927,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "felipepetersmann22-star/reuse-before-research-skill",
+        "repository_id": 1457402787,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "pgallagher-nsi/cv-tailorer",
+        "repository_id": 1489259789,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "arm-pz/localize-document",
+        "repository_id": 1456644027,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "knsiuss/natural-food-photographer-skill",
+        "repository_id": 1472987375,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "guanfujushi/guanfu-shici-xingge",
+        "repository_id": 1471484104,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "kmorrow7210-stack/bible-lookup",
+        "repository_id": 1434332289,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "superdandi/energy-awareness-skill",
+        "repository_id": 1265569652,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "AdrienBalcioglu/weekly-review",
+        "repository_id": 1456722818,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "xirhxq/carbon-image",
+        "repository_id": 1195641069,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "BLACKNIGHT-cloud12/ai-website-aesthetics",
+        "repository_id": 1465876997,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "yasircs4/anti-vibecoded-ui",
+        "repository_id": 1354489882,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "guangyuniu8023-arch/travel-memory-card-duo",
+        "repository_id": 1492502237,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "dennislysenko/claude-tldr",
+        "repository_id": 1492022442,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "nikr89/knowledge-card-vetting",
+        "repository_id": 1489563805,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "wstaszczyk/pdf-to-kindle",
+        "repository_id": 1488186705,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "chakallstr/adhd-mod",
+        "repository_id": 1483876571,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "codegress-com/agent-plugins",
+        "repository_id": 1493740924,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "talp101/talperetz-blog-agent-kit",
+        "repository_id": 1492529325,
+        "public_paths": 3,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "IndravaPosting/indrava-skills",
+        "repository_id": 1488794918,
+        "public_paths": 5,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "solidmerit/mcp",
+        "repository_id": 1487536837,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "public_paths": 8,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "ARAVINDHRAJA123/bq-mcp",
+        "repository_id": 1479118511,
+        "public_paths": 1,
+        "excluded_paths": [
+          ".agents/skills/bq-mcp/SKILL.md",
+          ".claude/skills/bq-mcp/SKILL.md"
+        ],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Agorantis/agorantis-plugin",
+        "repository_id": 1456291358,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "VG-Infotec/agent-skills",
+        "repository_id": 1491097203,
+        "public_paths": 3,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "TranNhatPhi/ptechstack-rust-pack",
+        "repository_id": 1490913747,
+        "public_paths": 2,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Parallel-AI-Labs/sendplenty-plugin",
+        "repository_id": 1494224591,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Parallel-AI-Labs/siteplenty-plugin",
+        "repository_id": 1494224598,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "postscheduling/skills",
+        "repository_id": 1494337412,
+        "public_paths": 3,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "onelabresearch/skills",
+        "repository_id": 1494454526,
+        "public_paths": 1,
+        "excluded_paths": [
+          "internal/cardinal-brand/SKILL.md"
+        ],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Upscrape/upscrape-agent-skills",
+        "repository_id": 1494417722,
+        "public_paths": 4,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "anypush/anypush-mcp",
+        "repository_id": 1489118821,
+        "public_paths": 2,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "NaryaAI/aniwaffle-skills",
+        "repository_id": 1490974207,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "trysearchly/skills",
+        "repository_id": 1491902400,
+        "public_paths": 5,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Olace-app/skills",
+        "repository_id": 1375181886,
+        "public_paths": 2,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "nolmu/skills",
+        "repository_id": 1494174708,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "dtschannen/hook2push-skills",
+        "repository_id": 1492713701,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "ericknas85/shopify-ai-ops-skills",
+        "repository_id": 1494321085,
+        "public_paths": 6,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "MFD8/wall-clock",
+        "repository_id": 1494018852,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Nunechhichi/skills",
+        "repository_id": 1487936994,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "HuliLulu46/stepback-skill",
+        "repository_id": 1479107824,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "adityamparikh/changelog-generator-skill",
+        "repository_id": 1167653359,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "edouard38000/eval-loop",
+        "repository_id": 1490279679,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "henningwitzel/useful-skills",
+        "repository_id": 1488471490,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "unfallenwill/task-authoring",
+        "repository_id": 1478326436,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "vmeyer/core-skills",
+        "repository_id": 1476819109,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "apurin/wraiting",
+        "repository_id": 1403524282,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "robhowley/quiet-mode",
+        "repository_id": 1492748608,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "moxclaw/safe-retry",
+        "repository_id": 1491045943,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "jfblg/personal-quarterly-planner-skill",
+        "repository_id": 1490770453,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "CareerVillage/coach-plugin-claude",
+        "repository_id": 1356367149,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "pgallagher-nsi/partner-briefing",
+        "repository_id": 1488993059,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "chakkritte/orst-coined-word-mcp",
+        "repository_id": 1287875599,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "japan-opendata-lab/japan-opendata-plugin",
+        "repository_id": 1492455583,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "cdrum/singapore-haze-skill",
+        "repository_id": 1412605765,
+        "public_paths": 1,
+        "excluded_paths": [
+          "plugins/singapore-haze/skills/singapore-haze/SKILL.md",
+          "skills/singapore-haze/SKILL.md"
+        ],
+        "representative_yaml": true
+      },
+      {
+        "full_name": "Beresol-BV/eu-data-manager",
+        "repository_id": 1488384630,
+        "public_paths": 1,
+        "excluded_paths": [],
+        "representative_yaml": true
+      }
+    ],
+    "supplementary_skill_headers": [
+      {
+        "full_name": "anypush/anypush-mcp",
+        "repository_id": 1489118821,
+        "reference": {
+          "path": "skills/anypush-ask/SKILL.md",
+          "blob_sha": "a96655a268765ff0b90aa0cd718f47168624a71f",
+          "sha256": "eb149b2965303b789db6daa018587db843fa2902637ed7ca4afe1ddb25359c78",
+          "url": "https://github.com/anypush/anypush-mcp/blob/8e9d3d73a7ffaa05a1831de533c2edc1e4dcd752/skills/anypush-ask/SKILL.md",
+          "bytes": 2038
+        },
+        "has_body": true,
+        "name": "anypush-ask",
+        "length": 253,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "arcgis-rest-service-validator/SKILL.md",
+          "blob_sha": "c225aee67dba70420e646e1d2e89c0b681902edc",
+          "sha256": "b5e02a6a7b9003c1ef4b0e50b62a1395f0fd113485638713cebe8c2d29437d68",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/arcgis-rest-service-validator/SKILL.md",
+          "bytes": 18649
+        },
+        "has_body": true,
+        "name": "arcgis-rest-service-validator",
+        "length": 172,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "arcgis-rest-to-product-app/SKILL.md",
+          "blob_sha": "1d2a11cbd260afe7217465188b024b3ec3102b99",
+          "sha256": "eef895c0f6ab7029258c5aad1363e50d4ebe308232ca06fabb44dc10e6799165",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/arcgis-rest-to-product-app/SKILL.md",
+          "bytes": 12123
+        },
+        "has_body": true,
+        "name": "arcgis-rest-to-product-app",
+        "length": 166,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "client-ready-gis-offers/SKILL.md",
+          "blob_sha": "8ebdc617f78f3b49a810669f533b8b5915ec509c",
+          "sha256": "6b86aeb218e9fb800c48baef1ff8a6ed52924dd452f634ebcaf5e62d0421fb05",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/client-ready-gis-offers/SKILL.md",
+          "bytes": 14063
+        },
+        "has_body": true,
+        "name": "client-ready-gis-offers",
+        "length": 141,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "dataset-fetcher/SKILL.md",
+          "blob_sha": "381ff6c6b0fa4c7626c39276f9057850a044c4e0",
+          "sha256": "f44db62a4bfb1c46d3fe828b66e86b7f0355ac809b0827322c7ad6a8db4b8df8",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/dataset-fetcher/SKILL.md",
+          "bytes": 1798
+        },
+        "has_body": true,
+        "name": "dataset-fetcher",
+        "length": 134,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "esri-claude-code-app-builder/SKILL.md",
+          "blob_sha": "7d2d65147ab66c9a610fe692b9513ef5e3bd8d03",
+          "sha256": "c25a20ccd926290c10a454634990d8cb39078a1fae6e5b7c68cec23c70e89b4a",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/esri-claude-code-app-builder/SKILL.md",
+          "bytes": 31979
+        },
+        "has_body": true,
+        "name": "esri-claude-code-app-builder",
+        "length": 181,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "esri-experience-builder/SKILL.md",
+          "blob_sha": "a7318c4b582a2d57fccadd9e88c5aa830e46e3b8",
+          "sha256": "bf456b3585a7d6c0a26557b7ee79e0b67a3708a8749762f219449562744082f4",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/esri-experience-builder/SKILL.md",
+          "bytes": 2237
+        },
+        "has_body": true,
+        "name": "esri-experience-builder",
+        "length": 149,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "eval-app-diversity/SKILL.md",
+          "blob_sha": "43a3c72867dc45113d2adadd3dbd84dd40ef43ef",
+          "sha256": "49d4a04123fde7e0e00c418da1ad55dbcad84d63238bb6ec304571807e8c2245",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/eval-app-diversity/SKILL.md",
+          "bytes": 2494
+        },
+        "has_body": true,
+        "name": "eval-app-diversity",
+        "length": 152,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "experience-builder-widget-builder/SKILL.md",
+          "blob_sha": "6f0f6f6a51c112487dbff4cce4e8689322e6082c",
+          "sha256": "294490b263eae0b82b063fbab5e5558d15d2a1a27d49a686fefa86d3e2859644",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/experience-builder-widget-builder/SKILL.md",
+          "bytes": 5619
+        },
+        "has_body": true,
+        "name": "experience-builder-widget-builder",
+        "length": 194,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "feature-style-cookbook/SKILL.md",
+          "blob_sha": "93fb6712ddfd08797a03bea5d5cc59fc3b3e062a",
+          "sha256": "b02f72ff035fa5e1420dbc369ba55054d9bf3e3d881dde05fba3a54eba560ab1",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/feature-style-cookbook/SKILL.md",
+          "bytes": 1981
+        },
+        "has_body": true,
+        "name": "feature-style-cookbook",
+        "length": 157,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "geospatial-data-qa-pipeline/SKILL.md",
+          "blob_sha": "a71ffe8c6c127a492af95ba77ce1ddf8c1ea611e",
+          "sha256": "44891d76e88945abc107693f91ba526de9ae303db508a1011bacc09fc407d590",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/geospatial-data-qa-pipeline/SKILL.md",
+          "bytes": 11611
+        },
+        "has_body": true,
+        "name": "geospatial-data-qa-pipeline",
+        "length": 177,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "gis-app-scaffold/SKILL.md",
+          "blob_sha": "749d8cf4f4b8ea5fc96f7999f1ceb02078ba777b",
+          "sha256": "c1fbd62a898988c2b583f1bd920a7b8e6c31c4c58f117c71c1a3a502330191b0",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/gis-app-scaffold/SKILL.md",
+          "bytes": 1877
+        },
+        "has_body": true,
+        "name": "gis-app-scaffold",
+        "length": 173,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "gis-dashboard-dogfood/SKILL.md",
+          "blob_sha": "a35ef61138e10f631e05b4df71fe99a7276f1e1a",
+          "sha256": "b884971f1dfac33cd18b6f6d84070e0ca5f85602d02d35d5255a51a4024e34f9",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/gis-dashboard-dogfood/SKILL.md",
+          "bytes": 4417
+        },
+        "has_body": true,
+        "name": "gis-dashboard-dogfood",
+        "length": 122,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "gis-digital-products/SKILL.md",
+          "blob_sha": "9b45b36b4f16748422e0176c186339d02b94582a",
+          "sha256": "0ff2384806d94b81503879ecad36aa948f9f2aac2c95b8d77e9bac84185a7ef5",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/gis-digital-products/SKILL.md",
+          "bytes": 14455
+        },
+        "has_body": true,
+        "name": "gis-digital-products",
+        "length": 174,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "nextjs-gis-web-app-stack/SKILL.md",
+          "blob_sha": "feb135db72cdc49feb0dcf077e8eaddb7c1bd2f0",
+          "sha256": "b7161055e56d7f725d22949b7e9f41db39d6aef5d5dd0f6431e810bfafa34ea2",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/nextjs-gis-web-app-stack/SKILL.md",
+          "bytes": 11933
+        },
+        "has_body": true,
+        "name": "nextjs-gis-web-app-stack",
+        "length": 191,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "open-source-gis-stack-builder/SKILL.md",
+          "blob_sha": "81c0abc240a81b1a11239e9037ba95b08713c158",
+          "sha256": "b1d434becd063f4653844aa5dd72cd54adfae765d4be2c5131e3f3357fb83600",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/open-source-gis-stack-builder/SKILL.md",
+          "bytes": 17537
+        },
+        "has_body": true,
+        "name": "open-source-gis-stack-builder",
+        "length": 199,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "pgtileserv-publish/SKILL.md",
+          "blob_sha": "8357972058118a6edfdb0364aa3b9631a048fc4f",
+          "sha256": "b0557c1f31ea606abbe539ad4886d99214bad7de40e4ae32b5a6160ab3acd57e",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/pgtileserv-publish/SKILL.md",
+          "bytes": 1008
+        },
+        "has_body": true,
+        "name": "pgtileserv-publish",
+        "length": 117,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "premium-gis-product-app-builder/SKILL.md",
+          "blob_sha": "8393ca8995df67133101ac561dcb19aa0dddff7d",
+          "sha256": "6d011f70a3a907085b249461979774747121982d606fbd55cf77b80db6350662",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/premium-gis-product-app-builder/SKILL.md",
+          "bytes": 34066
+        },
+        "has_body": true,
+        "name": "premium-gis-product-app-builder",
+        "length": 270,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "spatial-ai-operations-console/SKILL.md",
+          "blob_sha": "ce1c5a060b5f27082899439a67dcb9613faa8a5e",
+          "sha256": "7c9d320b1093a868052e634b08eed996e89506b0c41eef12d6ced72bd2b3affa",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/spatial-ai-operations-console/SKILL.md",
+          "bytes": 6772
+        },
+        "has_body": true,
+        "name": "spatial-ai-operations-console",
+        "length": 203,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "static-vector-tile-product-app/SKILL.md",
+          "blob_sha": "2c2293577aa30434e9fd2522ab8ba46fff8e1aaa",
+          "sha256": "aecba3e265865b93e566c2d286dffb6c225d0e7478e8451aab2da8380a0cf694",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/static-vector-tile-product-app/SKILL.md",
+          "bytes": 5167
+        },
+        "has_body": true,
+        "name": "static-vector-tile-product-app",
+        "length": 158,
+        "ok": true
+      },
+      {
+        "full_name": "daraobeirnecode/hermes-gis-skills",
+        "repository_id": 1304136545,
+        "reference": {
+          "path": "style-bundle-picker/SKILL.md",
+          "blob_sha": "179001a55f291faa2f4b3b26f3a33d619b8ce76f",
+          "sha256": "8c488db939b2481a7b17ad8bdeb4e57a25e502ad4e1ba9c5244b88339645d58b",
+          "url": "https://github.com/daraobeirnecode/hermes-gis-skills/blob/01c4a5d95ef6cdaf27d323472a534e1f85f39d4a/style-bundle-picker/SKILL.md",
+          "bytes": 994
+        },
+        "has_body": true,
+        "name": "style-bundle-picker",
+        "length": 135,
+        "ok": true
+      },
+      {
+        "full_name": "ericknas85/shopify-ai-ops-skills",
+        "repository_id": 1494321085,
+        "reference": {
+          "path": "skills/shopify-catalog-pipeline/SKILL.md",
+          "blob_sha": "c168ac03ee2366c38337915b711e850ac5c5aabc",
+          "sha256": "e26c70ecdb14d801fd9132ca8cc70e9ffcfd84436ade150fe7ea36747b57581c",
+          "url": "https://github.com/ericknas85/shopify-ai-ops-skills/blob/4ee5fc78e4aec5343afda417d92f9c0976422284/skills/shopify-catalog-pipeline/SKILL.md",
+          "bytes": 2753
+        },
+        "has_body": true,
+        "name": "shopify-catalog-pipeline",
+        "length": 345,
+        "ok": true
+      },
+      {
+        "full_name": "ericknas85/shopify-ai-ops-skills",
+        "repository_id": 1494321085,
+        "reference": {
+          "path": "skills/shopify-metafields-architect/SKILL.md",
+          "blob_sha": "bbc14570e16ef9868f1645a86943afba9d728dfd",
+          "sha256": "de67e71f387070727f6161f71ef40e5826b3781e061b4fc895406e20a39b4e0a",
+          "url": "https://github.com/ericknas85/shopify-ai-ops-skills/blob/4ee5fc78e4aec5343afda417d92f9c0976422284/skills/shopify-metafields-architect/SKILL.md",
+          "bytes": 2571
+        },
+        "has_body": true,
+        "name": "shopify-metafields-architect",
+        "length": 284,
+        "ok": true
+      },
+      {
+        "full_name": "ericknas85/shopify-ai-ops-skills",
+        "repository_id": 1494321085,
+        "reference": {
+          "path": "skills/shopify-seo-geo-optimizer/SKILL.md",
+          "blob_sha": "a7abf832074bdb0455ceee1bc3d8e3d67e354987",
+          "sha256": "4c9d3680ebf370b75c8c0bec2aa05ca1109decab55a0286f1950627cbbaebb42",
+          "url": "https://github.com/ericknas85/shopify-ai-ops-skills/blob/4ee5fc78e4aec5343afda417d92f9c0976422284/skills/shopify-seo-geo-optimizer/SKILL.md",
+          "bytes": 2372
+        },
+        "has_body": true,
+        "name": "shopify-seo-geo-optimizer",
+        "length": 361,
+        "ok": true
+      },
+      {
+        "full_name": "ericknas85/shopify-ai-ops-skills",
+        "repository_id": 1494321085,
+        "reference": {
+          "path": "skills/shopify-unit-economics/SKILL.md",
+          "blob_sha": "7ff9082f5606c488a9d2177445fab3bc61e69d9f",
+          "sha256": "0039726f4ff804e9bdd12ce25be0d5726e468a406f16f5560eb402d179ae8be7",
+          "url": "https://github.com/ericknas85/shopify-ai-ops-skills/blob/4ee5fc78e4aec5343afda417d92f9c0976422284/skills/shopify-unit-economics/SKILL.md",
+          "bytes": 2252
+        },
+        "has_body": true,
+        "name": "shopify-unit-economics",
+        "length": 304,
+        "ok": true
+      },
+      {
+        "full_name": "ericknas85/shopify-ai-ops-skills",
+        "repository_id": 1494321085,
+        "reference": {
+          "path": "skills/shopify-whatsapp-recovery/SKILL.md",
+          "blob_sha": "90a7f226fcc2bbf4e2e0bb4230bc32bf3d6fa151",
+          "sha256": "69bff4b14b8ab81d3b51fb309c94f6244f7d9f4dbad1c467778c606504a28bfb",
+          "url": "https://github.com/ericknas85/shopify-ai-ops-skills/blob/4ee5fc78e4aec5343afda417d92f9c0976422284/skills/shopify-whatsapp-recovery/SKILL.md",
+          "bytes": 2161
+        },
+        "has_body": true,
+        "name": "shopify-whatsapp-recovery",
+        "length": 305,
+        "ok": true
+      },
+      {
+        "full_name": "Hyggetxc/general-skills",
+        "repository_id": 1336581229,
+        "reference": {
+          "path": "human-language/SKILL.md",
+          "blob_sha": "f535ad08b7dfb8a010a16ab6787f5c96fee25c9e",
+          "sha256": "8db1dadbdfec0841b91020cd6678e95c22bdd62abcca10765c19ae7d7f4d6cc9",
+          "url": "https://github.com/Hyggetxc/general-skills/blob/f4d362dbebd9089b201799cacf2eff93712ffc3e/human-language/SKILL.md",
+          "bytes": 4614
+        },
+        "has_body": true,
+        "name": "human-language",
+        "length": 106,
+        "ok": true
+      },
+      {
+        "full_name": "Hyggetxc/general-skills",
+        "repository_id": 1336581229,
+        "reference": {
+          "path": "source-research/SKILL.md",
+          "blob_sha": "9da6f32ec837881116758b9bfbf318931063dc55",
+          "sha256": "2d41251608c34c23e696ed701b19987e94dc7fcb03a000b7c8fd20f09c5a8cc8",
+          "url": "https://github.com/Hyggetxc/general-skills/blob/f4d362dbebd9089b201799cacf2eff93712ffc3e/source-research/SKILL.md",
+          "bytes": 2664
+        },
+        "has_body": true,
+        "name": "source-research",
+        "length": 114,
+        "ok": true
+      },
+      {
+        "full_name": "Hyggetxc/general-skills",
+        "repository_id": 1336581229,
+        "reference": {
+          "path": "teach/SKILL.md",
+          "blob_sha": "529b6aa2eba30ba619c2f06a7a27e1083b38e10d",
+          "sha256": "55efdc7f487a76626b2c663fdc45457625135aacf2613c659675c05f4aae3c3b",
+          "url": "https://github.com/Hyggetxc/general-skills/blob/f4d362dbebd9089b201799cacf2eff93712ffc3e/teach/SKILL.md",
+          "bytes": 9423
+        },
+        "has_body": true,
+        "name": "teach",
+        "length": 61,
+        "ok": true
+      },
+      {
+        "full_name": "IndravaPosting/indrava-skills",
+        "repository_id": 1488794918,
+        "reference": {
+          "path": "plugins/indrava/skills/indrava-cli/SKILL.md",
+          "blob_sha": "6ddb011b02b62903fceeaa04ffe10709b7a5fbd8",
+          "sha256": "d3294968e603ad5b5c9dc649184093f3c15662fa2b3e789d2ae7b7bbbe6194c1",
+          "url": "https://github.com/IndravaPosting/indrava-skills/blob/dbadcf0bfd5403f61e68c48f10b6063e9d8c53bf/plugins/indrava/skills/indrava-cli/SKILL.md",
+          "bytes": 2934
+        },
+        "has_body": true,
+        "name": "indrava-cli",
+        "length": 221,
+        "ok": true
+      },
+      {
+        "full_name": "IndravaPosting/indrava-skills",
+        "repository_id": 1488794918,
+        "reference": {
+          "path": "plugins/indrava/skills/indrava-post-writer/SKILL.md",
+          "blob_sha": "da823f15f6dc90682569cf6530165d44739e6ddb",
+          "sha256": "d697d1941333025c2c14a7747a5df5df27f09c1cdf09eff0f5cb5be9f23a224f",
+          "url": "https://github.com/IndravaPosting/indrava-skills/blob/dbadcf0bfd5403f61e68c48f10b6063e9d8c53bf/plugins/indrava/skills/indrava-post-writer/SKILL.md",
+          "bytes": 1631
+        },
+        "has_body": true,
+        "name": "indrava-post-writer",
+        "length": 176,
+        "ok": true
+      },
+      {
+        "full_name": "IndravaPosting/indrava-skills",
+        "repository_id": 1488794918,
+        "reference": {
+          "path": "plugins/indrava/skills/indrava-repurpose/SKILL.md",
+          "blob_sha": "912a029dbac935b66dedd329e1cd8bcaebab24bf",
+          "sha256": "23c9aa88495e0bbcc0280804fc1ae629e21f21ae159b4368bd743a2564b3f0bb",
+          "url": "https://github.com/IndravaPosting/indrava-skills/blob/dbadcf0bfd5403f61e68c48f10b6063e9d8c53bf/plugins/indrava/skills/indrava-repurpose/SKILL.md",
+          "bytes": 1385
+        },
+        "has_body": true,
+        "name": "indrava-repurpose",
+        "length": 190,
+        "ok": true
+      },
+      {
+        "full_name": "IndravaPosting/indrava-skills",
+        "repository_id": 1488794918,
+        "reference": {
+          "path": "plugins/indrava/skills/indrava-scheduler/SKILL.md",
+          "blob_sha": "b8e21d79f719a062d98f41f6162713a5b16471da",
+          "sha256": "535de569db5bec5bd6d78279e9bf40cd2d33ab8a7c0448c9010b9de3fcda9ed6",
+          "url": "https://github.com/IndravaPosting/indrava-skills/blob/dbadcf0bfd5403f61e68c48f10b6063e9d8c53bf/plugins/indrava/skills/indrava-scheduler/SKILL.md",
+          "bytes": 1496
+        },
+        "has_body": true,
+        "name": "indrava-scheduler",
+        "length": 142,
+        "ok": true
+      },
+      {
+        "full_name": "libishm1/computational-design-skill",
+        "repository_id": 1192642200,
+        "reference": {
+          "path": "skills/ai-debugging/SKILL.md",
+          "blob_sha": "10b85dedaa677e3fd694acb95bdf6253100b4108",
+          "sha256": "08939e41062262bb4c00af6708b5def7e80e68ca3fa12eaf0b7730d3c2ced24a",
+          "url": "https://github.com/libishm1/computational-design-skill/blob/fab8754d6a3c64a57fe120784b722905a581fd1d/skills/ai-debugging/SKILL.md",
+          "bytes": 4420
+        },
+        "has_body": true,
+        "name": "ai-debugging",
+        "length": 588,
+        "ok": true
+      },
+      {
+        "full_name": "libishm1/computational-design-skill",
+        "repository_id": 1192642200,
+        "reference": {
+          "path": "skills/computational-design/SKILL.md",
+          "blob_sha": "4db5079486f17bc728b20b0535bb68ee82b56d1d",
+          "sha256": "474a00bd61e77ef434a288d29dd4d8c367dcaa21900cc669c1e32e045a4803bb",
+          "url": "https://github.com/libishm1/computational-design-skill/blob/fab8754d6a3c64a57fe120784b722905a581fd1d/skills/computational-design/SKILL.md",
+          "bytes": 33979
+        },
+        "has_body": true,
+        "name": "computational-design",
+        "length": 1374,
+        "ok": true
+      },
+      {
+        "full_name": "libishm1/computational-design-skill",
+        "repository_id": 1192642200,
+        "reference": {
+          "path": "skills/research-synthesis/SKILL.md",
+          "blob_sha": "9646843861593b6864d2fd023033248a294b5e1c",
+          "sha256": "718ba1bbe9fb38838bb72883376e0588cbab1a7a6773f695ee5d1d0805a0ce3a",
+          "url": "https://github.com/libishm1/computational-design-skill/blob/fab8754d6a3c64a57fe120784b722905a581fd1d/skills/research-synthesis/SKILL.md",
+          "bytes": 8895
+        },
+        "has_body": true,
+        "name": "research-synthesis",
+        "length": 747,
+        "ok": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "reference": {
+          "path": "skills/meta-model-api-quickstart/SKILL.md",
+          "blob_sha": "5f6c80a4d19eab7204dd71ab0dc3d71330296d94",
+          "sha256": "12a2ed9bc0c31259aad0c3ff1e599489f40b1ea02edf1465c3fd28fef907eb67",
+          "url": "https://github.com/NullAITech/meta-dev-skills/blob/2a2494665d896928ddbe9257ef34bc8ffb930064/skills/meta-model-api-quickstart/SKILL.md",
+          "bytes": 3876
+        },
+        "has_body": true,
+        "name": "meta-model-api-quickstart",
+        "length": 47,
+        "ok": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "reference": {
+          "path": "skills/meta-open-weight-models/SKILL.md",
+          "blob_sha": "4d78598ab9d10281432429ee5a68a5a88d905a8b",
+          "sha256": "40e7b14ee6087fa141311ab3514b3e4eeb4e6a059f312d0481571d038744dc1f",
+          "url": "https://github.com/NullAITech/meta-dev-skills/blob/2a2494665d896928ddbe9257ef34bc8ffb930064/skills/meta-open-weight-models/SKILL.md",
+          "bytes": 3393
+        },
+        "has_body": true,
+        "name": "meta-open-weight-models",
+        "length": 50,
+        "ok": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "reference": {
+          "path": "skills/muse-image-and-wonder/SKILL.md",
+          "blob_sha": "061525029f0f4d49cfc0b5108fda3bb27afc3621",
+          "sha256": "1c367b5e33c68ed6e606f1cb711a3adaa470a3be53e1211f77079dd9d7ddbd81",
+          "url": "https://github.com/NullAITech/meta-dev-skills/blob/2a2494665d896928ddbe9257ef34bc8ffb930064/skills/muse-image-and-wonder/SKILL.md",
+          "bytes": 2856
+        },
+        "has_body": true,
+        "name": "muse-image-and-wonder",
+        "length": 53,
+        "ok": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "reference": {
+          "path": "skills/muse-spark-multimodal-agents/SKILL.md",
+          "blob_sha": "42dbf3e1a6dc9d8eda7dd50742357678fd32a5bb",
+          "sha256": "0f033e01d5d54f035fed393dd543396b0df9d2faf5c5e39c4b0f4a75df32c4e6",
+          "url": "https://github.com/NullAITech/meta-dev-skills/blob/2a2494665d896928ddbe9257ef34bc8ffb930064/skills/muse-spark-multimodal-agents/SKILL.md",
+          "bytes": 3702
+        },
+        "has_body": true,
+        "name": "muse-spark-multimodal-agents",
+        "length": 50,
+        "ok": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "reference": {
+          "path": "skills/muse-voice-transcribe/SKILL.md",
+          "blob_sha": "d4bd9816f1ce50fa93ab2e7b840ea5f192439d50",
+          "sha256": "ca3d7013b05b416de237d39af1e6661fef330d81be6e65caee522e34bcdcecb5",
+          "url": "https://github.com/NullAITech/meta-dev-skills/blob/2a2494665d896928ddbe9257ef34bc8ffb930064/skills/muse-voice-transcribe/SKILL.md",
+          "bytes": 2978
+        },
+        "has_body": true,
+        "name": "muse-voice-transcribe",
+        "length": 56,
+        "ok": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "reference": {
+          "path": "skills/rayban-meta-wearables-dat/SKILL.md",
+          "blob_sha": "2ef1c2d1973771ce3648709136dfbdb95044530b",
+          "sha256": "e553138d9c6db3a37803f741c3dfd1c1a9d69a0a5391516eafee371c7bec251d",
+          "url": "https://github.com/NullAITech/meta-dev-skills/blob/2a2494665d896928ddbe9257ef34bc8ffb930064/skills/rayban-meta-wearables-dat/SKILL.md",
+          "bytes": 3726
+        },
+        "has_body": true,
+        "name": "rayban-meta-wearables-dat",
+        "length": 48,
+        "ok": true
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "reference": {
+          "path": "skills/sam3-segmentation/SKILL.md",
+          "blob_sha": "effa71a16fbb4ccf3839e084ea5cfde2107cd23d",
+          "sha256": "298dbc3657a07a08ba02566e308258339678d06fc014ac4d84da54cb44dbf41b",
+          "url": "https://github.com/NullAITech/meta-dev-skills/blob/2a2494665d896928ddbe9257ef34bc8ffb930064/skills/sam3-segmentation/SKILL.md",
+          "bytes": 3253
+        },
+        "has_body": true,
+        "name": "sam3-segmentation",
+        "length": 47,
+        "ok": true
+      },
+      {
+        "full_name": "Olace-app/skills",
+        "repository_id": 1375181886,
+        "reference": {
+          "path": "skills/olace-setup/SKILL.md",
+          "blob_sha": "e70736f8cc90c8baccfece05bf4380bfbd2297d0",
+          "sha256": "cc1fce496b321942861fb7b0479c2ba1ee6dbfd2d1b47a093c189093d923cb3d",
+          "url": "https://github.com/Olace-app/skills/blob/1b8655f25faf91572c00a3650d2bb080cf0a9b52/skills/olace-setup/SKILL.md",
+          "bytes": 8045
+        },
+        "has_body": true,
+        "name": "olace-setup",
+        "length": 475,
+        "ok": true
+      },
+      {
+        "full_name": "postscheduling/skills",
+        "repository_id": 1494337412,
+        "reference": {
+          "path": "skills/postscheduling-manage-posts/SKILL.md",
+          "blob_sha": "cb7eb5af1d444ea6b4ee724e2fbd53e96a4277e7",
+          "sha256": "54629bb0345e137909c850d5f4addd980113c1079dd955a8153b0219095390bf",
+          "url": "https://github.com/postscheduling/skills/blob/1f96103bf63ec312207f3ffec650dc29f6d43073/skills/postscheduling-manage-posts/SKILL.md",
+          "bytes": 2478
+        },
+        "has_body": true,
+        "name": "postscheduling-manage-posts",
+        "length": 107,
+        "ok": true
+      },
+      {
+        "full_name": "postscheduling/skills",
+        "repository_id": 1494337412,
+        "reference": {
+          "path": "skills/postscheduling-post/SKILL.md",
+          "blob_sha": "22e726238cb516bbc02cc4459bc8f2510ac6e62f",
+          "sha256": "1c625b4dfc9d7605afef5f2aa70348b4a48c7a8ea79da46e9ff10667af3498f0",
+          "url": "https://github.com/postscheduling/skills/blob/1f96103bf63ec312207f3ffec650dc29f6d43073/skills/postscheduling-post/SKILL.md",
+          "bytes": 3681
+        },
+        "has_body": true,
+        "name": "postscheduling-post",
+        "length": 117,
+        "ok": true
+      },
+      {
+        "full_name": "talp101/talperetz-blog-agent-kit",
+        "repository_id": 1492529325,
+        "reference": {
+          "path": "skills/connect-blog-mcp/SKILL.md",
+          "blob_sha": "16079453bb8840d74388a6719eb245db692ce40b",
+          "sha256": "b6a531407b35ee6859500b6b96bb01d413a55208a3e1722abe64cae1e9c55504",
+          "url": "https://github.com/talp101/talperetz-blog-agent-kit/blob/8f8b7548a02fc09a86129cbee51283651a63bdf9/skills/connect-blog-mcp/SKILL.md",
+          "bytes": 1258
+        },
+        "has_body": true,
+        "name": "connect-blog-mcp",
+        "length": 112,
+        "ok": true
+      },
+      {
+        "full_name": "talp101/talperetz-blog-agent-kit",
+        "repository_id": 1492529325,
+        "reference": {
+          "path": "skills/search-blog/SKILL.md",
+          "blob_sha": "c428840bc53a897937cfabb6a9583a5f5139d3f2",
+          "sha256": "456a95f442f7491cea38c743d95400bcb3806455c61f7be7518e8dd43ed4bef9",
+          "url": "https://github.com/talp101/talperetz-blog-agent-kit/blob/8f8b7548a02fc09a86129cbee51283651a63bdf9/skills/search-blog/SKILL.md",
+          "bytes": 1081
+        },
+        "has_body": true,
+        "name": "search-blog",
+        "length": 90,
+        "ok": true
+      },
+      {
+        "full_name": "TranNhatPhi/ptechstack-rust-pack",
+        "repository_id": 1490913747,
+        "reference": {
+          "path": "skills/rust-idiomatic-impl/SKILL.md",
+          "blob_sha": "56d7e992a56554468bb8f0aac7c3f970b31fec3c",
+          "sha256": "d17a972659c6375a4cac13eca9c4e394a9f6e9369c35658bbac44983180b940e",
+          "url": "https://github.com/TranNhatPhi/ptechstack-rust-pack/blob/6221b5f4edf4d72ac8b990b208ade3f16e727f27/skills/rust-idiomatic-impl/SKILL.md",
+          "bytes": 1253
+        },
+        "has_body": true,
+        "name": "rust-idiomatic-impl",
+        "length": 152,
+        "ok": true
+      },
+      {
+        "full_name": "trysearchly/skills",
+        "repository_id": 1491902400,
+        "reference": {
+          "path": "searchly-aeo-audit/SKILL.md",
+          "blob_sha": "8faef11befdcf6d54d4bf538a0d18fe97a5c0bc9",
+          "sha256": "a7c6fa81c000085f28f7f6056961ca4697ae3f5a3576b4b471e4c4e1f6b35454",
+          "url": "https://github.com/trysearchly/skills/blob/8114e515e32d4d017e0034a3ec58c88d97b2f61d/searchly-aeo-audit/SKILL.md",
+          "bytes": 3226
+        },
+        "has_body": true,
+        "name": "searchly-aeo-audit",
+        "length": 280,
+        "ok": true
+      },
+      {
+        "full_name": "trysearchly/skills",
+        "repository_id": 1491902400,
+        "reference": {
+          "path": "searchly-citation-gaps/SKILL.md",
+          "blob_sha": "8376b1895f0c2c0e7aae4d3c67f3e3ae1e16d128",
+          "sha256": "78941c13fcb04f41ef91ebc21d3dffb287dc97e3369f4b4494dfe9d6a5481b87",
+          "url": "https://github.com/trysearchly/skills/blob/8114e515e32d4d017e0034a3ec58c88d97b2f61d/searchly-citation-gaps/SKILL.md",
+          "bytes": 3050
+        },
+        "has_body": true,
+        "name": "searchly-citation-gaps",
+        "length": 277,
+        "ok": true
+      },
+      {
+        "full_name": "trysearchly/skills",
+        "repository_id": 1491902400,
+        "reference": {
+          "path": "searchly-keyword-aeo/SKILL.md",
+          "blob_sha": "271508f630536d0dc6e7e31b5f612752ce0bab7e",
+          "sha256": "a0d8fb8e186b0ea18771950fe72346012e1bc6fb563572c7009d0bb3de4f0eea",
+          "url": "https://github.com/trysearchly/skills/blob/8114e515e32d4d017e0034a3ec58c88d97b2f61d/searchly-keyword-aeo/SKILL.md",
+          "bytes": 2920
+        },
+        "has_body": true,
+        "name": "searchly-keyword-aeo",
+        "length": 324,
+        "ok": true
+      },
+      {
+        "full_name": "trysearchly/skills",
+        "repository_id": 1491902400,
+        "reference": {
+          "path": "searchly-shopping-ads/SKILL.md",
+          "blob_sha": "01a879e7faa03e3d303963893928eb90e1c794d1",
+          "sha256": "403b124c2d5d9df44189a1d7cd96aeab51540567ceeb4d82d9af1dbfa8744782",
+          "url": "https://github.com/trysearchly/skills/blob/8114e515e32d4d017e0034a3ec58c88d97b2f61d/searchly-shopping-ads/SKILL.md",
+          "bytes": 2841
+        },
+        "has_body": true,
+        "name": "searchly-shopping-ads",
+        "length": 254,
+        "ok": true
+      },
+      {
+        "full_name": "Upscrape/upscrape-agent-skills",
+        "repository_id": 1494417722,
+        "reference": {
+          "path": "skills/upscrape-ecommerce-intel/SKILL.md",
+          "blob_sha": "35cae76b25444bf3d14cd1adce3d3b7a2bc7fa9f",
+          "sha256": "b95ba24d0a9651443112c44c4deebe810ed1da185e36a6b1637f11f75f4ee243",
+          "url": "https://github.com/Upscrape/upscrape-agent-skills/blob/0feecd9c35eb35343e3dc44090c4fd6e4db0b8f5/skills/upscrape-ecommerce-intel/SKILL.md",
+          "bytes": 1504
+        },
+        "has_body": true,
+        "name": "upscrape-ecommerce-intel",
+        "length": 200,
+        "ok": true
+      },
+      {
+        "full_name": "Upscrape/upscrape-agent-skills",
+        "repository_id": 1494417722,
+        "reference": {
+          "path": "skills/upscrape-grocery-pricing/SKILL.md",
+          "blob_sha": "74ad346977c14e0a183581d2ba4fa5e243c59573",
+          "sha256": "6a0ac72a8d07195b7a801e4b9b6b12e819931a2aa87fae21fcc0b4c9c3a53635",
+          "url": "https://github.com/Upscrape/upscrape-agent-skills/blob/0feecd9c35eb35343e3dc44090c4fd6e4db0b8f5/skills/upscrape-grocery-pricing/SKILL.md",
+          "bytes": 1890
+        },
+        "has_body": true,
+        "name": "upscrape-grocery-pricing",
+        "length": 236,
+        "ok": true
+      },
+      {
+        "full_name": "Upscrape/upscrape-agent-skills",
+        "repository_id": 1494417722,
+        "reference": {
+          "path": "skills/upscrape-social-research/SKILL.md",
+          "blob_sha": "4ad1eab09f6e744b6105187dc2337a64081b0981",
+          "sha256": "fafc942cded144167972f3ca1815e27eadbf35712a519432bb4dcaf769ec737e",
+          "url": "https://github.com/Upscrape/upscrape-agent-skills/blob/0feecd9c35eb35343e3dc44090c4fd6e4db0b8f5/skills/upscrape-social-research/SKILL.md",
+          "bytes": 1784
+        },
+        "has_body": true,
+        "name": "upscrape-social-research",
+        "length": 194,
+        "ok": true
+      },
+      {
+        "full_name": "VG-Infotec/agent-skills",
+        "repository_id": 1491097203,
+        "reference": {
+          "path": "skills/vg-infotec-consultation/SKILL.md",
+          "blob_sha": "87ed947dbce1ad0203586d938a3c9171b5121a4b",
+          "sha256": "70c1259b8af7bbd7688626fc87429103d9094b38a0d3d1044fc9dcf12e8ecb79",
+          "url": "https://github.com/VG-Infotec/agent-skills/blob/e8111b7265db4f8c3fa461c2371fc47c2fdef974/skills/vg-infotec-consultation/SKILL.md",
+          "bytes": 669
+        },
+        "has_body": true,
+        "name": "vg-infotec-consultation",
+        "length": 118,
+        "ok": true
+      },
+      {
+        "full_name": "VG-Infotec/agent-skills",
+        "repository_id": 1491097203,
+        "reference": {
+          "path": "skills/vg-infotec-discover-services/SKILL.md",
+          "blob_sha": "89d6c4835e181ebec618b4a51dbadf0f4325d3d3",
+          "sha256": "34075e2d259eb6ece954ada9e8c71dfb6036a67cfe9b80b343f5d8bb3cfc24b5",
+          "url": "https://github.com/VG-Infotec/agent-skills/blob/e8111b7265db4f8c3fa461c2371fc47c2fdef974/skills/vg-infotec-discover-services/SKILL.md",
+          "bytes": 945
+        },
+        "has_body": true,
+        "name": "vg-infotec-discover-services",
+        "length": 133,
+        "ok": true
+      },
+      {
+        "full_name": "Yohann1024/zhunong-copywriter-skills",
+        "repository_id": 1281057304,
+        "reference": {
+          "path": "skills/zhunong-conversion-copywriter/SKILL.md",
+          "blob_sha": "b61d4164b9ae592ae639fbf124501c9a76a84249",
+          "sha256": "e3a6f87dd72960523afa5e27e5281c3c13a72f012024adfe5dce34ee40198efd",
+          "url": "https://github.com/Yohann1024/zhunong-copywriter-skills/blob/e6605a7e11cdbeff416f6d762c5e3abff170fc04/skills/zhunong-conversion-copywriter/SKILL.md",
+          "bytes": 6854
+        },
+        "has_body": true,
+        "name": "zhunong-conversion-copywriter",
+        "length": 189,
+        "ok": true
+      }
+    ],
+    "supplementary_scope": "Every additional public entry beyond each full representative was checked for a nonempty body and a YAML header with a name and description. Supplementary checks do not imply full body review or installation."
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-13",
+    "scope": "Cross-checked all 22 accepted breadth records against cached README distribution excerpts, representative entry metadata and selected sections, root license terms, tree paths and public counts. Verified cached Git blob and SHA-256 values for the three core sources per entry, and checked selected installer, attribution and manifest evidence. No candidate execution or independent end-user validation.",
+    "checked": [
+      {
+        "full_name": "thomas-tahk/apply",
+        "repository_id": 1453160072,
+        "commit": "71c2beff37ef2590edd4ce52b1c56400e2289582",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "aimerfeng/omniboard-museum-exhibition",
+        "repository_id": 1339685057,
+        "commit": "981c4d346765510bbe32a878f7d56b951f1e082c",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "happycloudwtf/accessibility-blueprint",
+        "repository_id": 1481005285,
+        "commit": "311270e74997cf954db6a325f45379c0f7cf4aa5",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "justcallmelightt/browser-language-web-skill",
+        "repository_id": 1449649811,
+        "commit": "f8499f185699b0da8874a165cf3a82006531352f",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "GregoryBiondo/skill-claude-falc",
+        "repository_id": 1448208418,
+        "commit": "15e8f926041f51b2a23da5fd148f067c01aa9d49",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "vishant-art/knowledge-base-discipline",
+        "repository_id": 1479715927,
+        "commit": "c0863c7fbb9ed1adae66c755eb8623cc675f1a85",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "felipepetersmann22-star/reuse-before-research-skill",
+        "repository_id": 1457402787,
+        "commit": "b09ddbebb4ba92a30e02bd02b51c7a25529cbb65",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "pgallagher-nsi/cv-tailorer",
+        "repository_id": 1489259789,
+        "commit": "8dee8fd65a05262ef1279e287e8b7d884a581475",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "arm-pz/localize-document",
+        "repository_id": 1456644027,
+        "commit": "458ea3e002ce58c771bfb1dc4bf882bf40c6d3b4",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "knsiuss/natural-food-photographer-skill",
+        "repository_id": 1472987375,
+        "commit": "631c78e06316737a1bd7e7d4776cdca4d3f59507",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "guanfujushi/guanfu-shici-xingge",
+        "repository_id": 1471484104,
+        "commit": "06571236a5fe591909254f8459bb803f4069e9b4",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "kmorrow7210-stack/bible-lookup",
+        "repository_id": 1434332289,
+        "commit": "e746a75323dcd09e6aa44e88bf5d2357b1317730",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "superdandi/energy-awareness-skill",
+        "repository_id": 1265569652,
+        "commit": "58d31e903d26da1700687e1ad46eeda4c2708c77",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "AdrienBalcioglu/weekly-review",
+        "repository_id": 1456722818,
+        "commit": "eaea15d61877c98733b09b98e9ea303dbac6d37a",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "xirhxq/carbon-image",
+        "repository_id": 1195641069,
+        "commit": "359cca2a56c437aaef3f15fe2ef93efe2e0156fa",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "BLACKNIGHT-cloud12/ai-website-aesthetics",
+        "repository_id": 1465876997,
+        "commit": "11d3464e343d4d07dcbbafef4842e81203423232",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "yasircs4/anti-vibecoded-ui",
+        "repository_id": 1354489882,
+        "commit": "4d96c34b88b465f09539e4b1b3f2fa9111f87af0",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "guangyuniu8023-arch/travel-memory-card-duo",
+        "repository_id": 1492502237,
+        "commit": "739a0243b203f98b2f090000b1f85c0fe3fa3592",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "dennislysenko/claude-tldr",
+        "repository_id": 1492022442,
+        "commit": "64f645f2f59aaf287f939a7346e9c194654ac6d4",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "nikr89/knowledge-card-vetting",
+        "repository_id": 1489563805,
+        "commit": "fcad35e6e3d1aeadf3e9a706dd3e6d2bc6b00644",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "wstaszczyk/pdf-to-kindle",
+        "repository_id": 1488186705,
+        "commit": "88e0f41c830de7d0cb1e59bbcf5a22dc9259195f",
+        "review_stream": "breadth"
+      },
+      {
+        "full_name": "chakallstr/adhd-mod",
+        "repository_id": 1483876571,
+        "commit": "1253c2ad6b3b85da6fb9583448afa76f9f919fcb",
+        "review_stream": "breadth"
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "vishant-art/knowledge-base-discipline",
+        "reason": "The workflow says to write findings immediately and replace project state at session end. Authorization is a user prerequisite, not an approval step implemented by the skill.",
+        "field_updates": {
+          "limitations": [
+            "The workflow directs immediate note writes and replaces project state at session end. Confirm write scope first and keep private client material out of shared repositories.",
+            "Static metadata review only. No candidate was installed or executed."
+          ]
+        }
+      }
+    ]
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-13",
+    "scope": "Independent review of the 13 accepted parent-stream records from fixed cached source material. Read each full README, representative SKILL.md, MIT text and supporting files. Compared tree paths, manifest roles, translation or routing exceptions, third-party credits and bilingual claims. Recomputed evidence Git blobs and SHA-256 and parsed the representative YAML. No execution or live client checks.",
+    "checked": [
+      {
+        "full_name": "MFD8/wall-clock",
+        "repository_id": 1494018852,
+        "commit": "c58f0c14c59cf29644f6bd6287411c762cda2c48",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "Nunechhichi/skills",
+        "repository_id": 1487936994,
+        "commit": "923b8b2eb2c4ff5c86c543819b0bafbf4f1998b6",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "arm-pz/localize-document",
+        "repository_id": 1456644027,
+        "commit": "458ea3e002ce58c771bfb1dc4bf882bf40c6d3b4",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "HuliLulu46/stepback-skill",
+        "repository_id": 1479107824,
+        "commit": "500308f6c518a3f7e56b2d4f80ec132c14780a40",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "adityamparikh/changelog-generator-skill",
+        "repository_id": 1167653359,
+        "commit": "20483e5ae490ace74917592aa01671cf4504e39c",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "edouard38000/eval-loop",
+        "repository_id": 1490279679,
+        "commit": "ddc841ddddf5401e5b09b2f4f5b45c13faf0fc45",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "henningwitzel/useful-skills",
+        "repository_id": 1488471490,
+        "commit": "df92f7b92f3eddf7e8471ea8568e10f0e0290895",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "unfallenwill/task-authoring",
+        "repository_id": 1478326436,
+        "commit": "4733362fe6a59dfaa065149d72b662110fd57025",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "vmeyer/core-skills",
+        "repository_id": 1476819109,
+        "commit": "624d156eb887e88f14d079ac3be98a0ee0512e30",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "apurin/wraiting",
+        "repository_id": 1403524282,
+        "commit": "c53ef001bb8e9b9f3b38bfa3502bef3040535802",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "robhowley/quiet-mode",
+        "repository_id": 1492748608,
+        "commit": "4be574c2161fe876d485dc8d7bfeca3cf080c040",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "moxclaw/safe-retry",
+        "repository_id": 1491045943,
+        "commit": "e386fb8ea5618e3c1aee961c289374cda2b7b647",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "jfblg/personal-quarterly-planner-skill",
+        "repository_id": 1490770453,
+        "commit": "556031e59a2f54af017b13008e02c3b4fe015aee",
+        "review_stream": "parent"
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "vmeyer/core-skills",
+        "reason": "The plugin manifest identifies the package without an explicit skills array. The actual routing entry is shown in the README and fixed tree.",
+        "field_updates": {
+          "distribution_evidence": "The README describes marketplace installation, direct plugin loading and the building-skills path. The plugin manifest identifies core-skills. The guide relies on separately installed skill-creator and writing-for-agents."
+        }
+      }
+    ]
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-13",
+    "scope": "Independent static cross-check of the product stream using its cached README files, representative sections, complete skill path lists, scoped licenses and supporting manifest evidence. Compared each product record to its cache and recomputed Git blob and SHA-256 values for cached references. Product attribution follows author and package evidence, without claims of external identity verification, service testing or a second full audit of all bodies. No installation or execution.",
+    "checked": [
+      {
+        "full_name": "codegress-com/agent-plugins",
+        "repository_id": 1493740924,
+        "commit": "66f3ccadb18e074e737e87dd5c7eae29e2a21826",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "talp101/talperetz-blog-agent-kit",
+        "repository_id": 1492529325,
+        "commit": "8f8b7548a02fc09a86129cbee51283651a63bdf9",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "IndravaPosting/indrava-skills",
+        "repository_id": 1488794918,
+        "commit": "dbadcf0bfd5403f61e68c48f10b6063e9d8c53bf",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "solidmerit/mcp",
+        "repository_id": 1487536837,
+        "commit": "c99484fcd91b2d99ba14ee8413587015026875c7",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "NullAITech/meta-dev-skills",
+        "repository_id": 1440247640,
+        "commit": "2a2494665d896928ddbe9257ef34bc8ffb930064",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "ARAVINDHRAJA123/bq-mcp",
+        "repository_id": 1479118511,
+        "commit": "e85ecf89c6ff606646c429b1e9eb23e553bfefe1",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "Agorantis/agorantis-plugin",
+        "repository_id": 1456291358,
+        "commit": "9303191f279135ccd9cc06f1bd462590ed938ee6",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "VG-Infotec/agent-skills",
+        "repository_id": 1491097203,
+        "commit": "e8111b7265db4f8c3fa461c2371fc47c2fdef974",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "TranNhatPhi/ptechstack-rust-pack",
+        "repository_id": 1490913747,
+        "commit": "6221b5f4edf4d72ac8b990b208ade3f16e727f27",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "Parallel-AI-Labs/sendplenty-plugin",
+        "repository_id": 1494224591,
+        "commit": "dc5f92601336dc692f17d56fdc3909f98a9d5ead",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "Parallel-AI-Labs/siteplenty-plugin",
+        "repository_id": 1494224598,
+        "commit": "21b2d7c19a232db196ff1a941fffa11d2f6786b5",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "postscheduling/skills",
+        "repository_id": 1494337412,
+        "commit": "1f96103bf63ec312207f3ffec650dc29f6d43073",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "onelabresearch/skills",
+        "repository_id": 1494454526,
+        "commit": "f5f422e203d899a6e946a9f4c0d54c68f97e0635",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "Upscrape/upscrape-agent-skills",
+        "repository_id": 1494417722,
+        "commit": "0feecd9c35eb35343e3dc44090c4fd6e4db0b8f5",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "anypush/anypush-mcp",
+        "repository_id": 1489118821,
+        "commit": "8e9d3d73a7ffaa05a1831de533c2edc1e4dcd752",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "NaryaAI/aniwaffle-skills",
+        "repository_id": 1490974207,
+        "commit": "9b817353fc2a47c76934ebbb5ff0e2d5ffd5f7e8",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "trysearchly/skills",
+        "repository_id": 1491902400,
+        "commit": "8114e515e32d4d017e0034a3ec58c88d97b2f61d",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "Olace-app/skills",
+        "repository_id": 1375181886,
+        "commit": "1b8655f25faf91572c00a3650d2bb080cf0a9b52",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "nolmu/skills",
+        "repository_id": 1494174708,
+        "commit": "dfc781345b2db6916962a961358a46ed47307314",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "dtschannen/hook2push-skills",
+        "repository_id": 1492713701,
+        "commit": "a0bcb0bab7e1dcfd3ab3636889b9424b265385e2",
+        "review_stream": "product"
+      },
+      {
+        "full_name": "ericknas85/shopify-ai-ops-skills",
+        "repository_id": 1494321085,
+        "commit": "4ee5fc78e4aec5343afda417d92f9c0976422284",
+        "review_stream": "product"
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "codegress-com/agent-plugins",
+        "reason": "The orientation guide identifies directories responsible for behavior. It does not promise to find project or team owners. Align the English description with the Chinese one.",
+        "field_updates": {
+          "summary_en": "Codegress read-only repository walkthrough for locating entry points, relevant directories and documented setup and verification commands."
+        }
+      }
+    ]
+  },
+  "integration_application": [
+    {
+      "full_name": "libishm1/computational-design-skill",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The computational-design entry has a 1,374-character description. Clients enforcing a 1,024-character limit may reject that entry. The count describes published paths only.",
+          "No transcripts were accessed and no engineering tool was tested. Validate upstream attribution before redistribution.",
+          "Static metadata review only. No candidate was installed or run."
+        ]
+      }
+    },
+    {
+      "full_name": "daraobeirnecode/hermes-gis-skills",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "section": "collections",
+        "count_basis": "The README and catalog list 21 GIS skills, each with a distinct top-level entry and parseable header. Supporting references and validation tools add no skills. Only the STAC imagery workflow received a full body review."
+      }
+    },
+    {
+      "full_name": "95moon/ai-technical-writing-studio",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "license_scope": "The root MIT license covers the published instructions, methods and blank templates. It does not include private project materials or third-party sources."
+      }
+    },
+    {
+      "full_name": "chakkritte/orst-coined-word-mcp",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "At this commit the parsed skill description is 1,038 characters. Hosts enforcing a 1,024-character description limit may reject the entry.",
+          "The README clone example omits the final e in the owner name and that alternate API lookup returned 404. The connector relies on undocumented web interfaces. No access permission, parser, completeness or translation quality was verified.",
+          "Static metadata review only. No candidate was installed or executed."
+        ]
+      }
+    },
+    {
+      "full_name": "vishant-art/knowledge-base-discipline",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The workflow directs immediate note writes and replaces project state at session end. Confirm write scope first and keep private client material out of shared repositories.",
+          "Static metadata review only. No candidate was installed or executed."
+        ]
+      }
+    },
+    {
+      "full_name": "vmeyer/core-skills",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "distribution_evidence": "The README describes marketplace installation, direct plugin loading and the building-skills path. The plugin manifest identifies core-skills. The guide relies on separately installed skill-creator and writing-for-agents."
+      }
+    },
+    {
+      "full_name": "codegress-com/agent-plugins",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "summary_en": "Codegress read-only repository walkthrough for locating entry points, relevant directories and documented setup and verification commands."
+      }
+    }
+  ]
+}
