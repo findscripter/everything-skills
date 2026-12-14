@@ -1,0 +1,2193 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-14",
+    "scope": "Read all primary-stream README files, representative instructions or tool implementations, notices, root licenses and listed supporting material. Reviewed civic distribution, representative header and licensing evidence. Across streams, reconciled the selected and reserve sets and checked stable identities, previous names, known duplicate blobs, cached source hashes, public entry counts, supplementary headers, license paths and representative metadata. An instruction header is not a runtime test.",
+    "checked": [
+      {
+        "full_name": "combor/agent-skills",
+        "repository_id": 1356924434,
+        "commit": "ce9c35f3b57acdb4c367177fa0f9ee7d3b6e642b",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "AaronFriel/skill-deslop",
+        "repository_id": 1268081053,
+        "commit": "7c9d949dd1ee8e254c26682ae3c160108a979f85",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "zhanghuangbin/office-md-bridge",
+        "repository_id": 1254786002,
+        "commit": "d0f6033f3cce53f16811cf02bc2087aef492644c",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "LMohammedZeeshan/patch-receipt",
+        "repository_id": 1494761661,
+        "commit": "39540d9f4ff76b7b5026442c55ece8f717e42b5a",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "RK905/fan-out-agents",
+        "repository_id": 1477970753,
+        "commit": "c5af5511e8c536cc4f4c4aeda0eec06641eeb611",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "iamapinan/skill-router",
+        "repository_id": 1452956493,
+        "commit": "249753f7154efe48c65cf7b59631b1eb04f5ced2",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "Fogerqwak/skillpack",
+        "repository_id": 1482483433,
+        "commit": "e110e574a74541958c71dcd94c7f4f1e58b185ad",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "tejosyamwork/ai-skill-inspector",
+        "repository_id": 1485705469,
+        "commit": "21c3f3d86886f76550ff2de92611fc3df038d5ed",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "sidsri14/agent-skill-lint",
+        "repository_id": 1483518870,
+        "commit": "472455f69da310595766c22636983d85ac440133",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "Zer0Echo/ai-research-agent-kit",
+        "repository_id": 1480965395,
+        "commit": "95dbe83b4c3dbd7cd9564ac4e584a1e86d8ada1d",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "sgarciaiii/ghost-token-audit",
+        "repository_id": 1478334322,
+        "commit": "0c4569ebd4eb7759f662b38350c223cb766b5ebc",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "danieljohnmorris/pr-review-skill",
+        "repository_id": 1417173387,
+        "commit": "eb9f2e75825449ecda25b8998c6c747a79baf935",
+        "review_stream": "parent"
+      },
+      {
+        "full_name": "Thomaszhou22/agent-carbon-tracker",
+        "repository_id": 1316253516,
+        "commit": "b2a6b077b9a13c6511bed5581e6352097ff81e5c",
+        "review_stream": "civic"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-land-use-carbon-accounting",
+        "repository_id": 1317229582,
+        "commit": "88cdb23bbf1640793f1f09fc317db207eb215b06",
+        "review_stream": "civic"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-rooftop-solar-inventory",
+        "repository_id": 1317234876,
+        "commit": "696e6a0cb3ea2115c8c9f946a9222dfa680cf13e",
+        "review_stream": "civic"
+      },
+      {
+        "full_name": "thephilcoulson/electricity-optimizer",
+        "repository_id": 1286784287,
+        "commit": "40f8ae253a7142c96a2daf28375d56fa53b390f4",
+        "review_stream": "civic"
+      },
+      {
+        "full_name": "nlok5923/water-script",
+        "repository_id": 1270127969,
+        "commit": "d13b139584912aba4f78c4ef3bef7c1a2fcedbe4",
+        "review_stream": "civic"
+      },
+      {
+        "full_name": "sanketsinghai/mp-government-portals-community-skill-pack",
+        "repository_id": 1209310882,
+        "commit": "58371e0ee5d3f55bb70a128e00c0f24f4e0bc2e0",
+        "review_stream": "civic"
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "commit": "013e6bca566d65d0ecc6f67ab1cc0f73f3781898",
+        "review_stream": "civic"
+      },
+      {
+        "full_name": "Aphro-Gigi/charity-donor-outreach",
+        "repository_id": 1321167532,
+        "commit": "cf74d3d10df91c1d29850805c7623a6571f8e577",
+        "review_stream": "civic"
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "zhanghuangbin/office-md-bridge",
+        "reason": "The executable lookup shown for Windows needs a shell-specific qualification.",
+        "field_updates": {
+          "limitations": [
+            "Format support, command syntax and layout fidelity were not tested. The README mentions a fallback that the instructions do not permit. Optional cloud conversion can expose documents.",
+            "In PowerShell, where can resolve to Where-Object. Use Get-Command or where.exe to check executable availability."
+          ]
+        }
+      },
+      {
+        "full_name": "Fogerqwak/skillpack",
+        "reason": "The verifier starts with an empty set if no hashes are found.",
+        "field_updates": {
+          "limitations": [
+            "A missing or empty SHA256SUMS can produce success with zero pinned skills. Require a populated trusted file and confirm expected coverage. Parsing only covers simple headers. Index and lock operations can write files. No tool was run."
+          ]
+        }
+      },
+      {
+        "full_name": "omarelshamy25x/arabic-dev-kit",
+        "reason": "The README lists three directories. Two secondary descriptions contain unquoted colon-space sequences that fail the pinned YAML parser. Retain only the verified parseable entry.",
+        "field_updates": {
+          "skill_count": "1",
+          "public_skill_paths": [
+            "plugins/arabic-dev-kit/skills/rtl-diff-reading/SKILL.md"
+          ],
+          "count_basis": "Only rtl-diff-reading has a parseable skill header. Excluded arabic-copy-review and arabic-search because both descriptions break YAML parsing at this snapshot. All three file references are recorded.",
+          "summary_en": "Review mixed Arabic and Latin diffs by checking Unicode code points and the intended text changes.",
+          "summary_zh": "按 Unicode 码位核对阿拉伯语与拉丁字母混排的代码差异，检查实际改动是否符合预期。",
+          "limitations": [
+            "Two additional skill headers are malformed. Check client compatibility before installing this plugin.",
+            "No Arabic translation, client rendering or search corpus was tested.",
+            "Static metadata review only. No installation or execution."
+          ],
+          "additional_evidence": [
+            {
+              "path": "plugins/arabic-dev-kit/skills/arabic-copy-review/SKILL.md",
+              "blob_sha": "33240357737ab1bc42769885663c9934d77c8bc5",
+              "sha256": "4051174a333d7736f2c0d58794a5530c2f6e7bb5121f5efdd5d441dac50ede01",
+              "url": "https://github.com/omarelshamy25x/arabic-dev-kit/blob/9f76291f15967981ee97d8d13cea6948ddf0210c/plugins/arabic-dev-kit/skills/arabic-copy-review/SKILL.md",
+              "bytes": 2958
+            },
+            {
+              "path": "plugins/arabic-dev-kit/skills/arabic-search/SKILL.md",
+              "blob_sha": "6c401fac3fd8f0d619cc287ce2ff65b1f4469324",
+              "sha256": "150fb66669e55855daea11361dc8a94c62471214060c931c80b038aa004670db",
+              "url": "https://github.com/omarelshamy25x/arabic-dev-kit/blob/9f76291f15967981ee97d8d13cea6948ddf0210c/plugins/arabic-dev-kit/skills/arabic-search/SKILL.md",
+              "bytes": 2706
+            }
+          ]
+        }
+      },
+      {
+        "full_name": "ruiduobao/geoskill-rooftop-solar-inventory",
+        "reason": "Input provenance must be checked separately because the downloader can fall back to sample geometry.",
+        "field_updates": {
+          "summary_en": "Screen rooftop solar potential from building footprints and optional surface models. Check for synthetic inputs before using the results."
+        }
+      }
+    ],
+    "entry_audit": [
+      {
+        "full_name": "combor/agent-skills",
+        "repository_id": 1356924434,
+        "commit": "ce9c35f3b57acdb4c367177fa0f9ee7d3b6e642b",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/review-with-codex/SKILL.md"
+      },
+      {
+        "full_name": "AaronFriel/skill-deslop",
+        "repository_id": 1268081053,
+        "commit": "7c9d949dd1ee8e254c26682ae3c160108a979f85",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/deslop/SKILL.md"
+      },
+      {
+        "full_name": "zhanghuangbin/office-md-bridge",
+        "repository_id": 1254786002,
+        "commit": "d0f6033f3cce53f16811cf02bc2087aef492644c",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "LMohammedZeeshan/patch-receipt",
+        "repository_id": 1494761661,
+        "commit": "39540d9f4ff76b7b5026442c55ece8f717e42b5a",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "RK905/fan-out-agents",
+        "repository_id": 1477970753,
+        "commit": "c5af5511e8c536cc4f4c4aeda0eec06641eeb611",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/fan-out-agents/SKILL.md"
+      },
+      {
+        "full_name": "iamapinan/skill-router",
+        "repository_id": 1452956493,
+        "commit": "249753f7154efe48c65cf7b59631b1eb04f5ced2",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Fogerqwak/skillpack",
+        "repository_id": 1482483433,
+        "commit": "e110e574a74541958c71dcd94c7f4f1e58b185ad",
+        "review_stream": "parent",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": "skillpack.py"
+      },
+      {
+        "full_name": "tejosyamwork/ai-skill-inspector",
+        "repository_id": 1485705469,
+        "commit": "21c3f3d86886f76550ff2de92611fc3df038d5ed",
+        "review_stream": "parent",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": "inspector.py"
+      },
+      {
+        "full_name": "sidsri14/agent-skill-lint",
+        "repository_id": 1483518870,
+        "commit": "472455f69da310595766c22636983d85ac440133",
+        "review_stream": "parent",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": "lint.mjs"
+      },
+      {
+        "full_name": "Zer0Echo/ai-research-agent-kit",
+        "repository_id": 1480965395,
+        "commit": "95dbe83b4c3dbd7cd9564ac4e584a1e86d8ada1d",
+        "review_stream": "parent",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": "scripts/install.sh"
+      },
+      {
+        "full_name": "sgarciaiii/ghost-token-audit",
+        "repository_id": 1478334322,
+        "commit": "0c4569ebd4eb7759f662b38350c223cb766b5ebc",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "ghost-token-audit/SKILL.md"
+      },
+      {
+        "full_name": "danieljohnmorris/pr-review-skill",
+        "repository_id": 1417173387,
+        "commit": "eb9f2e75825449ecda25b8998c6c747a79baf935",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-geospatial-data-quality-audit",
+        "repository_id": 1317227149,
+        "commit": "3a897e29171cdfe3f5e052b9e2d7ab31eea9dcf6",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "MAIA-Analytics/maia-plugin",
+        "repository_id": 1419937512,
+        "commit": "118004c96e2b7ff5033836ba2ed1096448f30a90",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/maia/SKILL.md"
+      },
+      {
+        "full_name": "mayuzhao2002-ui/cardinal-a3-weather-skill",
+        "repository_id": 1449833271,
+        "commit": "a7a6c5aef4f63150e531ecf14c4307ccc40644e1",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/a3-weather/SKILL.md"
+      },
+      {
+        "full_name": "kevinmcmahon/soiltemp-openclaw",
+        "repository_id": 1178967194,
+        "commit": "343c5ae0a6addfd7f0dfa51326e906ac92908bc5",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/soiltemp/SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-agricultural-disaster-assessment",
+        "repository_id": 1317218351,
+        "commit": "4d23fcbb158e7bbdcf330bda0f3e4dad47f044cf",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "SvenKunkka/grokbot-cad-review",
+        "repository_id": 1420117079,
+        "commit": "9a60c000a8d5970d396a3aadc0d9a6ba9fd88af6",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Mohankumar2001/daylens-hermes-skills",
+        "repository_id": 1463407914,
+        "commit": "dcd4741c77bd14de3d85e19b57f539e7840bf0db",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/daylens-weather-planning/SKILL.md"
+      },
+      {
+        "full_name": "jlcg-git/hermes-weather-skill",
+        "repository_id": 1449805798,
+        "commit": "de270e83d361b643a435dd6b1354fa9609e38d43",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/weather/SKILL.md"
+      },
+      {
+        "full_name": "mogglemoss/openclaw-tempest-weather-skill",
+        "repository_id": 1165812840,
+        "commit": "94c33168153d27ee8613e195b871875ae6327eb5",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "tempest-weather/SKILL.md"
+      },
+      {
+        "full_name": "rdhgstwn/qgis-gis-workflow",
+        "repository_id": 1485913969,
+        "commit": "49e3375e3f950ca7befed0a2b30435aaadd0855f",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "roymina/landscape-skill",
+        "repository_id": 1253670511,
+        "commit": "bdfa98fd12b21cd3f54417f38b303a91e04b9e19",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ayuancloud/ovkml2csv",
+        "repository_id": 1426722471,
+        "commit": "657611b965559173439255ba65c1cec3864eb25d",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/ovkml2csv/SKILL.md"
+      },
+      {
+        "full_name": "baimo0001/solidworks-dwg-to-3d",
+        "repository_id": 1468562691,
+        "commit": "7a474173015bcceb6f15d7217c12475f381ab6ce",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "QiuYuCode/stackforce-cad2urdf-skill",
+        "repository_id": 1382631082,
+        "commit": "4b4f1c9b44f87e092ae6bbdc489079115c8b5589",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "rusiye/cad-to-t3",
+        "repository_id": 1475389773,
+        "commit": "4bdb7ee3e491a8fa9f2d72402a758990af4fb14c",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "SaudAlsaeed/agentcad-skills",
+        "repository_id": 1302706897,
+        "commit": "50dcf1011a17e65281e84cc88dfdff769f844133",
+        "review_stream": "science",
+        "parseable_skill_entries": 3,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/arabic-svg/SKILL.md"
+      },
+      {
+        "full_name": "423Tech/overhead-robot-pose",
+        "repository_id": 1467243318,
+        "commit": "80bb887d6081e94e3af590f8672b841f7be46874",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "namelessfei/arxiv-paper-search",
+        "repository_id": 1427220531,
+        "commit": "208259ebf0f33f60ba3e41e3224e458863d91b78",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ArtificiallyHenry/latex-math-rendering",
+        "repository_id": 1490304188,
+        "commit": "5e3d87507ca84350932ef59b182b17a25f1387bf",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "BradleyBrewington/student-ai-study-loop",
+        "repository_id": 1487929630,
+        "commit": "146b8be1c7a860409ff409513fcd70f4f57f3a90",
+        "review_stream": "science",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/handwritten-notes-to-anki-obsidian/SKILL.md"
+      },
+      {
+        "full_name": "pt2262/dsh-mathdocx",
+        "repository_id": 1477945759,
+        "commit": "359cfa85e4c9e3537f7c12dea970e703a972967f",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "codex/SKILL.md"
+      },
+      {
+        "full_name": "fannshinnmiinndexi-hub/fangxin-learning-method",
+        "repository_id": 1493647849,
+        "commit": "f360643fbe323c9284d2f7b17c1138913ab053d3",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/fangxin-learning-method/SKILL.md"
+      },
+      {
+        "full_name": "karierco/job-search-skill",
+        "repository_id": 1493385807,
+        "commit": "762618ccd06eb300d3c443d4a124b1590844c469",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "hthxdf/chinese-voice-tts",
+        "repository_id": 1492808414,
+        "commit": "6dd178ff03f9fd5bda3cbfdac49c81906c511492",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "xmedi-data/xmedi-skills",
+        "repository_id": 1466597369,
+        "commit": "e7c6307757bcfd702eadb2213b204a95cf5c1216",
+        "review_stream": "product",
+        "parseable_skill_entries": 3,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "xmedi-comments/SKILL.md"
+      },
+      {
+        "full_name": "klarun-app/klarun-plugins",
+        "repository_id": 1427402605,
+        "commit": "6d95cf110cace9ca11032edbd562406c979b4d4e",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/klarun/skills/klarun/SKILL.md"
+      },
+      {
+        "full_name": "omarelshamy25x/arabic-dev-kit",
+        "repository_id": 1485996083,
+        "commit": "9f76291f15967981ee97d8d13cea6948ddf0210c",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [
+          "plugins/arabic-dev-kit/skills/arabic-copy-review/SKILL.md",
+          "plugins/arabic-dev-kit/skills/arabic-search/SKILL.md"
+        ],
+        "representative_path": "plugins/arabic-dev-kit/skills/rtl-diff-reading/SKILL.md"
+      },
+      {
+        "full_name": "genvibe-ai/genvibe-plugin",
+        "repository_id": 1490963084,
+        "commit": "b0b131c5fe79f16ffad63e8ac4b184903c0fd5be",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/genvibe-app-idea/SKILL.md"
+      },
+      {
+        "full_name": "rgenzon/makrly-mcp",
+        "repository_id": 1490628358,
+        "commit": "c32b048cab9481d2c00db9bd8c57eb2bd6f79087",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [
+          "openai/makrly/skills/makrly/SKILL.md"
+        ],
+        "representative_path": "plugins/makrly/skills/makrly/SKILL.md"
+      },
+      {
+        "full_name": "rwendell/agent-addons",
+        "repository_id": 1482888017,
+        "commit": "f7397ffc5b596bb9f49ec8b9aead0153494d3a99",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/auto-rename/SKILL.md"
+      },
+      {
+        "full_name": "ezremove/skills",
+        "repository_id": 1340211158,
+        "commit": "b4d8da0c3c532e72e16acc7290717b910148ee05",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "ezremove-remove-background/SKILL.md"
+      },
+      {
+        "full_name": "SpeechRevolutions/skills",
+        "repository_id": 1493508413,
+        "commit": "539daa7e33313f7f8517666de52f76cafca4aac4",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/speech-revolutions-transcription/SKILL.md"
+      },
+      {
+        "full_name": "CodeByJJ/kavel-agent-skills",
+        "repository_id": 1492590144,
+        "commit": "e0198374f3fcb1504051629f9674a5463a08e225",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/kavel-studio/SKILL.md"
+      },
+      {
+        "full_name": "JamFrame-com/jamframe-skills",
+        "repository_id": 1466328300,
+        "commit": "5991f2fea7c6c406bc8f427ad4140bbd31920fd1",
+        "review_stream": "product",
+        "parseable_skill_entries": 4,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/run-workflows/SKILL.md"
+      },
+      {
+        "full_name": "readapod/skill",
+        "repository_id": 1478178005,
+        "commit": "b1ea673c3d2252e2e24f92d854eb2d13c8233558",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/readapod/SKILL.md"
+      },
+      {
+        "full_name": "nicia-ai/skills",
+        "repository_id": 1478416295,
+        "commit": "9a2d92e3a72f60000ffd419c8231d4dcfbd20fc5",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/nicia-context-audit/SKILL.md"
+      },
+      {
+        "full_name": "NatriumTechnologies/natrium-agent-kit",
+        "repository_id": 1478381200,
+        "commit": "5baee328752693fdb5c06393e91256c6cc46f218",
+        "review_stream": "product",
+        "parseable_skill_entries": 3,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/natrium-docs/SKILL.md"
+      },
+      {
+        "full_name": "Satisla/satisla-skills",
+        "repository_id": 1474990971,
+        "commit": "9e508c4f132466708028e6e139b1bb05b545997c",
+        "review_stream": "product",
+        "parseable_skill_entries": 3,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/satisla-api-integration/SKILL.md"
+      },
+      {
+        "full_name": "jobvetta/skills",
+        "repository_id": 1474127520,
+        "commit": "01e1c5fdb777f50563dac23be2bf6615ecc98223",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/company-hiring-signals/SKILL.md"
+      },
+      {
+        "full_name": "Lightning-Chart/lightningchart-dotnet-agent-skill",
+        "repository_id": 1452429135,
+        "commit": "9436567465ae7ad13f534f74ab59067acd8282f5",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "lightningchart-dotnet/SKILL.md"
+      },
+      {
+        "full_name": "serpwiz/serpwiz-skill",
+        "repository_id": 1494511188,
+        "commit": "133392779baec3b43861f48d3377fcd759461882",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "serpwiz/SKILL.md"
+      },
+      {
+        "full_name": "initphase/madeagentic-skills",
+        "repository_id": 1477301109,
+        "commit": "c906e39ed1427b4496e6480bcaea6772331ffd2a",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/website-chatbot/SKILL.md"
+      },
+      {
+        "full_name": "isabomona/buen-vivir-lens",
+        "repository_id": 1492326401,
+        "commit": "1a93252e865e030600389f424b23194ad2c9ecfd",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skill/buen-vivir-lens/SKILL.md"
+      },
+      {
+        "full_name": "xingrenwzl/institutional-literature-reader",
+        "repository_id": 1482861885,
+        "commit": "e713f0c804582d277b2f09989b87362146c3fa3f",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ChaoanLi/paper-audit",
+        "repository_id": 1216709803,
+        "commit": "f6ac183f8b0cb9520f735eed2063633eb0f15bfe",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Ethan1313699/research-skill-router",
+        "repository_id": 1365989805,
+        "commit": "8a4db415b0eb190fa753acdadfbded1b325c5709",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Azuritul/build-vocabulary-csv",
+        "repository_id": 1246761051,
+        "commit": "3f388cc75f1e360583d34c595fe25b153fe6e399",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "szkane/agent-skills-for-k-12",
+        "repository_id": 1175169232,
+        "commit": "f0b8e6319137cd60a9c3434adba5c7c16278f65c",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "kids-html5-generator/SKILL.md"
+      },
+      {
+        "full_name": "ehmo/typecraft-guide-skill",
+        "repository_id": 1172018715,
+        "commit": "f94798cc3149c97ec45437bd89eb10904f891977",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/typecraft-guide/SKILL.md"
+      },
+      {
+        "full_name": "qasimrazamalik-coder/accessibility-remediation-planner",
+        "repository_id": 1467055914,
+        "commit": "fd4ab7c9d26b02e99d5be463dde25431b4011962",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skill/SKILL.md"
+      },
+      {
+        "full_name": "SnowflakeSolutions/israeli-accessibility-5568",
+        "repository_id": 1459212923,
+        "commit": "822a5fcf13f185d4db38fedf27bfdb6d7f7f9dd9",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skill/israeli-accessibility-5568/SKILL.md"
+      },
+      {
+        "full_name": "camillia-hub/skill-a11y-audit",
+        "repository_id": 1431631798,
+        "commit": "9d9b2e31f07da6ffb84abed10afccec91dc63d52",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "extensions/a11y-audit/SKILL.md"
+      },
+      {
+        "full_name": "FelixM2011/AustrianLawWatcher",
+        "repository_id": 1414265533,
+        "commit": "600c4c6c83815335088d2a6800ef6eb47a3d1150",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Natalie1101/text-to-brief",
+        "repository_id": 1444164332,
+        "commit": "b9d6887780149bfd94824359a73d17a3c35d58fb",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "jalmulla2/claude-skill-arabic-letter",
+        "repository_id": 1385957492,
+        "commit": "e8c3dfa03efaa623ad68edb7809052040a56a579",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "arabic-letter/SKILL.md"
+      },
+      {
+        "full_name": "ketilaa/spraakraadet-klarspraak-plugin",
+        "repository_id": 1324835520,
+        "commit": "c0dfd51cbe75faa59b0bc32cca41e05218b3a270",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/klarsprak/skills/klarsprak/SKILL.md"
+      },
+      {
+        "full_name": "rospocroccante/simpler-skill",
+        "repository_id": 1257614301,
+        "commit": "04525bbbcf4433b104af16ad04dd9ae9ba718315",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "aimerfeng/omniboard-cultural-heritage",
+        "repository_id": 1339685289,
+        "commit": "5b0a6975b0be23a609b2c58bdfb69f3e40ac3a38",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "hshhs910/vn-en-clear-tech",
+        "repository_id": 1376708668,
+        "commit": "fdcf9473bfebe2a5f0839cd61701e0acf5a6bd88",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "AmirHossein-z/persian-shar-skills",
+        "repository_id": 1342968077,
+        "commit": "5ad1efe97704a79e83f46952a1cbaae75eb627f6",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/persian-shar/SKILL.md"
+      },
+      {
+        "full_name": "tianchichen/book-map",
+        "repository_id": 1202014099,
+        "commit": "c01aac1e5b11eda159d954d04209cfd2dd1891a5",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "workdocyeye/md-to-srt",
+        "repository_id": 1214853181,
+        "commit": "e3aff06a491997d9669d14621105275ad7a31026",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Thomaszhou22/agent-carbon-tracker",
+        "repository_id": 1316253516,
+        "commit": "b2a6b077b9a13c6511bed5581e6352097ff81e5c",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-land-use-carbon-accounting",
+        "repository_id": 1317229582,
+        "commit": "88cdb23bbf1640793f1f09fc317db207eb215b06",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-rooftop-solar-inventory",
+        "repository_id": 1317234876,
+        "commit": "696e6a0cb3ea2115c8c9f946a9222dfa680cf13e",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "thephilcoulson/electricity-optimizer",
+        "repository_id": 1286784287,
+        "commit": "40f8ae253a7142c96a2daf28375d56fa53b390f4",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "ELECTRICITY_OPTIMIZER/SKILL.md"
+      },
+      {
+        "full_name": "nlok5923/water-script",
+        "repository_id": 1270127969,
+        "commit": "d13b139584912aba4f78c4ef3bef7c1a2fcedbe4",
+        "review_stream": "civic",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "water-footprint/skills/water-report/SKILL.md"
+      },
+      {
+        "full_name": "sanketsinghai/mp-government-portals-community-skill-pack",
+        "repository_id": 1209310882,
+        "commit": "58371e0ee5d3f55bb70a128e00c0f24f4e0bc2e0",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [
+          ".agents/skills/mp-government-portals/SKILL.md",
+          ".claude/skills/mp-government-portals/SKILL.md",
+          ".github/skills/mp-government-portals/SKILL.md"
+        ],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "commit": "013e6bca566d65d0ecc6f67ab1cc0f73f3781898",
+        "review_stream": "civic",
+        "parseable_skill_entries": 12,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/scb-business-economy/SKILL.md"
+      },
+      {
+        "full_name": "Aphro-Gigi/charity-donor-outreach",
+        "repository_id": 1321167532,
+        "commit": "cf74d3d10df91c1d29850805c7623a6571f8e577",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      }
+    ],
+    "supplementary_skill_headers": [
+      {
+        "full_name": "SaudAlsaeed/agentcad-skills",
+        "repository_id": 1302706897,
+        "reference": {
+          "path": "skills/agentcad-new-design/SKILL.md",
+          "blob_sha": "7767a8d815e0429c89ea5add1ef6483b847a1b96",
+          "sha256": "47ab3e0157cd2c47b3a45f01e19bdbe1b438d1a693033554949ccf0deaa711d3",
+          "url": "https://github.com/SaudAlsaeed/agentcad-skills/blob/50dcf1011a17e65281e84cc88dfdff769f844133/skills/agentcad-new-design/SKILL.md",
+          "bytes": 27576
+        },
+        "has_body": true,
+        "name": "agentcad-new-design",
+        "length": 280,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "SaudAlsaeed/agentcad-skills",
+        "repository_id": 1302706897,
+        "reference": {
+          "path": "skills/agentcad/SKILL.md",
+          "blob_sha": "102f0ed23af06151bd412318121ac419aeb75a5f",
+          "sha256": "e1744ae13b7121ab256f043c235b9e73b153a3c652f1d5fdcfd5e6b5b710d188",
+          "url": "https://github.com/SaudAlsaeed/agentcad-skills/blob/50dcf1011a17e65281e84cc88dfdff769f844133/skills/agentcad/SKILL.md",
+          "bytes": 8488
+        },
+        "has_body": true,
+        "name": "agentcad",
+        "length": 356,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "BradleyBrewington/student-ai-study-loop",
+        "repository_id": 1487929630,
+        "reference": {
+          "path": "skills/socratic-handwriting-tutor/SKILL.md",
+          "blob_sha": "6a95efeb39dfc562bdb1d41c95f58c0a9e58217b",
+          "sha256": "c140f51195d097edd0e0cdf05465f5fb97deec8d5b713ec02bc2ff5434cf9fbf",
+          "url": "https://github.com/BradleyBrewington/student-ai-study-loop/blob/146b8be1c7a860409ff409513fcd70f4f57f3a90/skills/socratic-handwriting-tutor/SKILL.md",
+          "bytes": 2760
+        },
+        "has_body": true,
+        "name": "socratic-handwriting-tutor",
+        "length": 321,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "xmedi-data/xmedi-skills",
+        "repository_id": 1466597369,
+        "reference": {
+          "path": "xmedi-account-posts/SKILL.md",
+          "blob_sha": "075075abcbc173412cc79fa02ef64756362b07ae",
+          "sha256": "0f0085ba07ef8b02571a2480170361bbd7e73d6353a82f3a1f7505a1f0eaf9ae",
+          "url": "https://github.com/xmedi-data/xmedi-skills/blob/e7c6307757bcfd702eadb2213b204a95cf5c1216/xmedi-account-posts/SKILL.md",
+          "bytes": 2653
+        },
+        "has_body": true,
+        "name": "xmedi-account-posts",
+        "length": 55,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "xmedi-data/xmedi-skills",
+        "repository_id": 1466597369,
+        "reference": {
+          "path": "xmedi-social-search/SKILL.md",
+          "blob_sha": "a027440887b67d0a9f3b52536d4721ef6b10fa46",
+          "sha256": "dc2a09683dc4ab8b9c658e7442811baab978f87ff5ca38e4e4efc074d2f19a20",
+          "url": "https://github.com/xmedi-data/xmedi-skills/blob/e7c6307757bcfd702eadb2213b204a95cf5c1216/xmedi-social-search/SKILL.md",
+          "bytes": 3894
+        },
+        "has_body": true,
+        "name": "xmedi-social-search",
+        "length": 58,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "rwendell/agent-addons",
+        "repository_id": 1482888017,
+        "reference": {
+          "path": "skills/background-polling/SKILL.md",
+          "blob_sha": "3b597be87983824fa3e363bd1e75bcd9e2f45b9d",
+          "sha256": "23a1ab7eb8e33995e6c285f910721e39d623477b9ba534d09329fd167b2ac5e4",
+          "url": "https://github.com/rwendell/agent-addons/blob/f7397ffc5b596bb9f49ec8b9aead0153494d3a99/skills/background-polling/SKILL.md",
+          "bytes": 1122
+        },
+        "has_body": true,
+        "name": "background-polling",
+        "length": 121,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "SpeechRevolutions/skills",
+        "repository_id": 1493508413,
+        "reference": {
+          "path": "skills/speech-revolutions-integrate/SKILL.md",
+          "blob_sha": "fac0529932f36754709fde115f49b1de3347e719",
+          "sha256": "976f91ac3dfc60308888255d4b9f706e6b5d280b03953e350ade313fd9080a33",
+          "url": "https://github.com/SpeechRevolutions/skills/blob/539daa7e33313f7f8517666de52f76cafca4aac4/skills/speech-revolutions-integrate/SKILL.md",
+          "bytes": 8186
+        },
+        "has_body": true,
+        "name": "speech-revolutions-integrate",
+        "length": 377,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "JamFrame-com/jamframe-skills",
+        "repository_id": 1466328300,
+        "reference": {
+          "path": "skills/design-templates/SKILL.md",
+          "blob_sha": "b2219d1012003a5cd2083bd5f7d6b588cd7be97b",
+          "sha256": "12b5c0840493d94f53675a002b105598a298bd1609bd66109e0f8cf38d7bb66d",
+          "url": "https://github.com/JamFrame-com/jamframe-skills/blob/5991f2fea7c6c406bc8f427ad4140bbd31920fd1/skills/design-templates/SKILL.md",
+          "bytes": 2848
+        },
+        "has_body": true,
+        "name": "design-templates",
+        "length": 385,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "JamFrame-com/jamframe-skills",
+        "repository_id": 1466328300,
+        "reference": {
+          "path": "skills/post-to-social/SKILL.md",
+          "blob_sha": "4b7a2ea3c47513b0ab1ca739958d21dde2f66bad",
+          "sha256": "c5f3f5bafabdbc982b536d063b243904e3dc80c74ee31d92e98d5ef5f53382d7",
+          "url": "https://github.com/JamFrame-com/jamframe-skills/blob/5991f2fea7c6c406bc8f427ad4140bbd31920fd1/skills/post-to-social/SKILL.md",
+          "bytes": 3452
+        },
+        "has_body": true,
+        "name": "post-to-social",
+        "length": 428,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "JamFrame-com/jamframe-skills",
+        "repository_id": 1466328300,
+        "reference": {
+          "path": "skills/render-templates/SKILL.md",
+          "blob_sha": "487077e1d7706aa825d09ff151e36f309d0eb635",
+          "sha256": "00a56db24f5b6b1add65fee762fe45e25b46408412a36e3dbb8e3aafc1ffc684",
+          "url": "https://github.com/JamFrame-com/jamframe-skills/blob/5991f2fea7c6c406bc8f427ad4140bbd31920fd1/skills/render-templates/SKILL.md",
+          "bytes": 4404
+        },
+        "has_body": true,
+        "name": "render-templates",
+        "length": 317,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "nicia-ai/skills",
+        "repository_id": 1478416295,
+        "reference": {
+          "path": "skills/nicia-space-migration/SKILL.md",
+          "blob_sha": "c6a58d4458687b91e6509829a00fe23c0c142de2",
+          "sha256": "46ae27e72876eceb5d18c8f7cbdd57b7ac27350a584cd58fb45f40b8662aa4f4",
+          "url": "https://github.com/nicia-ai/skills/blob/9a2d92e3a72f60000ffd419c8231d4dcfbd20fc5/skills/nicia-space-migration/SKILL.md",
+          "bytes": 6921
+        },
+        "has_body": true,
+        "name": "nicia-space-migration",
+        "length": 282,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "NatriumTechnologies/natrium-agent-kit",
+        "repository_id": 1478381200,
+        "reference": {
+          "path": "skills/natrium-mail/SKILL.md",
+          "blob_sha": "1df05ca3219b56a038455d02979d128a216d4310",
+          "sha256": "a42f601e676343f240543bcf8a33e9412c29cfff0512a4444da8441d9e3f9dda",
+          "url": "https://github.com/NatriumTechnologies/natrium-agent-kit/blob/5baee328752693fdb5c06393e91256c6cc46f218/skills/natrium-mail/SKILL.md",
+          "bytes": 1140
+        },
+        "has_body": true,
+        "name": "natrium-mail",
+        "length": 173,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "NatriumTechnologies/natrium-agent-kit",
+        "repository_id": 1478381200,
+        "reference": {
+          "path": "skills/natrium-sandbox/SKILL.md",
+          "blob_sha": "7ccefe8d5fc40b1fbd73fcbadf1ba2f3d1689d2e",
+          "sha256": "9f0130b3032a926c2bb901687d54193fcf2f619d0dd452a54a33cd3e3ec1359f",
+          "url": "https://github.com/NatriumTechnologies/natrium-agent-kit/blob/5baee328752693fdb5c06393e91256c6cc46f218/skills/natrium-sandbox/SKILL.md",
+          "bytes": 1290
+        },
+        "has_body": true,
+        "name": "natrium-sandbox",
+        "length": 174,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Satisla/satisla-skills",
+        "repository_id": 1474990971,
+        "reference": {
+          "path": "skills/satisla-ecommerce-geo/SKILL.md",
+          "blob_sha": "cf08c9a93e5e42fe511cfed0bf2649868da5af73",
+          "sha256": "2728dd4435449d2fc0f891ef50a9199cc9ed8d1cbcc9e1decef88d2f5e0ef843",
+          "url": "https://github.com/Satisla/satisla-skills/blob/9e508c4f132466708028e6e139b1bb05b545997c/skills/satisla-ecommerce-geo/SKILL.md",
+          "bytes": 1340
+        },
+        "has_body": true,
+        "name": "satisla-ecommerce-geo",
+        "length": 166,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Satisla/satisla-skills",
+        "repository_id": 1474990971,
+        "reference": {
+          "path": "skills/satisla-storefront-theme/SKILL.md",
+          "blob_sha": "8c4c25d40e8a1d8856b92beedafb138eb8199041",
+          "sha256": "1e0f2d18beabe8ece04743ed9a84c531e006b65e210a7e206e48091b20de8cdf",
+          "url": "https://github.com/Satisla/satisla-skills/blob/9e508c4f132466708028e6e139b1bb05b545997c/skills/satisla-storefront-theme/SKILL.md",
+          "bytes": 1335
+        },
+        "has_body": true,
+        "name": "satisla-storefront-theme",
+        "length": 161,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "jobvetta/skills",
+        "repository_id": 1474127520,
+        "reference": {
+          "path": "skills/jobvetta-jobs/SKILL.md",
+          "blob_sha": "38d712dc136b74d33233a83ef6de4cc9234e0218",
+          "sha256": "199c3364f968ba17edfe764fabf8d1c5bf0c7614d5823226eaa7a2644eb12f14",
+          "url": "https://github.com/jobvetta/skills/blob/01e1c5fdb777f50563dac23be2bf6615ecc98223/skills/jobvetta-jobs/SKILL.md",
+          "bytes": 2605
+        },
+        "has_body": true,
+        "name": "jobvetta-jobs",
+        "length": 325,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "AmirHossein-z/persian-shar-skills",
+        "repository_id": 1342968077,
+        "reference": {
+          "path": "skills/poetry-contest/SKILL.md",
+          "blob_sha": "630c750edc94d4a86bb5f2fe7aa34dae662b9297",
+          "sha256": "a9c8ad6669cc91d2feac1027f91e169a3696f7a62b0d616dd146b87193b17fcd",
+          "url": "https://github.com/AmirHossein-z/persian-shar-skills/blob/5ad1efe97704a79e83f46952a1cbaae75eb627f6/skills/poetry-contest/SKILL.md",
+          "bytes": 3635
+        },
+        "has_body": true,
+        "name": "poetry-contest",
+        "length": 333,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "nlok5923/water-script",
+        "repository_id": 1270127969,
+        "reference": {
+          "path": "water-footprint/skills/water-viz/SKILL.md",
+          "blob_sha": "d719fb91562c3f2b49c892844fa51e903f08354c",
+          "sha256": "61455aa0fee3ed6e901dcbd77c2335eae6d8418c57d59335446a78af28f105e9",
+          "url": "https://github.com/nlok5923/water-script/blob/d13b139584912aba4f78c4ef3bef7c1a2fcedbe4/water-footprint/skills/water-viz/SKILL.md",
+          "bytes": 1242
+        },
+        "has_body": true,
+        "name": "water-viz",
+        "length": 303,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-data-visualization/SKILL.md",
+          "blob_sha": "4a38e784cd496cd2180faad975d7404e656454e6",
+          "sha256": "63d9bbdbb2978bb7396f5ddb585f420748bddf2d6b23ed748c9334f912703510",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-data-visualization/SKILL.md",
+          "bytes": 2534
+        },
+        "has_body": true,
+        "name": "scb-data-visualization",
+        "length": 108,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-education-research/SKILL.md",
+          "blob_sha": "b8ede9dfd480eb27ff6f389e0b41e1eb1c4ccf8d",
+          "sha256": "5d02b76c7783920d4293d045fa9c65aacf51ecf9a69d6f811db477f07caa9954",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-education-research/SKILL.md",
+          "bytes": 2144
+        },
+        "has_body": true,
+        "name": "scb-education-research",
+        "length": 112,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-energy-electricity/SKILL.md",
+          "blob_sha": "b96be82c8fe506ca1119184c3b1ddf12bf7436f6",
+          "sha256": "82da8655fbef0dcc8c3034e3f807a60ca2cb13816b6458c0354b7942afac7d7d",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-energy-electricity/SKILL.md",
+          "bytes": 1978
+        },
+        "has_body": true,
+        "name": "scb-energy-electricity",
+        "length": 129,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-environment/SKILL.md",
+          "blob_sha": "40d7675611e6dfbb50278301e4afd5fdaeb0f666",
+          "sha256": "11f5a5c4f4d8dff1608644ce743db7b4f3193660f5d686aabd79d726bf3c2051",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-environment/SKILL.md",
+          "bytes": 2045
+        },
+        "has_body": true,
+        "name": "scb-environment",
+        "length": 112,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-housing-construction/SKILL.md",
+          "blob_sha": "b2d9dc9043f953b488631e723b9738a5f17c9606",
+          "sha256": "ea495b6428fc8a848ca797b6935ca6be17e590eff0732940ec1c9e2121c5aaec",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-housing-construction/SKILL.md",
+          "bytes": 2124
+        },
+        "has_body": true,
+        "name": "scb-housing-construction",
+        "length": 131,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-international-trade/SKILL.md",
+          "blob_sha": "793bbf12b8e48c13e1e5ca664d25281b40336342",
+          "sha256": "ccfaad8f7412936e11ce3ea8ce02de1c5e33f9d8c418672ddc24746b53ebcf95",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-international-trade/SKILL.md",
+          "bytes": 2001
+        },
+        "has_body": true,
+        "name": "scb-international-trade",
+        "length": 114,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-labor-market/SKILL.md",
+          "blob_sha": "d32d537f2cc41beaee7b5fa431ba4cb06a49651c",
+          "sha256": "f0978cf2a38b5db35bcaad92fc05e1bafb9e65ab8bab3ea205bc29900466d69c",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-labor-market/SKILL.md",
+          "bytes": 2034
+        },
+        "has_body": true,
+        "name": "scb-labor-market",
+        "length": 110,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-living-conditions/SKILL.md",
+          "blob_sha": "d559918d01c3e522612dcb9adddba5d98cef0be6",
+          "sha256": "884a01fc8110939e74aebee9fb5af23d5ce236f37fdb2d18c27ac58b7a7ac2eb",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-living-conditions/SKILL.md",
+          "bytes": 2075
+        },
+        "has_body": true,
+        "name": "scb-living-conditions",
+        "length": 114,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-macro-economics/SKILL.md",
+          "blob_sha": "9bf5e83f1aa2a27e5322f3496488bf3922d84fce",
+          "sha256": "8ce9e59409581a0cc5412b37d6584554bf3835df624d6ea38d8814f4d1af9866",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-macro-economics/SKILL.md",
+          "bytes": 1570
+        },
+        "has_body": true,
+        "name": "scb-macro-economics",
+        "length": 108,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-opendata-mcp-workflows/SKILL.md",
+          "blob_sha": "5f4fde70f19697d171bc3b30d390d2007c299c0c",
+          "sha256": "1816654f67593667967ce34fa75d0396bc3448531e3831fba0cc4558ca5c3fbf",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-opendata-mcp-workflows/SKILL.md",
+          "bytes": 4391
+        },
+        "has_body": true,
+        "name": "scb-opendata-mcp-workflows",
+        "length": 421,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ashwinvis/scb-opendata-skills",
+        "repository_id": 1180725396,
+        "reference": {
+          "path": "skills/scb-population/SKILL.md",
+          "blob_sha": "b1fa36b6476651b80d2e3f968390019dd80a77fa",
+          "sha256": "65c6a91e2d2cc7cfd3881ed7c11f347f556c7ecf4a5eff586c32e41d0ec61770",
+          "url": "https://github.com/ashwinvis/scb-opendata-skills/blob/013e6bca566d65d0ecc6f67ab1cc0f73f3781898/skills/scb-population/SKILL.md",
+          "bytes": 2070
+        },
+        "has_body": true,
+        "name": "scb-population",
+        "length": 115,
+        "ok": true,
+        "license": "",
+        "internal": false
+      }
+    ],
+    "supplementary_scope": "Read and parsed frontmatter for the additional public instruction files beyond each representative. No full review of these additional bodies or installation is implied.",
+    "referenced_sources": [
+      {
+        "full_name": "milad-ahmd/agent-skills",
+        "id": 1433230716,
+        "archived": false,
+        "fork": false,
+        "disabled": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "observed": "2026-12-14",
+        "license": "MIT"
+      },
+      {
+        "full_name": "Zer0Echo/academic-research-skill",
+        "id": 1480942880,
+        "archived": false,
+        "fork": false,
+        "disabled": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "observed": "2026-12-14",
+        "license": "MIT"
+      },
+      {
+        "full_name": "Zer0Echo/codex_antigravity_collab",
+        "id": 1480511237,
+        "archived": false,
+        "fork": false,
+        "disabled": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "observed": "2026-12-14",
+        "license": "MIT"
+      },
+      {
+        "full_name": "Zer0Echo/google-colab-cli-skill",
+        "id": 1480943239,
+        "archived": false,
+        "fork": false,
+        "disabled": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "observed": "2026-12-14",
+        "license": "MIT"
+      },
+      {
+        "full_name": "AaronFriel/codex-plugins",
+        "id": 1257732611,
+        "archived": false,
+        "fork": false,
+        "disabled": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "observed": "2026-12-14",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "linked_scope": "Repository-level public identity checks for linked distributions. Names here confer no additional admissions, skill counts or validation of their contents.",
+    "tooling_cross_check": {
+      "checked_primary_repository_ids": [
+        1356924434,
+        1268081053,
+        1254786002,
+        1494761661,
+        1477970753,
+        1452956493,
+        1482483433,
+        1485705469,
+        1483518870,
+        1480965395,
+        1478334322,
+        1417173387
+      ],
+      "scope": "Recomputed cached Git blob and SHA-256 evidence across the primary stream. Reviewed all four infrastructure entrypoints, the adaptation notice and the remaining entries for installation evidence and limitations. No candidate execution."
+    }
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-14",
+    "scope": "Cross-checked all 20 accepted breadth entries against fixed cached README distribution excerpts, representative metadata, license wording, path counts, core notices and selected installation or implementation evidence. Recomputed 77 cached reference hashes and lengths and checked Git tree nodes and immutable URLs. No installation, external service use or exhaustive second reading of every upstream file.",
+    "checked": [
+      {
+        "full_name": "isabomona/buen-vivir-lens",
+        "repository_id": 1492326401,
+        "commit": "1a93252e865e030600389f424b23194ad2c9ecfd",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "xingrenwzl/institutional-literature-reader",
+        "repository_id": 1482861885,
+        "commit": "e713f0c804582d277b2f09989b87362146c3fa3f",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "ChaoanLi/paper-audit",
+        "repository_id": 1216709803,
+        "commit": "f6ac183f8b0cb9520f735eed2063633eb0f15bfe",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Ethan1313699/research-skill-router",
+        "repository_id": 1365989805,
+        "commit": "8a4db415b0eb190fa753acdadfbded1b325c5709",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "Azuritul/build-vocabulary-csv",
+        "repository_id": 1246761051,
+        "commit": "3f388cc75f1e360583d34c595fe25b153fe6e399",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "szkane/agent-skills-for-k-12",
+        "repository_id": 1175169232,
+        "commit": "f0b8e6319137cd60a9c3434adba5c7c16278f65c",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "ehmo/typecraft-guide-skill",
+        "repository_id": 1172018715,
+        "commit": "f94798cc3149c97ec45437bd89eb10904f891977",
+        "review_stream": "breadth",
+        "reference_count": 6
+      },
+      {
+        "full_name": "qasimrazamalik-coder/accessibility-remediation-planner",
+        "repository_id": 1467055914,
+        "commit": "fd4ab7c9d26b02e99d5be463dde25431b4011962",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "SnowflakeSolutions/israeli-accessibility-5568",
+        "repository_id": 1459212923,
+        "commit": "822a5fcf13f185d4db38fedf27bfdb6d7f7f9dd9",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "camillia-hub/skill-a11y-audit",
+        "repository_id": 1431631798,
+        "commit": "9d9b2e31f07da6ffb84abed10afccec91dc63d52",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "FelixM2011/AustrianLawWatcher",
+        "repository_id": 1414265533,
+        "commit": "600c4c6c83815335088d2a6800ef6eb47a3d1150",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Natalie1101/text-to-brief",
+        "repository_id": 1444164332,
+        "commit": "b9d6887780149bfd94824359a73d17a3c35d58fb",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "jalmulla2/claude-skill-arabic-letter",
+        "repository_id": 1385957492,
+        "commit": "e8c3dfa03efaa623ad68edb7809052040a56a579",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "ketilaa/spraakraadet-klarspraak-plugin",
+        "repository_id": 1324835520,
+        "commit": "c0dfd51cbe75faa59b0bc32cca41e05218b3a270",
+        "review_stream": "breadth",
+        "reference_count": 6
+      },
+      {
+        "full_name": "rospocroccante/simpler-skill",
+        "repository_id": 1257614301,
+        "commit": "04525bbbcf4433b104af16ad04dd9ae9ba718315",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "aimerfeng/omniboard-cultural-heritage",
+        "repository_id": 1339685289,
+        "commit": "5b0a6975b0be23a609b2c58bdfb69f3e40ac3a38",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "hshhs910/vn-en-clear-tech",
+        "repository_id": 1376708668,
+        "commit": "fdcf9473bfebe2a5f0839cd61701e0acf5a6bd88",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "AmirHossein-z/persian-shar-skills",
+        "repository_id": 1342968077,
+        "commit": "5ad1efe97704a79e83f46952a1cbaae75eb627f6",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "tianchichen/book-map",
+        "repository_id": 1202014099,
+        "commit": "c01aac1e5b11eda159d954d04209cfd2dd1891a5",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "workdocyeye/md-to-srt",
+        "repository_id": 1214853181,
+        "commit": "e3aff06a491997d9669d14621105275ad7a31026",
+        "review_stream": "breadth",
+        "reference_count": 4
+      }
+    ],
+    "corrections": [
+      {
+        "full_name": "FelixM2011/AustrianLawWatcher",
+        "reason": "The workflow tells an agent to accept all cookies for the browser session. The catalog should make the separate consent decision clear.",
+        "field_updates": {
+          "limitations": [
+            "The guide suggests accepting all cookies to display the table. Obtain permission before changing consent or enabling delivery schedules. Site rendering, date boundaries, pagination and legislative accuracy were not tested against live records.",
+            "Static metadata review only. No candidate was installed or executed."
+          ]
+        }
+      }
+    ],
+    "objections": []
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-14",
+    "scope": "Checked 22 science admissions against repository IDs, pinned commit/tree, complete cached paths, public counts, representative YAML headers, README distribution passages, MIT license notices and selected instruction sections. Recomputed blob SHA-1, SHA-256, size and immutable links for all 81 cached references. Compared CLI packaging and standalone skill delivery where they differ. This is a static cross-check without installation, execution or a second full review of each body.",
+    "checked": [
+      {
+        "full_name": "ruiduobao/geoskill-geospatial-data-quality-audit",
+        "repository_id": 1317227149,
+        "commit": "3a897e29171cdfe3f5e052b9e2d7ab31eea9dcf6",
+        "review_stream": "science",
+        "reference_count": 5
+      },
+      {
+        "full_name": "MAIA-Analytics/maia-plugin",
+        "repository_id": 1419937512,
+        "commit": "118004c96e2b7ff5033836ba2ed1096448f30a90",
+        "review_stream": "science",
+        "reference_count": 5
+      },
+      {
+        "full_name": "mayuzhao2002-ui/cardinal-a3-weather-skill",
+        "repository_id": 1449833271,
+        "commit": "a7a6c5aef4f63150e531ecf14c4307ccc40644e1",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "kevinmcmahon/soiltemp-openclaw",
+        "repository_id": 1178967194,
+        "commit": "343c5ae0a6addfd7f0dfa51326e906ac92908bc5",
+        "review_stream": "science",
+        "reference_count": 4
+      },
+      {
+        "full_name": "ruiduobao/geoskill-agricultural-disaster-assessment",
+        "repository_id": 1317218351,
+        "commit": "4d23fcbb158e7bbdcf330bda0f3e4dad47f044cf",
+        "review_stream": "science",
+        "reference_count": 5
+      },
+      {
+        "full_name": "SvenKunkka/grokbot-cad-review",
+        "repository_id": 1420117079,
+        "commit": "9a60c000a8d5970d396a3aadc0d9a6ba9fd88af6",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Mohankumar2001/daylens-hermes-skills",
+        "repository_id": 1463407914,
+        "commit": "dcd4741c77bd14de3d85e19b57f539e7840bf0db",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "jlcg-git/hermes-weather-skill",
+        "repository_id": 1449805798,
+        "commit": "de270e83d361b643a435dd6b1354fa9609e38d43",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "mogglemoss/openclaw-tempest-weather-skill",
+        "repository_id": 1165812840,
+        "commit": "94c33168153d27ee8613e195b871875ae6327eb5",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "rdhgstwn/qgis-gis-workflow",
+        "repository_id": 1485913969,
+        "commit": "49e3375e3f950ca7befed0a2b30435aaadd0855f",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "roymina/landscape-skill",
+        "repository_id": 1253670511,
+        "commit": "bdfa98fd12b21cd3f54417f38b303a91e04b9e19",
+        "review_stream": "science",
+        "reference_count": 4
+      },
+      {
+        "full_name": "ayuancloud/ovkml2csv",
+        "repository_id": 1426722471,
+        "commit": "657611b965559173439255ba65c1cec3864eb25d",
+        "review_stream": "science",
+        "reference_count": 4
+      },
+      {
+        "full_name": "baimo0001/solidworks-dwg-to-3d",
+        "repository_id": 1468562691,
+        "commit": "7a474173015bcceb6f15d7217c12475f381ab6ce",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "QiuYuCode/stackforce-cad2urdf-skill",
+        "repository_id": 1382631082,
+        "commit": "4b4f1c9b44f87e092ae6bbdc489079115c8b5589",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "rusiye/cad-to-t3",
+        "repository_id": 1475389773,
+        "commit": "4bdb7ee3e491a8fa9f2d72402a758990af4fb14c",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "SaudAlsaeed/agentcad-skills",
+        "repository_id": 1302706897,
+        "commit": "50dcf1011a17e65281e84cc88dfdff769f844133",
+        "review_stream": "science",
+        "reference_count": 4
+      },
+      {
+        "full_name": "423Tech/overhead-robot-pose",
+        "repository_id": 1467243318,
+        "commit": "80bb887d6081e94e3af590f8672b841f7be46874",
+        "review_stream": "science",
+        "reference_count": 5
+      },
+      {
+        "full_name": "namelessfei/arxiv-paper-search",
+        "repository_id": 1427220531,
+        "commit": "208259ebf0f33f60ba3e41e3224e458863d91b78",
+        "review_stream": "science",
+        "reference_count": 4
+      },
+      {
+        "full_name": "ArtificiallyHenry/latex-math-rendering",
+        "repository_id": 1490304188,
+        "commit": "5e3d87507ca84350932ef59b182b17a25f1387bf",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "BradleyBrewington/student-ai-study-loop",
+        "repository_id": 1487929630,
+        "commit": "146b8be1c7a860409ff409513fcd70f4f57f3a90",
+        "review_stream": "science",
+        "reference_count": 3
+      },
+      {
+        "full_name": "pt2262/dsh-mathdocx",
+        "repository_id": 1477945759,
+        "commit": "359cfa85e4c9e3537f7c12dea970e703a972967f",
+        "review_stream": "science",
+        "reference_count": 5
+      },
+      {
+        "full_name": "fannshinnmiinndexi-hub/fangxin-learning-method",
+        "repository_id": 1493647849,
+        "commit": "f360643fbe323c9284d2f7b17c1138913ab053d3",
+        "review_stream": "science",
+        "reference_count": 3
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "pt2262/dsh-mathdocx",
+        "reason": "The README says npm publication was pending. The files array describes package contents but does not prove registry publication.",
+        "field_updates": {
+          "distribution_evidence": "The README describes copying codex/SKILL.md separately and running the repository CLI with Node 20+. The package manifest declares the CLI and omits the codex directory from its files list. The README describes a DSH bundle and says the npm release is pending."
+        }
+      }
+    ]
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-14",
+    "scope": "Independent static comparison of product summaries, distribution evidence, repository attribution, license notices, published paths, README installation passages and representative sections. Compared client duplicates and selected connector and marketplace metadata. Recomputed Git blob, byte length, SHA-256 and fixed URLs from the caches. No client, remote service or publisher identity was independently authenticated.",
+    "checked": [
+      {
+        "full_name": "karierco/job-search-skill",
+        "repository_id": 1493385807,
+        "commit": "762618ccd06eb300d3c443d4a124b1590844c469",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "hthxdf/chinese-voice-tts",
+        "repository_id": 1492808414,
+        "commit": "6dd178ff03f9fd5bda3cbfdac49c81906c511492",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "xmedi-data/xmedi-skills",
+        "repository_id": 1466597369,
+        "commit": "e7c6307757bcfd702eadb2213b204a95cf5c1216",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 3
+      },
+      {
+        "full_name": "klarun-app/klarun-plugins",
+        "repository_id": 1427402605,
+        "commit": "6d95cf110cace9ca11032edbd562406c979b4d4e",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "omarelshamy25x/arabic-dev-kit",
+        "repository_id": 1485996083,
+        "commit": "9f76291f15967981ee97d8d13cea6948ddf0210c",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 3
+      },
+      {
+        "full_name": "genvibe-ai/genvibe-plugin",
+        "repository_id": 1490963084,
+        "commit": "b0b131c5fe79f16ffad63e8ac4b184903c0fd5be",
+        "review_stream": "product",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "rgenzon/makrly-mcp",
+        "repository_id": 1490628358,
+        "commit": "c32b048cab9481d2c00db9bd8c57eb2bd6f79087",
+        "review_stream": "product",
+        "reference_count": 10,
+        "public_paths": 1
+      },
+      {
+        "full_name": "rwendell/agent-addons",
+        "repository_id": 1482888017,
+        "commit": "f7397ffc5b596bb9f49ec8b9aead0153494d3a99",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 2
+      },
+      {
+        "full_name": "ezremove/skills",
+        "repository_id": 1340211158,
+        "commit": "b4d8da0c3c532e72e16acc7290717b910148ee05",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "SpeechRevolutions/skills",
+        "repository_id": 1493508413,
+        "commit": "539daa7e33313f7f8517666de52f76cafca4aac4",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 2
+      },
+      {
+        "full_name": "CodeByJJ/kavel-agent-skills",
+        "repository_id": 1492590144,
+        "commit": "e0198374f3fcb1504051629f9674a5463a08e225",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "JamFrame-com/jamframe-skills",
+        "repository_id": 1466328300,
+        "commit": "5991f2fea7c6c406bc8f427ad4140bbd31920fd1",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 4
+      },
+      {
+        "full_name": "readapod/skill",
+        "repository_id": 1478178005,
+        "commit": "b1ea673c3d2252e2e24f92d854eb2d13c8233558",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "nicia-ai/skills",
+        "repository_id": 1478416295,
+        "commit": "9a2d92e3a72f60000ffd419c8231d4dcfbd20fc5",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 2
+      },
+      {
+        "full_name": "NatriumTechnologies/natrium-agent-kit",
+        "repository_id": 1478381200,
+        "commit": "5baee328752693fdb5c06393e91256c6cc46f218",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 3
+      },
+      {
+        "full_name": "Satisla/satisla-skills",
+        "repository_id": 1474990971,
+        "commit": "9e508c4f132466708028e6e139b1bb05b545997c",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 3
+      },
+      {
+        "full_name": "jobvetta/skills",
+        "repository_id": 1474127520,
+        "commit": "01e1c5fdb777f50563dac23be2bf6615ecc98223",
+        "review_stream": "product",
+        "reference_count": 7,
+        "public_paths": 2
+      },
+      {
+        "full_name": "Lightning-Chart/lightningchart-dotnet-agent-skill",
+        "repository_id": 1452429135,
+        "commit": "9436567465ae7ad13f534f74ab59067acd8282f5",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "serpwiz/serpwiz-skill",
+        "repository_id": 1494511188,
+        "commit": "133392779baec3b43861f48d3377fcd759461882",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "initphase/madeagentic-skills",
+        "repository_id": 1477301109,
+        "commit": "c906e39ed1427b4496e6480bcaea6772331ffd2a",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      }
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "integration_application": [
+    {
+      "full_name": "zhanghuangbin/office-md-bridge",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Format support, command syntax and layout fidelity were not tested. The README mentions a fallback that the instructions do not permit. Optional cloud conversion can expose documents.",
+          "In PowerShell, where can resolve to Where-Object. Use Get-Command or where.exe to check executable availability."
+        ]
+      }
+    },
+    {
+      "full_name": "Fogerqwak/skillpack",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "A missing or empty SHA256SUMS can produce success with zero pinned skills. Require a populated trusted file and confirm expected coverage. Parsing only covers simple headers. Index and lock operations can write files. No tool was run."
+        ]
+      }
+    },
+    {
+      "full_name": "omarelshamy25x/arabic-dev-kit",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "skill_count": "1",
+        "public_skill_paths": [
+          "plugins/arabic-dev-kit/skills/rtl-diff-reading/SKILL.md"
+        ],
+        "count_basis": "Only rtl-diff-reading has a parseable skill header. Excluded arabic-copy-review and arabic-search because both descriptions break YAML parsing at this snapshot. All three file references are recorded.",
+        "summary_en": "Review mixed Arabic and Latin diffs by checking Unicode code points and the intended text changes.",
+        "summary_zh": "按 Unicode 码位核对阿拉伯语与拉丁字母混排的代码差异，检查实际改动是否符合预期。",
+        "limitations": [
+          "Two additional skill headers are malformed. Check client compatibility before installing this plugin.",
+          "No Arabic translation, client rendering or search corpus was tested.",
+          "Static metadata review only. No installation or execution."
+        ],
+        "additional_evidence": [
+          {
+            "path": ".claude-plugin/marketplace.json",
+            "blob_sha": "d38bd53c321cd5cc5c7949ee50afdeb811bee9ec",
+            "sha256": "23a6c2669f37f8654bf0f2a84b502c1e5dfe6d0e2f56bd99746b5ccbb7272600",
+            "url": "https://github.com/omarelshamy25x/arabic-dev-kit/blob/9f76291f15967981ee97d8d13cea6948ddf0210c/.claude-plugin/marketplace.json",
+            "bytes": 383
+          },
+          {
+            "path": "plugins/arabic-dev-kit/.claude-plugin/plugin.json",
+            "blob_sha": "f1dfad7a9857fe3546b993c95751d563c06e63ba",
+            "sha256": "eca17cfd94131359b92895592c1ac16d011b9d20c310cbfa646cb14bb70954b9",
+            "url": "https://github.com/omarelshamy25x/arabic-dev-kit/blob/9f76291f15967981ee97d8d13cea6948ddf0210c/plugins/arabic-dev-kit/.claude-plugin/plugin.json",
+            "bytes": 317
+          },
+          {
+            "path": "plugins/arabic-dev-kit/skills/arabic-copy-review/SKILL.md",
+            "blob_sha": "33240357737ab1bc42769885663c9934d77c8bc5",
+            "sha256": "4051174a333d7736f2c0d58794a5530c2f6e7bb5121f5efdd5d441dac50ede01",
+            "url": "https://github.com/omarelshamy25x/arabic-dev-kit/blob/9f76291f15967981ee97d8d13cea6948ddf0210c/plugins/arabic-dev-kit/skills/arabic-copy-review/SKILL.md",
+            "bytes": 2958
+          },
+          {
+            "path": "plugins/arabic-dev-kit/skills/arabic-search/SKILL.md",
+            "blob_sha": "6c401fac3fd8f0d619cc287ce2ff65b1f4469324",
+            "sha256": "150fb66669e55855daea11361dc8a94c62471214060c931c80b038aa004670db",
+            "url": "https://github.com/omarelshamy25x/arabic-dev-kit/blob/9f76291f15967981ee97d8d13cea6948ddf0210c/plugins/arabic-dev-kit/skills/arabic-search/SKILL.md",
+            "bytes": 2706
+          }
+        ]
+      }
+    },
+    {
+      "full_name": "ruiduobao/geoskill-rooftop-solar-inventory",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "summary_en": "Screen rooftop solar potential from building footprints and optional surface models. Check for synthetic inputs before using the results."
+      }
+    },
+    {
+      "full_name": "FelixM2011/AustrianLawWatcher",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The guide suggests accepting all cookies to display the table. Obtain permission before changing consent or enabling delivery schedules. Site rendering, date boundaries, pagination and legislative accuracy were not tested against live records.",
+          "Static metadata review only. No candidate was installed or executed."
+        ]
+      }
+    },
+    {
+      "full_name": "pt2262/dsh-mathdocx",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "distribution_evidence": "The README describes copying codex/SKILL.md separately and running the repository CLI with Node 20+. The package manifest declares the CLI and omits the codex directory from its files list. The README describes a DSH bundle and says the npm release is pending."
+      }
+    }
+  ]
+}
