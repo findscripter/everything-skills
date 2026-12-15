@@ -8,7 +8,7 @@
 
 - 编制日期：2026-10-25（Asia/Shanghai）；分支整合至 part74，范围扩展增量至 part90
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：6623 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：6703 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 范围扩展与本轮候选核验见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[今日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[今日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -133,6 +133,8 @@ part132（2026-12-12）新增 60 个独立仓库身份；覆盖科研行业、�
 part133（2026-12-13）新增 81 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定ID去重准入，不设收录上限。
 
 part134（2026-12-14）新增 82 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
+
+part135（2026-12-15）新增 80 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
 
 ## 1. 官方与权威
 
@@ -1054,6 +1056,26 @@ part134（2026-12-14）新增 82 个独立仓库身份；覆盖科研行业、�
 | [serpwiz/serpwiz-skill](https://github.com/serpwiz/serpwiz-skill) | 0 | SerpWiz 技能按语言、地区和页码查询网页搜索结果及地图地点信息。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [SpeechRevolutions/skills](https://github.com/SpeechRevolutions/skills) | 0 | Speech Revolutions 技能用于在应用中接入转写服务，或为录音和视频生成转写稿、说话人标签与字幕。 | MIT | 2 | 仅索引 · 上游可访问 |
 | [xmedi-data/xmedi-skills](https://github.com/xmedi-data/xmedi-skills) | 0 | 通过极媒数据 MCP 搜索社交内容、查询账号作品和一级评论，调用按服务规则计费。 | MIT | 3 | 仅索引 · 上游可访问 |
+| [agenticpress-org/agenticpress-skill](https://github.com/agenticpress-org/agenticpress-skill) | 0 | 通过 AgenticPress 查询模型标识、软件生命周期和服务限制，并核对引用来源。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ancientcomputing/locallmlab-claude-plugin](https://github.com/ancientcomputing/locallmlab-claude-plugin) | 0 | LocalLM Lab 的 macOS 开发指南，涵盖 Swift 与 SwiftUI 集成、模型选择、沙盒及签名检查。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
+| [brasspage/pdf-ocr-skill](https://github.com/brasspage/pdf-ocr-skill) | 0 | 通过收费的 Apify OCR 服务把扫描件转为 Markdown 或纯文本，文档由远端处理。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ClosedWHU/luotopia-agent-skills](https://github.com/ClosedWHU/luotopia-agent-skills) | 0 | 通过另行配置的 Luotopia 只读工具查阅武大门诊参考表、校园消息未读数和餐饮信息。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [dev-operar-ai/gajo-agent-skills](https://github.com/dev-operar-ai/gajo-agent-skills) | 0 | 阿根廷门多萨 Gajo 生鲜指南，支持查价、估算购物篮费用和准备供顾客复核的配送草稿。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [eno-vn/eno-agent-skills](https://github.com/eno-vn/eno-agent-skills) | 0 | 检索越南 eno.vn 平台公开信息，或在商户授权后维护商品、查看浏览和联系数据、管理 Webhook。 | MIT | 3 | 仅索引 · 上游可访问 |
+| [GetRecited/getrecited-mcp](https://github.com/GetRecited/getrecited-mcp) | 0 | 查阅 GetRecited 文档，或从授权工作区读取品牌提及、引用来源和报告。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [helix8-io/jouleo-skills](https://github.com/helix8-io/jouleo-skills) | 1 | 通过 Jouleo 管理英国新能源安装项目，整理客户询价、排查排班冲突及流程阻塞。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | 18,925 | Jane Street 的苏格拉底式辅导技能通过诊断提问、进度图和间隔复习安排持续学习。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [leeshadle/commerceforai-plugin](https://github.com/leeshadle/commerceforai-plugin) | 0 | CommerceForAI 商店集成指南，涵盖库存查询、结账流程与经授权的商户操作。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Lightning-Chart/lightningchart-js-trader-agent-skill](https://github.com/Lightning-Chart/lightningchart-js-trader-agent-skill) | 0 | 按 LightningChart JS Trader 的开发文档和 API 索引核对 JavaScript 与 TypeScript 图表集成及迁移方案。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [linky-hub/linkyhub-claude-skills](https://github.com/linky-hub/linkyhub-claude-skills) | 0 | Linky Hub 接入指南，涵盖 OAuth、个人 API 密钥、Webhook 处理与托管 MCP 连接。 | MIT | 4 | 仅索引 · 上游可访问 |
+| [luannguyenkst/openpick](https://github.com/luannguyenkst/openpick) | 0 | 通过 OpenPick 查找开源替代方案、比较项目，并阅读带日期的 GitHub 活跃度榜单。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Orkosi/orkosi-claude-plugin](https://github.com/Orkosi/orkosi-claude-plugin) | 0 | 通过 Orkosi 的 Claude Code 插件管理产品、跟踪构建任务并核对额度。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [pyrpc/skills](https://github.com/pyrpc/skills) | 1 | 为 pyRPC 应用选择 Python 框架适配器、注册过程，并连接生成的 TypeScript 接口定义。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [rdoyle99/book-a-sponsor-plugin](https://github.com/rdoyle99/book-a-sponsor-plugin) | 0 | 通过 Book a Sponsor 查找简报赞助品牌、比较公开广告费率并筛选相关创作者。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [shoplineapp/ai-plugin](https://github.com/shoplineapp/ai-plugin) | 2 | SHOPLINE 亚洲版对接指南，通过 MCP 选择后台 API 操作并限定返回字段。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [TopLocalAI/patentfig-skill](https://github.com/TopLocalAI/patentfig-skill) | 0 | PatentFig AI 专利附图技能，使用需账号和积分的托管接口生成插图、矢量化或转换格式。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [videnly/skills](https://github.com/videnly/skills) | 0 | 通过 Videnly MCP 准备视频项目或独立媒体任务，先估算点数再申请生成。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [zenkriztao/akunpy-agent](https://github.com/zenkriztao/akunpy-agent) | 0 | 按印尼语用户需求查询 akunpy 服务状态、印尼盾标价及常见问题。 | MIT | 3 | 仅索引 · 上游可访问 |
 
 ## 2. 精选列表 / 大集合
 
@@ -2114,6 +2136,11 @@ part134（2026-12-14）新增 82 个独立仓库身份；覆盖科研行业、�
 | [NullAITech/meta-dev-skills](https://github.com/NullAITech/meta-dev-skills) | 0 | 面向 Meta 模型接入、Muse 编码任务、图像分割、语音与穿戴设备应用的社区技能包。 | MIT | 8 | 仅索引 · 上游可访问 |
 | [ashwinvis/scb-opendata-skills](https://github.com/ashwinvis/scb-opendata-skills) | 0 | 用于通过外置 MCP 服务器查询瑞典能源、企业和人口等公开统计数据的非官方技能集。 | MIT | 12 | 仅索引 · 上游可访问 |
 | [SaudAlsaeed/agentcad-skills](https://github.com/SaudAlsaeed/agentcad-skills) | 0 | 三项 AgentCAD 技能覆盖命令行使用、可打印零件设计，以及阿拉伯语等从右向左文字的 SVG 轮廓制作。 | MIT | 3 | 仅索引 · 上游可访问 |
+| [FrankAIUser/showmeonmap-agent-skills](https://github.com/FrankAIUser/showmeonmap-agent-skills) | 0 | ShowMeOnMap 预览版技能涵盖连接、带出处的地图解读、空间分析和导出，修改地图可能消耗预付额度。 | MIT | 7 | 仅索引 · 上游可访问 |
+| [jnjolstad/norway-public-data-skills](https://github.com/jnjolstad/norway-public-data-skills) | 0 | 挪威语公共数据查询指南，覆盖企业登记、统计表、地址和汇率。 | MIT | 4 | 仅索引 · 上游可访问 |
+| [mpuig/agent-slides](https://github.com/mpuig/agent-slides) | 22 | 围绕 PowerPoint 模板提取、生成、编辑、版式核查和叙事评审组合演示文稿工作流。 | MIT | 7 | 仅索引 · 上游可访问 |
+| [orhnch/engineering-agent-skills](https://github.com/orhnch/engineering-agent-skills) | 3 | 两项工程技能用于独立比对导出的结构分析结果，以及通过 Python 组织 CAD 图纸转换。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [sharkbrk/motion-agent-skills](https://github.com/sharkbrk/motion-agent-skills) | 0 | 规划三维步行循环与场景检查，核验通过 Grok API 生成的程序化动画参数。 | MIT | 3 | 仅索引 · 上游可访问 |
 
 ## 3. 垂直领域技能包
 
@@ -5305,6 +5332,60 @@ part134（2026-12-14）新增 82 个独立仓库身份；覆盖科研行业、�
 | [workdocyeye/md-to-srt](https://github.com/workdocyeye/md-to-srt) | 0 | 将 Markdown 拆分为 SRT 字幕草稿，按标点分段并根据阅读速度估算显示时长。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [xingrenwzl/institutional-literature-reader](https://github.com/xingrenwzl/institutional-literature-reader) | 1 | 利用获准的图书馆或出版社访问渠道查找论文，检查本地 PDF，并按页码或图表整理阅读笔记。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [zhanghuangbin/office-md-bridge](https://github.com/zhanghuangbin/office-md-bridge) | 0 | Trae Solo 文档转换指南，使用 MarkItDown 提取 Markdown，再通过 Pandoc 导出编辑后的文档。 | BSD-3-Clause | 1 | 仅索引 · 上游可访问 |
+| [0xcjl/clear-view](https://github.com/0xcjl/clear-view) | 1 | 梳理讨论或文档中的发言者、论点与未决问题，输出结构化文字和离线 HTML 图解。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [0xRafie/writing-academic](https://github.com/0xRafie/writing-academic) | 0 | 按投稿场合检查英文学术表达、缩写和数字格式，兼顾印尼语文稿英译。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ABelcaid/GeoMotion](https://github.com/ABelcaid/GeoMotion) | 1 | GeoMotion 为 Codex 提供竖屏地理讲解视频制作流程，包含地球视图、字幕和可选配音。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [AGBERESahir/safe-refactoring-migration](https://github.com/AGBERESahir/safe-refactoring-migration) | 1 | 法语重构与迁移指南，用特征测试记录既有行为，拆分小步变更并规划回退。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [anindtz/readable-claude](https://github.com/anindtz/readable-claude) | 0 | 两项 Claude 学习指南，分别帮助读者理解技术概念和逐步解析备考练习。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [Ap0ll02/learn_with_ai](https://github.com/Ap0ll02/learn_with_ai) | 0 | 面向 Codex 的编程辅导技能，可逐步提示、只读审阅代码或在明确委托后参与实现。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [benyamin-persia/skill-learning-coach](https://github.com/benyamin-persia/skill-learning-coach) | 0 | 依据起点测评、练习反馈和最终作品，为短期学习项目编排可调整的计划。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [bobosix555/retro-polish-poster-style](https://github.com/bobosix555/retro-polish-poster-style) | 0 | 根据源图提炼波兰风格海报的构图、几何造型与排版方向，整理图像编辑提示词。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Bobs-k/clarify-first](https://github.com/Bobs-k/clarify-first) | 0 | 中文需求访谈技能，先复述目标，逐项澄清影响结果的歧义，确认范围与验收方式后再交接。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [brybrydataguy/agent-skills](https://github.com/brybrydataguy/agent-skills) | 0 | 为数据分析交接整理口径与待定事项，用手算样例及反例设计可核验的验收条件。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [CaoYongshengcys/journal-scope-review](https://github.com/CaoYongshengcys/journal-scope-review) | 2 | 按设备、系统、规划和应用层次整理电力与能源论文的贡献，对照期刊范围评估改投所需调整。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [capt-marbles/solar-weather](https://github.com/capt-marbles/solar-weather) | 1 | OpenClaw 技能查阅 NOAA 空间天气数据，整理太阳风、地磁环境及极光参考指标。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Clevis22/hermes-satellite-imagery](https://github.com/Clevis22/hermes-satellite-imagery) | 0 | Hermes 技能按地点或时间范围获取 Sentinel-2 或 Landsat 影像切片，报告采集时间、有效像素比例及实际范围。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [dan-yee-yee/teach-back](https://github.com/dan-yee-yee/teach-back) | 1 | 先起草讲解和小测，再用独立学习者代理找出遗漏，分轮改进后给出课程说明。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [dbdg64/micro-project-tutor](https://github.com/dbdg64/micro-project-tutor) | 1 | 根据学习者提交的代码定位知识缺口，用相互衔接的小项目教授编程。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [felipepetersmann22-star/design-review-skill](https://github.com/felipepetersmann22-star/design-review-skill) | 1 | 依据界面截图和真实交互证据审查产品设计，按影响排序问题并复查修改后的流程。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [fluk1412114-afk/project-context-audit](https://github.com/fluk1412114-afk/project-context-audit) | 1 | 从任务相关符号追踪调用方、依赖和测试，整理适合交接的项目上下文清单。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Gamttae/agent-skill-quiz-from-notes](https://github.com/Gamttae/agent-skill-quiz-from-notes) | 0 | 将含标准答案标记的 Markdown 笔记转换为可交互、可重做的单页 HTML 选择题练习。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [goforfreeforever/paper-proofread-skill](https://github.com/goforfreeforever/paper-proofread-skill) | 0 | 面向经管论文的中文校对指南，逐条定位用词、标点和排版问题，汇总为 Markdown 报告。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [guglielmo/satellite-images-fetch](https://github.com/guglielmo/satellite-images-fetch) | 0 | 通过 sat-fetch 命令行按城市或地址查找 Sentinel-2 真彩色影像，保存为 PNG。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [hieu3108/learn-x](https://github.com/hieu3108/learn-x) | 0 | 围绕学习目标制定跨会话课程，用可核对的练习记录更新进度与课程路线。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [hmumu230-ops/plant3d-sw6-workshop-delivery-skill](https://github.com/hmumu230-ops/plant3d-sw6-workshop-delivery-skill) | 0 | 整理 Plant 3D 图纸、SW6 输出和核验日志，形成可追溯的车间工程交付资料包。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [hornosj/agent-schools](https://github.com/hornosj/agent-schools) | 0 | 默认使用巴西葡萄牙语的学习指南，结合起始测验、动态模块与结课项目维护 Markdown 学习记录。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [jingjie-Catherine/NGO-Offer-Toolkit](https://github.com/jingjie-Catherine/NGO-Offer-Toolkit) | 0 | 根据可核验经历准备国际组织与公益机构求职简历和交流项目动机信，含双语简历编制要求。 | MIT | 3 | 仅索引 · 上游可访问 |
+| [Kiasma1/lxgw-screen-typography](https://github.com/Kiasma1/lxgw-screen-typography) | 0 | 按中文正文、界面和西文数字分配不同霞鹜字体，通过 CSS 或分段样式实现混排。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Leedl137/academic-pptx-skill](https://github.com/Leedl137/academic-pptx-skill) | 1 | 为中文课堂汇报和答辩制作演示文稿，结合可编辑组件、原生表格和用户提供的实验图。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [LeyendaVv/astro-timelapse](https://github.com/LeyendaVv/astro-timelapse) | 1 | 利用旋转模型处理固定机位等间隔夜空照片，制作星轨、叠加静帧和延时视频。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Louis-Saglio/performance-envelope](https://github.com/Louis-Saglio/performance-envelope) | 0 | 从资源约束估算程序耗时下界，对照各阶段实测耗时，区分实现开销与任务本身的工作量。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Lui-hhub/evolutionary-explanation-skill](https://github.com/Lui-hhub/evolutionary-explanation-skill) | 0 | 用贯穿始终的例子讲解技术方案，从最简做法逐步展示局限、改进和取舍。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [lyj24240-sketch/hypermesh-new-interface-skill](https://github.com/lyj24240-sketch/hypermesh-new-interface-skill) | 8 | 社区版 Altair HyperMesh 新界面指南，帮助定位网格划分工具、迁移旧面板操作并检查单元质量。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [magammon/family-meals](https://github.com/magammon/family-meals) | 0 | 借助 Airtable 整理家庭菜谱与每周晚餐计划，生成共享的 Apple 提醒事项购物清单。 | MIT | 4 | 仅索引 · 上游可访问 |
+| [MintSuAI/reading-list-research-skill](https://github.com/MintSuAI/reading-list-research-skill) | 2 | 对照大学课程大纲与官方书单分析专业适配度，整理入门阅读顺序与待核资料。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [muyuan2333/csc-ai-literacy-quiz](https://github.com/muyuan2333/csc-ai-literacy-quiz) | 1 | 面向信息素养练习的中文 Codex 技能，核对样题证据并整理学术数据库检索式与筛选条件。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [NeoFantom/how-to-teach-ai](https://github.com/NeoFantom/how-to-teach-ai) | 0 | 设计面向初学者的 AI 教程，区分办公与科研路径，纳入权限边界及易变事实复核。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [NoaTubic/flutter-localization-audit-skill](https://github.com/NoaTubic/flutter-localization-audit-skill) | 0 | 检查 Flutter 的 ARB 译文覆盖、复数形式、从右向左布局及本地化格式，形成分级问题清单。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Parad0x-x/course-weekly-module](https://github.com/Parad0x-x/course-weekly-module) | 0 | 将有权访问的每周课程资料整理成带时间戳的笔记、自测题和提交后的复盘记录。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Paras-ydv/resourcehive-skill](https://github.com/Paras-ydv/resourcehive-skill) | 0 | 按主题、水平和形式检索 ResourceHive 的开发者学习资料，给出编辑评分及原评链接。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [paraskakis/build-course](https://github.com/paraskakis/build-course) | 0 | 从受众与可展示的学习成果出发，设计课程形式、模块时长和练习安排。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ruiduobao/geoskill-impervious-surface-mapping](https://github.com/ruiduobao/geoskill-impervious-surface-mapping) | 0 | 用本地五波段栅格估算不透水面比例，可汇总分区并对比两期栅格。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ruiduobao/geoskill-mine-disturbance-monitor](https://github.com/ruiduobao/geoskill-mine-disturbance-monitor) | 0 | 用本地逐年影像初查矿区边界附近的地表扰动，汇总面积和待核查的变化。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ruiduobao/geoskill-urban-green-equity](https://github.com/ruiduobao/geoskill-urban-green-equity) | 0 | 使用本地公园、道路和社区 GeoJSON 图层，近似分析不同社区的绿地可达性。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Ryanknkn/autocad-normalize-dimstyle](https://github.com/Ryanknkn/autocad-normalize-dimstyle) | 1 | 在 AutoCAD 2025 中处理已关闭的单个 DWG，备份后规范化尺寸样式及标注图层并核对结果。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [sebmellen/nietzschian-debugger-skill](https://github.com/sebmellen/nietzschian-debugger-skill) | 1 | 用逐步提问的方式练习调试，比较不同原因的预测，并选择能区分这些解释的观察。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [shizuku09/satellite-to-rhino](https://github.com/shizuku09/satellite-to-rhino) | 1 | 根据地理范围、高程和矢量数据制作可编辑的 Rhino 场地模型，配套记录数据出处及估算项。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Snoy-yang/readme-bilingual-skill](https://github.com/Snoy-yang/readme-bilingual-skill) | 0 | 将 README 按章节改写成中英对照版，对照原文核查术语、链接和代码块。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Spavacz/unreal-mcp-skills](https://github.com/Spavacz/unreal-mcp-skills) | 1 | 借助 EditorToolset MCP 查看 Unreal Engine 蓝图，检查读取操作是否意外标记资源为已修改。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [SrgjanX/skills](https://github.com/SrgjanX/skills) | 0 | 起草、润色或双向翻译英法商务邮件，按收件人调整语气并保留日期、姓名和承诺。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [sva-admin/contextual-translator](https://github.com/sva-admin/contextual-translator) | 0 | 按目标读者和语体翻译，逐行或逐段对照原文并解释习语和语气调整。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [SvenKunkka/grokbot-ppt-skills](https://github.com/SvenKunkka/grokbot-ppt-skills) | 1 | 用 Python 辅助脚本将 Markdown 标题、要点和备注转换为可编辑的 PowerPoint 初稿。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [technicianofthesacred/design-md-skill](https://github.com/technicianofthesacred/design-md-skill) | 0 | 从现有样式或品牌简报整理 DESIGN.md 设计变量，结合外置工具检查引用并导出 Tailwind 或 DTCG 数据。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [trikitrok/test-coverage-improvement](https://github.com/trikitrok/test-coverage-improvement) | 1 | 重构前核查可观察行为与测试覆盖，结合定向变异测试结果识别未被断言保护的分支。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [vibe-fixer/theme-accessibility-review-for-shopify](https://github.com/vibe-fixer/theme-accessibility-review-for-shopify) | 0 | 逐行检查 Shopify Liquid 主题文件的标签、图片替代文本、控件名称、键盘焦点与可确定的色彩对比度。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [wyuebei-cloud/autodesk-product-help-mcp](https://github.com/wyuebei-cloud/autodesk-product-help-mcp) | 1 | 社区维护的 Hermes 指南，通过在线 MCP 连接器按产品、版本和语言查询 Autodesk 帮助文档。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [yaokairui/project-tutorial-generator](https://github.com/yaokairui/project-tutorial-generator) | 1 | 从现有代码库整理学习路线、课程大纲和逐课讲义，保留源码位置与练习任务。 | MIT | 1 | 仅索引 · 上游可访问 |
 
 ## 4. 安装器 / 注册表 / 基础设施
 
@@ -6552,6 +6633,7 @@ part134（2026-12-14）新增 82 个独立仓库身份；覆盖科研行业、�
 | [sidsri14/agent-skill-lint](https://github.com/sidsri14/agent-skill-lint) | 0 | 用静态规则标记智能体指令中的隐藏字符及需人工复核的工具调用和网络请求。 | MIT | 0 | 仅索引 · 上游可访问 |
 | [tejosyamwork/ai-skill-inspector](https://github.com/tejosyamwork/ai-skill-inspector) | 0 | 在本地清点技能 ZIP 的指令文件、脚本名、链接与可疑路径，无需解压到磁盘。 | MIT | 0 | 仅索引 · 上游可访问 |
 | [Zer0Echo/ai-research-agent-kit](https://github.com/Zer0Echo/ai-research-agent-kit) | 4 | 通过 Shell 安装器按客户端选择研究方法及协作组件，组件源码来自独立仓库。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [apurin/retraice](https://github.com/apurin/retraice) | 0 | 根据编程会话中的实际记录识别反复出现的阻碍，优先改进文档、命令和环境配置。 | MIT | 1 | 仅索引 · 上游可访问 |
 
 ## 5. 其他值得索引的技能库
 
