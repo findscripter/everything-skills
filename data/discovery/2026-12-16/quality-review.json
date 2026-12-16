@@ -1,0 +1,2306 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-16",
+    "scope": "Read primary-stream README files, representative instructions or tool implementations, root licenses, attribution and selected supporting material. Sampled the civic and linked distributions, representative instructions and license evidence. Reconciled all six input sets, reserve sets, cross-reviews, stable IDs, verified aliases, known duplicate blobs, source hashes, counts, license paths and entry headers. Additional technical and permissions objections are resolved separately before admission. No installation or execution.",
+    "checked": [
+      {
+        "full_name": "linksmith/data-analysis-journalism",
+        "repository_id": 1205859174,
+        "commit": "d0b94f49599683399f160d8b22b14214baa65d5f",
+        "review_stream": "civic",
+        "reference_count": 4
+      },
+      {
+        "full_name": "NbtKmy/zurich-opendata-skill",
+        "repository_id": 1183741983,
+        "commit": "12d8a6e29558ef9c4cc992ff2d3f19a9e48ef6e0",
+        "review_stream": "civic",
+        "reference_count": 4
+      },
+      {
+        "full_name": "stephenlin999/evidence-first-complaint",
+        "repository_id": 1340272388,
+        "commit": "fcdcd9fa99d70725ed6276c19553fdd7dfd416ed",
+        "review_stream": "civic",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Booza1981/goj-skills",
+        "repository_id": 1303098460,
+        "commit": "f9afd7a9a64979927b020aaf9f460cc541ab0a05",
+        "review_stream": "civic",
+        "reference_count": 6
+      },
+      {
+        "full_name": "GongGongPlus/skill-cumcm-one-click",
+        "repository_id": 1353376084,
+        "commit": "7a7045cb9129f2ced6f36e09477811de34ce5ebf",
+        "review_stream": "links",
+        "reference_count": 7
+      },
+      {
+        "full_name": "GongGongPlus/skill-general-workflow",
+        "repository_id": 1353376250,
+        "commit": "381ae83eaeb37f5918f3327b4701173a9410d76c",
+        "review_stream": "links",
+        "reference_count": 5
+      },
+      {
+        "full_name": "GongGongPlus/skill-office-docs",
+        "repository_id": 1353376318,
+        "commit": "af02c8623f6a58051f17271e33f4233038e27af7",
+        "review_stream": "links",
+        "reference_count": 5
+      },
+      {
+        "full_name": "GongGongPlus/skill-robotics-ros",
+        "repository_id": 1353376515,
+        "commit": "850c3e988899fd931ab7439355481283e4aaced4",
+        "review_stream": "links",
+        "reference_count": 5
+      },
+      {
+        "full_name": "GongGongPlus/skill-embedded-dev",
+        "repository_id": 1353376140,
+        "commit": "6704973f2f39ce09d72acd677679fec393abd4f5",
+        "review_stream": "links",
+        "reference_count": 9
+      },
+      {
+        "full_name": "office-kit/pptx",
+        "repository_id": 1238752348,
+        "commit": "7a1cd937aff40115eeb99b00a46a269ee195f1d3",
+        "review_stream": "links",
+        "reference_count": 8
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "Alex18771873369/step-brep-repair",
+        "reason": "Preserve the verified old name from the distribution link under the same stable identity.",
+        "field_updates": {
+          "previous_names": [
+            "Alex18771873369/public"
+          ]
+        }
+      }
+    ],
+    "entry_audit": [
+      {
+        "full_name": "CyberLoop-dev/skillcheck",
+        "repository_id": 1458895205,
+        "commit": "683c20408fe4d21972575b71eb79aa6d17e1fd5e",
+        "review_stream": "parent",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": "src/skillcheck.py"
+      },
+      {
+        "full_name": "GokulDuraisamy01/hermes-study-skills",
+        "repository_id": 1459586144,
+        "commit": "b1763ff938389508b2a074692ed32e71a8fae57b",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/deadline-study-planner/SKILL.md"
+      },
+      {
+        "full_name": "sant3/opencode-working-modes",
+        "repository_id": 1459902914,
+        "commit": "a43099c24b1c0a79670402b5893d051b4127e580",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/working-modes/SKILL.md"
+      },
+      {
+        "full_name": "felipepetersmann22-star/cheap-delegation-skill",
+        "repository_id": 1457402635,
+        "commit": "154500ba68a46b1a7974e7b1fde99a078da9a4ec",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "geenes/python-resilience-skill",
+        "repository_id": 1452968509,
+        "commit": "26c5e08e73b36c0e32cc9851239258ed9751215b",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "wiraperdana/ref-verify-skill",
+        "repository_id": 1454690373,
+        "commit": "11513353d75a09908d5e4b01c7397c891c740ce1",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/ref-verify/SKILL.md"
+      },
+      {
+        "full_name": "TheoSlater/optical-alignment-skill",
+        "repository_id": 1467953683,
+        "commit": "7bc1784e52e6147df2ca1f997ac18dd1b478d9c8",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/optical-icon-alignment/SKILL.md"
+      },
+      {
+        "full_name": "Barrierml/operation-recovery-planner",
+        "repository_id": 1313611308,
+        "commit": "45ab73b3ff50b2992654be7503a5ceb8462b7b96",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "office-kit/skills",
+        "repository_id": 1378002129,
+        "commit": "c08844f71aff44c1c42fb8889510fb966545582d",
+        "review_stream": "parent",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": ".claude-plugin/marketplace.json"
+      },
+      {
+        "full_name": "ekurutepe/xcode-skills-to-codex",
+        "repository_id": 1383495803,
+        "commit": "7f9fe9372e25a2f81b126667d2b975c232b6a476",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "GongGongPlus/agent-skills-index",
+        "repository_id": 1353375956,
+        "commit": "4e206c54a10e49350b035c11c2424e42fc7ec5d6",
+        "review_stream": "parent",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": "catalog.json"
+      },
+      {
+        "full_name": "SHARProduction/production-metadata-review-skill",
+        "repository_id": 1359258277,
+        "commit": "ddfddeed6cfbf51f9d6d12cc05f211dd650f1bc5",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "production-metadata-review/SKILL.md"
+      },
+      {
+        "full_name": "PeterYanZH/supervised-task-execution",
+        "repository_id": 1353013004,
+        "commit": "e262825ea26b419a167f8e0105d055d00ecccbd9",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-urban-expansion-monitor",
+        "repository_id": 1317235550,
+        "commit": "b6d9b63aff2e26a38cbcc619d395accc3940cc7a",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-infrastructure-site-selection",
+        "repository_id": 1317228793,
+        "commit": "8ae54af791f53524aca8df2c13ca4f083e297ea8",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-cropland-change-compliance",
+        "repository_id": 1317223775,
+        "commit": "1ba656e042e8a09d8677b83a0cde0241b37d4d3b",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-coastline-change-monitor",
+        "repository_id": 1317221319,
+        "commit": "ff2f71787c4dfee1e78b5bda893e74cf10622308",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ruiduobao/geoskill-groundwater-recharge-potential",
+        "repository_id": 1317227995,
+        "commit": "7fac86862e2bbbddc519e01d0ec49fdbbce7b98b",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "NanookAI/countries-api",
+        "repository_id": 1288048757,
+        "commit": "81b11146f97916845a6f2e18db97095abbfcd072",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/countries-api/SKILL.md"
+      },
+      {
+        "full_name": "nils-friedrichs/weather-forecast-skills",
+        "repository_id": 1149966103,
+        "commit": "153df5a2e183a1b81b1da1fd858e0f00d7418861",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "thsjn/estamparia-psd-codex-skill",
+        "repository_id": 1460194040,
+        "commit": "0c4611e19bbc107d38c5a07f5dddd9cbe4674d68",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "zhangsn19/nature-figure-skill",
+        "repository_id": 1456082081,
+        "commit": "6b15845ffeec400384b5014d1e7b9f81a993b8c4",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Xuwentao75/robot-exterior-modeling-skill",
+        "repository_id": 1262520556,
+        "commit": "0c20a74eb10a3ab8f0c978429224e06af0226db3",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "PgUpDn/astar-hpc-skills",
+        "repository_id": 1407212664,
+        "commit": "62aedb23084d8c4c5f69c982a1a86f9da66fcf15",
+        "review_stream": "science",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/acrc-hpc/SKILL.md"
+      },
+      {
+        "full_name": "rrrrrremy/partspec-mcp",
+        "repository_id": 1495294005,
+        "commit": "beb3daee1f71911b1960a23cc6487d022b81ae73",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/partspec/SKILL.md"
+      },
+      {
+        "full_name": "SameSalamander5710/ipynb-cell-editor",
+        "repository_id": 1498176057,
+        "commit": "2e9622a2c4a722357fa6ee88a072c60775962cd9",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/ipynb-cell-editor/SKILL.md"
+      },
+      {
+        "full_name": "z1lyA/zjj-slidecraft",
+        "repository_id": 1492201109,
+        "commit": "0d749c21c85a3f8fedcaa89c7bb0aa70ebee14bc",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Alex18771873369/step-brep-repair",
+        "repository_id": 1452324018,
+        "commit": "2326a99e0c945d8b8c57dd0f5457d6cb9386deab",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/step-brep-repair/SKILL.md"
+      },
+      {
+        "full_name": "Frank-techz/excel-data-validator",
+        "repository_id": 1489153073,
+        "commit": "4534f621ae74edc89180f9c20a9868613d623c16",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "excel-data-validator/SKILL.md"
+      },
+      {
+        "full_name": "Santuzius/tutoring-skill",
+        "repository_id": 1479711189,
+        "commit": "fad56c45b20f5cb673d43308535832f8938dd439",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "JinhuiChan/academic-paper-writing",
+        "repository_id": 1474486503,
+        "commit": "f192ff2139b87d57211efbca76d5164e1bcc20d4",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "wiraperdana/foveal-skill",
+        "repository_id": 1489232878,
+        "commit": "5a9afbe526ba978c5b8ad141084dfbaf6fd24e42",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/foveal/SKILL.md"
+      },
+      {
+        "full_name": "KasimKaizer/skills",
+        "repository_id": 1494950467,
+        "commit": "a1f3ebf4ed859d1a72683144672c67cadbed0ad3",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "teach-me/SKILL.md"
+      },
+      {
+        "full_name": "armbrain-io/armbrain-cursor-plugin",
+        "repository_id": 1372448292,
+        "commit": "d81ff90f56e871436b2aec06db547e90cd707754",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/armbrain-getting-started/SKILL.md"
+      },
+      {
+        "full_name": "TomoriLab/linux-kernel-docs",
+        "repository_id": 1399208672,
+        "commit": "20e517ba08e2797120a78e4f8a7cfa89fdf964ff",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/linux-kernel-docs/SKILL.md"
+      },
+      {
+        "full_name": "anthonyhunts/shaart-agent-kit",
+        "repository_id": 1386324720,
+        "commit": "fe2a1348d560a2006133364229d6e91ee287e943",
+        "review_stream": "product",
+        "parseable_skill_entries": 3,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/research-gohighlevel-guides/SKILL.md"
+      },
+      {
+        "full_name": "mcpbackend/skills",
+        "repository_id": 1303016345,
+        "commit": "f460fb8c3a6d2b6ff95aa675fd41035d0882055f",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "mcpbackend/SKILL.md"
+      },
+      {
+        "full_name": "etejedaw/uach-thesis-skills",
+        "repository_id": 1221355651,
+        "commit": "1ccaa9009d6dc5cbf10e8bffd63f9c3146dbdb28",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/thesis-build/SKILL.md"
+      },
+      {
+        "full_name": "OpenNoiser/agents",
+        "repository_id": 1358636666,
+        "commit": "bc8d0f4ccdce39c3f4791edb5c4d839fac0fedde",
+        "review_stream": "product",
+        "parseable_skill_entries": 3,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/opennoiser-setup/SKILL.md"
+      },
+      {
+        "full_name": "makloai/dashform-plugin",
+        "repository_id": 1341330606,
+        "commit": "1059a81da38c21e42d5df05171ecc844f2e55d18",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/dashform/SKILL.md"
+      },
+      {
+        "full_name": "packlet-ai/skills",
+        "repository_id": 1340837714,
+        "commit": "90885cdb989fff8d39be2e78192f24084ed29c56",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/packlet-publisher/SKILL.md"
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "commit": "1f4e62ce4e95b4fd922f20468121eb7170f4e321",
+        "review_stream": "product",
+        "parseable_skill_entries": 7,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/memory-status/SKILL.md"
+      },
+      {
+        "full_name": "demox-site/skill",
+        "repository_id": 1267224758,
+        "commit": "6aa1481d0e4e91e8be8175bbd005f40df38af61c",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/demox-content-scan/SKILL.md"
+      },
+      {
+        "full_name": "loootai/looot-agent-integrations",
+        "repository_id": 1414650271,
+        "commit": "b20ed81f344e8128116143666a9d302225a19ebe",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [
+          "amp/skills/looot/SKILL.md"
+        ],
+        "representative_path": "skills/looot-quickstart/SKILL.md"
+      },
+      {
+        "full_name": "moretothat/grayscale",
+        "repository_id": 1264327026,
+        "commit": "0d6c0f74b149fc4fc8e975e4549236461cd35a05",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "nitrosend/gemini",
+        "repository_id": 1425432667,
+        "commit": "3922d13e350fc0324f83c3623d4a70396982166a",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/nitrosend-email/SKILL.md"
+      },
+      {
+        "full_name": "invoapi/skills",
+        "repository_id": 1437734671,
+        "commit": "013a0135747fa0535eaf0c18ab9fd43fc81534a3",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/invoapi/SKILL.md"
+      },
+      {
+        "full_name": "Ronegret/claude-skills",
+        "repository_id": 1428956402,
+        "commit": "9ef34c672016330b8c84b961ff2b014111259195",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "text-to-cad/SKILL.md"
+      },
+      {
+        "full_name": "aidataspark/alomana-skills",
+        "repository_id": 1418516803,
+        "commit": "51b4ea2c0e34ca34a1807e344879e27b5bcb2a5b",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/alomana/SKILL.md"
+      },
+      {
+        "full_name": "Fuze5k/precedent",
+        "repository_id": 1461148074,
+        "commit": "3a38bfa6937b2027de9fd4be06dd39aae1900647",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/precedent/SKILL.md"
+      },
+      {
+        "full_name": "Quibble-AI/quibble-ai-plugin",
+        "repository_id": 1456935357,
+        "commit": "dc87084be4e42101e934a7c0da74d35156b88116",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/quibble/skills/quibble-review/SKILL.md"
+      },
+      {
+        "full_name": "zaizaixiaodi/findlegalskills",
+        "repository_id": 1460849490,
+        "commit": "d71d80affcc939b964936fbfc5ad83efdc0459d4",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/findlegalskills/SKILL.md"
+      },
+      {
+        "full_name": "darwin-studios/darwin-cursor-plugin",
+        "repository_id": 1380982556,
+        "commit": "7e04a230789c33e748a56c20aaec70bcf865131a",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/darwin/SKILL.md"
+      },
+      {
+        "full_name": "marian-kamenistak/leadership-ratio-benchmark",
+        "repository_id": 1328645340,
+        "commit": "066af8cbba51b9bd7e59af79a29e80ae3fe394ed",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Kevinshu09/dan-koe-brain",
+        "repository_id": 1412543975,
+        "commit": "2eed9d50f36c02b0c502be8f4d3cf9c208225d01",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "mikebradbury-flutterint/repo-audit",
+        "repository_id": 1416747520,
+        "commit": "4246cf47e4febbf1823bd66189f668cc699f6206",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/repo-audit/SKILL.md"
+      },
+      {
+        "full_name": "blackcat-9527/review-dialogue",
+        "repository_id": 1446938034,
+        "commit": "50f2ea51eaf84f25d5c18f9a2b5a58e619190a3c",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Samuel-Shek/ljg-learn",
+        "repository_id": 1445593415,
+        "commit": "9e980235ff8314d10152050d3f62f0fb5ddd8d8b",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "CaffeineDeceit/GRE-collocation-coach-skill",
+        "repository_id": 1457785714,
+        "commit": "631a7c9ab4c60d7b1a5edb60564df65c6f73e467",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Simon-Chng/anti-defensive-writing",
+        "repository_id": 1389492790,
+        "commit": "fd9a7f7eeda66cf180531e1e6d97cbfe4224f5eb",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "wanderingspirit03/diverse-opinions",
+        "repository_id": 1448580821,
+        "commit": "24f66e83389b9188e30afa2a0c40231c332798ce",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "koppor/claude-tex-skills",
+        "repository_id": 1247803981,
+        "commit": "2209cf8e2f5a0da3ca660ed96b82a5c25d3e5442",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/compile-tex/skills/compile-tex/SKILL.md"
+      },
+      {
+        "full_name": "Learning-code168/chinese-ancient-novel-spatial-narrative-skill",
+        "repository_id": 1391277970,
+        "commit": "cb902c9464804e203b2b852a9e5c8ddeec7faa63",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "loooooongor/course-outline-generator",
+        "repository_id": 1332793935,
+        "commit": "7921f15347c14e17a86cb58fcd64878012f7f209",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "athul2346/socratic-build",
+        "repository_id": 1335806215,
+        "commit": "e226d10accd03c561bc1d6681713dbda7c920a87",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "dawncx0825/learn-code-by-recall",
+        "repository_id": 1332150588,
+        "commit": "bbeb40e1107c65865696243bc4e9d9449f2bfc24",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Feli2arias/component-contract",
+        "repository_id": 1203352770,
+        "commit": "ca88deae3a7f38ef5ba22ea5192d5174b098c4c4",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "shawnmcb/claude-a11y-skills",
+        "repository_id": 1294315031,
+        "commit": "0e793f1ef9b1dc788402a0109e79638eb83ee7b3",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "accessibility-audit/SKILL.md"
+      },
+      {
+        "full_name": "Jioneyres/uk-academic-format-checker",
+        "repository_id": 1418556693,
+        "commit": "e5e9fe72d0e22dd092a9bd0dde544510fc4b4f27",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "usadaiwei/read-in-seconds",
+        "repository_id": 1396570485,
+        "commit": "802274be7485156516c2731f264e874d5e67088a",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "lazyfoxjumps/storytelling-skill",
+        "repository_id": 1247180520,
+        "commit": "ea92922c9e0ee77bd9539a17ce4cc818f371c0be",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "linksmith/data-analysis-journalism",
+        "repository_id": 1205859174,
+        "commit": "d0b94f49599683399f160d8b22b14214baa65d5f",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "NbtKmy/zurich-opendata-skill",
+        "repository_id": 1183741983,
+        "commit": "12d8a6e29558ef9c4cc992ff2d3f19a9e48ef6e0",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "stephenlin999/evidence-first-complaint",
+        "repository_id": 1340272388,
+        "commit": "fcdcd9fa99d70725ed6276c19553fdd7dfd416ed",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Booza1981/goj-skills",
+        "repository_id": 1303098460,
+        "commit": "f9afd7a9a64979927b020aaf9f460cc541ab0a05",
+        "review_stream": "civic",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "create-sop-docs/SKILL.md"
+      },
+      {
+        "full_name": "GongGongPlus/skill-cumcm-one-click",
+        "repository_id": 1353376084,
+        "commit": "7a7045cb9129f2ced6f36e09477811de34ce5ebf",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "GongGongPlus/skill-general-workflow",
+        "repository_id": 1353376250,
+        "commit": "381ae83eaeb37f5918f3327b4701173a9410d76c",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "GongGongPlus/skill-office-docs",
+        "repository_id": 1353376318,
+        "commit": "af02c8623f6a58051f17271e33f4233038e27af7",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "GongGongPlus/skill-robotics-ros",
+        "repository_id": 1353376515,
+        "commit": "850c3e988899fd931ab7439355481283e4aaced4",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "GongGongPlus/skill-embedded-dev",
+        "repository_id": 1353376140,
+        "commit": "6704973f2f39ce09d72acd677679fec393abd4f5",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "office-kit/pptx",
+        "repository_id": 1238752348,
+        "commit": "7a1cd937aff40115eeb99b00a46a269ee195f1d3",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [
+          ".claude/skills/consulting-deck-design/SKILL.md",
+          ".claude/skills/full-code-review/SKILL.md",
+          ".claude/skills/issue-triage/SKILL.md",
+          ".claude/skills/pr-workflow/SKILL.md",
+          ".claude/skills/review-response/SKILL.md",
+          ".claude/skills/run-check-and-test/SKILL.md"
+        ],
+        "representative_path": "skill/SKILL.md"
+      }
+    ],
+    "supplementary_skill_headers": [
+      {
+        "full_name": "PgUpDn/astar-hpc-skills",
+        "repository_id": 1407212664,
+        "reference": {
+          "path": "skills/nscc-hpc/SKILL.md",
+          "blob_sha": "e4161359e752e26d364a7c0281eb4a6f548d722a",
+          "sha256": "c82d42b0ed90f4e9e2ec94878fa302c513b06c9da56055d9ff3b3fa0c82b42c8",
+          "url": "https://github.com/PgUpDn/astar-hpc-skills/blob/62aedb23084d8c4c5f69c982a1a86f9da66fcf15/skills/nscc-hpc/SKILL.md",
+          "bytes": 5685
+        },
+        "has_body": true,
+        "name": "nscc-hpc",
+        "length": 350,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "armbrain-io/armbrain-cursor-plugin",
+        "repository_id": 1372448292,
+        "reference": {
+          "path": "skills/armbrain-client-memory/SKILL.md",
+          "blob_sha": "c52914dcdf56c23863eeea6e834cb366a263acb6",
+          "sha256": "fb6b272bc16caf86def7ed882245855b8f828a5a98e6751f9e895e5ad00c5c83",
+          "url": "https://github.com/armbrain-io/armbrain-cursor-plugin/blob/d81ff90f56e871436b2aec06db547e90cd707754/skills/armbrain-client-memory/SKILL.md",
+          "bytes": 1123
+        },
+        "has_body": true,
+        "name": "armbrain-client-memory",
+        "length": 180,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "anthonyhunts/shaart-agent-kit",
+        "repository_id": 1386324720,
+        "reference": {
+          "path": "skills/gohighlevel-pricing-lookup/SKILL.md",
+          "blob_sha": "fff8428823c64deb7ba90f76c1b6dd5f793b5489",
+          "sha256": "988be302c708f671993af108f9781cfeac2545923eebda821faa5fcb234b603b",
+          "url": "https://github.com/anthonyhunts/shaart-agent-kit/blob/fe2a1348d560a2006133364229d6e91ee287e943/skills/gohighlevel-pricing-lookup/SKILL.md",
+          "bytes": 1258
+        },
+        "has_body": true,
+        "name": "gohighlevel-pricing-lookup",
+        "length": 251,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "anthonyhunts/shaart-agent-kit",
+        "repository_id": 1386324720,
+        "reference": {
+          "path": "skills/hire-shaart-agency/SKILL.md",
+          "blob_sha": "e4682e38a59cac05dc66ed35027e8a07674b00f1",
+          "sha256": "5ca9837dde0ec81b5ab281b62aa556275224de8ce5465497857ba676c6196840",
+          "url": "https://github.com/anthonyhunts/shaart-agent-kit/blob/fe2a1348d560a2006133364229d6e91ee287e943/skills/hire-shaart-agency/SKILL.md",
+          "bytes": 1751
+        },
+        "has_body": true,
+        "name": "hire-shaart-agency",
+        "length": 302,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "etejedaw/uach-thesis-skills",
+        "repository_id": 1221355651,
+        "reference": {
+          "path": "skills/thesis-format/SKILL.md",
+          "blob_sha": "cf687945ea0c2162ddb8199c2a5eb3c2879d71dc",
+          "sha256": "6ee609b5f3b1f15d53778ef483b6162f8ab994503346854f7e310ae499a87c0e",
+          "url": "https://github.com/etejedaw/uach-thesis-skills/blob/1ccaa9009d6dc5cbf10e8bffd63f9c3146dbdb28/skills/thesis-format/SKILL.md",
+          "bytes": 5531
+        },
+        "has_body": true,
+        "name": "thesis-format",
+        "length": 133,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "OpenNoiser/agents",
+        "repository_id": 1358636666,
+        "reference": {
+          "path": "skills/opennoiser-plans/SKILL.md",
+          "blob_sha": "82d92003904663c85af41db3125fb59712b2aa47",
+          "sha256": "833fbed67e464b5d6232380f98fbc38286dd3f410ec55e214d3f07bfb89abd61",
+          "url": "https://github.com/OpenNoiser/agents/blob/bc8d0f4ccdce39c3f4791edb5c4d839fac0fedde/skills/opennoiser-plans/SKILL.md",
+          "bytes": 1617
+        },
+        "has_body": true,
+        "name": "opennoiser-plans",
+        "length": 147,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "OpenNoiser/agents",
+        "repository_id": 1358636666,
+        "reference": {
+          "path": "skills/opennoiser-troubleshooting/SKILL.md",
+          "blob_sha": "b04cd1e9f67f79d97918b51184620f19799ccbff",
+          "sha256": "b056505199ccae86dd87f9488d0a27c8937dee9db4602c14637b590423878204",
+          "url": "https://github.com/OpenNoiser/agents/blob/bc8d0f4ccdce39c3f4791edb5c4d839fac0fedde/skills/opennoiser-troubleshooting/SKILL.md",
+          "bytes": 1479
+        },
+        "has_body": true,
+        "name": "opennoiser-troubleshooting",
+        "length": 136,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "reference": {
+          "path": "skills/memory-ask/SKILL.md",
+          "blob_sha": "59055c26047c0b9da8b22409f02027acbb717d3b",
+          "sha256": "d2ebeac66312106708144abbff23b2519f6bc39129a5589da234fcf0cb4151a9",
+          "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-ask/SKILL.md",
+          "bytes": 2334
+        },
+        "has_body": true,
+        "name": "memory-ask",
+        "length": 257,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "reference": {
+          "path": "skills/memory-connect/SKILL.md",
+          "blob_sha": "9c7f4ac650e7cda08af2b477e9e5f13d2a98e7d6",
+          "sha256": "42b0a788816325891060fb72ac821d5aed1fa1ff37b0519a5868706c6b60c7ab",
+          "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-connect/SKILL.md",
+          "bytes": 2215
+        },
+        "has_body": true,
+        "name": "memory-connect",
+        "length": 233,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "reference": {
+          "path": "skills/memory-ingest/SKILL.md",
+          "blob_sha": "d90c03cfcb106db59ed83e17dc47316ea0e38ade",
+          "sha256": "f9707d8c49b35d3a7aa04b9cf30c1afce316bc7d593622226e111cd4e8a36ca0",
+          "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-ingest/SKILL.md",
+          "bytes": 1755
+        },
+        "has_body": true,
+        "name": "memory-ingest",
+        "length": 206,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "reference": {
+          "path": "skills/memory-manifest/SKILL.md",
+          "blob_sha": "523cbf2e45987c48d697c66755c14bf7feaab319",
+          "sha256": "ae0d5abcc172fa9b46cd900885699e9b9f6946dd8018a1d3600bcf9db8c5fe75",
+          "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-manifest/SKILL.md",
+          "bytes": 1664
+        },
+        "has_body": true,
+        "name": "memory-manifest",
+        "length": 226,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "reference": {
+          "path": "skills/memory-recall/SKILL.md",
+          "blob_sha": "63896af73847a94ee46a4ca89b389a8dd65f433e",
+          "sha256": "b8e7e6e2066f639db95e150a78ce5723ec45f1d84519f8158a48f670e4c38e2f",
+          "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-recall/SKILL.md",
+          "bytes": 1683
+        },
+        "has_body": true,
+        "name": "memory-recall",
+        "length": 195,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "reference": {
+          "path": "skills/memory-remember/SKILL.md",
+          "blob_sha": "f3cdf9fc822364bdaa769c97e739036256cbfe8a",
+          "sha256": "46360fe46ed71a8f8a35251e033bc0017e584b3f73b8c73700d6ba2f7cf7cc9d",
+          "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-remember/SKILL.md",
+          "bytes": 2173
+        },
+        "has_body": true,
+        "name": "memory-remember",
+        "length": 195,
+        "ok": true,
+        "license": "MIT",
+        "internal": false
+      },
+      {
+        "full_name": "demox-site/skill",
+        "repository_id": 1267224758,
+        "reference": {
+          "path": "skills/demox/SKILL.md",
+          "blob_sha": "4f92ccd45c99f0b75ba3f460937d4296071cf695",
+          "sha256": "d85eb4780a71e6be1be4fb8bda03cc8f2f9af3c0c5d7ea2f50657643065a8984",
+          "url": "https://github.com/demox-site/skill/blob/6aa1481d0e4e91e8be8175bbd005f40df38af61c/skills/demox/SKILL.md",
+          "bytes": 6922
+        },
+        "has_body": true,
+        "name": "demox",
+        "length": 443,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Ronegret/claude-skills",
+        "repository_id": 1428956402,
+        "reference": {
+          "path": "motionsites-style/SKILL.md",
+          "blob_sha": "70a5332f51809f54cda41fb463f95c1cc9ea2091",
+          "sha256": "4fb082fda47dc3f1b9d0ed793e43af6c73f7cd59e86ca440f14c7d2aaea1614c",
+          "url": "https://github.com/Ronegret/claude-skills/blob/9ef34c672016330b8c84b961ff2b014111259195/motionsites-style/SKILL.md",
+          "bytes": 3709
+        },
+        "has_body": true,
+        "name": "motionsites-style",
+        "length": 349,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "shawnmcb/claude-a11y-skills",
+        "repository_id": 1294315031,
+        "reference": {
+          "path": "wcag-check/SKILL.md",
+          "blob_sha": "4f719a23abca83c0b4e10a2aceb9a7d66c430c74",
+          "sha256": "40e28f3764e11a51099e232e9490c643c4f697f4abdb9f51586f825af07160ac",
+          "url": "https://github.com/shawnmcb/claude-a11y-skills/blob/0e793f1ef9b1dc788402a0109e79638eb83ee7b3/wcag-check/SKILL.md",
+          "bytes": 2284
+        },
+        "has_body": true,
+        "name": "wcag-check",
+        "length": 208,
+        "ok": true,
+        "license": "",
+        "internal": false
+      }
+    ],
+    "supplementary_scope": "Entry audit and headers cover preliminary positive reviews before integration of objections. Additional headers and nonempty bodies were checked without assuming full review of every file.",
+    "referenced_sources": [
+      {
+        "full_name": "felipepetersmann22-star/agent-skills",
+        "repository_id": 1454200970,
+        "commit": "1b7a3d8867363c0ff0dda0f9a117aacb7a16a347",
+        "tree": "af2869f7ac091de9528bb60c018e4ace6a91d3b0",
+        "reference": {
+          "path": "skills/cheap-delegation/SKILL.md",
+          "blob_sha": "d4b761c53c730c5a298e09a96d7e401f95c963b3",
+          "sha256": "7922f23c5245d7cfe2378a0df3d8c798482437d85ce1457cd7165b48bd6f12e1",
+          "url": "https://github.com/felipepetersmann22-star/agent-skills/blob/1b7a3d8867363c0ff0dda0f9a117aacb7a16a347/skills/cheap-delegation/SKILL.md",
+          "bytes": 2559
+        },
+        "identical": false
+      },
+      {
+        "full_name": "wshobson/agents",
+        "repository_id": 1025856648,
+        "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
+        "tree": "4c04f34efb0df8148b81591384578146b10ebc91",
+        "reference": {
+          "path": "plugins/python-development/skills/python-resilience/SKILL.md",
+          "blob_sha": "89c1e9d9ba0134709f9b1ac876d0b401362afd4d",
+          "sha256": "ddf3a7dc5bd59dd228a65a3ee7ae60fe740e9dc6e98bfac0ce0be5330fcc5332",
+          "url": "https://github.com/wshobson/agents/blob/9c61ab243def98f72da12abd41cfcf5bcd91af9d/plugins/python-development/skills/python-resilience/SKILL.md",
+          "bytes": 6031
+        },
+        "identical": false
+      }
+    ],
+    "linked_scope": "Compared credited predecessors with the fixed skill files. Both guides have changed procedures and distinct file contents. Predecessors do not count toward additions."
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-16",
+    "scope": "Checked all 17 breadth admissions against their cached repository IDs and daily baseline, pinned tree file lists, README distribution excerpts, 18 parsed skill headers, workflow excerpts, root license notices, supporting metadata and operational limits. Recomputed all 63 referenced cached text byte counts, Git blob IDs and SHA-256 hashes and checked fixed URLs. No new execution, client test, external rights clearance or exhaustive second reading of every file.",
+    "checked": [
+      {
+        "full_name": "Kevinshu09/dan-koe-brain",
+        "repository_id": 1412543975,
+        "commit": "2eed9d50f36c02b0c502be8f4d3cf9c208225d01",
+        "tree": "44f55c80e936c6f77a49b8b7d7e39f4232edb583",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "mikebradbury-flutterint/repo-audit",
+        "repository_id": 1416747520,
+        "commit": "4246cf47e4febbf1823bd66189f668cc699f6206",
+        "tree": "ade43ab1e03796bd0957ff1f82781ec63e874049",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "blackcat-9527/review-dialogue",
+        "repository_id": 1446938034,
+        "commit": "50f2ea51eaf84f25d5c18f9a2b5a58e619190a3c",
+        "tree": "ea4f175e86497e09c702d59b885c3172dd2145e5",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "Samuel-Shek/ljg-learn",
+        "repository_id": 1445593415,
+        "commit": "9e980235ff8314d10152050d3f62f0fb5ddd8d8b",
+        "tree": "44aaff9a8fdd633047ad839073c5ec8265d3a8d1",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "CaffeineDeceit/GRE-collocation-coach-skill",
+        "repository_id": 1457785714,
+        "commit": "631a7c9ab4c60d7b1a5edb60564df65c6f73e467",
+        "tree": "c041ff797ceacbec2637043f2516dc99c80d80b7",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Simon-Chng/anti-defensive-writing",
+        "repository_id": 1389492790,
+        "commit": "fd9a7f7eeda66cf180531e1e6d97cbfe4224f5eb",
+        "tree": "41f36661c31fbad54fcb34e5fb700026c0fa0e0f",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "wanderingspirit03/diverse-opinions",
+        "repository_id": 1448580821,
+        "commit": "24f66e83389b9188e30afa2a0c40231c332798ce",
+        "tree": "114340e7ab0a5ae96d965f6858f1e1f5936ceaa1",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "koppor/claude-tex-skills",
+        "repository_id": 1247803981,
+        "commit": "2209cf8e2f5a0da3ca660ed96b82a5c25d3e5442",
+        "tree": "7a37a0090d0ed46ed4cbf2188c61a3100d737781",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "Learning-code168/chinese-ancient-novel-spatial-narrative-skill",
+        "repository_id": 1391277970,
+        "commit": "cb902c9464804e203b2b852a9e5c8ddeec7faa63",
+        "tree": "d0f8ae05638d7b35bca4786c9cdc14cb7078035d",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "loooooongor/course-outline-generator",
+        "repository_id": 1332793935,
+        "commit": "7921f15347c14e17a86cb58fcd64878012f7f209",
+        "tree": "aec57a44451a9f0d217beb5b0b768140744d7bcc",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "athul2346/socratic-build",
+        "repository_id": 1335806215,
+        "commit": "e226d10accd03c561bc1d6681713dbda7c920a87",
+        "tree": "2f3b7d53cabfd78803e8f041dce2f2da30ae80ea",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "dawncx0825/learn-code-by-recall",
+        "repository_id": 1332150588,
+        "commit": "bbeb40e1107c65865696243bc4e9d9449f2bfc24",
+        "tree": "db0d5194e4f77590a6a8b1badffc341998fdbe19",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Feli2arias/component-contract",
+        "repository_id": 1203352770,
+        "commit": "ca88deae3a7f38ef5ba22ea5192d5174b098c4c4",
+        "tree": "dff40b29c2451a03d0347e57389577f25dc03399",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "shawnmcb/claude-a11y-skills",
+        "repository_id": 1294315031,
+        "commit": "0e793f1ef9b1dc788402a0109e79638eb83ee7b3",
+        "tree": "d4bd031a19b885260ff78132d4346fb9854e3d79",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Jioneyres/uk-academic-format-checker",
+        "repository_id": 1418556693,
+        "commit": "e5e9fe72d0e22dd092a9bd0dde544510fc4b4f27",
+        "tree": "a0b42f4dfa133a214891399439ae623893d25c0b",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "usadaiwei/read-in-seconds",
+        "repository_id": 1396570485,
+        "commit": "802274be7485156516c2731f264e874d5e67088a",
+        "tree": "07db6047549886189b11c6b6dcdfa708c49d7438",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "lazyfoxjumps/storytelling-skill",
+        "repository_id": 1247180520,
+        "commit": "ea92922c9e0ee77bd9539a17ce4cc818f371c0be",
+        "tree": "d5a671893d3db612aec9995628f4594d25b6cf5a",
+        "review_stream": "breadth",
+        "reference_count": 3
+      }
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-16",
+    "scope": "Independent check of 20 science admissions against cached README distribution excerpts, representative headers, full skill path lists, supporting file metadata, MIT grants, stated restrictions and count decisions. Recomputed 102 references from cached text against Git blob SHA-1, SHA-256, size, tree node and immutable URL. Confirmed that five same-author GIS projects have distinct skill and helper blobs for different analyses, that the two scheduler skills are separate, and that the tutoring adaptation retains both copyright notices. No installation, candidate execution or exhaustive second review of the implementation or external upstreams.",
+    "checked": [
+      {
+        "full_name": "ruiduobao/geoskill-urban-expansion-monitor",
+        "repository_id": 1317235550,
+        "commit": "b6d9b63aff2e26a38cbcc619d395accc3940cc7a",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "ruiduobao/geoskill-infrastructure-site-selection",
+        "repository_id": 1317228793,
+        "commit": "8ae54af791f53524aca8df2c13ca4f083e297ea8",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "ruiduobao/geoskill-cropland-change-compliance",
+        "repository_id": 1317223775,
+        "commit": "1ba656e042e8a09d8677b83a0cde0241b37d4d3b",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "ruiduobao/geoskill-coastline-change-monitor",
+        "repository_id": 1317221319,
+        "commit": "ff2f71787c4dfee1e78b5bda893e74cf10622308",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "ruiduobao/geoskill-groundwater-recharge-potential",
+        "repository_id": 1317227995,
+        "commit": "7fac86862e2bbbddc519e01d0ec49fdbbce7b98b",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "NanookAI/countries-api",
+        "repository_id": 1288048757,
+        "commit": "81b11146f97916845a6f2e18db97095abbfcd072",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "nils-friedrichs/weather-forecast-skills",
+        "repository_id": 1149966103,
+        "commit": "153df5a2e183a1b81b1da1fd858e0f00d7418861",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "thsjn/estamparia-psd-codex-skill",
+        "repository_id": 1460194040,
+        "commit": "0c4611e19bbc107d38c5a07f5dddd9cbe4674d68",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "zhangsn19/nature-figure-skill",
+        "repository_id": 1456082081,
+        "commit": "6b15845ffeec400384b5014d1e7b9f81a993b8c4",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Xuwentao75/robot-exterior-modeling-skill",
+        "repository_id": 1262520556,
+        "commit": "0c20a74eb10a3ab8f0c978429224e06af0226db3",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "PgUpDn/astar-hpc-skills",
+        "repository_id": 1407212664,
+        "commit": "62aedb23084d8c4c5f69c982a1a86f9da66fcf15",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 2
+      },
+      {
+        "full_name": "rrrrrremy/partspec-mcp",
+        "repository_id": 1495294005,
+        "commit": "beb3daee1f71911b1960a23cc6487d022b81ae73",
+        "review_stream": "science",
+        "reference_count": 8,
+        "public_paths": 1
+      },
+      {
+        "full_name": "SameSalamander5710/ipynb-cell-editor",
+        "repository_id": 1498176057,
+        "commit": "2e9622a2c4a722357fa6ee88a072c60775962cd9",
+        "review_stream": "science",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "z1lyA/zjj-slidecraft",
+        "repository_id": 1492201109,
+        "commit": "0d749c21c85a3f8fedcaa89c7bb0aa70ebee14bc",
+        "review_stream": "science",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Alex18771873369/step-brep-repair",
+        "repository_id": 1452324018,
+        "commit": "2326a99e0c945d8b8c57dd0f5457d6cb9386deab",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Frank-techz/excel-data-validator",
+        "repository_id": 1489153073,
+        "commit": "4534f621ae74edc89180f9c20a9868613d623c16",
+        "review_stream": "science",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Santuzius/tutoring-skill",
+        "repository_id": 1479711189,
+        "commit": "fad56c45b20f5cb673d43308535832f8938dd439",
+        "review_stream": "science",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "JinhuiChan/academic-paper-writing",
+        "repository_id": 1474486503,
+        "commit": "f192ff2139b87d57211efbca76d5164e1bcc20d4",
+        "review_stream": "science",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "wiraperdana/foveal-skill",
+        "repository_id": 1489232878,
+        "commit": "5a9afbe526ba978c5b8ad141084dfbaf6fd24e42",
+        "review_stream": "science",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "KasimKaizer/skills",
+        "repository_id": 1494950467,
+        "commit": "a1f3ebf4ed859d1a72683144672c67cadbed0ad3",
+        "review_stream": "science",
+        "reference_count": 4,
+        "public_paths": 1
+      }
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-16",
+    "scope": "Cross-checked the 21 product recommendations before disposition against the daily identity baseline, pinned trees, README distribution excerpts, MIT grants, bilingual summaries, public-path counts and operational limits. Recomputed Git blob IDs, SHA-256, byte lengths and fixed URLs for 110 submitted references. Read all 35 counted skill files, including 12 additional fixed blobs retrieved for this check. Compared the excluded looot Amp variant and inspected the Linux docs installer, thesis build script and Compose file, grayscale helper and selected plugin declarations. Independently resolved two former repository names through GitHub. No installations, candidate execution, live product tests, exhaustive secondary review of support files or clearance of third-party rights.",
+    "checked": [
+      {
+        "full_name": "armbrain-io/armbrain-cursor-plugin",
+        "repository_id": 1372448292,
+        "commit": "d81ff90f56e871436b2aec06db547e90cd707754",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 2
+      },
+      {
+        "full_name": "TomoriLab/linux-kernel-docs",
+        "repository_id": 1399208672,
+        "commit": "20e517ba08e2797120a78e4f8a7cfa89fdf964ff",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "anthonyhunts/shaart-agent-kit",
+        "repository_id": 1386324720,
+        "commit": "fe2a1348d560a2006133364229d6e91ee287e943",
+        "review_stream": "product",
+        "reference_count": 7,
+        "public_paths": 3
+      },
+      {
+        "full_name": "mcpbackend/skills",
+        "repository_id": 1303016345,
+        "commit": "f460fb8c3a6d2b6ff95aa675fd41035d0882055f",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "etejedaw/uach-thesis-skills",
+        "repository_id": 1221355651,
+        "commit": "1ccaa9009d6dc5cbf10e8bffd63f9c3146dbdb28",
+        "review_stream": "product",
+        "reference_count": 8,
+        "public_paths": 2
+      },
+      {
+        "full_name": "OpenNoiser/agents",
+        "repository_id": 1358636666,
+        "commit": "bc8d0f4ccdce39c3f4791edb5c4d839fac0fedde",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 3
+      },
+      {
+        "full_name": "makloai/dashform-plugin",
+        "repository_id": 1341330606,
+        "commit": "1059a81da38c21e42d5df05171ecc844f2e55d18",
+        "review_stream": "product",
+        "reference_count": 8,
+        "public_paths": 1
+      },
+      {
+        "full_name": "packlet-ai/skills",
+        "repository_id": 1340837714,
+        "commit": "90885cdb989fff8d39be2e78192f24084ed29c56",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "repository_id": 1313480896,
+        "commit": "1f4e62ce4e95b4fd922f20468121eb7170f4e321",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 7
+      },
+      {
+        "full_name": "demox-site/skill",
+        "repository_id": 1267224758,
+        "commit": "6aa1481d0e4e91e8be8175bbd005f40df38af61c",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 2
+      },
+      {
+        "full_name": "loootai/looot-agent-integrations",
+        "repository_id": 1414650271,
+        "commit": "b20ed81f344e8128116143666a9d302225a19ebe",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "moretothat/grayscale",
+        "repository_id": 1264327026,
+        "commit": "0d6c0f74b149fc4fc8e975e4549236461cd35a05",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "nitrosend/gemini",
+        "repository_id": 1425432667,
+        "commit": "3922d13e350fc0324f83c3623d4a70396982166a",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "invoapi/skills",
+        "repository_id": 1437734671,
+        "commit": "013a0135747fa0535eaf0c18ab9fd43fc81534a3",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Ronegret/claude-skills",
+        "repository_id": 1428956402,
+        "commit": "9ef34c672016330b8c84b961ff2b014111259195",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 2
+      },
+      {
+        "full_name": "aidataspark/alomana-skills",
+        "repository_id": 1418516803,
+        "commit": "51b4ea2c0e34ca34a1807e344879e27b5bcb2a5b",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Fuze5k/precedent",
+        "repository_id": 1461148074,
+        "commit": "3a38bfa6937b2027de9fd4be06dd39aae1900647",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Quibble-AI/quibble-ai-plugin",
+        "repository_id": 1456935357,
+        "commit": "dc87084be4e42101e934a7c0da74d35156b88116",
+        "review_stream": "product",
+        "reference_count": 9,
+        "public_paths": 1
+      },
+      {
+        "full_name": "zaizaixiaodi/findlegalskills",
+        "repository_id": 1460849490,
+        "commit": "d71d80affcc939b964936fbfc5ad83efdc0459d4",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "darwin-studios/darwin-cursor-plugin",
+        "repository_id": 1380982556,
+        "commit": "7e04a230789c33e748a56c20aaec70bcf865131a",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "marian-kamenistak/leadership-ratio-benchmark",
+        "repository_id": 1328645340,
+        "commit": "066af8cbba51b9bd7e59af79a29e80ae3fe394ed",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "OperatingSystem-1/mitosis-memory-skills",
+        "reason": "The memory-ask and memory-remember guides call for broad private-data lookups and durable writes based on the agent deciding a conclusion is worth retaining, without an explicit approval boundary for those operations. The connection skill can persist agent rules and configuration. Hold pending clear controls over what may be queried or written and to which office.",
+        "blocking": true,
+        "additional_evidence": [
+          {
+            "path": "skills/memory-ask/SKILL.md",
+            "blob_sha": "59055c26047c0b9da8b22409f02027acbb717d3b",
+            "sha256": "d2ebeac66312106708144abbff23b2519f6bc39129a5589da234fcf0cb4151a9",
+            "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-ask/SKILL.md",
+            "bytes": 2334
+          },
+          {
+            "path": "skills/memory-connect/SKILL.md",
+            "blob_sha": "9c7f4ac650e7cda08af2b477e9e5f13d2a98e7d6",
+            "sha256": "42b0a788816325891060fb72ac821d5aed1fa1ff37b0519a5868706c6b60c7ab",
+            "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-connect/SKILL.md",
+            "bytes": 2215
+          },
+          {
+            "path": "skills/memory-ingest/SKILL.md",
+            "blob_sha": "d90c03cfcb106db59ed83e17dc47316ea0e38ade",
+            "sha256": "f9707d8c49b35d3a7aa04b9cf30c1afce316bc7d593622226e111cd4e8a36ca0",
+            "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-ingest/SKILL.md",
+            "bytes": 1755
+          },
+          {
+            "path": "skills/memory-manifest/SKILL.md",
+            "blob_sha": "523cbf2e45987c48d697c66755c14bf7feaab319",
+            "sha256": "ae0d5abcc172fa9b46cd900885699e9b9f6946dd8018a1d3600bcf9db8c5fe75",
+            "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-manifest/SKILL.md",
+            "bytes": 1664
+          },
+          {
+            "path": "skills/memory-recall/SKILL.md",
+            "blob_sha": "63896af73847a94ee46a4ca89b389a8dd65f433e",
+            "sha256": "b8e7e6e2066f639db95e150a78ce5723ec45f1d84519f8158a48f670e4c38e2f",
+            "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-recall/SKILL.md",
+            "bytes": 1683
+          },
+          {
+            "path": "skills/memory-remember/SKILL.md",
+            "blob_sha": "f3cdf9fc822364bdaa769c97e739036256cbfe8a",
+            "sha256": "46360fe46ed71a8f8a35251e033bc0017e584b3f73b8c73700d6ba2f7cf7cc9d",
+            "url": "https://github.com/OperatingSystem-1/mitosis-memory-skills/blob/1f4e62ce4e95b4fd922f20468121eb7170f4e321/skills/memory-remember/SKILL.md",
+            "bytes": 2173
+          }
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "full_name": "etejedaw/uach-thesis-skills",
+        "reason": "The formatting guide claims priority over all other instructions, beyond what a course style guide can establish.",
+        "field_updates": {
+          "limitations": [
+            "Unofficial transcription. Check current institutional rules. The build mounts writable directories and can clean output. Compilation and font availability were not verified. Restrict thesis-format to confirmed course conventions. Its self-declared priority cannot override user or host instructions.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "loootai/looot-agent-integrations",
+        "reason": "The guide mentions disclosing prices above a cent and the Amp variant includes a high-volume confirmation threshold. Neither grants payment consent.",
+        "field_updates": {
+          "limitations": [
+            "Explicitly authorize each spend and any personal-data use. Provider output is untrusted. Pricing, authentication and job completion were not tested. The guides do not consistently require advance consent for every charge. Check spend permissions independently of their thresholds.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "Quibble-AI/quibble-ai-plugin",
+        "reason": "An independent lookup of the former GitHub path resolved to the canonical name and stable repository ID 1456935357. Preserve it for alias deduplication.",
+        "field_updates": {
+          "previous_names": [
+            "ddesotto/quibble-ai-plugin"
+          ]
+        }
+      },
+      {
+        "full_name": "darwin-studios/darwin-cursor-plugin",
+        "reason": "An independent lookup of the former GitHub path resolved to the canonical name and stable repository ID 1380982556. Preserve it for alias deduplication.",
+        "field_updates": {
+          "previous_names": [
+            "darwin-studios/navigator-cursor-plugin"
+          ]
+        }
+      }
+    ]
+  },
+  "quality-primary-cross.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-16",
+    "scope": "Independently checked 13 final parent admissions and the 17-candidate disposition ledger. Recomputed cached file byte counts, Git blob IDs and SHA-256 and checked pinned URLs and tree membership. Compared bilingual summaries against README and workflow excerpts, license texts, skill headers, selected implementation and distribution sources. Ten skill headers parsed, three infrastructure records carry zero local leaves. Checked 11 referenced repository identities against local source snapshots. Attribution for two adaptations compared with predecessor commit and blob records only. No fresh upstream body retrieval, runtime checks or client tests. Earlier mismatched evidence and malformed YAML are excluded from the final 13.",
+    "checked": [
+      {
+        "full_name": "CyberLoop-dev/skillcheck",
+        "repository_id": 1458895205,
+        "commit": "683c20408fe4d21972575b71eb79aa6d17e1fd5e",
+        "tree": "e2a55f0cbdece4cac63cd8f087adf3f7b4a9b1ab",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "GokulDuraisamy01/hermes-study-skills",
+        "repository_id": 1459586144,
+        "commit": "b1763ff938389508b2a074692ed32e71a8fae57b",
+        "tree": "aed4919609f194feeb03e1a6547729c579acefac",
+        "review_stream": "parent",
+        "reference_count": 5
+      },
+      {
+        "full_name": "sant3/opencode-working-modes",
+        "repository_id": 1459902914,
+        "commit": "a43099c24b1c0a79670402b5893d051b4127e580",
+        "tree": "17201981308f045968d5aaeece6462e5820dc6f5",
+        "review_stream": "parent",
+        "reference_count": 5
+      },
+      {
+        "full_name": "felipepetersmann22-star/cheap-delegation-skill",
+        "repository_id": 1457402635,
+        "commit": "154500ba68a46b1a7974e7b1fde99a078da9a4ec",
+        "tree": "c79dfd1b71798faffe8f255d6ed03f15c9dc03cf",
+        "review_stream": "parent",
+        "reference_count": 5
+      },
+      {
+        "full_name": "geenes/python-resilience-skill",
+        "repository_id": 1452968509,
+        "commit": "26c5e08e73b36c0e32cc9851239258ed9751215b",
+        "tree": "db1c1bcd8a56e382672e9ea63d57b398a6cefb84",
+        "review_stream": "parent",
+        "reference_count": 5
+      },
+      {
+        "full_name": "wiraperdana/ref-verify-skill",
+        "repository_id": 1454690373,
+        "commit": "11513353d75a09908d5e4b01c7397c891c740ce1",
+        "tree": "05e78a5cabea96703a766f36f4b0845c96de1ef8",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "TheoSlater/optical-alignment-skill",
+        "repository_id": 1467953683,
+        "commit": "7bc1784e52e6147df2ca1f997ac18dd1b478d9c8",
+        "tree": "598a09d990aa0845240f3a213f84e680c7b3d1ba",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Barrierml/operation-recovery-planner",
+        "repository_id": 1313611308,
+        "commit": "45ab73b3ff50b2992654be7503a5ceb8462b7b96",
+        "tree": "274f10aa1c01de52639b8a34585b99e905b3e199",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "office-kit/skills",
+        "repository_id": 1378002129,
+        "commit": "c08844f71aff44c1c42fb8889510fb966545582d",
+        "tree": "9e8796f893dc15b2953c23cc9946bdb57307e21f",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "ekurutepe/xcode-skills-to-codex",
+        "repository_id": 1383495803,
+        "commit": "7f9fe9372e25a2f81b126667d2b975c232b6a476",
+        "tree": "040604be5770de32be7c7b1052e6d2cb0be081fd",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "GongGongPlus/agent-skills-index",
+        "repository_id": 1353375956,
+        "commit": "4e206c54a10e49350b035c11c2424e42fc7ec5d6",
+        "tree": "c8f4711d8a3bdaf4f06e1f36d3474662764bfc86",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "SHARProduction/production-metadata-review-skill",
+        "repository_id": 1359258277,
+        "commit": "ddfddeed6cfbf51f9d6d12cc05f211dd650f1bc5",
+        "tree": "59e24f039c8ac7b5beb36b93c58544f777a1d83d",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "PeterYanZH/supervised-task-execution",
+        "repository_id": 1353013004,
+        "commit": "e262825ea26b419a167f8e0105d055d00ecccbd9",
+        "tree": "20fc4532d536a0ce8f173539e695afc88b6687fc",
+        "review_stream": "parent",
+        "reference_count": 3
+      }
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "quality-geo.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-16",
+    "scope": "Supplementary static audit of five science recommendations by the same GeoSkill author. Recomputed the fixed README, skill, license and supporting file hashes and byte counts against cached tree entries. Read both guides and traced CLI inputs, file selection, synthetic handling, computation, output and QA branches in the pinned Python files. Parsed syntax trees without importing or running candidate code. Line anchors refer to the fixed revision. No installation, imagery access, spatial accuracy testing or field validation.",
+    "checked": [
+      {
+        "full_name": "ruiduobao/geoskill-urban-expansion-monitor",
+        "repository_id": 1317235550,
+        "commit": "b6d9b63aff2e26a38cbcc619d395accc3940cc7a",
+        "tree": "1a55d57eaf61d8d47b4686a2901fc7ff53eaba21",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1,
+        "script": {
+          "path": "scripts/urban_expansion_monitor.py",
+          "blob_sha": "c3c597e9089ffda1419142a092f8491452cf11a9",
+          "sha256": "e637ffeb1887802dd4339a245914fd7ee9a47d0b9fce70fbff0965ac2b3e6072",
+          "url": "https://github.com/ruiduobao/geoskill-urban-expansion-monitor/blob/b6d9b63aff2e26a38cbcc619d395accc3940cc7a/scripts/urban_expansion_monitor.py",
+          "bytes": 17345
+        },
+        "findings": [
+          {
+            "url": "https://github.com/ruiduobao/geoskill-urban-expansion-monitor/blob/b6d9b63aff2e26a38cbcc619d395accc3940cc7a/SKILL.md#L15-L30",
+            "finding": "The skill describes local raster pairs and a separate automatic Landsat route."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-urban-expansion-monitor/blob/b6d9b63aff2e26a38cbcc619d395accc3940cc7a/scripts/urban_expansion_monitor.py#L18-L49",
+            "finding": "The helper import is retried inside the first exception handler. A failure there escapes the next handler. Verify geoskill-data-fetcher availability even for local use and review the parent-directory import path."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-urban-expansion-monitor/blob/b6d9b63aff2e26a38cbcc619d395accc3940cc7a/scripts/urban_expansion_monitor.py#L92-L147",
+            "finding": "Thresholds band one of both local files, using the first file for georeferencing and nodata. No alignment or per-file nodata verification. Geographic area uses a constant metres-per-degree conversion."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-urban-expansion-monitor/blob/b6d9b63aff2e26a38cbcc619d395accc3940cc7a/scripts/urban_expansion_monitor.py#L332-L387",
+            "finding": "The automatic path selects the first assets from two Landsat searches without deriving a built-up index. A shape mismatch or download exception can enable synthetic mode."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-urban-expansion-monitor/blob/b6d9b63aff2e26a38cbcc619d395accc3940cc7a/scripts/urban_expansion_monitor.py#L220-L259",
+            "finding": "Local file mode uses the two specified inputs. The manifest records synthetic mode when selected. A missing processing dependency can return an error dictionary that the reporting path handles with zero defaults."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-urban-expansion-monitor/blob/b6d9b63aff2e26a38cbcc619d395accc3940cc7a/scripts/urban_expansion_monitor.py#L151-L180",
+            "finding": "Standalone HTML and expansion JSON contain no mode label. Never infer valid observations from a report alone."
+          }
+        ]
+      },
+      {
+        "full_name": "ruiduobao/geoskill-infrastructure-site-selection",
+        "repository_id": 1317228793,
+        "commit": "8ae54af791f53524aca8df2c13ca4f083e297ea8",
+        "tree": "3c08d04b092202789fd9a3804cd1ec8bf5399bbf",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1,
+        "script": {
+          "path": "scripts/infrastructure_site_selection.py",
+          "blob_sha": "a8c0e667864164b93fe07e537607e6f2745f081d",
+          "sha256": "089cba365ef13cfd752c00869f5a724502272092a036530605d709b1f870fbd9",
+          "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/scripts/infrastructure_site_selection.py",
+          "bytes": 17767
+        },
+        "findings": [
+          {
+            "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/README.md#L10-L12",
+            "finding": "The quick start advertises joint slope, land-cover and road-distance scoring."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/scripts/infrastructure_site_selection.py#L389-L405",
+            "finding": "The parser leaves the land-cover argument as a filename string. Validation occurs before the scoring call."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/scripts/infrastructure_site_selection.py#L357-L386",
+            "finding": "After checking the file exists, the validator compares that filename to integers at lines 380 and 383. An existing path reaches an incompatible less-than comparison."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/scripts/infrastructure_site_selection.py#L226-L266",
+            "finding": "The automatic path fetches an elevation model."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/scripts/infrastructure_site_selection.py#L283-L316",
+            "finding": "Without a slope input the pipeline generates synthetic slope even after an elevation download."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/scripts/infrastructure_site_selection.py#L109-L176",
+            "finding": "The scoring function accepts elevation_path but never reads it. The downloaded elevation does not supply the slope calculation."
+          }
+        ]
+      },
+      {
+        "full_name": "ruiduobao/geoskill-cropland-change-compliance",
+        "repository_id": 1317223775,
+        "commit": "1ba656e042e8a09d8677b83a0cde0241b37d4d3b",
+        "tree": "e9a1fd57e7ecc38dfe6989cc78e21226d8eeb65c",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1,
+        "script": {
+          "path": "scripts/cropland_change_compliance.py",
+          "blob_sha": "b4b9562cc030b947c2cb650d8d70e9c48621559f",
+          "sha256": "db3b298b0ebb535cd3f8a53f856831d05905d10982f1189970b86fb1fd07cbd8",
+          "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py",
+          "bytes": 22860
+        },
+        "findings": [
+          {
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/SKILL.md#L39-L64",
+            "finding": "The guide lists a paired local NDVI workflow and a separate area/date download path."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py#L310-L355",
+            "finding": "The automatic route prefers visual previews and thumbnails. It reuses the same asset for both periods if only one is returned and never verifies distinct acquisition dates."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py#L371-L408",
+            "finding": "The automatic route replaces missing paired input and passes its outputs through file mode. Explicit synthetic mode is separate. The local pair is read if supplied together."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py#L73-L120",
+            "finding": "The NDVI helper is defined but has no call site. Change detection directly differences band one, using the earlier nodata value for both files."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py#L124-L188",
+            "finding": "Heuristic classes can overlap. Geographic area uses a fixed metres-per-degree approximation and rules only change the minimum area."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py#L218-L242",
+            "finding": "An empty finding list generates a no-change message and returned features have null geometry."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py#L423-L447",
+            "finding": "A recorded data source and file mode do not demonstrate two distinct NDVI rasters."
+          }
+        ]
+      },
+      {
+        "full_name": "ruiduobao/geoskill-coastline-change-monitor",
+        "repository_id": 1317221319,
+        "commit": "ff2f71787c4dfee1e78b5bda893e74cf10622308",
+        "tree": "4d1bf9537c22713c529471f8115eb49fc7d0de83",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1,
+        "script": {
+          "path": "scripts/coastline_change_monitor.py",
+          "blob_sha": "cc3efd318d31a309f46780edd531d114b407abbf",
+          "sha256": "c04e8253942804704790e6cf0a03d6bed7f1c597d303ca5f5626d3a1b0b21ba5",
+          "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py",
+          "bytes": 26637
+        },
+        "findings": [
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/SKILL.md#L26-L34",
+            "finding": "The primary examples pair local shorelines or water masks with years."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/SKILL.md#L73-L83",
+            "finding": "The separate automatic example supplies only extent and date arguments."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py#L702-L728",
+            "finding": "The parser rejects non-demo runs with no shoreline files before the download routine can run."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py#L438-L457",
+            "finding": "The downloader replaces the supplied shoreline file list with a single image path, without producing a paired water-mask series."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py#L474-L520",
+            "finding": "Mixing extent and dates with file inputs can trigger that replacement. File-only mode reads each supplied shoreline or water mask. Synthetic generation uses a separate explicit flag."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py#L158-L203",
+            "finding": "Transects follow the longest merged baseline segment. Reversing line direction changes the normal and can reverse the change sign."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py#L254-L275",
+            "finding": "If several intersections exist the closest to the transect start is selected."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py#L292-L326",
+            "finding": "Endpoint rates depend on supplied year order. Duplicate endpoints can produce a zero denominator. Fewer than two valid observations yield empty rates."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-coastline-change-monitor/blob/ff2f71787c4dfee1e78b5bda893e74cf10622308/scripts/coastline_change_monitor.py#L685-L694",
+            "finding": "Rates are labelled metres per year even though the selected geometry units have not been checked."
+          }
+        ]
+      },
+      {
+        "full_name": "ruiduobao/geoskill-groundwater-recharge-potential",
+        "repository_id": 1317227995,
+        "commit": "7fac86862e2bbbddc519e01d0ec49fdbbce7b98b",
+        "tree": "7d733e9b2255600d701aef7bb263b335b55423b2",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1,
+        "script": {
+          "path": "scripts/groundwater_recharge_potential.py",
+          "blob_sha": "27d4cfc7187364963d14bb92d562f60bf93bb9ea",
+          "sha256": "ee79b5c56ef3d4eb6dca362c6b437e85304f442c8336360627f100cd27f33495",
+          "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py",
+          "bytes": 47206
+        },
+        "findings": [
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/SKILL.md#L64-L91",
+            "finding": "The guide documents a local multi-raster route, extent and hard constraints."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/SKILL.md#L150-L182",
+            "finding": "The guide advertises spatial cross-validation, exclusion masks and an automatic download example."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L137-L210",
+            "finding": "The parser requires one extent and at least one input factor. It expects four separate bounding-box numbers and lacks the documented date-range option. Extent fields are only counted during validation."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L987-L1014",
+            "finding": "Only locally existing factor paths are activated. Missing layers can be skipped. No automatic input retrieval was found."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L449-L486",
+            "finding": "The constraint function is defined but no call site exists in the script."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L1074-L1095",
+            "finding": "The program logs that it is applying constraints, then aggregates scores without masking by those constraints."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L683-L736",
+            "finding": "Candidate zones use rectangular bounds and geographic area derives latitude from transform coefficients without the raster midpoint."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L779-L826",
+            "finding": "Block sizes are calculated but not used. The validator compares global well and non-well pixel means without held-out spatial blocks."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L1154-L1163",
+            "finding": "Validation can return a non-null error record."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L1220-L1231",
+            "finding": "The QA flag validation_performed tests only for a non-null record, including errors."
+          },
+          {
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py#L950-L954",
+            "finding": "The report has a PDF filename but the script writes HTML text."
+          }
+        ]
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "ruiduobao/geoskill-infrastructure-site-selection",
+        "blocking": true,
+        "reason": "Static trace of scripts/infrastructure_site_selection.py lines 357–405 shows the advertised land-cover filename is compared to integers before scoring. Lines 283–316 generate synthetic slope when omitted, and the scoring function at line 109 never reads the downloaded elevation input.",
+        "additional_evidence": [
+          {
+            "path": "scripts/infrastructure_site_selection.py",
+            "blob_sha": "a8c0e667864164b93fe07e537607e6f2745f081d",
+            "sha256": "089cba365ef13cfd752c00869f5a724502272092a036530605d709b1f870fbd9",
+            "url": "https://github.com/ruiduobao/geoskill-infrastructure-site-selection/blob/8ae54af791f53524aca8df2c13ca4f083e297ea8/scripts/infrastructure_site_selection.py",
+            "bytes": 17767
+          }
+        ]
+      },
+      {
+        "full_name": "ruiduobao/geoskill-cropland-change-compliance",
+        "blocking": true,
+        "reason": "Static trace of scripts/cropland_change_compliance.py lines 310–355 and 371–408 shows that the download route can compare a single asset to itself in file mode and can pass previews as NDVI. The helper at line 73 is never called. A zero change result from this route cannot support the advertised investigation.",
+        "additional_evidence": [
+          {
+            "path": "scripts/cropland_change_compliance.py",
+            "blob_sha": "b4b9562cc030b947c2cb650d8d70e9c48621559f",
+            "sha256": "db3b298b0ebb535cd3f8a53f856831d05905d10982f1189970b86fb1fd07cbd8",
+            "url": "https://github.com/ruiduobao/geoskill-cropland-change-compliance/blob/1ba656e042e8a09d8677b83a0cde0241b37d4d3b/scripts/cropland_change_compliance.py",
+            "bytes": 22860
+          }
+        ]
+      },
+      {
+        "full_name": "ruiduobao/geoskill-groundwater-recharge-potential",
+        "blocking": true,
+        "reason": "Static trace of scripts/groundwater_recharge_potential.py lines 1074–1095 shows hard exclusions are logged but not applied. Lines 779–826 compare global means without spatial holdouts and lines 1220–1231 can flag failed validation as performed. Extent arguments do not clip rasters. The documented automatic download flags also conflict with the parser.",
+        "additional_evidence": [
+          {
+            "path": "scripts/groundwater_recharge_potential.py",
+            "blob_sha": "27d4cfc7187364963d14bb92d562f60bf93bb9ea",
+            "sha256": "ee79b5c56ef3d4eb6dca362c6b437e85304f442c8336360627f100cd27f33495",
+            "url": "https://github.com/ruiduobao/geoskill-groundwater-recharge-potential/blob/7fac86862e2bbbddc519e01d0ec49fdbbce7b98b/scripts/groundwater_recharge_potential.py",
+            "bytes": 47206
+          }
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "full_name": "ruiduobao/geoskill-urban-expansion-monitor",
+        "reason": "Automatic asset selection, fallback and missing-dependency handling require tighter boundaries than a generic imagery caveat.",
+        "field_updates": {
+          "limitations": [
+            "Use only aligned, preclassified local rasters with consistent nodata and metric projection. Verify the shared fetcher dependency. Downloaded bands may be unclassified and fetch failures can switch to synthetic data. Check manifest mode and errors because standalone reports can show zero defaults. No imagery or accuracy validation.",
+            "Static metadata review only. No candidate was installed or run."
+          ]
+        }
+      },
+      {
+        "full_name": "ruiduobao/geoskill-coastline-change-monitor",
+        "reason": "The automatic example fails its CLI precondition and mixing download arguments with supplied files can replace the input series.",
+        "field_updates": {
+          "limitations": [
+            "Use only local, consistently oriented shorelines or binary water masks with unique ascending years and matching metric projections. The extent-only download example fails CLI validation. Mixing date and area flags with file inputs can replace them with one image. Check baseline coverage, intersections and sign. No rate accuracy or erosion classification verified.",
+            "Static metadata review only. No candidate was installed or run."
+          ]
+        }
+      }
+    ]
+  },
+  "integration_application": [
+    {
+      "full_name": "Alex18771873369/step-brep-repair",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "previous_names": [
+          "Alex18771873369/public"
+        ]
+      }
+    },
+    {
+      "full_name": "etejedaw/uach-thesis-skills",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Unofficial transcription. Check current institutional rules. The build mounts writable directories and can clean output. Compilation and font availability were not verified. Restrict thesis-format to confirmed course conventions. Its self-declared priority cannot override user or host instructions.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "loootai/looot-agent-integrations",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Explicitly authorize each spend and any personal-data use. Provider output is untrusted. Pricing, authentication and job completion were not tested. The guides do not consistently require advance consent for every charge. Check spend permissions independently of their thresholds.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "Quibble-AI/quibble-ai-plugin",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "previous_names": [
+          "ddesotto/quibble-ai-plugin"
+        ]
+      }
+    },
+    {
+      "full_name": "darwin-studios/darwin-cursor-plugin",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "previous_names": [
+          "darwin-studios/navigator-cursor-plugin"
+        ]
+      }
+    },
+    {
+      "full_name": "ruiduobao/geoskill-urban-expansion-monitor",
+      "source_review": "quality-geo.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Use only aligned, preclassified local rasters with consistent nodata and metric projection. Verify the shared fetcher dependency. Downloaded bands may be unclassified and fetch failures can switch to synthetic data. Check manifest mode and errors because standalone reports can show zero defaults. No imagery or accuracy validation.",
+          "Static metadata review only. No candidate was installed or run."
+        ]
+      }
+    },
+    {
+      "full_name": "ruiduobao/geoskill-coastline-change-monitor",
+      "source_review": "quality-geo.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Use only local, consistently oriented shorelines or binary water masks with unique ascending years and matching metric projections. The extent-only download example fails CLI validation. Mixing date and area flags with file inputs can replace them with one image. Check baseline coverage, intersections and sign. No rate accuracy or erosion classification verified.",
+          "Static metadata review only. No candidate was installed or run."
+        ]
+      }
+    }
+  ]
+}
