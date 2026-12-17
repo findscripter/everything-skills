@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "status": "published",
+  "published_at": "2026-12-17T09:27:54.161498+08:00",
+  "baseline_rows": 6780,
+  "added_new_repository_ids": 70,
+  "final_catalog_rows": 6850,
+  "selected_unique_identities": 141,
+  "held_count": 60,
+  "excluded_count": 11,
+  "unreviewed_reserve_count": 3143,
+  "verified_reference_count": 345,
+  "unchanged_baseline_data_blobs": 132,
+  "source_data_equal_across_languages": true,
+  "publication": {
+    "main": {
+      "pr": 208,
+      "url": "https://github.com/findscripter/everything-skills/pull/208",
+      "data_commit": "d98e83bc0133f458644fa52ef350d0a77255ba42",
+      "merge_commit": "0f3dbf5703c70a714ec1dd80df2bb849994ab2aa",
+      "tree": "d11662734aa62bf0fc0ffdf9e795dc0e23731bd8"
+    },
+    "zh": {
+      "pr": 209,
+      "url": "https://github.com/findscripter/everything-skills/pull/209",
+      "data_commit": "c039dcc3a7554f35b8f6d678d7afabdcdde91c21",
+      "merge_commit": "bc725cbbaa82543585842864a5ccb566530fdaf9",
+      "tree": "7178721761370f60500a6ed4bbaca0f8c7e56ef2"
+    }
+  },
+  "validation": {
+    "local_windows_tests": {
+      "main": {
+        "tests": 285,
+        "pass": 282,
+        "fail": 0,
+        "skipped": 3
+      },
+      "zh": {
+        "tests": 285,
+        "pass": 282,
+        "fail": 0,
+        "skipped": 3
+      }
+    },
+    "linux_pr_tests": {
+      "main": {
+        "pr": 208,
+        "head_sha": "d98e83bc0133f458644fa52ef350d0a77255ba42",
+        "run_id": 49949928620,
+        "url": "https://github.com/findscripter/everything-skills/actions/runs/49949928620",
+        "counts": {
+          "tests": 285,
+          "pass": 285,
+          "fail": 0,
+          "skipped": 0
+        }
+      },
+      "zh": {
+        "pr": 209,
+        "head_sha": "c039dcc3a7554f35b8f6d678d7afabdcdde91c21",
+        "run_id": 49949936707,
+        "url": "https://github.com/findscripter/everything-skills/actions/runs/49949936707",
+        "counts": {
+          "tests": 285,
+          "pass": 285,
+          "fail": 0,
+          "skipped": 0
+        }
+      }
+    },
+    "checks": [
+      "provenance",
+      "packaged assets",
+      "standard YAML distribution",
+      "both language builds",
+      "examples",
+      "site build",
+      "staged Git bytes/coverage/privacy",
+      "post-commit read-only generation"
+    ],
+    "windows_skip": "Windows platform skips are retained in the actual counts above; exact-head Linux PR CI must pass all tests with zero skips."
+  },
+  "required_ci": [
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "d98e83bc0133f458644fa52ef350d0a77255ba42",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/49949928620",
+      "run_id": 49949928620,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "d98e83bc0133f458644fa52ef350d0a77255ba42",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/49949928600",
+      "run_id": 49949928600,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "0f3dbf5703c70a714ec1dd80df2bb849994ab2aa",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/49950379538",
+      "run_id": 49950379538,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "publish-site",
+      "head_sha": "0f3dbf5703c70a714ec1dd80df2bb849994ab2aa",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/49950379482",
+      "run_id": 49950379482,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "c039dcc3a7554f35b8f6d678d7afabdcdde91c21",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/49949936707",
+      "run_id": 49949936707,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "c039dcc3a7554f35b8f6d678d7afabdcdde91c21",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/49949936730",
+      "run_id": 49949936730,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "bc725cbbaa82543585842864a5ccb566530fdaf9",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/49950378802",
+      "run_id": 49950378802,
+      "conclusion": "success"
+    }
+  ],
+  "remote_branch_cleanup": {
+    "main": {
+      "pr": 208,
+      "branch": "findscripter/discovery-20261217",
+      "verified_merged_head": "d98e83bc0133f458644fa52ef350d0a77255ba42",
+      "merge_commit": "0f3dbf5703c70a714ec1dd80df2bb849994ab2aa",
+      "target_verified_at": "0f3dbf5703c70a714ec1dd80df2bb849994ab2aa",
+      "deleted": true,
+      "open_dependency_check": true,
+      "protected": false
+    },
+    "zh": {
+      "pr": 209,
+      "branch": "findscripter/discovery-20261217-zh",
+      "verified_merged_head": "c039dcc3a7554f35b8f6d678d7afabdcdde91c21",
+      "merge_commit": "bc725cbbaa82543585842864a5ccb566530fdaf9",
+      "target_verified_at": "bc725cbbaa82543585842864a5ccb566530fdaf9",
+      "deleted": true,
+      "open_dependency_check": true,
+      "protected": false
+    }
+  },
+  "live_catalog": {
+    "url": "https://findscripter.github.io/everything-skills/",
+    "published_repository_count": 6850,
+    "published_repository_rows": 6850,
+    "published_bundled_skill_count": 1115,
+    "verified_new_repositories": 70,
+    "verified_sample": [
+      "22rahulrai/simple-explainer",
+      "547895019/termux-tts-skill",
+      "AyoubAZ-0/poke-holes",
+      "Baoer-Rev2/PDSU-skill"
+    ],
+    "api_source_commit": "0f3dbf5703c70a714ec1dd80df2bb849994ab2aa",
+    "api_revision": "44cd2334d98f168617965ef4a652d31667e274ea71d1132f7da5f4a393d66e7e",
+    "http_objects": {
+      "api/v1/manifest.json": {
+        "url": "https://findscripter.github.io/everything-skills/api/v1/manifest.json",
+        "sha256": "f0ada3f870e72d68e06cda30aacba91a6cf4a37c0db98812c3889a909151ce74",
+        "bytes": 1024
+      },
+      "index.html": {
+        "url": "https://findscripter.github.io/everything-skills/index.html",
+        "sha256": "03cfc7d8df2901b6d2b6621e5d9e83d81669ece979ec859f68c544f77d22634e",
+        "bytes": 17546
+      },
+      "app.mjs?v=deabeb6f5ef2": {
+        "url": "https://findscripter.github.io/everything-skills/app.mjs?v=deabeb6f5ef2",
+        "sha256": "deabeb6f5ef2362d372ea216d89b9360fa2e2b1a42656c72a99e7cd9d875ad30",
+        "bytes": 30257
+      },
+      "catalog.json?v=9446b1b14f4f": {
+        "url": "https://findscripter.github.io/everything-skills/catalog.json?v=9446b1b14f4f",
+        "sha256": "9446b1b14f4f04207cf15cff60c32e90dac38d8bbbdee3a8b5a4801c685ec2b1",
+        "bytes": 3978712
+      },
+      "api/v1/repositories.json": {
+        "url": "https://findscripter.github.io/everything-skills/api/v1/repositories.json",
+        "sha256": "15f4020d0671511b653169c9a8f3218e3c17e6f95386597e8d4a9f62aaca92bc",
+        "bytes": 3935217
+      }
+    },
+    "verified_at": "2026-12-17T01:26:48.596980+00:00",
+    "method": "Checked the versioned catalog referenced by the deployed web application plus the API manifest and repository index. Confirmed unique stable IDs, bilingual summaries, category, URL and license scope against every new entry."
+  },
+  "limitations": [
+    "Repository metadata only: no skill bodies copied and no bundled-skill or ranking change.",
+    "Complete dispositions cover the selected identities, not the unreviewed search reserve or all upstream bodies.",
+    "No candidate installation/execution, external message or paid service call; no runtime, scientific, financial, accessibility, privacy or media-rights certification.",
+    "Each row records the applicable license scope and its source links."
+  ],
+  "selected_identity_occurrences": 141,
+  "cross_stream_duplicates": [],
+  "baseline_duplicate_count": 0,
+  "search_source": "../../skill-repos.part137.search-provenance.json",
+  "search_windows": {
+    "science": 17,
+    "product": 9,
+    "breadth": 24,
+    "parent": 7,
+    "links": 9
+  },
+  "attachment_attempts": {
+    "prs": [
+      208,
+      209
+    ],
+    "attached": false,
+    "reason": "The chat attachment service rejected both requests at its 100-identity limit. Existing attachments were preserved and both URLs are recorded in the publication table."
+  },
+  "admission_breakdown": {
+    "infrastructure_without_skill_entries": 2,
+    "public_instruction_paths_including_routers": 77,
+    "baseline_hit_occurrences": 227
+  },
+  "publication_transport": {
+    "method": "GitHub Git Data API",
+    "identity": "Every uploaded blob, tree and commit SHA matched the locally reviewed Git objects before branch refs were created; paired zh reused only proven published main blobs.",
+    "forced": false
+  },
+  "other_disposition_reference_count": 418,
+  "verified_selected_references": 763,
+  "identity_links": [
+    {
+      "repository_id": 1429355855,
+      "canonical_name": "Dva-NO1/markitdown-skill",
+      "previous_names": [
+        "xiaojiangxiaojin-prog/markitdown-skill"
+      ]
+    }
+  ],
+  "search_candidate_associations": 3455,
+  "excess_cross_stream_associations": 171,
+  "streams": {
+    "science": {
+      "accepted": 15,
+      "held": 13,
+      "rejected": 2
+    },
+    "product": {
+      "accepted": 12,
+      "held": 17
+    },
+    "breadth": {
+      "accepted": 17,
+      "held": 14,
+      "rejected": 1
+    },
+    "parent": {
+      "accepted": 17,
+      "rejected": 8,
+      "held": 11
+    },
+    "links": {
+      "accepted": 9,
+      "held": 5
+    }
+  },
+  "review_notes": [
+    "Retired distributions, byte-identical repackagings and unresolved permission issues do not count as additions.",
+    "The review covers a representative file for each admitted repository. Public paths and repository additions are counted separately.",
+    "Searches include bounded page, size and license filters. They do not represent the entire ecosystem."
+  ]
+}
