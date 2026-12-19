@@ -1,0 +1,3229 @@
+{
+  "quality-parent.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-19",
+    "scope": "Read primary-stream README files, representative instructions or tool implementations, root licenses, attribution and selected supporting material. Sampled the additional discovery streams, representative instructions and license evidence. Reconciled all six input sets, reserve sets, cross-reviews, stable IDs, verified aliases, known duplicate blobs, source hashes, counts, license paths and entry headers. Additional technical and permissions objections are resolved separately before admission. No installation or execution.",
+    "checked": [
+      {
+        "full_name": "asimov-platform/skills",
+        "repository_id": 1317724325,
+        "commit": "e277c942da1109933479538fbc00178e3a84397d",
+        "review_stream": "links",
+        "reference_count": 4
+      },
+      {
+        "full_name": "BryanJBryce/luna-swarm",
+        "repository_id": 1375404241,
+        "commit": "3525bc6e04fcc8181f3e30a5580d52c902e18a30",
+        "review_stream": "links",
+        "reference_count": 4
+      },
+      {
+        "full_name": "pmxi/purdue-dining-skill",
+        "repository_id": 1194567616,
+        "commit": "8d3421159ccf88f5b4492550a8f569562fba753c",
+        "review_stream": "links",
+        "reference_count": 3
+      },
+      {
+        "full_name": "uchida/skills",
+        "repository_id": 1287636916,
+        "commit": "e823d65a8ae5d2f34559c1eaa27ec932e634a063",
+        "review_stream": "links",
+        "reference_count": 6
+      },
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "commit": "c004c61289e42f105313408d5add1d5ebe6d446f",
+        "review_stream": "links",
+        "reference_count": 12
+      },
+      {
+        "full_name": "Apothic-AI/model-vram-calculator-skill",
+        "repository_id": 1473221945,
+        "commit": "a34974f57056b46c4273e785816d3747ef3f73b5",
+        "review_stream": "links",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Kittenyi/idea-to-prototype",
+        "repository_id": 1482078275,
+        "commit": "b22bc21d00f4dc533809c62cdd8fd00d2be6b4c3",
+        "review_stream": "links",
+        "reference_count": 3
+      },
+      {
+        "full_name": "volverjs/claude-plugins",
+        "repository_id": 1384993459,
+        "commit": "c28366d2700bb9aad7f64594b5a46e842eb07362",
+        "review_stream": "related",
+        "reference_count": 3
+      },
+      {
+        "full_name": "paultendo/skills",
+        "repository_id": 1390635027,
+        "commit": "f71bd06dad3724f6198dbf929308ff3865539f09",
+        "review_stream": "related",
+        "reference_count": 3
+      },
+      {
+        "full_name": "volverjs/style",
+        "repository_id": 513207183,
+        "commit": "5de651bd2a38adf19efee94cf13e49c237797241",
+        "review_stream": "related",
+        "reference_count": 11
+      },
+      {
+        "full_name": "volverjs/data",
+        "repository_id": 603128238,
+        "commit": "1061a9f5570d01c97173342ecc46b70db0ff37ab",
+        "review_stream": "related",
+        "reference_count": 13
+      },
+      {
+        "full_name": "volverjs/zod-vue-i18n",
+        "repository_id": 611788314,
+        "commit": "2f0f6e0d1759254aa6568d248034e573033ffa36",
+        "review_stream": "related",
+        "reference_count": 15
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "asimov-platform/skills",
+        "repository_id": 1317724325,
+        "commit": "e277c942da1109933479538fbc00178e3a84397d",
+        "blocking": true,
+        "reason": "The guide covers private mail, messages and bookmarks. It describes automatic module activation and relay fallback for unresolved resource URLs, including environment settings from nearby files. Defer until destination checks and permission for forwarding private resource URLs are explicit. No network disclosure was observed or tested."
+      },
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "commit": "c004c61289e42f105313408d5add1d5ebe6d446f",
+        "blocking": true,
+        "reason": "The visibility guide specifies notice before metered operations without an explicit confirmation step. The advertising guide recommends pausing campaigns based on concern about spending. Four guides also prescribe shared memory updates. Hold for clear authorization boundaries and confirmation of the different connector routes."
+      },
+      {
+        "full_name": "Magister-Marketing/claude-plugins",
+        "repository_id": 1453163658,
+        "commit": "622e93c7744a94070e6a5a638318abc92d721363",
+        "blocking": true,
+        "reason": "The only marketplace entry installs Magister-Marketing/magister-mcp. The linked plugin is held in the same batch for metered actions, campaign changes and shared writes. No separate local skill is provided."
+      }
+    ],
+    "corrections": [
+      {
+        "full_name": "Apothic-AI/model-vram-calculator-skill",
+        "reason": "Clarify unpinned installation and estimation assumptions.",
+        "field_updates": {
+          "limitations": [
+            "The guide suggests installing a Go program from a moving main branch. Confirm authorization and pin the source. Weight size times 1.2 assumes a single request at about 8K context and uniform multi-GPU sharding. No CLI network behavior or device memory use verified."
+          ]
+        }
+      }
+    ],
+    "entry_audit": [
+      {
+        "full_name": "supersovaa/dimensional-notation",
+        "repository_id": 1492368451,
+        "commit": "09ba36d1b3c7f7f5379923f8086f53199e0aa144",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "noderings/agent-skill",
+        "repository_id": 1490394998,
+        "commit": "32c00fbe9b5ca4fa3cdcef8ecaaf599f775d79a5",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "dmitry9g/evidence-grid",
+        "repository_id": 1493984514,
+        "commit": "3d8e71e18c1d2f4656dbbfda89dde7c2eb5cf79c",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "grammeaway/agent-skills",
+        "repository_id": 1492663024,
+        "commit": "a08b9190b2396f8efa5a603e2b7aaab8931395cd",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/quiz-me/SKILL.md"
+      },
+      {
+        "full_name": "Turingli324/explain-skill",
+        "repository_id": 1414708118,
+        "commit": "c55dd954ef77ccaf0892ae5f27512ff9069c1fe9",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/explain/SKILL.md"
+      },
+      {
+        "full_name": "mazzeb/skills",
+        "repository_id": 1412383541,
+        "commit": "508734225ec3fc1fa85764c2a85d9843e0f44cb8",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/pair-with-me/SKILL.md"
+      },
+      {
+        "full_name": "jonhadfield/whats-next",
+        "repository_id": 1408348755,
+        "commit": "e8295e4a77369a3395739c2a1ee40a0bda2ea6ea",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "whats-next/SKILL.md"
+      },
+      {
+        "full_name": "Feli2arias/spec-before-code",
+        "repository_id": 1203352597,
+        "commit": "f93995fa7f8bf331e94f58a87192937a37e5801f",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Feli2arias/decision-log",
+        "repository_id": 1203352626,
+        "commit": "4a206a9b7f8f595fce9e91cda665f653df267d0e",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Feli2arias/context-surgeon",
+        "repository_id": 1203352693,
+        "commit": "7fe12fda5edcbed233b59ffad536b18a0d11809d",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Konstantin-tr/structured-summarize",
+        "repository_id": 1400318012,
+        "commit": "602c28f61c8764fe1b83e5d5d527da59eed99a50",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "structured-summarize/SKILL.md"
+      },
+      {
+        "full_name": "9huchenming1-spec/study-notes-skill",
+        "repository_id": 1424398339,
+        "commit": "cecdf3e186ddb7854d7a8ab98e4ddd82b8498204",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "study-notes/SKILL.md"
+      },
+      {
+        "full_name": "longxylab/english-nudge",
+        "repository_id": 1500527159,
+        "commit": "052cd0243ebc892f5b71bf6049a72b6e501719b2",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "hishamrmadaneg/arabic-youtube-script-skill",
+        "repository_id": 1499202993,
+        "commit": "43f36fe4893baeeb7d1890962ce097dfa2a6ac57",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "theone39/explain-simply",
+        "repository_id": 1354524352,
+        "commit": "a15b27d5e2f9942b89ffe4feb60c875ed84485de",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "AndreaGriffiths11/agent-work-contracts",
+        "repository_id": 1341996968,
+        "commit": "c5dcb8dc29ce2b2c20a096cff60abbdbfb7711a2",
+        "review_stream": "parent",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/agent-work-contracts/SKILL.md"
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "review_stream": "parent",
+        "parseable_skill_entries": 10,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/write-me-a-skill/SKILL.md"
+      },
+      {
+        "full_name": "zaki030220/academic-agent-skills",
+        "repository_id": 1480455244,
+        "commit": "c7eea8d34672d6ea31bc64727381543c9ac9c713",
+        "review_stream": "science",
+        "parseable_skill_entries": 4,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/lit-search-strategy/SKILL.md"
+      },
+      {
+        "full_name": "Gwarket-aaron/evidence-led-paper-reading",
+        "repository_id": 1394610653,
+        "commit": "b0fd098e35a46d3e85d12bb0e686eaa71c1aad38",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "yjing2074-max/journal-submission-format-skill",
+        "repository_id": 1393201355,
+        "commit": "a1e51d1386660166e88c686ed98dd31b52ed372e",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "tamis-lab/sourceplease-skill",
+        "repository_id": 1373122115,
+        "commit": "693536ef0568e017b4f7afbfa33cb6b7e4ed0f83",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/sourceplease/SKILL.md"
+      },
+      {
+        "full_name": "HACK-OPS-KA/Electronic-Hands",
+        "repository_id": 1378737929,
+        "commit": "5369cf1e821cd4cef2ff2f38136d09d4c28c6aa3",
+        "review_stream": "science",
+        "parseable_skill_entries": 4,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": ".cursor/skills/arduino-sensors/SKILL.md"
+      },
+      {
+        "full_name": "taleb-arabi/esp32s3-bluetooth-claude-skill",
+        "repository_id": 1499384243,
+        "commit": "67ba46b05e2ca53831dd02d855dae3e4132e41e8",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "muealexi/ble-firmware-review",
+        "repository_id": 1374985564,
+        "commit": "ff9e58509aef7498328c75adbb5c33dad7cf6d26",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/ble-firmware-review/SKILL.md"
+      },
+      {
+        "full_name": "StefanDraeger/skills",
+        "repository_id": 1299371314,
+        "commit": "ee8f61dc6db3227e18208ace2b68a47e178a1a6d",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "make-sketch/SKILL.md"
+      },
+      {
+        "full_name": "UWPK/esri-wayback-download",
+        "repository_id": 1448554396,
+        "commit": "2dfef66ac9ad6ef4b1240e4db86be8895e3060b9",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "UWPK/google-earth-history",
+        "repository_id": 1448554224,
+        "commit": "8bee4f81777e59dcdc8fb6a859e28a8604cfb4e3",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Potarix/farm-to-door-sdk",
+        "repository_id": 1297511795,
+        "commit": "c45c40dec540615ae51f4cacd26689402c14eb88",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "a-nasstrom/orcaslicer-community-skill",
+        "repository_id": 1251526236,
+        "commit": "d21981caa54323c6ef1daf4c0b32921702fe1140",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "orcaslicer-community-skill/SKILL.md"
+      },
+      {
+        "full_name": "Keremozdemirra/sustainability-agent",
+        "repository_id": 1339949171,
+        "commit": "5bcafe0353b7394f992f49deab4319f12c5d3888",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/double-materiality-assessment/SKILL.md"
+      },
+      {
+        "full_name": "getbetterwithu/amplify-math",
+        "repository_id": 1434508838,
+        "commit": "9570e826eeced1415e51c17b6931b6049a7cc810",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/amplify-math/SKILL.md"
+      },
+      {
+        "full_name": "pikaqiu2333/arxiv-browser-research",
+        "repository_id": 1289811568,
+        "commit": "71752000a2ff25185aff8f291c36bfbddc55f445",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "dedehorse/mathmodel-unified",
+        "repository_id": 1428666433,
+        "commit": "f309e3f57c90be28a0a9b50eb79c3db4fa93ba87",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Qiongqi123/latex-academic-translate",
+        "repository_id": 1469591901,
+        "commit": "4034dea681ccfe16c499abda2560e1d8e1f631a5",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Fabbiologia/scientific-ai-skills-registry",
+        "repository_id": 1299669685,
+        "commit": "1d5416065da40c037036b1ae663088ab236cf9ff",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/penguins-sex-classifier/SKILL.md"
+      },
+      {
+        "full_name": "brianharms/skill-hypothesize",
+        "repository_id": 1259665235,
+        "commit": "f5dc5c589bfaf58e60d30d7700cd6764f09ab32c",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "aixiaoxin123/china-weather-query",
+        "repository_id": 1173068090,
+        "commit": "2259026b51acd6f59e8d82ef57281e66f90943ee",
+        "review_stream": "science",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "tbille/check-github-status",
+        "repository_id": 1326324489,
+        "commit": "ac431a7aeeecaa7cf751cbb21f1ad89a158b70e4",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "veronalabs/sharemd-skill",
+        "repository_id": 1319095072,
+        "commit": "849fdf492b0d7d9b19a5c0b0b3fe233550e85868",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/sharemd/SKILL.md"
+      },
+      {
+        "full_name": "Magister-Marketing/claude-plugins",
+        "repository_id": 1453163658,
+        "commit": "622e93c7744a94070e6a5a638318abc92d721363",
+        "review_stream": "product",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": ".claude-plugin/marketplace.json"
+      },
+      {
+        "full_name": "dinaf2026-web/dina-skills",
+        "repository_id": 1378743266,
+        "commit": "e43f4ffaad1e6f4f813b0c9e34ca95b3257a7aec",
+        "review_stream": "product",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": ".claude-plugin/marketplace.json"
+      },
+      {
+        "full_name": "alitrack/duckdb-extension-skills",
+        "repository_id": 1414984108,
+        "commit": "cff6da4846f23a4f69f89721d5d8b88fdc1d768e",
+        "review_stream": "product",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": ".claude-plugin/marketplace.json"
+      },
+      {
+        "full_name": "ShortGenius/skills",
+        "repository_id": 1287572267,
+        "commit": "e3d9f93bdca638adb868098b8ced0d03b6e043e8",
+        "review_stream": "product",
+        "parseable_skill_entries": 2,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "create-video/SKILL.md"
+      },
+      {
+        "full_name": "Scout-AI-Labs/scout-skills",
+        "repository_id": 1275968016,
+        "commit": "ab9f830493041172839c4a17989c84ad91a59aaf",
+        "review_stream": "product",
+        "parseable_skill_entries": 5,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/answering-with-sources/SKILL.md"
+      },
+      {
+        "full_name": "ClousAI/skill",
+        "repository_id": 1268779478,
+        "commit": "64aeca874b207def34ba20e437983e991f614d95",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "ShiDongZhao/versioned-dependency-docs",
+        "repository_id": 1246103531,
+        "commit": "cd01a69caa687f28ec1a9c4a9cf6a52a1e5f31c5",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "isaddiq/Software-Architecture-Vibe-Coding",
+        "repository_id": 1239618481,
+        "commit": "b7995074504b943a5d84b3bc8633d104be021c85",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/software-architecture-vibe-coding/skills/vibe-code/SKILL.md"
+      },
+      {
+        "full_name": "eraser3031/npm-latest",
+        "repository_id": 1239619701,
+        "commit": "ec8e285391afa4c0e2955e766e8177bf398e40f2",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/npm-latest/SKILL.md"
+      },
+      {
+        "full_name": "871922384/flutter-ui-loop",
+        "repository_id": 1234579254,
+        "commit": "651ad5609726f272d82361a6d84e57ae1bdf5baa",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "reigpol/recipes",
+        "repository_id": 1316544956,
+        "commit": "c2960fc57e6ee543e5292894accd19a8e8473fc9",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "anki/SKILL.md"
+      },
+      {
+        "full_name": "zerotb-ai/claude-plugins",
+        "repository_id": 1463437379,
+        "commit": "579c663a8a27fc75648a14ffbc1041897bcf9653",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/zerotb/skills/fix-findings/SKILL.md"
+      },
+      {
+        "full_name": "mesharc-org/claude-code-plugin",
+        "repository_id": 1420555505,
+        "commit": "2ea34bbddbf14104fd0acf35f0c31b16a81dab3f",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/mesharc-web/SKILL.md"
+      },
+      {
+        "full_name": "hubpost-co/hubpost-plugin",
+        "repository_id": 1454491874,
+        "commit": "6a76390882e377d472131087d3b36ef08dc772bc",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/hubpost/SKILL.md"
+      },
+      {
+        "full_name": "nulib-labs/nul-skills",
+        "repository_id": 1224694565,
+        "commit": "139165e46bf36c07f1ad0ecc6b827ea28216ced4",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/meadow/skills/run-tests/SKILL.md"
+      },
+      {
+        "full_name": "High56/short-video-skills",
+        "repository_id": 1451694278,
+        "commit": "e9216a46d1c54dbcffd52f1b5e55c5c1a1bbe244",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/guide/SKILL.md"
+      },
+      {
+        "full_name": "untopple/claude-plugin",
+        "repository_id": 1443035115,
+        "commit": "cf7f4feb8ac87d74bc4bf133cbfb09333608e4f1",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/untopple/skills/build-automation/SKILL.md"
+      },
+      {
+        "full_name": "RyosukeMondo/jinmyaku-claude-plugin",
+        "repository_id": 1436393706,
+        "commit": "63a69e8c81fd7a3baccb498d7dfc9eeacef968bf",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/jinmyaku/skills/jinmyaku/SKILL.md"
+      },
+      {
+        "full_name": "Adnanarodiya/crawlwise-skills",
+        "repository_id": 1411294152,
+        "commit": "447386eaab3212a01bbe1cd404a226d79cdd4fe7",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "plugins/crawlwise/skills/crawlwise/SKILL.md"
+      },
+      {
+        "full_name": "CNDY1390/everything-query-skill",
+        "repository_id": 1359577732,
+        "commit": "6d5069bcc4f76618ba5d0683d627a1d0bc13e318",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Jakobconcepts/upgradecheck-skill",
+        "repository_id": 1335121442,
+        "commit": "5b0c2fd62e094d308b4394c0b26dc4d3e09d0818",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Sameisbest/dsh-skills",
+        "repository_id": 1334068871,
+        "commit": "81896007a85379e22ba82332e248bf3019ac6867",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "dang13021993/olachillbus-plugin",
+        "repository_id": 1451538010,
+        "commit": "f2e01da9f40d9293df162a65cb453d1ecbbedc4e",
+        "review_stream": "product",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/olachillbus/SKILL.md"
+      },
+      {
+        "full_name": "karan-domadia/Learning-skill",
+        "repository_id": 1471691827,
+        "commit": "07c6332830faad9407659abd892fa61f1766e9dc",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/learn-concept/SKILL.md"
+      },
+      {
+        "full_name": "hup985/teaching-handout",
+        "repository_id": 1449943025,
+        "commit": "115915455fd304536743981fe77b9cda1803be18",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/teaching-handout/SKILL.md"
+      },
+      {
+        "full_name": "panuakdet-gmail/mock-explain-to-newcomer",
+        "repository_id": 1326255204,
+        "commit": "e4ed00f15c7589091c3d2cb72d92431f2c4c2094",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/mock-explain-to-newcomer/SKILL.md"
+      },
+      {
+        "full_name": "evoleinik/explain-skill",
+        "repository_id": 1483022043,
+        "commit": "c401a673410c4223a077277f8715e11512aa8916",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/explain/SKILL.md"
+      },
+      {
+        "full_name": "ricamesq/tutor-socratico",
+        "repository_id": 1479293693,
+        "commit": "1c43ce112382e6bf012f69976e2f8c922afe287f",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Tweemo/tutor-mode",
+        "repository_id": 1290602527,
+        "commit": "74871a0293a8875d7e8d39ec8666769537839ac1",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/tutor/SKILL.md"
+      },
+      {
+        "full_name": "tjrtjr/pytorch-tutor-skill",
+        "repository_id": 1282942266,
+        "commit": "57d880563d1f1297d35a63fa91b41d7780faac03",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "acus9345/product-copy-audit",
+        "repository_id": 1470190499,
+        "commit": "67725193deb4a32e9512ee86b05f0d8f50d010f5",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "evelyn-arts-dev/second-cue",
+        "repository_id": 1497672659,
+        "commit": "688d700042c6d7a5469869ec20497a36f97b100f",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "jimliddle/Critical-thinking-ai-edge-gallery",
+        "repository_id": 1429627925,
+        "commit": "aea94ccbd9305121fa099bc668ca1b808325eb23",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Stella-tj/English-to-Chinese-translate-skill",
+        "repository_id": 1362288451,
+        "commit": "86c818c1c296ae36017c9cdfc265cb8c749a6d18",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Kohimedia/bm-content-localiser",
+        "repository_id": 1485469317,
+        "commit": "4c706c92c95271f3d1ed6525b26d0ecd113f7bea",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "pawel-cell/real-code-practice-coach",
+        "repository_id": 1248102983,
+        "commit": "b8c58667e6473eec38b5d2b9b8c1782d0b3a4b6a",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "fruitwyatt/puzzlegenio-claude-skill",
+        "repository_id": 1206571264,
+        "commit": "cdd6bebe286ef3a87cc87cd9f1ed0ab31bca52a1",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "DaniGadayev/rtl-for-codex",
+        "repository_id": 1241738197,
+        "commit": "1a75d4dedcef02d1efb0b6137ff0b613666f68b4",
+        "review_stream": "breadth",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/rtl-text/SKILL.md"
+      },
+      {
+        "full_name": "asimov-platform/skills",
+        "repository_id": 1317724325,
+        "commit": "e277c942da1109933479538fbc00178e3a84397d",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/asimov/SKILL.md"
+      },
+      {
+        "full_name": "BryanJBryce/luna-swarm",
+        "repository_id": 1375404241,
+        "commit": "3525bc6e04fcc8181f3e30a5580d52c902e18a30",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "pmxi/purdue-dining-skill",
+        "repository_id": 1194567616,
+        "commit": "8d3421159ccf88f5b4492550a8f569562fba753c",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "purdue-dining/SKILL.md"
+      },
+      {
+        "full_name": "uchida/skills",
+        "repository_id": 1287636916,
+        "commit": "e823d65a8ae5d2f34559c1eaa27ec932e634a063",
+        "review_stream": "links",
+        "parseable_skill_entries": 3,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/ask-with-grounding/SKILL.md"
+      },
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "commit": "c004c61289e42f105313408d5add1d5ebe6d446f",
+        "review_stream": "links",
+        "parseable_skill_entries": 5,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/magister-ai-visibility/SKILL.md"
+      },
+      {
+        "full_name": "Apothic-AI/model-vram-calculator-skill",
+        "repository_id": 1473221945,
+        "commit": "a34974f57056b46c4273e785816d3747ef3f73b5",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "Kittenyi/idea-to-prototype",
+        "repository_id": 1482078275,
+        "commit": "b22bc21d00f4dc533809c62cdd8fd00d2be6b4c3",
+        "review_stream": "links",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "SKILL.md"
+      },
+      {
+        "full_name": "volverjs/claude-plugins",
+        "repository_id": 1384993459,
+        "commit": "c28366d2700bb9aad7f64594b5a46e842eb07362",
+        "review_stream": "related",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": ".claude-plugin/marketplace.json"
+      },
+      {
+        "full_name": "paultendo/skills",
+        "repository_id": 1390635027,
+        "commit": "f71bd06dad3724f6198dbf929308ff3865539f09",
+        "review_stream": "related",
+        "parseable_skill_entries": 0,
+        "infrastructure_without_bundled_skills": true,
+        "excluded_paths": [],
+        "representative_path": ".claude-plugin/marketplace.json"
+      },
+      {
+        "full_name": "volverjs/style",
+        "repository_id": 513207183,
+        "commit": "5de651bd2a38adf19efee94cf13e49c237797241",
+        "review_stream": "related",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/volverjs-style/SKILL.md"
+      },
+      {
+        "full_name": "volverjs/data",
+        "repository_id": 603128238,
+        "commit": "1061a9f5570d01c97173342ecc46b70db0ff37ab",
+        "review_stream": "related",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/volverjs-data/SKILL.md"
+      },
+      {
+        "full_name": "volverjs/zod-vue-i18n",
+        "repository_id": 611788314,
+        "commit": "2f0f6e0d1759254aa6568d248034e573033ffa36",
+        "review_stream": "related",
+        "parseable_skill_entries": 1,
+        "infrastructure_without_bundled_skills": false,
+        "excluded_paths": [],
+        "representative_path": "skills/volverjs-zod-vue-i18n/SKILL.md"
+      }
+    ],
+    "supplementary_skill_headers": [
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/ask-me/SKILL.md",
+          "blob_sha": "cef40a3853fd14e8e7900168f749998d87eec4dd",
+          "sha256": "102dd302efdb4f3b1e5ab19774f3d84c6e6a624ed6823e1a6fd5902367d66a26",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/ask-me/SKILL.md",
+          "bytes": 1935
+        },
+        "has_body": true,
+        "name": "ask-me",
+        "length": 306,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/be-brutally-honest/SKILL.md",
+          "blob_sha": "487876f733c685f9aa3d2b7e6a1e23f9da6671cb",
+          "sha256": "e4ed917756dc1f10ac65260feaa45e5d208133b40171647a350474af4b1cdd75",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/be-brutally-honest/SKILL.md",
+          "bytes": 2521
+        },
+        "has_body": true,
+        "name": "be-brutally-honest",
+        "length": 332,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/build-me-a-ppt/SKILL.md",
+          "blob_sha": "b0f5575d77352b42606d29fc22cd2e803d5a9995",
+          "sha256": "39a4c03e738cbd485725d3f5b82088ff9f991320769df57dd370393b2e3a2ccf",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/build-me-a-ppt/SKILL.md",
+          "bytes": 3855
+        },
+        "has_body": true,
+        "name": "build-me-a-ppt",
+        "length": 322,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/cache-aware-prompting/SKILL.md",
+          "blob_sha": "cdfa11a4871c3c9d9823dd0d7d24ebb87b27ae11",
+          "sha256": "d1e1a10a95c2dee757404b09a27dff290ad90a83b32cd3c2378c2e956d84ec36",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/cache-aware-prompting/SKILL.md",
+          "bytes": 1934
+        },
+        "has_body": true,
+        "name": "cache-aware-prompting",
+        "length": 337,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/handoff-now/SKILL.md",
+          "blob_sha": "007f56a0f6ece3820c6219ab4cb8227e6e866c01",
+          "sha256": "c9549857567cbe1c89117a84a54a7f6dbaa314c7896b408a8c266f50f0c884de",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/handoff-now/SKILL.md",
+          "bytes": 1707
+        },
+        "has_body": true,
+        "name": "handoff-now",
+        "length": 324,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/humanize/SKILL.md",
+          "blob_sha": "5588a0db804c070ef1b96d7122506e14c9b8ecb5",
+          "sha256": "2efe27427393da5e5a5d01156a213a8bb2a17cd9b7875d340d04de179340e5e1",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/humanize/SKILL.md",
+          "bytes": 2592
+        },
+        "has_body": true,
+        "name": "humanize",
+        "length": 311,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/save-tokens-save-water/SKILL.md",
+          "blob_sha": "6bb04cc7200feb5a35b391f1085271563b45deb8",
+          "sha256": "eb10cd9497669c0b7210ea3169e032345889cfc8627ae05096b972fd3b33008d",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/save-tokens-save-water/SKILL.md",
+          "bytes": 2560
+        },
+        "has_body": true,
+        "name": "save-tokens-save-water",
+        "length": 354,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/tell-me-about-this/SKILL.md",
+          "blob_sha": "e63ec3030128a265b1ab3e04cf27d453ad8d78df",
+          "sha256": "d5778278311caf9eadfd52af6175f76a72607de59ae5fe361a4aeeccfb56cebb",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/tell-me-about-this/SKILL.md",
+          "bytes": 2424
+        },
+        "has_body": true,
+        "name": "tell-me-about-this",
+        "length": 354,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "reference": {
+          "path": "skills/tool-result-compression/SKILL.md",
+          "blob_sha": "0f34eae09187bf63238b032840bae4a6e26b7504",
+          "sha256": "2172f2cc5327866b683de4be2f372f3e8c450229f18431eed9e920347da1dfa1",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/tool-result-compression/SKILL.md",
+          "bytes": 2032
+        },
+        "has_body": true,
+        "name": "tool-result-compression",
+        "length": 349,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "zaki030220/academic-agent-skills",
+        "repository_id": 1480455244,
+        "reference": {
+          "path": "skills/lit-dedup-prescreen/SKILL.md",
+          "blob_sha": "994db7078cd69bb4f213d3de8b986ff6993cc986",
+          "sha256": "f3e952440c903139664557e10e39513373a7e09453b8ddf792da0eb344464988",
+          "url": "https://github.com/zaki030220/academic-agent-skills/blob/c7eea8d34672d6ea31bc64727381543c9ac9c713/skills/lit-dedup-prescreen/SKILL.md",
+          "bytes": 2098
+        },
+        "has_body": true,
+        "name": "lit-dedup-prescreen-lite",
+        "length": 202,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "zaki030220/academic-agent-skills",
+        "repository_id": 1480455244,
+        "reference": {
+          "path": "skills/paper-revision-workspace/SKILL.md",
+          "blob_sha": "315039fe79cb58272e7cb3120350676b9de6b502",
+          "sha256": "7689f1acc67ef4fc1e69f9b3e3e93a5927442877724603a043056b542ae3382b",
+          "url": "https://github.com/zaki030220/academic-agent-skills/blob/c7eea8d34672d6ea31bc64727381543c9ac9c713/skills/paper-revision-workspace/SKILL.md",
+          "bytes": 1681
+        },
+        "has_body": true,
+        "name": "paper-revision-workspace-lite",
+        "length": 184,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "zaki030220/academic-agent-skills",
+        "repository_id": 1480455244,
+        "reference": {
+          "path": "skills/peer-review-triage-matrix/SKILL.md",
+          "blob_sha": "4e296c4dfeb89bdf8cf47570db6486d91185a19a",
+          "sha256": "419f2b5e3edd6dc3f310101c79b45482a42e8c9a885c80b31191c0c9c45c3c5e",
+          "url": "https://github.com/zaki030220/academic-agent-skills/blob/c7eea8d34672d6ea31bc64727381543c9ac9c713/skills/peer-review-triage-matrix/SKILL.md",
+          "bytes": 2521
+        },
+        "has_body": true,
+        "name": "peer-review-triage-matrix-lite",
+        "length": 185,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "HACK-OPS-KA/Electronic-Hands",
+        "repository_id": 1378737929,
+        "reference": {
+          "path": ".cursor/skills/crowpanel-advance/SKILL.md",
+          "blob_sha": "166cf9d9e7c390eab2ed196cad92fab489ed10c9",
+          "sha256": "1e640a185e5e18863fbae8f94402fd132496218fa1a14345f4f84c9ea5dd145c",
+          "url": "https://github.com/HACK-OPS-KA/Electronic-Hands/blob/5369cf1e821cd4cef2ff2f38136d09d4c28c6aa3/.cursor/skills/crowpanel-advance/SKILL.md",
+          "bytes": 1307
+        },
+        "has_body": true,
+        "name": "crowpanel-advance",
+        "length": 202,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "HACK-OPS-KA/Electronic-Hands",
+        "repository_id": 1378737929,
+        "reference": {
+          "path": ".cursor/skills/reachy-mini/SKILL.md",
+          "blob_sha": "3414c5462356939d977647957b14d1f5889c732a",
+          "sha256": "f259a46bbacfe44701256b3d197d4d8bd9064a3e44267582ead317fd13a8d859",
+          "url": "https://github.com/HACK-OPS-KA/Electronic-Hands/blob/5369cf1e821cd4cef2ff2f38136d09d4c28c6aa3/.cursor/skills/reachy-mini/SKILL.md",
+          "bytes": 1210
+        },
+        "has_body": true,
+        "name": "reachy-mini",
+        "length": 157,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "HACK-OPS-KA/Electronic-Hands",
+        "repository_id": 1378737929,
+        "reference": {
+          "path": ".cursor/skills/so-arm101/SKILL.md",
+          "blob_sha": "0e0475784a5419a516c9f90161821f3bfdc187a9",
+          "sha256": "92ab4c60ac334fc96e128a2e5acfe82844280ee7faf86339f9851b7468d71e35",
+          "url": "https://github.com/HACK-OPS-KA/Electronic-Hands/blob/5369cf1e821cd4cef2ff2f38136d09d4c28c6aa3/.cursor/skills/so-arm101/SKILL.md",
+          "bytes": 1094
+        },
+        "has_body": true,
+        "name": "so-arm101",
+        "length": 209,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "ShortGenius/skills",
+        "repository_id": 1287572267,
+        "reference": {
+          "path": "autopilot-series/SKILL.md",
+          "blob_sha": "fb6047ee3e3f7974567459fc7443c1c250d6f236",
+          "sha256": "962478eea840a960ac209d3adbb8dbe8eba2ed14df1814bd69f1d0f4bd453798",
+          "url": "https://github.com/ShortGenius/skills/blob/e3d9f93bdca638adb868098b8ced0d03b6e043e8/autopilot-series/SKILL.md",
+          "bytes": 2962
+        },
+        "has_body": true,
+        "name": "autopilot-series",
+        "length": 290,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Scout-AI-Labs/scout-skills",
+        "repository_id": 1275968016,
+        "reference": {
+          "path": "skills/enriching-companies/SKILL.md",
+          "blob_sha": "73d63dae22d79847af0c84f55c5913a63acecf4b",
+          "sha256": "199a6cac64c29b487e9cde10f5c0fa394ad42562c14269f498d7d50c8e0d598e",
+          "url": "https://github.com/Scout-AI-Labs/scout-skills/blob/ab9f830493041172839c4a17989c84ad91a59aaf/skills/enriching-companies/SKILL.md",
+          "bytes": 1553
+        },
+        "has_body": true,
+        "name": "enriching-companies",
+        "length": 338,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Scout-AI-Labs/scout-skills",
+        "repository_id": 1275968016,
+        "reference": {
+          "path": "skills/extracting-web-data/SKILL.md",
+          "blob_sha": "5894ce46060f01c4493404e445bb391a904f90af",
+          "sha256": "99d23aa2877fc1874b94a7a6bfba01e46b3f0dd81229071b8a2c83df88359988",
+          "url": "https://github.com/Scout-AI-Labs/scout-skills/blob/ab9f830493041172839c4a17989c84ad91a59aaf/skills/extracting-web-data/SKILL.md",
+          "bytes": 1622
+        },
+        "has_body": true,
+        "name": "extracting-web-data",
+        "length": 318,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Scout-AI-Labs/scout-skills",
+        "repository_id": 1275968016,
+        "reference": {
+          "path": "skills/monitoring-the-web/SKILL.md",
+          "blob_sha": "e14179ebed8e33ca25a5ac5cab5ad80c06d98fad",
+          "sha256": "a49838f996ae723d4daad93ca6d43233b2e0fb18491492bd21b2ef7288a25513",
+          "url": "https://github.com/Scout-AI-Labs/scout-skills/blob/ab9f830493041172839c4a17989c84ad91a59aaf/skills/monitoring-the-web/SKILL.md",
+          "bytes": 1582
+        },
+        "has_body": true,
+        "name": "monitoring-the-web",
+        "length": 289,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Scout-AI-Labs/scout-skills",
+        "repository_id": 1275968016,
+        "reference": {
+          "path": "skills/researching-the-web/SKILL.md",
+          "blob_sha": "e88398062d9d210c489ea249e484c5d614144381",
+          "sha256": "ac18c2da90c21e2a276333148e060893fa99b1ca0a8e257dcefa1d56c3590930",
+          "url": "https://github.com/Scout-AI-Labs/scout-skills/blob/ab9f830493041172839c4a17989c84ad91a59aaf/skills/researching-the-web/SKILL.md",
+          "bytes": 1949
+        },
+        "has_body": true,
+        "name": "researching-the-web",
+        "length": 329,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "uchida/skills",
+        "repository_id": 1287636916,
+        "reference": {
+          "path": "skills/clean-architecture-vocabulary/SKILL.md",
+          "blob_sha": "0531b88f732d985ec50cfeafff3ccae26408da51",
+          "sha256": "1b6a341775a88b8ae685b016f2255e08a835179ec8d977bf7687561b97de3997",
+          "url": "https://github.com/uchida/skills/blob/e823d65a8ae5d2f34559c1eaa27ec932e634a063/skills/clean-architecture-vocabulary/SKILL.md",
+          "bytes": 2203
+        },
+        "has_body": true,
+        "name": "clean-architecture-vocabulary",
+        "length": 218,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "uchida/skills",
+        "repository_id": 1287636916,
+        "reference": {
+          "path": "skills/ux-states/SKILL.md",
+          "blob_sha": "ccf4633920c60e6136d88b52d6ef9f8ec9c0a656",
+          "sha256": "749a3b705867ee12c790dcef87e57ccdea2c6d32008180e9d4de5a2048336b64",
+          "url": "https://github.com/uchida/skills/blob/e823d65a8ae5d2f34559c1eaa27ec932e634a063/skills/ux-states/SKILL.md",
+          "bytes": 1525
+        },
+        "has_body": true,
+        "name": "ux-states",
+        "length": 193,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "reference": {
+          "path": "skills/magister-analytics/SKILL.md",
+          "blob_sha": "56bef010228ba0db9cffc1f4a63993b0e048df76",
+          "sha256": "fa95b79169af7eeaad1b036e92ff6a972032b83d1866ccc5a5fb5efc997d8095",
+          "url": "https://github.com/Magister-Marketing/magister-mcp/blob/c004c61289e42f105313408d5add1d5ebe6d446f/skills/magister-analytics/SKILL.md",
+          "bytes": 6703
+        },
+        "has_body": true,
+        "name": "magister-analytics",
+        "length": 463,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "reference": {
+          "path": "skills/magister-marketing-plan/SKILL.md",
+          "blob_sha": "773705b7562649f0c529e3cb0ac661c658b3310a",
+          "sha256": "a92918fa3530bcff5a0da4b9ce613803ddb247bd81a2e5d49c9f47e195a02980",
+          "url": "https://github.com/Magister-Marketing/magister-mcp/blob/c004c61289e42f105313408d5add1d5ebe6d446f/skills/magister-marketing-plan/SKILL.md",
+          "bytes": 5871
+        },
+        "has_body": true,
+        "name": "magister-marketing-plan",
+        "length": 318,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "reference": {
+          "path": "skills/magister-paid-ads/SKILL.md",
+          "blob_sha": "19d903e2ed0b565f4f3a3f96a0b59c22504c2bf9",
+          "sha256": "60237b692fe428617e4ca033d360708c2c0d12a363e690be8c599ea46b214739",
+          "url": "https://github.com/Magister-Marketing/magister-mcp/blob/c004c61289e42f105313408d5add1d5ebe6d446f/skills/magister-paid-ads/SKILL.md",
+          "bytes": 4194
+        },
+        "has_body": true,
+        "name": "magister-paid-ads",
+        "length": 362,
+        "ok": true,
+        "license": "",
+        "internal": false
+      },
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "reference": {
+          "path": "skills/magister-social-publishing/SKILL.md",
+          "blob_sha": "f8c0fba6778c0ca82fbdfb9ee2990565b3b7e024",
+          "sha256": "dbd40172193d9ad83ae75c09e146b85b677132c9e7120e2625fd7eae196d58a0",
+          "url": "https://github.com/Magister-Marketing/magister-mcp/blob/c004c61289e42f105313408d5add1d5ebe6d446f/skills/magister-social-publishing/SKILL.md",
+          "bytes": 4244
+        },
+        "has_body": true,
+        "name": "magister-social-publishing",
+        "length": 257,
+        "ok": true,
+        "license": "",
+        "internal": false
+      }
+    ],
+    "supplementary_scope": "Entry audit and headers cover preliminary positive reviews before integration of objections. Additional headers and nonempty bodies were checked without assuming full review of every file.",
+    "linked_scope": "Three separately listed authoring and productivity guides match corresponding files in the original collection byte for byte. Only the collection counts. Three fixed marketplace manifests were followed to their targets. A path alias never creates another skill.",
+    "comparison_references": [
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "tree": "e9989a5ebc3c0e033380f966d2135056135f3b54",
+        "reference": {
+          "path": "skills/write-me-a-skill/SKILL.md",
+          "blob_sha": "5df17b5a626e353bb2070a4c0e7b0332c4c01e76",
+          "sha256": "70908e5f73a4cfc342d4eb29f96634d9727beb7c8f764b1dae3b9bb0be7de712",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/write-me-a-skill/SKILL.md",
+          "bytes": 2702
+        },
+        "compared_to": "Chrisamansood/write-me-a-skill",
+        "identical": true
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "tree": "e9989a5ebc3c0e033380f966d2135056135f3b54",
+        "reference": {
+          "path": "skills/tool-result-compression/SKILL.md",
+          "blob_sha": "0f34eae09187bf63238b032840bae4a6e26b7504",
+          "sha256": "2172f2cc5327866b683de4be2f372f3e8c450229f18431eed9e920347da1dfa1",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/tool-result-compression/SKILL.md",
+          "bytes": 2032
+        },
+        "compared_to": "Chrisamansood/tool-result-compression",
+        "identical": true
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "tree": "e9989a5ebc3c0e033380f966d2135056135f3b54",
+        "reference": {
+          "path": "skills/tell-me-about-this/SKILL.md",
+          "blob_sha": "e63ec3030128a265b1ab3e04cf27d453ad8d78df",
+          "sha256": "d5778278311caf9eadfd52af6175f76a72607de59ae5fe361a4aeeccfb56cebb",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/tell-me-about-this/SKILL.md",
+          "bytes": 2424
+        },
+        "compared_to": "Chrisamansood/tell-me-about-this",
+        "identical": true
+      }
+    ],
+    "compatibility_link": {
+      "full_name": "pmxi/purdue-dining-skill",
+      "repository_id": 1194567616,
+      "commit": "8d3421159ccf88f5b4492550a8f569562fba753c",
+      "tree": "c786182950b5bf42f4f8ea0812856bd969107d0b",
+      "link": {
+        "path": ".agents/skills/purdue-dining",
+        "blob_sha": "694812ec4433fd30086c2ace4fd554260725b2a1",
+        "sha256": "3f574d9982b54fcd475dc6983c166b7662b8a7ece0754d37163b3de346900e4f",
+        "url": "https://github.com/pmxi/purdue-dining-skill/blob/8d3421159ccf88f5b4492550a8f569562fba753c/.agents/skills/purdue-dining",
+        "bytes": 19
+      },
+      "mode": "120000",
+      "destination": "purdue-dining",
+      "verified": true
+    },
+    "independent_exports": "Three standalone authoring, compression and routing guides match their collection files byte for byte. The collection is the only one submitted for admission.",
+    "empty_hosting_markers": [
+      {
+        "full_name": "jimliddle/Critical-thinking-ai-edge-gallery",
+        "repository_id": 1429627925,
+        "commit": "aea94ccbd9305121fa099bc668ca1b808325eb23",
+        "tree": "1dd22886bca4f80fc91f67329a68f817ecbd7c6b",
+        "evidence": {
+          "path": ".nojekyll",
+          "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "url": "https://github.com/jimliddle/Critical-thinking-ai-edge-gallery/blob/aea94ccbd9305121fa099bc668ca1b808325eb23/.nojekyll",
+          "bytes": 0
+        },
+        "method": "Verified Git blob and empty byte digest. This is a hosting marker only and is recorded separately from substantive admission files."
+      }
+    ],
+    "additional_review": "A separate reviewer checked the links stream using cached evidence for seven initial recommendations, 13 instruction files, 35 references and one compatibility symlink. Two holds and one limitation update resulted. The coordinator also deferred a marketplace whose only target was held.",
+    "same_author_exports": [
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "tree": "e9989a5ebc3c0e033380f966d2135056135f3b54",
+        "reference": {
+          "path": "skills/write-me-a-skill/SKILL.md",
+          "blob_sha": "5df17b5a626e353bb2070a4c0e7b0332c4c01e76",
+          "sha256": "70908e5f73a4cfc342d4eb29f96634d9727beb7c8f764b1dae3b9bb0be7de712",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/write-me-a-skill/SKILL.md",
+          "bytes": 2702
+        },
+        "compared_to": "Chrisamansood/write-me-a-skill",
+        "identical": true
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "tree": "e9989a5ebc3c0e033380f966d2135056135f3b54",
+        "reference": {
+          "path": "skills/tool-result-compression/SKILL.md",
+          "blob_sha": "0f34eae09187bf63238b032840bae4a6e26b7504",
+          "sha256": "2172f2cc5327866b683de4be2f372f3e8c450229f18431eed9e920347da1dfa1",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/tool-result-compression/SKILL.md",
+          "bytes": 2032
+        },
+        "compared_to": "Chrisamansood/tool-result-compression",
+        "identical": true
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "tree": "e9989a5ebc3c0e033380f966d2135056135f3b54",
+        "reference": {
+          "path": "skills/tell-me-about-this/SKILL.md",
+          "blob_sha": "e63ec3030128a265b1ab3e04cf27d453ad8d78df",
+          "sha256": "d5778278311caf9eadfd52af6175f76a72607de59ae5fe361a4aeeccfb56cebb",
+          "url": "https://github.com/Chrisamansood/chris-ai-productivity/blob/2706465b8475553ce396c0b8554a80a63a2e43f3/skills/tell-me-about-this/SKILL.md",
+          "bytes": 2424
+        },
+        "compared_to": "Chrisamansood/tell-me-about-this",
+        "identical": true
+      }
+    ],
+    "marketplace_followups": [
+      {
+        "full_name": "alitrack/duckdb-extension-skills",
+        "repository_id": 1414984108,
+        "commit": "cff6da4846f23a4f69f89721d5d8b88fdc1d768e",
+        "tree": "56db6f4d5c5325f67519ca250cc4e72883b08521",
+        "evidence": {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "c79ab5fcb8ef984b30af506e2633bcdf407f3306",
+          "sha256": "45152a07cf798b1e33be85904f468f5c34e75a89ee419dea175485e6700c2836",
+          "url": "https://github.com/alitrack/duckdb-extension-skills/blob/cff6da4846f23a4f69f89721d5d8b88fdc1d768e/.claude-plugin/marketplace.json",
+          "bytes": 4320
+        }
+      },
+      {
+        "full_name": "volverjs/claude-plugins",
+        "repository_id": 1384993459,
+        "commit": "c28366d2700bb9aad7f64594b5a46e842eb07362",
+        "tree": "ded058461af3c96ea1957e3d755e12fe281ca5ad",
+        "evidence": {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "3f75476d5ecf058ddc6a46bcf2760ac6eb770f4a",
+          "sha256": "4ba936da41c5d81ed3a64e2af1b1d600d1d6b326c5c2550291e9fb9ec997d323",
+          "url": "https://github.com/volverjs/claude-plugins/blob/c28366d2700bb9aad7f64594b5a46e842eb07362/.claude-plugin/marketplace.json",
+          "bytes": 3748
+        }
+      },
+      {
+        "full_name": "paultendo/skills",
+        "repository_id": 1390635027,
+        "commit": "f71bd06dad3724f6198dbf929308ff3865539f09",
+        "tree": "557afeef6759e5dc654a5306f54ace871de8d0bb",
+        "evidence": {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "6112ef5d2687d519c7089a204847ff5aaae69c88",
+          "sha256": "455a9931ba0e488bf97d4fd914b99f683954bccd9caacb0bd2ce5e92c154ffdf",
+          "url": "https://github.com/paultendo/skills/blob/f71bd06dad3724f6198dbf929308ff3865539f09/.claude-plugin/marketplace.json",
+          "bytes": 986
+        }
+      }
+    ],
+    "external_entry_checks": [
+      {
+        "full_name": "volverjs/style",
+        "repository_id": 513207183,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "67a92304ff22e69bb012d7400720acbcb706dbbb",
+        "tree": "46407953ae707d0525386524ccb836cf432f0381",
+        "evidence": {
+          "path": "skills/volverjs-style/SKILL.md",
+          "blob_sha": "20c5a8904b0d2e4bd1723956bb4bd4c278a3a880",
+          "sha256": "ebb64f0788111febf280a1c5ba3b9382465396002c717ff9a3f5b63be02ccaa7",
+          "url": "https://github.com/volverjs/style/blob/67a92304ff22e69bb012d7400720acbcb706dbbb/skills/volverjs-style/SKILL.md",
+          "bytes": 16758
+        }
+      },
+      {
+        "full_name": "volverjs/ui-vue",
+        "repository_id": 518398758,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "d3ac65d9a0ade58ce51dc002fece754cd6b8dd1d",
+        "tree": "4523da87f2b8587d0ca9888ec5b1077b03fa1493",
+        "evidence": {
+          "path": "skills/volverjs-ui-vue/SKILL.md",
+          "blob_sha": "095d3ca8ecc9edd98d5f3a314890dfa3c760e52c",
+          "sha256": "2a71eb641d4e0275a8d2bde35c6a34b256fe8c63ee075d0ef5bb5970593ace01",
+          "url": "https://github.com/volverjs/ui-vue/blob/d3ac65d9a0ade58ce51dc002fece754cd6b8dd1d/skills/volverjs-ui-vue/SKILL.md",
+          "bytes": 30272
+        }
+      },
+      {
+        "full_name": "volverjs/data",
+        "repository_id": 603128238,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "8c256c4392bb446dffb4223530e012244d03b48f",
+        "tree": "9f62ef8c510925e5c0fcc77f94956cf09b28aa81",
+        "evidence": {
+          "path": "skills/volverjs-data/SKILL.md",
+          "blob_sha": "ee5521d8acd12034fe125e8ccd068907da643976",
+          "sha256": "7b5003ca78c565bf25da7b8b065edbd8ca4564a0df12b3862a0a37fdb1b23e54",
+          "url": "https://github.com/volverjs/data/blob/8c256c4392bb446dffb4223530e012244d03b48f/skills/volverjs-data/SKILL.md",
+          "bytes": 9492
+        }
+      },
+      {
+        "full_name": "volverjs/query-vue",
+        "repository_id": 616420120,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "e1a8f0c2e595663a92841f660da96fd250d3fd2c",
+        "tree": "e8dea78d0c7db6648bdada1e7d90bc5b5534a95a",
+        "evidence": {
+          "path": "skills/volverjs-query-vue/SKILL.md",
+          "blob_sha": "e249d55213c74cdec3a2fc2e9044b538d8be38f3",
+          "sha256": "dac9edff481817a3f4770aeced870a8b99445e5d203ea6514991090683d5f4b3",
+          "url": "https://github.com/volverjs/query-vue/blob/e1a8f0c2e595663a92841f660da96fd250d3fd2c/skills/volverjs-query-vue/SKILL.md",
+          "bytes": 9994
+        }
+      },
+      {
+        "full_name": "volverjs/form-vue",
+        "repository_id": 607613273,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "1e1d21cf6d7b8bab2980e36addb54aa4f36977b6",
+        "tree": "930bbfa0321474dd8a3853c308a59e1a5ec7a1af",
+        "evidence": {
+          "path": "skills/volverjs-form-vue/SKILL.md",
+          "blob_sha": "6f259d11d41af11ab3058994f258fc3c3cc96086",
+          "sha256": "593a7a10e30b99c6450341e63ef80b42534e19cf957c3ac561fb7bc7366b1cbf",
+          "url": "https://github.com/volverjs/form-vue/blob/1e1d21cf6d7b8bab2980e36addb54aa4f36977b6/skills/volverjs-form-vue/SKILL.md",
+          "bytes": 10370
+        }
+      },
+      {
+        "full_name": "volverjs/zod-vue-i18n",
+        "repository_id": 611788314,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "a2fb18509863c83ad208da56346917811ef71465",
+        "tree": "d19545164caafb001550b39e44891ce97d1bc40d",
+        "evidence": {
+          "path": "skills/volverjs-zod-vue-i18n/SKILL.md",
+          "blob_sha": "f4e31fa2ec7831f6fae47258a7c4193d0c8037f4",
+          "sha256": "99052ea55b8fb8e5f3bbcc84b19dfa9d943408953f6a559cc724602dd1bf234f",
+          "url": "https://github.com/volverjs/zod-vue-i18n/blob/a2fb18509863c83ad208da56346917811ef71465/skills/volverjs-zod-vue-i18n/SKILL.md",
+          "bytes": 9156
+        }
+      },
+      {
+        "full_name": "volverjs/auth-vue",
+        "repository_id": 604515595,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "7437620a73c4fe4b64ba11c212538d8238c9036f",
+        "tree": "db741d8d928cda4a44786bfe4233b706f9aed728",
+        "evidence": {
+          "path": "skills/volverjs-auth-vue/SKILL.md",
+          "blob_sha": "bb3e45fa1053c7cff9aaff17133fe07072accd22",
+          "sha256": "e7300f3f7215f65157cb7eddfdc8a375cf6c04d0804931d30a2fa74ed460d0c5",
+          "url": "https://github.com/volverjs/auth-vue/blob/7437620a73c4fe4b64ba11c212538d8238c9036f/skills/volverjs-auth-vue/SKILL.md",
+          "bytes": 7514
+        }
+      },
+      {
+        "full_name": "volverjs/monorepo-starter",
+        "repository_id": 951531745,
+        "marketplace": "volverjs/claude-plugins",
+        "source_branch": "main",
+        "default_branch": "develop",
+        "commit": "d994936c85bd02320d4f2ad8d77e415e3a13dd99",
+        "tree": "9dd5296e6c731fb4760de743a829d2c36ce178c6",
+        "evidence": {
+          "path": "skills/volverjs-monorepo-starter/SKILL.md",
+          "blob_sha": "4027195889c7da7d89c5e684350ea318a89131c4",
+          "sha256": "948faa92a13b3e3d978067c98abaa38a3d255ce8f73dd06f0f78abd22edf53b4",
+          "url": "https://github.com/volverjs/monorepo-starter/blob/d994936c85bd02320d4f2ad8d77e415e3a13dd99/skills/volverjs-monorepo-starter/SKILL.md",
+          "bytes": 8049
+        }
+      },
+      {
+        "full_name": "paultendo/namespace-guard",
+        "repository_id": 1162163719,
+        "marketplace": "paultendo/skills",
+        "source_branch": "main",
+        "default_branch": "main",
+        "commit": "e9d093e73a2d4925f8d1f4fc0f2a904449860a61",
+        "tree": "29720861f2ced87fa19875fc57cfbd72d2a46364",
+        "evidence": {
+          "path": "plugins/namespace-guard/skills/lookalike-names-and-text/SKILL.md",
+          "blob_sha": "37115c1a182b50cfc8f9d157e7c3b68df85605a3",
+          "sha256": "0067227e1c4df0e5636d285eeb5dd92cea3440a9d628eac70f25c302cd458b76",
+          "url": "https://github.com/paultendo/namespace-guard/blob/e9d093e73a2d4925f8d1f4fc0f2a904449860a61/plugins/namespace-guard/skills/lookalike-names-and-text/SKILL.md",
+          "bytes": 7073
+        }
+      },
+      {
+        "full_name": "paultendo/d0ma1n",
+        "repository_id": 1169123987,
+        "marketplace": "paultendo/skills",
+        "source_branch": "main",
+        "default_branch": "main",
+        "commit": "6cb7b0c847f3db946a544fc44b16e41a493fc87c",
+        "tree": "f070488c5f0c3e008a43e02ccb1d4d1ddab30efe",
+        "evidence": {
+          "path": "plugins/d0ma1n/skills/lookalike-domains/SKILL.md",
+          "blob_sha": "ab7734032868cdbcf279e7b547f36a0291d04904",
+          "sha256": "6f518100d45c29934c7184f1774ed227124fab85e7c9c7999f7f816bbdfe3a97",
+          "url": "https://github.com/paultendo/d0ma1n/blob/6cb7b0c847f3db946a544fc44b16e41a493fc87c/plugins/d0ma1n/skills/lookalike-domains/SKILL.md",
+          "bytes": 4736
+        }
+      }
+    ],
+    "target_check_scope": "Pinned the paths of ten remote skill entries linked by Volver and paultendo. The product cross-review separately checked eleven DuckDB marketplace targets. A path check does not imply full review of an unselected target.",
+    "related_crosscheck": {
+      "scope": "An independent reviewer confirmed the nine selected marketplace and installation candidates and 86 fixed references. Five remained eligible, four were held. The three accepted Volver package guides were compared with main separately from their develop snapshots.",
+      "verified_recommendations": [
+        {
+          "full_name": "volverjs/claude-plugins",
+          "repository_id": 1384993459,
+          "commit": "c28366d2700bb9aad7f64594b5a46e842eb07362"
+        },
+        {
+          "full_name": "paultendo/skills",
+          "repository_id": 1390635027,
+          "commit": "f71bd06dad3724f6198dbf929308ff3865539f09"
+        },
+        {
+          "full_name": "volverjs/style",
+          "repository_id": 513207183,
+          "commit": "5de651bd2a38adf19efee94cf13e49c237797241"
+        },
+        {
+          "full_name": "volverjs/data",
+          "repository_id": 603128238,
+          "commit": "1061a9f5570d01c97173342ecc46b70db0ff37ab"
+        },
+        {
+          "full_name": "volverjs/zod-vue-i18n",
+          "repository_id": 611788314,
+          "commit": "2f0f6e0d1759254aa6568d248034e573033ffa36"
+        }
+      ]
+    }
+  },
+  "quality-science.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-19",
+    "scope": "Independently checked 15 breadth repositories against baseline names and stable IDs, frozen commits and tree records, public entry paths, 15 skill headers and nonempty bodies, README distribution passages, workflow excerpts, licenses, and selected supporting files. Verified fixed URLs and recomputed byte counts, Git blob IDs and SHA-256 for 75 cached references. Rechecked the Portuguese tutor installation hashes against both reviewed files and compared its tool restrictions and license to the Jane Street source. Checked conflicting Malay evaluation scores and the Sudoku example against its parameter table. This was a targeted second review. No installation, execution, client testing or exhaustive second reading of every file.",
+    "checked": [
+      {
+        "full_name": "karan-domadia/Learning-skill",
+        "repository_id": 1471691827,
+        "commit": "07c6332830faad9407659abd892fa61f1766e9dc",
+        "tree": "2f0ab45bfdafbeefb695463162d419cd2651fb50",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "hup985/teaching-handout",
+        "repository_id": 1449943025,
+        "commit": "115915455fd304536743981fe77b9cda1803be18",
+        "tree": "388622bc7532a3db662d714743601bf22dffeb04",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "panuakdet-gmail/mock-explain-to-newcomer",
+        "repository_id": 1326255204,
+        "commit": "e4ed00f15c7589091c3d2cb72d92431f2c4c2094",
+        "tree": "b9e54ebd6c62e7243e82e3efd31d08d4775647f6",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "evoleinik/explain-skill",
+        "repository_id": 1483022043,
+        "commit": "c401a673410c4223a077277f8715e11512aa8916",
+        "tree": "d5515b98b6a87173c459fc7a6cd97ca182bb754d",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "ricamesq/tutor-socratico",
+        "repository_id": 1479293693,
+        "commit": "1c43ce112382e6bf012f69976e2f8c922afe287f",
+        "tree": "60cf9d41eda741eb955ff25815eef1acadf9acbe",
+        "review_stream": "breadth",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Tweemo/tutor-mode",
+        "repository_id": 1290602527,
+        "commit": "74871a0293a8875d7e8d39ec8666769537839ac1",
+        "tree": "0dd661fea19c6d2476ec96996748808a0b81db37",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "tjrtjr/pytorch-tutor-skill",
+        "repository_id": 1282942266,
+        "commit": "57d880563d1f1297d35a63fa91b41d7780faac03",
+        "tree": "7e61f7f1d814c27832106ceb27b01c57362ffb7b",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "acus9345/product-copy-audit",
+        "repository_id": 1470190499,
+        "commit": "67725193deb4a32e9512ee86b05f0d8f50d010f5",
+        "tree": "9b7f95c6ae63b5850b519af21cd6dbc34ac1861b",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "evelyn-arts-dev/second-cue",
+        "repository_id": 1497672659,
+        "commit": "688d700042c6d7a5469869ec20497a36f97b100f",
+        "tree": "627fd4ee6877e82e6aa4d0aa6c141d3ca5245219",
+        "review_stream": "breadth",
+        "reference_count": 5
+      },
+      {
+        "full_name": "jimliddle/Critical-thinking-ai-edge-gallery",
+        "repository_id": 1429627925,
+        "commit": "aea94ccbd9305121fa099bc668ca1b808325eb23",
+        "tree": "1dd22886bca4f80fc91f67329a68f817ecbd7c6b",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Stella-tj/English-to-Chinese-translate-skill",
+        "repository_id": 1362288451,
+        "commit": "86c818c1c296ae36017c9cdfc265cb8c749a6d18",
+        "tree": "5882bdb61d44b25c9d64d71d1a83b2505f17d127",
+        "review_stream": "breadth",
+        "reference_count": 6
+      },
+      {
+        "full_name": "Kohimedia/bm-content-localiser",
+        "repository_id": 1485469317,
+        "commit": "4c706c92c95271f3d1ed6525b26d0ecd113f7bea",
+        "tree": "1e1081190ff2fec9b3eab3710a87ff9aa4cb46f0",
+        "review_stream": "breadth",
+        "reference_count": 11
+      },
+      {
+        "full_name": "pawel-cell/real-code-practice-coach",
+        "repository_id": 1248102983,
+        "commit": "b8c58667e6473eec38b5d2b9b8c1782d0b3a4b6a",
+        "tree": "cf784e0dbe028b7a629afe9c79db3ef5a011610c",
+        "review_stream": "breadth",
+        "reference_count": 6
+      },
+      {
+        "full_name": "fruitwyatt/puzzlegenio-claude-skill",
+        "repository_id": 1206571264,
+        "commit": "cdd6bebe286ef3a87cc87cd9f1ed0ab31bca52a1",
+        "tree": "0bd35a5fa79da0d65baa04748813e30a376ffc29",
+        "review_stream": "breadth",
+        "reference_count": 4
+      },
+      {
+        "full_name": "DaniGadayev/rtl-for-codex",
+        "repository_id": 1241738197,
+        "commit": "1a75d4dedcef02d1efb0b6137ff0b613666f68b4",
+        "tree": "1e23d2d057d151ee9f5d9c27cd91191b2688c540",
+        "review_stream": "breadth",
+        "reference_count": 4
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "acus9345/product-copy-audit",
+        "reason": "Specify which files can be changed when the user has not requested a strictly read-only audit.",
+        "field_updates": {
+          "limitations": [
+            "The default workflow applies changes to target files after producing diff tables and may also edit translations and tests. Explicitly request an audit without edits to stop at the tables. Review project commands before testing. Screen reader behavior was not verified.",
+            "Static metadata review only. No candidate was installed or executed."
+          ]
+        }
+      },
+      {
+        "full_name": "fruitwyatt/puzzlegenio-claude-skill",
+        "reason": "A declared tool name does not establish enforced read-only permissions.",
+        "field_updates": {
+          "distribution_evidence": "The README gives project installation and invocation examples. The skill declares Read and returns links to external tools. Runtime tool permissions depend on the host."
+        }
+      },
+      {
+        "full_name": "DaniGadayev/rtl-for-codex",
+        "reason": "Separate the manifest layout from the publication step in the setup example.",
+        "field_updates": {
+          "distribution_evidence": "The Codex plugin manifest targets ./skills/, where rtl-text appears. The README describes creating and pushing a repository before Antigravity import. Treat publication as a separate action requiring authorization. No installation or push was tested."
+        }
+      }
+    ]
+  },
+  "quality-product.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-19",
+    "scope": "Cross-checked 20 science admissions covering 26 public skill entries. Recomputed Git blob IDs, SHA-256 digests, byte counts and pinned URLs for 141 cached references against tree nodes, including original bytes for one GB18030 descriptor. Checked YAML headers, distribution and license passages, the registry package license and fixture notice, and selected supporting script sections. Parsed seven referenced Python files statically and verified one GitHub owner redirect. No installation, candidate execution, device or service tests, or exhaustive second reading of every body.",
+    "checked": [
+      {
+        "full_name": "zaki030220/academic-agent-skills",
+        "repository_id": 1480455244,
+        "commit": "c7eea8d34672d6ea31bc64727381543c9ac9c713",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 4
+      },
+      {
+        "full_name": "Gwarket-aaron/evidence-led-paper-reading",
+        "repository_id": 1394610653,
+        "commit": "b0fd098e35a46d3e85d12bb0e686eaa71c1aad38",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "yjing2074-max/journal-submission-format-skill",
+        "repository_id": 1393201355,
+        "commit": "a1e51d1386660166e88c686ed98dd31b52ed372e",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "tamis-lab/sourceplease-skill",
+        "repository_id": 1373122115,
+        "commit": "693536ef0568e017b4f7afbfa33cb6b7e4ed0f83",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "HACK-OPS-KA/Electronic-Hands",
+        "repository_id": 1378737929,
+        "commit": "5369cf1e821cd4cef2ff2f38136d09d4c28c6aa3",
+        "review_stream": "science",
+        "reference_count": 14,
+        "public_paths": 4
+      },
+      {
+        "full_name": "taleb-arabi/esp32s3-bluetooth-claude-skill",
+        "repository_id": 1499384243,
+        "commit": "67ba46b05e2ca53831dd02d855dae3e4132e41e8",
+        "review_stream": "science",
+        "reference_count": 9,
+        "public_paths": 1
+      },
+      {
+        "full_name": "muealexi/ble-firmware-review",
+        "repository_id": 1374985564,
+        "commit": "ff9e58509aef7498328c75adbb5c33dad7cf6d26",
+        "review_stream": "science",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "StefanDraeger/skills",
+        "repository_id": 1299371314,
+        "commit": "ee8f61dc6db3227e18208ace2b68a47e178a1a6d",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "UWPK/esri-wayback-download",
+        "repository_id": 1448554396,
+        "commit": "2dfef66ac9ad6ef4b1240e4db86be8895e3060b9",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "UWPK/google-earth-history",
+        "repository_id": 1448554224,
+        "commit": "8bee4f81777e59dcdc8fb6a859e28a8604cfb4e3",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Potarix/farm-to-door-sdk",
+        "repository_id": 1297511795,
+        "commit": "c45c40dec540615ae51f4cacd26689402c14eb88",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "a-nasstrom/orcaslicer-community-skill",
+        "repository_id": 1251526236,
+        "commit": "d21981caa54323c6ef1daf4c0b32921702fe1140",
+        "review_stream": "science",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Keremozdemirra/sustainability-agent",
+        "repository_id": 1339949171,
+        "commit": "5bcafe0353b7394f992f49deab4319f12c5d3888",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "getbetterwithu/amplify-math",
+        "repository_id": 1434508838,
+        "commit": "9570e826eeced1415e51c17b6931b6049a7cc810",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "pikaqiu2333/arxiv-browser-research",
+        "repository_id": 1289811568,
+        "commit": "71752000a2ff25185aff8f291c36bfbddc55f445",
+        "review_stream": "science",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "dedehorse/mathmodel-unified",
+        "repository_id": 1428666433,
+        "commit": "f309e3f57c90be28a0a9b50eb79c3db4fa93ba87",
+        "review_stream": "science",
+        "reference_count": 8,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Qiongqi123/latex-academic-translate",
+        "repository_id": 1469591901,
+        "commit": "4034dea681ccfe16c499abda2560e1d8e1f631a5",
+        "review_stream": "science",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Fabbiologia/scientific-ai-skills-registry",
+        "repository_id": 1299669685,
+        "commit": "1d5416065da40c037036b1ae663088ab236cf9ff",
+        "review_stream": "science",
+        "reference_count": 19,
+        "public_paths": 1
+      },
+      {
+        "full_name": "brianharms/skill-hypothesize",
+        "repository_id": 1259665235,
+        "commit": "f5dc5c589bfaf58e60d30d7700cd6764f09ab32c",
+        "review_stream": "science",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "aixiaoxin123/china-weather-query",
+        "repository_id": 1173068090,
+        "commit": "2259026b51acd6f59e8d82ef57281e66f90943ee",
+        "review_stream": "science",
+        "reference_count": 7,
+        "public_paths": 1
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "UWPK/esri-wayback-download",
+        "repository_id": 1448554396,
+        "commit": "2dfef66ac9ad6ef4b1240e4db86be8895e3060b9",
+        "field_updates": {
+          "limitations": [
+            "Verify service permissions and attribution before disclosing locations. The installer targets Windows and macOS, downloads unpinned wheels and may fetch a CA bundle. Use a fresh trusted environment. A directory named google-earth-history or a copied Earth History helper can trigger native client setup. Distinguish release and acquisition dates. No coverage was tested.",
+            "Static metadata review only. No candidate was installed or run."
+          ]
+        }
+      },
+      {
+        "full_name": "UWPK/google-earth-history",
+        "repository_id": 1448554224,
+        "commit": "8bee4f81777e59dcdc8fb6a859e28a8604cfb4e3",
+        "field_updates": {
+          "limitations": [
+            "Confirm permissions, attribution, region disclosure and reuse terms. Use trusted executable paths and fresh directories. Setup may download a CA bundle and installs unpinned wheels. New native archives are checked by digest, but reuse trusts a marker and an existing path. Verify the executable independently. Metadata and availability cannot prove pixel coverage.",
+            "Static metadata review only. No candidate was installed or run."
+          ]
+        }
+      },
+      {
+        "full_name": "dedehorse/mathmodel-unified",
+        "repository_id": 1428666433,
+        "commit": "f309e3f57c90be28a0a9b50eb79c3db4fa93ba87",
+        "field_updates": {
+          "license_scope": "MIT applies to the newly written workflow, instructions and metadata. SOURCES.md excludes unpublished material. Contest documents, training materials, solvers, templates and separately referenced skills retain their own terms."
+        }
+      },
+      {
+        "full_name": "aixiaoxin123/china-weather-query",
+        "repository_id": 1173068090,
+        "commit": "2259026b51acd6f59e8d82ef57281e66f90943ee",
+        "field_updates": {
+          "summary_zh": "使用第三方 Python 脚本按城市或站号查询国家气象中心的天气预报，输出文本或 JSON。",
+          "limitations": [
+            "The root skill has a UTF-8 byte order mark. The optional agents/openai.yaml was decoded as GB18030 for review. Client compatibility is unknown. The helper sends a station code to NMC and may cache station data locally. Verify station matches and publication time. Live forecasts were not tested.",
+            "Static metadata review only. No candidate was installed or run."
+          ]
+        }
+      }
+    ]
+  },
+  "quality-breadth.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-19",
+    "scope": "Rechecked all 25 preliminary product recommendations, their stable GitHub IDs, explicit commit trees and regular files. Read all root READMEs, 27 skill bodies, three local marketplace catalogs, license grants, configuration and submitted helpers. Recomputed blob IDs, SHA-256, byte counts and fixed URLs for all 140 primary references. Matched 16 external plugin names against their fixed GitHub manifests, including one renamed repository. Those comparisons check catalog destinations only. No installation, model use, product account access or candidate execution.",
+    "checked": [
+      {
+        "full_name": "tbille/check-github-status",
+        "repository_id": 1326324489,
+        "commit": "ac431a7aeeecaa7cf751cbb21f1ad89a158b70e4",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 1
+      },
+      {
+        "full_name": "veronalabs/sharemd-skill",
+        "repository_id": 1319095072,
+        "commit": "849fdf492b0d7d9b19a5c0b0b3fe233550e85868",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Magister-Marketing/claude-plugins",
+        "repository_id": 1453163658,
+        "commit": "622e93c7744a94070e6a5a638318abc92d721363",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 0
+      },
+      {
+        "full_name": "dinaf2026-web/dina-skills",
+        "repository_id": 1378743266,
+        "commit": "e43f4ffaad1e6f4f813b0c9e34ca95b3257a7aec",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 0
+      },
+      {
+        "full_name": "alitrack/duckdb-extension-skills",
+        "repository_id": 1414984108,
+        "commit": "cff6da4846f23a4f69f89721d5d8b88fdc1d768e",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 0
+      },
+      {
+        "full_name": "ShortGenius/skills",
+        "repository_id": 1287572267,
+        "commit": "e3d9f93bdca638adb868098b8ced0d03b6e043e8",
+        "review_stream": "product",
+        "reference_count": 4,
+        "public_paths": 2
+      },
+      {
+        "full_name": "Scout-AI-Labs/scout-skills",
+        "repository_id": 1275968016,
+        "commit": "ab9f830493041172839c4a17989c84ad91a59aaf",
+        "review_stream": "product",
+        "reference_count": 9,
+        "public_paths": 5
+      },
+      {
+        "full_name": "ClousAI/skill",
+        "repository_id": 1268779478,
+        "commit": "64aeca874b207def34ba20e437983e991f614d95",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "ShiDongZhao/versioned-dependency-docs",
+        "repository_id": 1246103531,
+        "commit": "cd01a69caa687f28ec1a9c4a9cf6a52a1e5f31c5",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "isaddiq/Software-Architecture-Vibe-Coding",
+        "repository_id": 1239618481,
+        "commit": "b7995074504b943a5d84b3bc8633d104be021c85",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "eraser3031/npm-latest",
+        "repository_id": 1239619701,
+        "commit": "ec8e285391afa4c0e2955e766e8177bf398e40f2",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "871922384/flutter-ui-loop",
+        "repository_id": 1234579254,
+        "commit": "651ad5609726f272d82361a6d84e57ae1bdf5baa",
+        "review_stream": "product",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "reigpol/recipes",
+        "repository_id": 1316544956,
+        "commit": "c2960fc57e6ee543e5292894accd19a8e8473fc9",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "zerotb-ai/claude-plugins",
+        "repository_id": 1463437379,
+        "commit": "579c663a8a27fc75648a14ffbc1041897bcf9653",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "mesharc-org/claude-code-plugin",
+        "repository_id": 1420555505,
+        "commit": "2ea34bbddbf14104fd0acf35f0c31b16a81dab3f",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "hubpost-co/hubpost-plugin",
+        "repository_id": 1454491874,
+        "commit": "6a76390882e377d472131087d3b36ef08dc772bc",
+        "review_stream": "product",
+        "reference_count": 11,
+        "public_paths": 1
+      },
+      {
+        "full_name": "nulib-labs/nul-skills",
+        "repository_id": 1224694565,
+        "commit": "139165e46bf36c07f1ad0ecc6b827ea28216ced4",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "High56/short-video-skills",
+        "repository_id": 1451694278,
+        "commit": "e9216a46d1c54dbcffd52f1b5e55c5c1a1bbe244",
+        "review_stream": "product",
+        "reference_count": 5,
+        "public_paths": 1
+      },
+      {
+        "full_name": "untopple/claude-plugin",
+        "repository_id": 1443035115,
+        "commit": "cf7f4feb8ac87d74bc4bf133cbfb09333608e4f1",
+        "review_stream": "product",
+        "reference_count": 6,
+        "public_paths": 1
+      },
+      {
+        "full_name": "RyosukeMondo/jinmyaku-claude-plugin",
+        "repository_id": 1436393706,
+        "commit": "63a69e8c81fd7a3baccb498d7dfc9eeacef968bf",
+        "review_stream": "product",
+        "reference_count": 7,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Adnanarodiya/crawlwise-skills",
+        "repository_id": 1411294152,
+        "commit": "447386eaab3212a01bbe1cd404a226d79cdd4fe7",
+        "review_stream": "product",
+        "reference_count": 9,
+        "public_paths": 1
+      },
+      {
+        "full_name": "CNDY1390/everything-query-skill",
+        "repository_id": 1359577732,
+        "commit": "6d5069bcc4f76618ba5d0683d627a1d0bc13e318",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Jakobconcepts/upgradecheck-skill",
+        "repository_id": 1335121442,
+        "commit": "5b0c2fd62e094d308b4394c0b26dc4d3e09d0818",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "Sameisbest/dsh-skills",
+        "repository_id": 1334068871,
+        "commit": "81896007a85379e22ba82332e248bf3019ac6867",
+        "review_stream": "product",
+        "reference_count": 3,
+        "public_paths": 1
+      },
+      {
+        "full_name": "dang13021993/olachillbus-plugin",
+        "repository_id": 1451538010,
+        "commit": "f2e01da9f40d9293df162a65cb453d1ecbbedc4e",
+        "review_stream": "product",
+        "reference_count": 14,
+        "public_paths": 1
+      }
+    ],
+    "objections": [
+      {
+        "full_name": "veronalabs/sharemd-skill",
+        "repository_id": 1319095072,
+        "commit": "849fdf492b0d7d9b19a5c0b0b3fe233550e85868",
+        "blocking": true,
+        "reason": "If the user leaves the content unspecified, the skill picks recent Markdown and publishes it under a permanent link by default. It checks only material that looks private, and the same tool cannot retract a mistaken share. The intended text and audience need confirmation before upload.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "ShortGenius/skills",
+        "repository_id": 1287572267,
+        "commit": "e3d9f93bdca638adb868098b8ced0d03b6e043e8",
+        "blocking": true,
+        "reason": "The series guide confirms a plan, but the single-video guide directs billable rendering with only optional script review and a balance check for large jobs. It recommends passing a key as a CLI argument and creating a webhook without confirming its destination or scope.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "871922384/flutter-ui-loop",
+        "repository_id": 1234579254,
+        "commit": "651ad5609726f272d82361a6d84e57ae1bdf5baa",
+        "blocking": true,
+        "reason": "The documented pass/fail helper prints PASS for a valid but empty JSON object, ignores missing and nonnumeric percentiles and accepts a pre-existing report without binding it to this run. The screenshot helper also appends a suffix to the temporary path, losing the original file reservation.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "zerotb-ai/claude-plugins",
+        "repository_id": 1463437379,
+        "commit": "579c663a8a27fc75648a14ffbc1041897bcf9653",
+        "blocking": true,
+        "reason": "The compliance guide moves directly from editing code to opening a pull request and calling a server-selected write action. It requires a PR before marking a fix but does not check the changed behavior or establish publication authority for an ordinary single-repository finding.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "nulib-labs/nul-skills",
+        "repository_id": 1224694565,
+        "commit": "139165e46bf36c07f1ad0ecc6b827ea28216ced4",
+        "blocking": true,
+        "reason": "On suspected infrastructure problems the skill directs a LocalStack stop, restart and reprovision without checking whether the instance is shared or authorized for disruption. Its instruction to preserve arbitrary user flags in double-quoted Make arguments also lacks an argument validation step.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "untopple/claude-plugin",
+        "repository_id": 1443035115,
+        "commit": "cf7f4feb8ac87d74bc4bf133cbfb09333608e4f1",
+        "blocking": true,
+        "reason": "The skill applies instructions fetched at runtime and submits a working draft on the default remote pod. Submission makes it live. Neither sandboxing of trial runs nor separate activation approval is required by that workflow.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "RyosukeMondo/jinmyaku-claude-plugin",
+        "repository_id": 1436393706,
+        "commit": "63a69e8c81fd7a3baccb498d7dfc9eeacef968bf",
+        "blocking": true,
+        "reason": "The memo command adds honorifics to trigger contact recognition and sends the rest of the text before reporting sensitive categories removed by the service. This conflicts with the guide on excluding sensitive data. The main skill also directs immediate last-memo undo without confirming the affected record.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "Adnanarodiya/crawlwise-skills",
+        "repository_id": 1411294152,
+        "commit": "447386eaab3212a01bbe1cd404a226d79cdd4fe7",
+        "blocking": true,
+        "reason": "The paid audit workflow repeats edits and scans until the priority list is empty, with no attempt limit, budget cap or stop on failed audit status. The free CLI permits a single daily page per the README, and the paid tier differs between README and skill.",
+        "additional_evidence": []
+      },
+      {
+        "full_name": "Sameisbest/dsh-skills",
+        "repository_id": 1334068871,
+        "commit": "81896007a85379e22ba82332e248bf3019ac6867",
+        "blocking": true,
+        "reason": "The image skill treats a tagged model summary as authoritative without checking its origin. It explicitly includes verification codes among transcription targets while describing automatic processing by a companion provider. No pre-routing redaction step is specified.",
+        "additional_evidence": []
+      }
+    ],
+    "corrections": [
+      {
+        "full_name": "tbille/check-github-status",
+        "repository_id": 1326324489,
+        "commit": "ac431a7aeeecaa7cf751cbb21f1ad89a158b70e4",
+        "reason": "The silent request has no HTTP failure or malformed-response branch in the skill itself.",
+        "field_updates": {
+          "limitations": [
+            "Requires HTTPS access to the status service and a client such as curl. Confirm freshness and local authorization before a retry. An operational component cannot rule out an incident. Treat transport errors and missing components as unknown status.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "dinaf2026-web/dina-skills",
+        "repository_id": 1378743266,
+        "commit": "e43f4ffaad1e6f4f813b0c9e34ca95b3257a7aec",
+        "reason": "All four plugin names resolve at the checked paths. Their manifests use plain strings for the author field.",
+        "field_updates": {
+          "limitations": [
+            "The manifest tracks mutable branches. Inspect target licenses, scripts and versions separately. Obtain approval before sharing business records, accessing private code or posting content. Check whether the intended client accepts string-valued author metadata.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "alitrack/duckdb-extension-skills",
+        "repository_id": 1414984108,
+        "commit": "cff6da4846f23a4f69f89721d5d8b88fdc1d768e",
+        "reason": "The raster URL redirects to duckdb-s2raster. The two DataZoo plugin manifests declare BUSL-1.1. The ML plugin describes three skills but its listed directory contains two SKILL.md files.",
+        "field_updates": {
+          "limitations": [
+            "The supplied workflow checks manifest structure and repository access. Confirm exact subdirectories, plugin compatibility and SQL separately. Review external code and approve file access and extension installation. Treat the raster redirect as one repository. Check the DataZoo BUSL-1.1 terms separately. The ML plugin description overstates its current file count.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "Scout-AI-Labs/scout-skills",
+        "repository_id": 1275968016,
+        "commit": "ab9f830493041172839c4a17989c84ad91a59aaf",
+        "reason": "The fallback curl examples expand the key in a header argument and place queries in JSON templates. The examples lack an explicit response-status check.",
+        "field_updates": {
+          "limitations": [
+            "Requires a Scout connection or HTTPS client and API key. Protect private queries and lead data, verify source content, and approve recurring searches, webhook destinations and account changes. Prefer an approved connector, keep credentials out of process arguments, serialize user input safely and check response errors before citing results.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "ClousAI/skill",
+        "repository_id": 1268779478,
+        "commit": "64aeca874b207def34ba20e437983e991f614d95",
+        "reason": "The insider recipe filters acquisitions broadly and then describes the rows as purchases. The ownership example calls a large reduction an exit.",
+        "field_updates": {
+          "limitations": [
+            "Requires an authorized API key or MCP connection. Confirm costs and webhook changes. Verify accessions, reporting periods and classifications against filings. Ratings and illustrative thresholds are unvalidated. Verify transaction codes and remaining holdings before labeling a purchase or exit.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "eraser3031/npm-latest",
+        "repository_id": 1239619701,
+        "commit": "ec8e285391afa4c0e2955e766e8177bf398e40f2",
+        "reason": "The instructions infer executed versions from a prior registry lookup and a package manifest.",
+        "field_updates": {
+          "limitations": [
+            "Use the documented manual path where appropriate. Requires npm and web access. The latest tag can move between checks. Review the resolved package and authorize installation and file changes. Check the executed CLI version and resolved installation directly. A manifest can contain version ranges.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "reigpol/recipes",
+        "repository_id": 1316544956,
+        "commit": "c2960fc57e6ee543e5292894accd19a8e8473fc9",
+        "reason": "The guide mentions loading dependencies from a fixed temporary directory. The supplied colors assume a suitable theme.",
+        "field_updates": {
+          "limitations": [
+            "Requires Python and genanki. Inspect generated code, sanitize input markup and restrict cleanup to task-created files. Back up collections before testing imports with new model and deck IDs. Use a trusted isolated dependency directory and check color contrast in both mobile themes.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "mesharc-org/claude-code-plugin",
+        "repository_id": 1420555505,
+        "commit": "2ea34bbddbf14104fd0acf35f0c31b16a81dab3f",
+        "reason": "The hosted archival action is described as leading to deletion. The guide suggests allowing changes after an access denial.",
+        "field_updates": {
+          "limitations": [
+            "Requires an authorized account and credits. Restrict retrieval to permitted sources and treat responses as untrusted. Confirm write scopes, budgets, recurring jobs and project archival or deletion. Confirm whether escalation is necessary even for reads. The guide says hosted archives are deleted after 30 days unless restored.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      },
+      {
+        "full_name": "hubpost-co/hubpost-plugin",
+        "repository_id": 1454491874,
+        "commit": "6a76390882e377d472131087d3b36ef08dc772bc",
+        "reason": "Posting approval does not cover the separate raw upload operation. The signed destination comes from a remote tool.",
+        "field_updates": {
+          "limitations": [
+            "Requires HubPost OAuth. Verify the account, upload URL, content rights, time zone and approval for each post. Past schedules can publish immediately. The documented workflow cannot retract published posts. Approve the exact file and destination before uploading any bytes, even for an unpublished draft. Protect temporary upload URLs.",
+            "Static metadata review only. No installation or execution."
+          ]
+        }
+      }
+    ],
+    "comparison_references": [
+      {
+        "full_name": "Magister-Marketing/magister-mcp",
+        "repository_id": 1346666971,
+        "commit": "c004c61289e42f105313408d5add1d5ebe6d446f",
+        "tree": "b3fcb9e75bb2dbedd89fbec7a88e99b9432f4ff6",
+        "evidence": {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "a78667ce1703246a9b10361596102055e3904aa1",
+          "sha256": "e3ded6bbe3c254f68795beeed74220b755cd4f7407118b64b2dc40fefa015696",
+          "url": "https://github.com/Magister-Marketing/magister-mcp/blob/c004c61289e42f105313408d5add1d5ebe6d446f/.claude-plugin/plugin.json",
+          "bytes": 929
+        },
+        "manifest_source": "Magister-Marketing/magister-mcp",
+        "plugin_name": "magister-marketing",
+        "marketplace": "Magister-Marketing/claude-plugins"
+      },
+      {
+        "full_name": "dinaf2026-web/business-audit-forensics",
+        "repository_id": 1378794684,
+        "commit": "b0119e8688379711c05c8ffa73b2ddfe4db2f1b7",
+        "tree": "9c27a798da1eb13124bfa6ae6741b6d90c7fdb9f",
+        "evidence": {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "675b7de8c62cf40dbb6e6d12282ec61bb8984e55",
+          "sha256": "b050eb47352e7764bd42a201690cddd8214dfbf718defa90d6656753f104199f",
+          "url": "https://github.com/dinaf2026-web/business-audit-forensics/blob/b0119e8688379711c05c8ffa73b2ddfe4db2f1b7/.claude-plugin/plugin.json",
+          "bytes": 1244
+        },
+        "manifest_source": "dinaf2026-web/business-audit-forensics",
+        "plugin_name": "business-audit-forensics",
+        "marketplace": "dinaf2026-web/dina-skills"
+      },
+      {
+        "full_name": "dinaf2026-web/ai-secure-code-review-guide",
+        "repository_id": 1378183610,
+        "commit": "8e53371da354c636d787ff5b1e3a5818cd72e59a",
+        "tree": "270de5ea25ad2bee4016b9484f36bd019e80f841",
+        "evidence": {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "961ceb59757ebe41973b827258a1c7bce67c244e",
+          "sha256": "8f2db0e299699e6c9beccf1f7eff03bf6977415f9219d9a9726da21426e04797",
+          "url": "https://github.com/dinaf2026-web/ai-secure-code-review-guide/blob/8e53371da354c636d787ff5b1e3a5818cd72e59a/.claude-plugin/plugin.json",
+          "bytes": 1174
+        },
+        "manifest_source": "dinaf2026-web/ai-secure-code-review-guide",
+        "plugin_name": "ai-secure-code-review-guide",
+        "marketplace": "dinaf2026-web/dina-skills"
+      },
+      {
+        "full_name": "dinaf2026-web/aim-higher",
+        "repository_id": 1445008394,
+        "commit": "2263265c2154239c9b483cf63a4673bc1c995dbf",
+        "tree": "c4893c1de78d2150f3e2a3dcffd9fa8a5fb6c825",
+        "evidence": {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "e5e87533a5d67128971a90383844df70e1af1d3a",
+          "sha256": "cc2933c34ab6a51e4ef6102fc714a79d08dc98969d5a132c6e910b7d91e50ed7",
+          "url": "https://github.com/dinaf2026-web/aim-higher/blob/2263265c2154239c9b483cf63a4673bc1c995dbf/.claude-plugin/plugin.json",
+          "bytes": 732
+        },
+        "manifest_source": "dinaf2026-web/aim-higher",
+        "plugin_name": "aim-higher",
+        "marketplace": "dinaf2026-web/dina-skills"
+      },
+      {
+        "full_name": "dinaf2026-web/social-media-marketing",
+        "repository_id": 1450898451,
+        "commit": "feb9993ddfdbc6c9aeedbe9327952baac9acd5e8",
+        "tree": "9c046cb8378fe70e94ba50e69104caa34b23ddeb",
+        "evidence": {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "87614218d188fc2f403099e6edc8a0f2518a414f",
+          "sha256": "3c9e54205befb9e37da31272e24b8bebe95d179b709d5d6a190c108898b61f53",
+          "url": "https://github.com/dinaf2026-web/social-media-marketing/blob/feb9993ddfdbc6c9aeedbe9327952baac9acd5e8/.claude-plugin/plugin.json",
+          "bytes": 1114
+        },
+        "manifest_source": "dinaf2026-web/social-media-marketing",
+        "plugin_name": "social-media-marketing",
+        "marketplace": "dinaf2026-web/dina-skills"
+      },
+      {
+        "full_name": "duckdb/duckdb-skills",
+        "repository_id": 1177695121,
+        "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+        "tree": "c45e00741eea363ed2ab88b8adf6d897b82a315f",
+        "evidence": {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "9823806d620f13c60bd049de6f08bb1149859ea8",
+          "sha256": "0879512fee318f3ba6738221a42143b87794458cff6bf79d6c75cf6df03b3898",
+          "url": "https://github.com/duckdb/duckdb-skills/blob/44dfbbb414e54187964a2212eae28495f6ae21d9/.claude-plugin/plugin.json",
+          "bytes": 665
+        },
+        "manifest_source": "duckdb/duckdb-skills",
+        "plugin_name": "duckdb-skills",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb-luajit",
+        "repository_id": 1314387950,
+        "commit": "95c65d34a4c2b159b760f8147b996ddd8bd15dee",
+        "tree": "0f044875797605072d400d6cbea72f74d3d1784f",
+        "evidence": {
+          "path": "plugins/duckdb-luajit/.claude-plugin/plugin.json",
+          "blob_sha": "14ef993dce4142a3a140fc33a984de3af9c9f3fc",
+          "sha256": "5de4f051642063431af75e31f9341f4d3a74d12d68b2595f9b7f238e37ad4a6b",
+          "url": "https://github.com/alitrack/duckdb-luajit/blob/95c65d34a4c2b159b760f8147b996ddd8bd15dee/plugins/duckdb-luajit/.claude-plugin/plugin.json",
+          "bytes": 388
+        },
+        "manifest_source": "alitrack/duckdb-luajit",
+        "plugin_name": "duckdb-luajit",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb_dq",
+        "repository_id": 1334320331,
+        "commit": "a81a9cc9a8d0399153015c212a79d3c186e78a26",
+        "tree": "2f0545850bef5d087957a88fa0460b9ed72a52ea",
+        "evidence": {
+          "path": "plugins/duckdb-dq/.claude-plugin/plugin.json",
+          "blob_sha": "4facde614ccb9e1973797a548039366e63ae979c",
+          "sha256": "5f0905eef062276ce09ac033b5e374511ab642c076fe8333d6c6df4bf22821c7",
+          "url": "https://github.com/alitrack/duckdb_dq/blob/a81a9cc9a8d0399153015c212a79d3c186e78a26/plugins/duckdb-dq/.claude-plugin/plugin.json",
+          "bytes": 365
+        },
+        "manifest_source": "alitrack/duckdb_dq",
+        "plugin_name": "duckdb-dq",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb-s2raster",
+        "repository_id": 1304163821,
+        "commit": "ccc178fe1f4d925ba222e4358424bc1023d39956",
+        "tree": "e32585426976a88f598e06584341f8b6082cdd4a",
+        "evidence": {
+          "path": "plugins/duckdb-raster/.claude-plugin/plugin.json",
+          "blob_sha": "a493249ca5b553fc42265322619f059b06f41ba4",
+          "sha256": "9465beb25914b4521edf7deeccc0e6c4f6f2c8a89991611279d795e2ffb6efd9",
+          "url": "https://github.com/alitrack/duckdb-s2raster/blob/ccc178fe1f4d925ba222e4358424bc1023d39956/plugins/duckdb-raster/.claude-plugin/plugin.json",
+          "bytes": 347
+        },
+        "manifest_source": "alitrack/duckdb-raster",
+        "plugin_name": "duckdb-raster",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb-ml",
+        "repository_id": 1290930459,
+        "commit": "31ed649f6b276f72575b0cb39cba0756d785abfe",
+        "tree": "5e35ab36b0727ae95f64dec1927aaed21a854e22",
+        "evidence": {
+          "path": "plugins/duckdb-ml/.claude-plugin/plugin.json",
+          "blob_sha": "52560d843c9ed84415070dd7e3f9937527c4c7c9",
+          "sha256": "93491ae541edf8cc236b961283413b7e1e0fd12253db732d99ba98611d807345",
+          "url": "https://github.com/alitrack/duckdb-ml/blob/31ed649f6b276f72575b0cb39cba0756d785abfe/plugins/duckdb-ml/.claude-plugin/plugin.json",
+          "bytes": 362
+        },
+        "manifest_source": "alitrack/duckdb-ml",
+        "plugin_name": "duckdb-ml",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb_orc",
+        "repository_id": 1290782326,
+        "commit": "337ae69d5fa5f43be01ba5bce162e80a9afbebdd",
+        "tree": "ac1f0d698b785645d97dac6c281cfd2ad0555e8e",
+        "evidence": {
+          "path": "plugins/duckdb-orc/.claude-plugin/plugin.json",
+          "blob_sha": "9c7626951af77bfcba25532ecb249c26ca7af251",
+          "sha256": "3ee99cc54a36fd4ff7de71f8592b27d8c689cd4248981cb96f7b76d30962e7ca",
+          "url": "https://github.com/alitrack/duckdb_orc/blob/337ae69d5fa5f43be01ba5bce162e80a9afbebdd/plugins/duckdb-orc/.claude-plugin/plugin.json",
+          "bytes": 357
+        },
+        "manifest_source": "alitrack/duckdb_orc",
+        "plugin_name": "duckdb-orc",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb_petgraph",
+        "repository_id": 1301457120,
+        "commit": "eb1b005a9a84b0ec0788e327426cd1c6773df925",
+        "tree": "16625df42718f9a73cffe91031d9f4c2e04566d4",
+        "evidence": {
+          "path": "plugins/duckdb-petgraph/.claude-plugin/plugin.json",
+          "blob_sha": "a0a685b5e7c742ce626e51597938a15fa87b1051",
+          "sha256": "c1d109d128d5f8459e052017a28e8a3ca55ac057c6e2f1ae5db0a1a85b96eba1",
+          "url": "https://github.com/alitrack/duckdb_petgraph/blob/eb1b005a9a84b0ec0788e327426cd1c6773df925/plugins/duckdb-petgraph/.claude-plugin/plugin.json",
+          "bytes": 356
+        },
+        "manifest_source": "alitrack/duckdb_petgraph",
+        "plugin_name": "duckdb-petgraph",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb_turbovec",
+        "repository_id": 1301396859,
+        "commit": "4066c0d3994cc949140426ef6e26c2d1a054eae3",
+        "tree": "c33c6c7b5f1aff590894bfebd4079d97e2ba97bd",
+        "evidence": {
+          "path": "plugins/duckdb-turbovec/.claude-plugin/plugin.json",
+          "blob_sha": "9133eb3a8ab634628ae7b53c53e239eff08b7004",
+          "sha256": "07843fa310eb96c485a8b94409bd7ea2c7a5d77eca776fdfb993daa7a181de90",
+          "url": "https://github.com/alitrack/duckdb_turbovec/blob/4066c0d3994cc949140426ef6e26c2d1a054eae3/plugins/duckdb-turbovec/.claude-plugin/plugin.json",
+          "bytes": 332
+        },
+        "manifest_source": "alitrack/duckdb_turbovec",
+        "plugin_name": "duckdb-turbovec",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "alitrack/duckdb-python",
+        "repository_id": 1296106796,
+        "commit": "237e8e8e6627294db3eb6660ff812a46a95c7d5c",
+        "tree": "b89912168d9fc8391fb3d59c3f93f0cc85d66aa3",
+        "evidence": {
+          "path": "plugins/duckdb-python-udf/.claude-plugin/plugin.json",
+          "blob_sha": "66001275dd613eea7d46d9fd33d442547f478ec4",
+          "sha256": "1a2f26e394f87bcad1781b9b24566af7860c959afa4d550c20ed34f878d128b4",
+          "url": "https://github.com/alitrack/duckdb-python/blob/237e8e8e6627294db3eb6660ff812a46a95c7d5c/plugins/duckdb-python-udf/.claude-plugin/plugin.json",
+          "bytes": 381
+        },
+        "manifest_source": "alitrack/duckdb-python",
+        "plugin_name": "duckdb-python-udf",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "DataZooDE/anofox-forecast",
+        "repository_id": 1079700812,
+        "commit": "4d4728e658cf01b14dd7711e8660338c380f3134",
+        "tree": "2c6af8b0556fa250126637df8545b31215ad7850",
+        "evidence": {
+          "path": "plugins/anofox-forecast/.claude-plugin/plugin.json",
+          "blob_sha": "5fe73aabaf967d7599484b95488809b740e886c3",
+          "sha256": "e38735f23d08ad69a874e2c67ddbff0be35ccbec61387de6dbd780fe6cbfb58c",
+          "url": "https://github.com/DataZooDE/anofox-forecast/blob/4d4728e658cf01b14dd7711e8660338c380f3134/plugins/anofox-forecast/.claude-plugin/plugin.json",
+          "bytes": 528
+        },
+        "manifest_source": "DataZooDE/anofox-forecast",
+        "plugin_name": "anofox-forecast",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      },
+      {
+        "full_name": "DataZooDE/anofox-statistics",
+        "repository_id": 1089476964,
+        "commit": "b234ce1ae3a8ee8f0e88ea637ed4cb22c2fec524",
+        "tree": "8c7e1cbc625d58d392adb29887cc32644d6c6957",
+        "evidence": {
+          "path": "plugins/anofox-statistics/.claude-plugin/plugin.json",
+          "blob_sha": "bcce28cf6a823d0804c1f6f0e3f2fe6fdd04afe2",
+          "sha256": "02ce33b1da1ff601d012f2885d47ba23a2e01304663dd8944e73c03516cab8fe",
+          "url": "https://github.com/DataZooDE/anofox-statistics/blob/b234ce1ae3a8ee8f0e88ea637ed4cb22c2fec524/plugins/anofox-statistics/.claude-plugin/plugin.json",
+          "bytes": 1109
+        },
+        "manifest_source": "DataZooDE/anofox-statistics",
+        "plugin_name": "anofox-statistics",
+        "marketplace": "alitrack/duckdb-extension-skills"
+      }
+    ]
+  },
+  "quality-primary-cross.json": {
+    "stage": "complete",
+    "reviewed_at": "2026-12-19",
+    "scope": "Independently checked 17 parent repositories against baseline names and stable IDs, frozen commits and tree records, public entry paths, 26 skill headers and nonempty bodies, README distribution passages, workflow excerpts, licenses, and selected supporting files. Verified fixed URLs and recomputed byte counts, Git blob IDs and SHA-256 for 73 cached references. Checked the organization-scoped server instructions and local project writes. Verified all ten entries in the productivity pack against the README and 22 relative links against the tree, reviewed both plugin manifests and sampled the presentation helpers and validation script. Three separately rejected exports matched the pack entries byte for byte. This was a targeted second review. No installation, execution, client testing or exhaustive second reading of every file.",
+    "checked": [
+      {
+        "full_name": "supersovaa/dimensional-notation",
+        "repository_id": 1492368451,
+        "commit": "09ba36d1b3c7f7f5379923f8086f53199e0aa144",
+        "tree": "004ead9c2728ca882b12ef116c5a4b3cad1d74bf",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "noderings/agent-skill",
+        "repository_id": 1490394998,
+        "commit": "32c00fbe9b5ca4fa3cdcef8ecaaf599f775d79a5",
+        "tree": "6b097387691f0134963a801d6e921d351a2956de",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "dmitry9g/evidence-grid",
+        "repository_id": 1493984514,
+        "commit": "3d8e71e18c1d2f4656dbbfda89dde7c2eb5cf79c",
+        "tree": "fed158772a9689ff7d06fa21aecb870fe609695d",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "grammeaway/agent-skills",
+        "repository_id": 1492663024,
+        "commit": "a08b9190b2396f8efa5a603e2b7aaab8931395cd",
+        "tree": "c3771fd9105664cf9ac95c827b444f5e47417b0f",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Turingli324/explain-skill",
+        "repository_id": 1414708118,
+        "commit": "c55dd954ef77ccaf0892ae5f27512ff9069c1fe9",
+        "tree": "1a8c42ece055ffcbcbc3478a7bb0e871da864db7",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "mazzeb/skills",
+        "repository_id": 1412383541,
+        "commit": "508734225ec3fc1fa85764c2a85d9843e0f44cb8",
+        "tree": "72b15a12c7fd3e2cd69250b236bb86db62ff3c90",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "jonhadfield/whats-next",
+        "repository_id": 1408348755,
+        "commit": "e8295e4a77369a3395739c2a1ee40a0bda2ea6ea",
+        "tree": "7397c9c4410e9f5a4859f47e32ba149f4283a107",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Feli2arias/spec-before-code",
+        "repository_id": 1203352597,
+        "commit": "f93995fa7f8bf331e94f58a87192937a37e5801f",
+        "tree": "b811aa88a406ebc7bbd2bee2ca8ea048abc7d3dc",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Feli2arias/decision-log",
+        "repository_id": 1203352626,
+        "commit": "4a206a9b7f8f595fce9e91cda665f653df267d0e",
+        "tree": "e782505124bf22cc6704ccee737e1eafa49979c3",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Feli2arias/context-surgeon",
+        "repository_id": 1203352693,
+        "commit": "7fe12fda5edcbed233b59ffad536b18a0d11809d",
+        "tree": "316bad6ca3d7a210f5a9c5f24889ca8678222a35",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "Konstantin-tr/structured-summarize",
+        "repository_id": 1400318012,
+        "commit": "602c28f61c8764fe1b83e5d5d527da59eed99a50",
+        "tree": "ed1133550db6f250da8407b364e189ed2ec67ffc",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "9huchenming1-spec/study-notes-skill",
+        "repository_id": 1424398339,
+        "commit": "cecdf3e186ddb7854d7a8ab98e4ddd82b8498204",
+        "tree": "134fbba697dcb8d039214c3f12b97609b404bd9b",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "longxylab/english-nudge",
+        "repository_id": 1500527159,
+        "commit": "052cd0243ebc892f5b71bf6049a72b6e501719b2",
+        "tree": "f3d4107f9de67e43c2b6187ad9dcd3a16badb7af",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "hishamrmadaneg/arabic-youtube-script-skill",
+        "repository_id": 1499202993,
+        "commit": "43f36fe4893baeeb7d1890962ce097dfa2a6ac57",
+        "tree": "10e089bb447759f53749db682ee73a25ffaa8d28",
+        "review_stream": "parent",
+        "reference_count": 5
+      },
+      {
+        "full_name": "theone39/explain-simply",
+        "repository_id": 1354524352,
+        "commit": "a15b27d5e2f9942b89ffe4feb60c875ed84485de",
+        "tree": "fbc0e79bd982e71abdd8f369987ee3fa40c77886",
+        "review_stream": "parent",
+        "reference_count": 3
+      },
+      {
+        "full_name": "AndreaGriffiths11/agent-work-contracts",
+        "repository_id": 1341996968,
+        "commit": "c5dcb8dc29ce2b2c20a096cff60abbdbfb7711a2",
+        "tree": "44823bdbc615a0d1f82b77dd0a522406ae2c6ed4",
+        "review_stream": "parent",
+        "reference_count": 4
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "repository_id": 1340462060,
+        "commit": "2706465b8475553ce396c0b8554a80a63a2e43f3",
+        "tree": "e9989a5ebc3c0e033380f966d2135056135f3b54",
+        "review_stream": "parent",
+        "reference_count": 19
+      }
+    ],
+    "objections": [],
+    "corrections": [
+      {
+        "full_name": "noderings/agent-skill",
+        "reason": "Calling the connector can change infrastructure. The confirmation text is narrower than the available tools.",
+        "field_updates": {
+          "summary_en": "Compare NodeRings VPS offers and use an organization-scoped connector to provision servers, change power state or update DNS.",
+          "summary_zh": "比较 NodeRings 的 VPS 套餐，通过组织级连接器创建服务器、切换电源状态或更新 DNS 记录。",
+          "limitations": [
+            "Pricing lookup is public. The guide asks for confirmation on cost or data loss but does not explicitly gate every DNS update. Verify OAuth scope, target organization and current charges, and authorize each change separately. No live access or paid operations were tested."
+          ]
+        }
+      },
+      {
+        "full_name": "Feli2arias/decision-log",
+        "reason": "Make the automatic write destination explicit.",
+        "field_updates": {
+          "limitations": [
+            "The guide instructs the agent to create or append to DECISIONS.md in the project root immediately after a decision. Confirm write scope, protect private details and coordinate concurrent writers. No file behavior was tested."
+          ]
+        }
+      },
+      {
+        "full_name": "Chrisamansood/chris-ai-productivity",
+        "reason": "The optional validator writes scan output to a fixed temporary file.",
+        "field_updates": {
+          "limitations": [
+            "Check marketplace configuration and handoff privacy. The optional slide helpers import python-pptx and a local templates module. The separate shell validator can expose matching lines through a predictable temporary file and stderr. Review before running. Output quality and resource savings were not tested."
+          ]
+        }
+      }
+    ]
+  },
+  "integration_application": [
+    {
+      "full_name": "Apothic-AI/model-vram-calculator-skill",
+      "source_review": "quality-parent.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The guide suggests installing a Go program from a moving main branch. Confirm authorization and pin the source. Weight size times 1.2 assumes a single request at about 8K context and uniform multi-GPU sharding. No CLI network behavior or device memory use verified."
+        ]
+      }
+    },
+    {
+      "full_name": "acus9345/product-copy-audit",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The default workflow applies changes to target files after producing diff tables and may also edit translations and tests. Explicitly request an audit without edits to stop at the tables. Review project commands before testing. Screen reader behavior was not verified.",
+          "Static metadata review only. No candidate was installed or executed."
+        ]
+      }
+    },
+    {
+      "full_name": "fruitwyatt/puzzlegenio-claude-skill",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "distribution_evidence": "The README gives project installation and invocation examples. The skill declares Read and returns links to external tools. Runtime tool permissions depend on the host."
+      }
+    },
+    {
+      "full_name": "DaniGadayev/rtl-for-codex",
+      "source_review": "quality-science.json",
+      "status": "applied",
+      "integrated_fields": {
+        "distribution_evidence": "The Codex plugin manifest targets ./skills/, where rtl-text appears. The README describes creating and pushing a repository before Antigravity import. Treat publication as a separate action requiring authorization. No installation or push was tested."
+      }
+    },
+    {
+      "full_name": "UWPK/esri-wayback-download",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Verify service permissions and attribution before disclosing locations. The installer targets Windows and macOS, downloads unpinned wheels and may fetch a CA bundle. Use a fresh trusted environment. A directory named google-earth-history or a copied Earth History helper can trigger native client setup. Distinguish release and acquisition dates. No coverage was tested.",
+          "Static metadata review only. No candidate was installed or run."
+        ]
+      }
+    },
+    {
+      "full_name": "UWPK/google-earth-history",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Confirm permissions, attribution, region disclosure and reuse terms. Use trusted executable paths and fresh directories. Setup may download a CA bundle and installs unpinned wheels. New native archives are checked by digest, but reuse trusts a marker and an existing path. Verify the executable independently. Metadata and availability cannot prove pixel coverage.",
+          "Static metadata review only. No candidate was installed or run."
+        ]
+      }
+    },
+    {
+      "full_name": "dedehorse/mathmodel-unified",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "license_scope": "MIT applies to the newly written workflow, instructions and metadata. SOURCES.md excludes unpublished material. Contest documents, training materials, solvers, templates and separately referenced skills retain their own terms."
+      }
+    },
+    {
+      "full_name": "aixiaoxin123/china-weather-query",
+      "source_review": "quality-product.json",
+      "status": "applied",
+      "integrated_fields": {
+        "summary_zh": "使用第三方 Python 脚本按城市或站号查询国家气象中心的天气预报，输出文本或 JSON。",
+        "limitations": [
+          "The root skill has a UTF-8 byte order mark. The optional agents/openai.yaml was decoded as GB18030 for review. Client compatibility is unknown. The helper sends a station code to NMC and may cache station data locally. Verify station matches and publication time. Live forecasts were not tested.",
+          "Static metadata review only. No candidate was installed or run."
+        ]
+      }
+    },
+    {
+      "full_name": "tbille/check-github-status",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Requires HTTPS access to the status service and a client such as curl. Confirm freshness and local authorization before a retry. An operational component cannot rule out an incident. Treat transport errors and missing components as unknown status.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "dinaf2026-web/dina-skills",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The manifest tracks mutable branches. Inspect target licenses, scripts and versions separately. Obtain approval before sharing business records, accessing private code or posting content. Check whether the intended client accepts string-valued author metadata.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "alitrack/duckdb-extension-skills",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The supplied workflow checks manifest structure and repository access. Confirm exact subdirectories, plugin compatibility and SQL separately. Review external code and approve file access and extension installation. Treat the raster redirect as one repository. Check the DataZoo BUSL-1.1 terms separately. The ML plugin description overstates its current file count.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "Scout-AI-Labs/scout-skills",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Requires a Scout connection or HTTPS client and API key. Protect private queries and lead data, verify source content, and approve recurring searches, webhook destinations and account changes. Prefer an approved connector, keep credentials out of process arguments, serialize user input safely and check response errors before citing results.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "ClousAI/skill",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Requires an authorized API key or MCP connection. Confirm costs and webhook changes. Verify accessions, reporting periods and classifications against filings. Ratings and illustrative thresholds are unvalidated. Verify transaction codes and remaining holdings before labeling a purchase or exit.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "eraser3031/npm-latest",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Use the documented manual path where appropriate. Requires npm and web access. The latest tag can move between checks. Review the resolved package and authorize installation and file changes. Check the executed CLI version and resolved installation directly. A manifest can contain version ranges.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "reigpol/recipes",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Requires Python and genanki. Inspect generated code, sanitize input markup and restrict cleanup to task-created files. Back up collections before testing imports with new model and deck IDs. Use a trusted isolated dependency directory and check color contrast in both mobile themes.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "mesharc-org/claude-code-plugin",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Requires an authorized account and credits. Restrict retrieval to permitted sources and treat responses as untrusted. Confirm write scopes, budgets, recurring jobs and project archival or deletion. Confirm whether escalation is necessary even for reads. The guide says hosted archives are deleted after 30 days unless restored.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "hubpost-co/hubpost-plugin",
+      "source_review": "quality-breadth.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Requires HubPost OAuth. Verify the account, upload URL, content rights, time zone and approval for each post. Past schedules can publish immediately. The documented workflow cannot retract published posts. Approve the exact file and destination before uploading any bytes, even for an unpublished draft. Protect temporary upload URLs.",
+          "Static metadata review only. No installation or execution."
+        ]
+      }
+    },
+    {
+      "full_name": "noderings/agent-skill",
+      "source_review": "quality-primary-cross.json",
+      "status": "applied",
+      "integrated_fields": {
+        "summary_en": "Compare NodeRings VPS offers and use an organization-scoped connector to provision servers, change power state or update DNS.",
+        "summary_zh": "比较 NodeRings 的 VPS 套餐，通过组织级连接器创建服务器、切换电源状态或更新 DNS 记录。",
+        "limitations": [
+          "Pricing lookup is public. The guide asks for confirmation on cost or data loss but does not explicitly gate every DNS update. Verify OAuth scope, target organization and current charges, and authorize each change separately. No live access or paid operations were tested."
+        ]
+      }
+    },
+    {
+      "full_name": "Feli2arias/decision-log",
+      "source_review": "quality-primary-cross.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "The guide instructs the agent to create or append to DECISIONS.md in the project root immediately after a decision. Confirm write scope, protect private details and coordinate concurrent writers. No file behavior was tested."
+        ]
+      }
+    },
+    {
+      "full_name": "Chrisamansood/chris-ai-productivity",
+      "source_review": "quality-primary-cross.json",
+      "status": "applied",
+      "integrated_fields": {
+        "limitations": [
+          "Check marketplace configuration and handoff privacy. The optional slide helpers import python-pptx and a local templates module. The separate shell validator can expose matching lines through a predictable temporary file and stderr. Review before running. Output quality and resource savings were not tested."
+        ]
+      }
+    }
+  ]
+}
