@@ -16,24 +16,6 @@ license: Apache-2.0
 source: aaron-he-zhu/seo-geo-claude-skills
 source_license: Apache-2.0
 ---
----
-name: technical-seo-checker
-title: 技术 SEO 体检（抓取/索引/核心网页指标）
-description: 当需要排查站点为何无法被搜索引擎抓取/收录/排名、做技术 SEO 健康体检（抓取、索引、Core Web Vitals、移动端、HTTPS/安全、重定向、结构化数据、hreflang）时使用；做九步带评分的技术审计，逐项记录证据·检查·问题·修复·分值，产出评分卡+按影响排序的修复路线图（支持迁移前/批量/AI 爬虫场景）；不适用于页面文案与内容创作（用 seo-content-writer）、结构化数据落地实现（用 schema-markup-builder）、流量骤降取证（用 seo-traffic-drop-forensics）、CRO 转化优化。触发词：技术SEO、网站速度、核心网页指标、索引问题、Google找不到页面、robots.txt、sitemap、canonical、HSTS
-domain: 商业/seo
-triggers: [技术SEO检查, 网站加载太慢, 核心网页指标, Core Web Vitals, Google找不到我的页面, 页面不被索引/收录, check robots.txt, sitemap 问题, canonical 冲突, HSTS / 安全头检查, 迁移前技术 SEO 清单, 批量审计大量 URL 未收录, AI 爬虫 GPTBot/ClaudeBot 处理]
-tags: [seo, technical-seo, core-web-vitals, crawlability, indexability, mobile-seo, robots-txt, xml-sitemap, canonical, hsts, site-migration, bulk-audit, llm-crawler]
-level: 进阶
-status: stable
-agents: [claude-code, codex, cursor, gemini-cli]
-tools: [WebFetch, PageSpeed Insights, Google Search Console, Rich Results Test, Screaming Frog, Chrome DevTools]
-requires: []
-related: [seo-audit, schema-markup-builder, seo-traffic-drop-forensics, seo-site-architecture, ai-search-seo]
-combines_with: [seo-audit, schema-markup-builder, seo-traffic-drop-forensics]
-license: CC-BY-4.0
-source: aaron-he-zhu/seo-geo-claude-skills
-source_license: Apache-2.0
----
 
 ## 何时使用
 
@@ -118,3 +100,5 @@ source_license: Apache-2.0
 - combines_with：`seo-audit` —— 基础设施修复后，继续做页面层与内容层的综合审计与修复。
 
 本条采编自 aaron-he-zhu/seo-geo-claude-skills（Apache-2.0）。
+
+> 许可记录：此前[重复的元数据段](https://github.com/findscripter/everything-skills/blob/7653057524f223be59942b8dd10ad8f32ca6e995/05-business/technical-seo-checker/SKILL.md)曾标注 `CC-BY-4.0`，与文件首段不同。本次整理保留首段声明，未重新认定授权范围。再分发前请核对上游声明与署名要求。

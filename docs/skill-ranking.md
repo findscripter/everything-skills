@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | `做PPT` / `PPTX` | [pptx-document-processing](../01-documents/pptx-document-processing/SKILL.md) | [python-pptx-deck-generator](../01-documents/python-pptx-deck-generator/SKILL.md)：希望拿到生成脚本时采用 |
 | `用Python生成PPT` / `python-pptx` | [python-pptx-deck-generator](../01-documents/python-pptx-deck-generator/SKILL.md) | 保留独立脚本交付入口；通用PPTX流程没有同样的Python脚本交付契约，不在该任务排备选 |
-| `投行模板填充` / `pitch deck` | [ib-pitch-deck-builder](../05-business/ib-pitch-deck-builder/SKILL.md) | [pitch-deck-refresh](../05-business/pitch-deck-refresh/SKILL.md)：其要求先读取的四份 reference 文件尚未随目录提供，补齐后才可使用 |
+| `投行模板填充` / `pitch deck` | [ib-pitch-deck-builder](../05-business/ib-pitch-deck-builder/SKILL.md) | [pitch-deck-refresh](../05-business/pitch-deck-refresh/SKILL.md)：已附四份英文参考，便于按页型映射、复算和调整 OOXML，渲染前检查 LibreOffice 与 pdftoppm |
 
 [html-animated-slides](../01-documents/html-animated-slides/SKILL.md) 交付 HTML；[theme-factory](../06-creative/theme-factory/SKILL.md) 负责套配色与字体。它们保持各自检索入口，不因“PPT 相关”就纳入上述文件制作排名。
 

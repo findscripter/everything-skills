@@ -697,7 +697,7 @@ oauth/
 │   ├── s2s-oauth-basic.md            # S2S OAuth minimal example
 │   ├── s2s-oauth-redis.md            # S2S OAuth with Redis caching (production)
 │   ├── user-oauth-basic.md           # User OAuth minimal example
-│   ├── user-oauth-mysql.md           # User OAuth with MySQL + encryption (production)
+│   ├── user-oauth-mysql.md           # User OAuth sample links
 │   ├── device-flow.md                # Device authorization flow
 │   ├── pkce-implementation.md        # PKCE for SPAs/mobile apps
 │   └── token-refresh.md              # Auto-refresh middleware pattern
@@ -719,13 +719,13 @@ oauth/
 ## By Use Case
 
 ### I want to automate Zoom tasks on my own account
-1. [OAuth Flows](concepts/oauth-flows.md#server-to-server-s2s-oauth) - S2S OAuth explained
+1. [OAuth Flows](concepts/oauth-flows.md#1-server-to-server-s2s-oauth) - S2S OAuth explained
 2. [S2S OAuth Redis](examples/s2s-oauth-redis.md) - Production pattern with Redis caching
 3. [Token Lifecycle](concepts/token-lifecycle.md) - 1hr token, no refresh
 
 ### I want to build a SaaS app for other Zoom users
-1. [OAuth Flows](concepts/oauth-flows.md#user-authorization-oauth) - User OAuth explained
-2. [User OAuth MySQL](examples/user-oauth-mysql.md) - Production pattern with encryption
+1. [OAuth Flows](concepts/oauth-flows.md#2-user-authorization-oauth) - User OAuth explained
+2. [User OAuth examples](examples/user-oauth-mysql.md) - Links to official samples
 3. [Token Refresh](examples/token-refresh.md) - Automatic refresh middleware
 4. [Redirect URI Issues](troubleshooting/redirect-uri-issues.md) - Fix most common error
 
@@ -735,18 +735,18 @@ oauth/
 3. [State Parameter](concepts/state-parameter.md) - CSRF protection
 
 ### I want to build an app for devices without browsers (TV, kiosk)
-1. [OAuth Flows](concepts/oauth-flows.md#device-authorization-flow) - Device flow explained
+1. [OAuth Flows](concepts/oauth-flows.md#3-device-authorization-flow) - Device flow explained
 2. [Device Flow Example](examples/device-flow.md) - Complete polling implementation
 3. [Common Errors](troubleshooting/common-errors.md) - Device-specific errors
 
 ### I'm building a Team Chat bot
-1. [OAuth Flows](concepts/oauth-flows.md#client-authorization-chatbot) - Chatbot flow explained
+1. [OAuth Flows](concepts/oauth-flows.md#4-client-authorization-chatbot) - Chatbot flow explained
 2. [S2S OAuth Basic](examples/s2s-oauth-basic.md) - Similar pattern, different grant type
 3. [Scopes Architecture](concepts/scopes-architecture.md) - Chatbot-specific scopes
 
 ### I'm getting redirect URI errors (4709)
 1. [Redirect URI Issues](troubleshooting/redirect-uri-issues.md) - **START HERE!**
-2. [Common Errors](troubleshooting/common-errors.md#4709-redirect-uri-mismatch) - Error details
+2. [Redirect mismatch](references/oauth-errors.md#common-issues-quick-reference) - Check the configured URI
 3. [User OAuth Basic](examples/user-oauth-basic.md) - See correct pattern
 
 ### I'm getting token errors (4700-4741)
@@ -762,9 +762,9 @@ oauth/
 4. [Granular Scopes](references/granular-scopes.md) - Granular scope reference
 
 ### I need to refresh tokens
-1. [Token Lifecycle](concepts/token-lifecycle.md#refresh-strategy) - When to refresh
+1. [Token Lifecycle](concepts/token-lifecycle.md#2-refresh-before-expiration) - When to refresh
 2. [Token Refresh](examples/token-refresh.md) - Middleware pattern
-3. [Token Issues](troubleshooting/token-issues.md#refresh-token-problems) - Common mistakes
+3. [Refresh token rotation](concepts/token-lifecycle.md#refresh-token-rotation) - Common mistakes
 
 ### I want to understand the difference between Classic and Granular scopes
 1. [Scopes Architecture](concepts/scopes-architecture.md) - **Complete comparison**
@@ -774,7 +774,7 @@ oauth/
 ### I need to secure my OAuth implementation
 1. [PKCE](concepts/pkce.md) - Public client security
 2. [State Parameter](concepts/state-parameter.md) - CSRF protection
-3. [User OAuth MySQL](examples/user-oauth-mysql.md#token-encryption) - Token encryption at rest
+3. [Encrypted token storage](concepts/token-lifecycle.md#4-encrypt-tokens-at-rest) - Token encryption at rest
 
 ### I want to migrate from JWT app to S2S OAuth
 1. [S2S OAuth Redis](examples/s2s-oauth-redis.md) - Modern replacement
@@ -847,7 +847,7 @@ Must match EXACTLY (including trailing slash, http vs https).
 6. **Token Storage Must Be Encrypted**
    - NEVER store tokens in plain text
    - Use AES-256 minimum
-   - See: [User OAuth MySQL](examples/user-oauth-mysql.md#token-encryption)
+   - See: [Encrypted token storage](concepts/token-lifecycle.md#4-encrypt-tokens-at-rest)
 
 7. **JWT App Type is Deprecated (June 2023)**
    - No new JWT apps can be created

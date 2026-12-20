@@ -83,6 +83,28 @@ test('on-site comparisons preserve every reviewed choice and resolve task aliase
   assert.deepEqual(searchComparisons(groups, 'zzzx-unmatched'), []);
   assert.deepEqual(taskComparisons([{ ...rows.find(row => row.task_rankings?.length), status: 'deprecated' }]), []);
 });
+test('switching from task comparisons to skills retains the ranked members for every task ID', () => {
+  for (const group of taskComparisons(rows)) {
+    const expected = group.entries.map(entry => entry.name);
+    const found = search(rows, group.task).filter(row => row.recommendation?.task === group.task);
+    assert.deepEqual(found.map(row => row.name), expected, group.task);
+  }
+  const ppt = searchRows(rows, 'CREATE-PPTX', 1);
+  assert.equal(ppt[0]?.row.name, 'pptx-document-processing');
+  assert.equal(ppt[0].recommendation.task, 'create-pptx');
+});
+
+test('Unicode words filter results and only blank queries browse the entire catalog', () => {
+  const repo = { full_name: 'example/writing', summary: '한국어 カタカナ Москва café' };
+  const catalog = [repo, { full_name: 'example/unrelated' }];
+  for (const query of ['한국어', 'カタカナ', 'МОСКВА', 'café']) {
+    assert.deepEqual(search(catalog, query, { mode: 'repos' }), [repo], query);
+  }
+  assert.deepEqual(search(catalog, '???', { mode: 'repos', sort: 'stars' }), []);
+  assert.deepEqual(search(rows, '!!!'), []);
+  assert.equal(search(catalog, '  ', { mode: 'repos' }).length, 2);
+});
+
 test('site search finds the actual API review skill from English and Chinese tasks', () => {
   for (const query of ['api review', 'API 设计评审']) assert.equal(search(rows, query)[0].name, 'api-design-reviewer');
 });
@@ -166,7 +188,7 @@ test('published catalog preserves upstream status and keeps historical/unavailab
   }
   const knownHistorical = published.repositories.find(row => row.full_name === 'KieranGao/general-readme-skill');
   assert.equal(knownHistorical.recommendation, 'historical-only');
-  assert.equal(knownHistorical.upstream_state, 'unavailable');
+  assert.equal(knownHistorical.upstream_state, 'active');
   assert.deepEqual(search([knownHistorical], 'general-readme', { mode:'repos' }), []);
   assert.deepEqual(search([{ full_name:'example/missing', upstream_state:'unavailable' }], '', { mode:'repos' }), []);
   assert.equal(published.stats.repositories, published.repositories.length);

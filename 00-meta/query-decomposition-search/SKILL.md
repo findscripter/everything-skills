@@ -16,24 +16,6 @@ license: Apache-2.0
 source: anthropics/knowledge-work-plugins
 source_license: Apache-2.0
 ---
----
-name: query-decomposition-search
-title: 查询分解多源检索
-description: 当一句自然语言问题要并行查多个数据源（聊天/知识库/任务/邮件/云盘）并合成一个连贯答案时使用；做的是按查询类型分解出每源子查询、翻译成各源专用语法、并行执行后去重排序，产出排好序的合并结果；不适用于单一已知源的直接检索、或向量+关键词的算法级混排（用 hybrid-search-retrieval）。触发词：多源检索、查询分解、企业搜索、跨源搜索、search orchestration
-domain: 通用/misc
-triggers: [多源检索, 查询分解, 企业搜索, 跨源搜索, search orchestration, query decomposition, 并行搜索, 搜索策略]
-tags: [检索, 查询分解, 多源编排, 企业搜索, 排序, 去重, research]
-level: 进阶
-status: stable
-agents: [claude-code, codex, cursor, gemini-cli]
-tools: []
-requires: []
-related: [hybrid-search-retrieval, fact-checking, entity-research-dossier, rag-pipeline-builder]
-combines_with: [entity-research-dossier, fact-checking]
-license: CC-BY-4.0
-source: anthropics/knowledge-work-plugins
-source_license: Apache-2.0
----
 ## 何时使用
 
 当一句自然语言问题需要在**多个互不相通的数据源**（团队聊天、知识库/Wiki、任务/项目跟踪、邮件、云盘文档）里同时找答案，再把分散结果合成一个连贯回复时使用。典型触发：
@@ -183,3 +165,5 @@ assignee_any: "me"      # 「我的任务」
 ---
 
 采编自 anthropics/knowledge-work-plugins（Apache-2.0 许可证），原技能 `search-strategy`（enterprise-search 插件）。本条为适配中文「技能大典」的重写版，保留其查询类型→策略映射、检索要素抽取、各源语法/过滤翻译表、按类型加权的排序与权威层级、歧义澄清判据、降级/查询放宽顺序与并行执行约束等关键内容。
+
+> 许可记录：此前[重复的元数据段](https://github.com/findscripter/everything-skills/blob/7653057524f223be59942b8dd10ad8f32ca6e995/00-meta/query-decomposition-search/SKILL.md)曾标注 `CC-BY-4.0`，与文件首段不同。本次整理保留首段声明，未重新认定授权范围。再分发前请核对上游声明与署名要求。

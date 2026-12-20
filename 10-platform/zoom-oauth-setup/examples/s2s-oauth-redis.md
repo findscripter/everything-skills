@@ -291,5 +291,5 @@ services:
 
 ## Related
 
-- **S2S OAuth flow** → [../concepts/oauth-flows.md#server-to-server-s2s-oauth](../concepts/oauth-flows.md#server-to-server-s2s-oauth)
+- **S2S OAuth flow** → [../concepts/oauth-flows.md#1-server-to-server-s2s-oauth](../concepts/oauth-flows.md#1-server-to-server-s2s-oauth)
 - **Token lifecycle** → [../concepts/token-lifecycle.md](../concepts/token-lifecycle.md)

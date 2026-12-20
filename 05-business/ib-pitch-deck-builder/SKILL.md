@@ -1,7 +1,7 @@
 ---
 name: ib-pitch-deck-builder
 title: 投行路演演示稿构建
-description: 当拿到投行路演 PPT 模板和源数据（Excel/CSV/PDF/研报）需把数据灌入既有版式时使用；按"抽数校验→内容映射→灌入排版→验证修复循环→终检"流程产出格式合规的 pitch deck（真表对象、对比度达标、删占位框、跨页数字一致、附 LibreOffice 渲染免责声明）；不适用于从零设计演示文稿或编造无源数据。触发词：pitch deck、路演演示稿、投行模板填充、灌数据进幻灯片
+description: 当拿到投行路演 PPT 模板和源数据（Excel/CSV/PDF/研报）需把数据灌入既有版式时使用；按"抽数校验→内容映射→灌入排版→验证修复循环→终检"流程产出格式合规的 pitch deck（真表对象、对比度达标、删占位框、跨页数字一致、注明实际渲染环境与限制）；不适用于从零设计演示文稿或编造无源数据。触发词：pitch deck、路演演示稿、投行模板填充、灌数据进幻灯片
 domain: 商业/finance
 triggers: [pitch deck, 路演演示稿, 投行路演, PPT模板填充, 灌数据进幻灯片, pitch deck template, populate slides, 把数据填进PPT模板]
 tags: [商业, finance, 投行, 演示文稿, pptx, pitch-deck, 数据灌入, 财务校验]
@@ -48,7 +48,7 @@ Pitch Deck 进度:
 2. **阶段2 内容映射**：先**打开并目视通读模板**，理解结构/风格/已有内容 → 找出全部占位区与内容框 → 把源数据映射到对应区 → 识别"彩色指示框"（任务方留的说明框）→ 记录数据缺口与不匹配。
 3. **阶段3 灌入排版**："先内容、后格式"。**删掉彩色指示框**再造正式内容（见反模式1）；表格必须建成**真正的表对象**（禁止用 `|`/制表符/空格拼假表）；箭头/形状用 PPT 形状对象（不用 →、⟹ 文本符号）；有 logo 就放，没有就标 `[LOGO NOT PROVIDED - please supply company logo]`。
 4. **阶段4 验证→修复循环**：用 LibreOffice 转图逐页核对（见下命令与清单），按"3 轮上限"修复，仍不过则升级给用户。
-5. **阶段5 终检**：过完整自查清单后交付，并**必带 LibreOffice 渲染免责声明**。
+5. **阶段5 终检**：过完整自查清单后交付，并**说明实际使用的渲染工具、已检查页面和待复核项**。
 
 ## 指令
 
@@ -60,7 +60,7 @@ soffice --headless --convert-to pdf presentation.pptx
 pdftoppm -jpeg -r 150 presentation.pdf slide
 ```
 
-转换失败时：先 `which soffice` 确认安装；改试 `libreoffice --headless --convert-to pdf presentation.pptx`；仍失败则手动用 PowerPoint/LibreOffice 导出。
+转换前确认 `soffice` 和 `pdftoppm` 可用。缺少工具或转换失败时停止自动验证，列出未完成的检查。若改用 PowerPoint 手动导出，记录实际导出和逐页核对结果。
 
 **逐页验证清单：** 文字与背景对比度够吗 / 表格是真对象（列对齐、非 `|` 拼接）吗 / 图表表格填满指定区吗 / 同节内项目符号一致吗 / 同层级框字号一致吗 / 无内容超出页边吗 / 无保留占位框格式（彩色大框塞数据）吗 / 无文本假表吗 / **跨页同一指标/数字完全一致**吗。
 
@@ -87,7 +87,7 @@ YoY 增长:    (本期 - 上期) ÷ 上期 × 100
 
 **呈现约束：** 同层级框字号必须一致；每框 ≤6-7 条项目、每条 ≤2 行、无孤字；脚注框宽约 32.5cm(16:9)/24cm(4:3)；正文上标 ¹²³ 必须有对应 Notes 条目。
 
-**交付必带声明（LibreOffice 仅做结构验证，不能准确渲染字体/渐变/位置/换行）：**
+**仅当已用 LibreOffice 渲染并检查全部页面时，使用以下声明。手动导出或未完成检查时按实际情况说明。**
 > "This file was validated using LibreOffice. Please review in Microsoft PowerPoint before distribution, as rendering differences may exist."（本文件经 LibreOffice 验证，分发前请在 Microsoft PowerPoint 中复核，渲染可能存在差异。）
 
 ## 示例
@@ -108,7 +108,7 @@ Notes: (1) Excludes hardware revenue; (2) Includes both B2B and B2C segments.
 ## 注意事项
 
 - **必须先备份再改**：直接编辑 XML 易损坏 pptx。
-- **LibreOffice 渲染不可信**：它会错排字体/渐变/位置/换行/部分表格。验证循环只能抓结构性问题（缺内容、坏表、残留占位格式），**抓不到**字体替换、细微对齐偏移、渐变问题——故交付必带上面的免责声明，且字体/复杂形状问题留待 PowerPoint 手动修。
+- **LibreOffice 渲染不可信**：它会错排字体/渐变/位置/换行/部分表格。验证循环只能抓结构性问题（缺内容、坏表、残留占位格式），**抓不到**字体替换、细微对齐偏移、渐变问题——请明确告知这些限制，字体与复杂形状留待 PowerPoint 手动复核。
 - **跨页一致性**：同一数字/指标在多页出现时口径、格式、措辞完全一致；改一处必改全部。
 - **源数据冲突优先级**：优先用任务文件内显式提供的数据；用到外部源（网搜、外部文档）须向用户标记；差异显式记录并加脚注说明取舍。
 - **数据卫生**：缺口用显式占位符不臆造；外部市场/财务数字与"研究表明"类断言需另行核验，本技能不自行背书。

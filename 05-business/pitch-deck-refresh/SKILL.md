@@ -8,7 +8,7 @@ tags: [商业, finance, 投行, 演示稿, 数据刷新, comps, 财报更新, po
 level: 进阶
 status: stable
 agents: [claude-code, codex, cursor, gemini-cli]
-tools: [演示文稿/PPT 工具, 电子表格, ask_user_question]
+tools: [演示文稿/PPT 工具, 电子表格, ask_user_question, LibreOffice (soffice), Poppler (pdftoppm)]
 requires: []
 related: [ib-deck-quality-check, ib-pitch-deck-builder, board-deck-builder, financial-model-updater]
 combines_with: [company-tear-sheet]
@@ -20,6 +20,8 @@ source_license: Apache-2.0
 # Populating Investment Banking Pitch Deck Templates
 
 ## Reference Files
+
+Everything Skills adapted this guide for template updates. The four references below come from Anthropic's [pitch-deck skill](https://github.com/anthropics/financial-services/tree/120a31dcede4affa1d771cbf286a63ee331f92a4/plugins/vertical-plugins/investment-banking/skills/pitch-deck) under the [Apache License 2.0](UPSTREAM-LICENSE.txt). The XML reference marks a whitespace adjustment. The calculation reference identifies two corrected examples.
 
 **Read all reference files at task start before beginning any work.** These contain critical patterns and anti-patterns that will affect your approach. Do not wait until you encounter issues.
 
@@ -55,7 +57,7 @@ source_license: Apache-2.0
 
 **What this means:** A slide that passes visual validation in LibreOffice may still have issues in Microsoft PowerPoint. The validation loop catches structural issues (missing content, broken tables, placeholder formatting retained) but **cannot** catch font substitution, subtle alignment shifts, or gradient problems.
 
-**Required action:** Always include this statement when delivering output:
+**Required action:** Check for LibreOffice (`soffice`) and Poppler (`pdftoppm`) before starting the rendering workflow. If either is missing, stop and report the unmet requirement. If conversion or image inspection fails, report what remains unchecked. Only after completing the visual checks with LibreOffice, include this statement:
 > "This file was validated using LibreOffice. Please review in Microsoft PowerPoint before distribution, as rendering differences may exist."
 
 ---

@@ -80,8 +80,8 @@ Open the skill's `SKILL.md` for its scope, inputs, and required tools. [Worked e
 [Select skills in the browser](https://findscripter.github.io/everything-skills/#online), or use the lightweight CLI with **Node.js 22+ and npm**:
 
 ```sh
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.5.tgz everything-skills search "review a REST API" --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.5.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.6.tgz everything-skills search "review a REST API" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.6.tgz everything-skills bundle api-design-reviewer api-security-best-practices
 ```
 
 Search returns metadata and matching skill IDs. `bundle` retrieves the selected instructions (up to 10 skills) as JSON on stdout; use `show <id>` for one body or `compose api-review --json` for a plan. `npx` caches only the small client. Your agent reads the instructions, checks their requirements and runs the task in its own environment.
@@ -197,5 +197,5 @@ Open a category below for the complete tables, including summaries, licenses, re
 | [Other skill libraries](INDEX/skill-repos.md#5-other) | 25 |
 | [Names without skill / agent](INDEX/skill-repos.md#6-unnamed-repo-name-lacks-skill--agent) | 199 |
 
-Recorded upstream status: 6 upstream archived · 19 unavailable; history preserved · 1 historical source only.
+Recorded upstream status: 5 upstream archived · 3 upstream accessible, historical source only · 16 unavailable; history preserved · 1 upstream archived, historical source only.
 <!-- END GENERATED:skill-repos -->

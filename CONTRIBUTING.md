@@ -4,22 +4,43 @@ Welcome — add or improve skills for **AI agent consumption**. The bar is alway
 
 > **Chinese edition** of these docs lives on [`zh`](https://github.com/findscripter/everything-skills/tree/zh). Language policy: [LANGUAGE.md](LANGUAGE.md). Skills keep their native/original language.
 
-## Add a skill (5 steps)
+## Choose a contribution
+
+For **an external repository listing**, submit the canonical GitHub URL, numeric repository ID, public installation entry, a pinned example and its license scope. Check current names and aliases first. Follow the [directory review procedure](sop.md#4-日常扩围收集与无上限准入). Keep upstream skill bodies out of the directory. A restored link alone does not qualify a project for recommendation. When adding aliases, regenerate the alias table with `node scripts/load-skill-repos.mjs --write` and verify it with `--check`.
+
+For **a bundled skill**, follow the steps below. For changes to an existing skill, start at the relevant step and repeat the evidence and validation steps.
+
+## Add or change a bundled skill
 
 1. **Place it**: pick the best `volume/class` in [TAXONOMY.md](TAXONOMY.md). When unsure, prefer the most searchable class — cross-domain links go in relation fields, not duplicate folders.
 2. **Create the folder**: under the volume dir, `your-skill-name/` (ASCII kebab-case, unique). Copy [`_template/SKILL.md`](_template/SKILL.md).
 3. **Frontmatter**: follow [SCHEMA.md](SCHEMA.md). Polish `description` — include phrasings / trigger words users might say.
 4. **Body**: fixed sections (when to use / steps / examples / cautions / cross-refs); keep it executable and tight.
-5. **Validate**:
-   ```bash
-   npm ci
-   npm run check:distribution
-   npm run build
-   npm test
-   ```
-   No missing required fields, no duplicate `name`, no dangling cross-refs. The generator rebuilds `INDEX/`.
+5. **Package references**. Remove the template's `metadata: {"internal": true}` for an active skill. Keep one YAML header. Bundle required files and their licenses in the skill directory and record them in [the resource manifest](data/skill-resources.json). Link to them using relative paths. For resources outside the package, use explicit URLs and describe any prerequisites.
+6. **Refresh provenance and review the task** as described below. An active skill needs a review entry even if it has no alternatives.
 
-The local search CLI and index builders remain dependency-free. `npm ci` installs the pinned development-only standard YAML validator used by distribution checks/tests. Quote YAML scalars starting with `@` (including scoped npm package names) and descriptions containing `: `. Archived skills and `_template/SKILL.md` declare `metadata: {"internal": true}` so standard installers exclude them; remove that flag when turning a copied template into a real active skill. Do not remove it from a historical archive to increase discovery counts.
+### Validate from the repository root
+
+Use Node.js 22+ and npm. The [full CI suite](.github/workflows/index.yml) also uses Python 3.12. Activate a Python 3.12 virtual environment before installing the test requirements.
+
+```sh
+npm ci --ignore-scripts
+python -m pip install -r tests/prose-resources-requirements.txt
+npm run provenance:refresh
+```
+
+For a new or edited skill, look up its `local_sha256` in [the provenance manifest](data/skill-provenance.json). Review the task and deliverable, then set the corresponding `sha256` in [the coverage ledger](data/skill-ranking-review.json). Record the real scope, reason and comparisons. A distinct task uses `decision: distinct`. A ranked task requires a full comparison and matching entries in [the ranking groups](data/skill-rankings.json). Follow [the review schema](SCHEMA.md#同类任务排名dataskill-rankingsjson). Refreshing a local hash does not verify the original upstream revision.
+
+```sh
+npm run check:provenance
+npm run check:assets
+npm run build
+npm run check:distribution
+```
+
+Use `npm run build:zh` in place of `npm run build` for the Chinese branch. The build regenerates the marketplace and index before the distribution check. Inspect the diff and stage the intended `SKILL.md`, resources, provenance, review records and generated files before `npm test`. The API tests reject untracked distribution files. After committing, run `npm run check` or `npm run check:zh`.
+
+The local search CLI requires no npm packages. Development checks use pinned YAML and Markdown tooling. Quote YAML scalars starting with `@` and descriptions containing `: `. Keep historical archives internal.
 
 ## PR checklist
 
@@ -29,7 +50,7 @@ The local search CLI and index builders remain dependency-free. `npm ci` install
 - [ ] Single responsibility
 - [ ] Cross-refs point at real skills; at least one `related` / `requires` / `combines_with` (avoid orphans)
 - [ ] Body is for agent execution, not encyclopedia padding
-- [ ] Local `build-index.mjs` is clean
+- [ ] Provenance, review coverage, resource links, generated files and tests pass for the target branch
 
 ## Maintain online access documentation
 
@@ -42,26 +63,39 @@ The local search CLI and index builders remain dependency-free. `npm ci` install
 ---
 
 <details>
-<summary>Original Chinese CONTRIBUTING (also on branch zh)</summary>
+<summary>中文贡献指南 · 收录外部仓库或新增正式技能</summary>
 
 # 贡献指南 · CONTRIBUTING
 
 欢迎为《技能大典》新增或完善技能。本仓库面向 **AI Agent 消费**，请始终以"这条技能能否被智能体准确发现并执行"为标准。
 
-## 新增一条技能（5 步）
+只申请收录外部仓库时，请直接看下方的“外部仓库目录维护”。正式技能或正文修改按以下流程处理。
+
+## 新增或修改正式技能
 
 1. **定位**：在 [TAXONOMY.md](TAXONOMY.md) 选一个最贴切的 `卷/类`。拿不准就选最常被搜的那个——跨域关联走互见，不要为了"放对"而纠结。
 2. **建文件夹**：在对应卷目录下建 `your-skill-name/`（ASCII kebab-case，全库唯一），复制 [`_template/SKILL.md`](_template/SKILL.md) 进去。
 3. **填 frontmatter**：按 [SCHEMA.md](SCHEMA.md) 填写。重点打磨 `description`——把用户可能的说法/触发词写进去。
 4. **写正文**：固定小节（何时使用 / 步骤 / 示例 / 注意事项 / 互见），精简可执行。
-5. **校验**：按目标分支选择一种语言，运行统一生成入口：
-   ```bash
-   # main：英文仓库界面
-   node scripts/build-all.mjs --lang=en
-   # zh：中文仓库界面
-   node scripts/build-all.mjs --lang=zh
-   ```
-   确保：无必填字段缺失、无 `name` 重复、无悬空互见（指向不存在的技能）。统一入口会重建技能索引、外部仓库目录和同源上下文；将对应生成物一并提交。
+5. **打包资源**。现行技能移除模板的 `metadata: {"internal": true}`，只保留一段 YAML。必需的附件和许可要放进技能目录，登记在 `data/skill-resources.json` 中。包外资料使用完整网址。
+6. **复核来源与任务范围**。准备 Node.js 22+ 和 npm，激活 Python 3.12 虚拟环境，在仓库根目录依次运行以下命令。
+
+```sh
+npm ci --ignore-scripts
+python -m pip install -r tests/prose-resources-requirements.txt
+npm run provenance:refresh
+```
+
+按 [SCHEMA.md](SCHEMA.md) 核对交付物与适用范围。将 `data/skill-provenance.json` 对应的 `local_sha256` 填入 `data/skill-ranking-review.json` 的 `sha256`，写明实际阅读范围、判断依据和比较对象。独立任务也要登记，标为 `distinct`。入组任务须全文比较，并同步更新 `data/skill-rankings.json`。
+
+```sh
+npm run check:provenance
+npm run check:assets
+npm run build
+npm run check:distribution
+```
+
+中文分支将生成命令换成 `npm run build:zh`。生成市场清单后再校验分发。检查差异，暂存本次修改的 `SKILL.md`、资源、来源清单、复核记录及生成物，再运行 `npm test`，否则 API 测试会拒绝未跟踪的新增文件。提交后运行 `npm run check` 或 `npm run check:zh`。
 
 ## 质量清单（PR 自检）
 
@@ -118,6 +152,8 @@ The local search CLI and index builders remain dependency-free. `npm ci` install
 确无继任者的历史档案须填写非空 `deprecate_reason`；移除活动技能对其推荐关系，并确认没有未处理的硬依赖。原文和来源仍保留在目录中，消费者应按 status 排除弃用条目。
 
 ## 外部仓库目录维护
+
+只提交公开的分发入口、固定版本证据、适用许可和目录元数据，无需复制上游技能正文。更名时运行 `node scripts/load-skill-repos.mjs --write` 更新别名表，用 `node scripts/load-skill-repos.mjs --check` 复查。恢复公开的历史记录需要重新审核，单次可访问性核对不改变推荐资格。
 
 新增记录须保存官方 API 的 `repository_id`、规范名称、固定提交与具体文件证据，先按 ID 检查更名/迁移和已收录条目。旧名写入别名说明，不增加仓库数。目录记录数与可解析不同 ID 分开报告；不可访问记录标记待核，不能推断已删除或私有。
 

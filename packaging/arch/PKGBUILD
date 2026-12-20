@@ -1,7 +1,7 @@
 # Unreleased integration snapshot; update the immutable pin for each package.
 pkgname=everything-skills
-_commit=aba4d88fa4da7cc257eb56a545ed0126cd9b4f3f
-pkgver=0.0.0.r20261204.gaba4d88
+_commit=84305cc6321043aa7cc11dd82328422483b48124
+pkgver=0.0.0.r20261220.g84305cc
 pkgrel=1
 pkgdesc='Local agent skill discovery, composition plans and complete skill resources'
 arch=('any')
@@ -28,7 +28,7 @@ package() {
   install -m644 cli/everything-skills.mjs cli/LICENSE "$runtime/cli/"
   install -m644 client/skills-client.mjs "$runtime/client/"
   install -m644 INDEX/search.json INDEX/graph.json INDEX/quality.json INDEX/sources.md INDEX/task-rankings.md "$runtime/INDEX/"
-  install -m644 data/skill-repos*.jsonl data/workflows.json data/search-eval.json data/skill-provenance.json data/skill-resources.json data/skill-rankings.json data/skill-ranking-review.json "$runtime/data/"
+  install -m644 data/skill-repos*.jsonl data/skill-repos.availability.json data/workflows.json data/search-eval.json data/skill-provenance.json data/skill-resources.json data/skill-rankings.json data/skill-ranking-review.json "$runtime/data/"
   local directory
   for directory in 00-meta 01-documents 02-engineering 03-data 04-ai 05-business 06-creative 07-productivity 08-security 09-verticals 10-platform examples docs; do
     cp -a "$directory" "$runtime/"

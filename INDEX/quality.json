@@ -18201,7 +18201,9 @@
           "tools": [
             "演示文稿/PPT 工具",
             "电子表格",
-            "ask_user_question"
+            "ask_user_question",
+            "LibreOffice (soffice)",
+            "Poppler (pdftoppm)"
           ]
         },
         "capabilities": [],

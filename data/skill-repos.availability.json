@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-20",
+  "source": "GitHub REST API, GET /repos/{owner}/{repo}, /repositories/{id}, /repos/{owner}/{repo}/commits/{branch} and /repos/{owner}/{repo}/git/commits/{sha}",
+  "scope": "All five names resolved to the same public, enabled, non-fork GitHub IDs by both endpoints. These are identity and availability observations only. They do not update historical stars, certify prior content, or grant recommendation eligibility.",
+  "identity_evidence": "For records with no original ID, the observed IDs match identity_recheck.checks in data/discovery/2026-11-23/baseline.json and data/discovery/2026-12-20/baseline.json. These checks do not prove ownership before the initial unavailable observation.",
+  "repositories": [
+    {
+      "full_name": "KieranGao/general-readme-skill",
+      "repository_id": 1255215630,
+      "state": "active",
+      "default_branch": "main",
+      "commit": "ec4cc1d5d5681b74171bd184ebdbf093b0800c85",
+      "tree": "e1030e6bb157738b9baee6872f0aa22ef48851c9"
+    },
+    {
+      "full_name": "levi-qiao/longgraph-skill",
+      "repository_id": 1305361794,
+      "state": "active",
+      "default_branch": "main",
+      "commit": "3e26e19b91e62dba63c0ab53ad5ba8a670403abb",
+      "tree": "9dc991f6d793097a335053cce69a24a98ec67688"
+    },
+    {
+      "full_name": "naderelewa/Product-to-Prod",
+      "repository_id": 1349471322,
+      "state": "active",
+      "default_branch": "main",
+      "commit": "dcb2508fe22ffa43e1d53dd22f631f6a675579d3",
+      "tree": "fd7fdb6466a969e2e840f0cbcdc26c7283fe5dfd"
+    },
+    {
+      "full_name": "xberg-io/plugins",
+      "repository_id": 1263192944,
+      "state": "active",
+      "default_branch": "main",
+      "commit": "4f0f0d467679be4cb41d0893b44b8b5f868abef2",
+      "tree": "c2f4a66232a0a1f59e0aa37ec3d2302f3e9e0c99"
+    },
+    {
+      "full_name": "ForgeCAD/forgecad-public-kit",
+      "repository_id": 1152948526,
+      "state": "archived",
+      "default_branch": "mainline",
+      "commit": "3b48585267f19a7b8116a79b9ede3197102fcff4",
+      "tree": "2011f9f4974715fbb2bdb09a4e6b12c73366176a"
+    }
+  ]
+}
