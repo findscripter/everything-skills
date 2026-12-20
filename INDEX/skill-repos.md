@@ -8,7 +8,7 @@
 
 - 编制日期：2026-10-25（Asia/Shanghai）；分支整合至 part74，范围扩展增量至 part90
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7010 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7084 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 范围扩展与本轮候选核验见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[今日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[今日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -143,6 +143,8 @@ part137（2026-12-17）新增 70 个独立仓库身份；覆盖科研行业、�
 part138（2026-12-18）新增 83 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
 
 part139（2026-12-19）新增 77 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
+
+part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、产品内嵌技能与技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
 
 ## 1. 官方与权威
 
@@ -2169,6 +2171,7 @@ part139（2026-12-19）新增 77 个独立仓库身份；覆盖科研行业、�
 | [alexshaulMS/copilot-skills-to-steal](https://github.com/alexshaulMS/copilot-skills-to-steal) | 1 | 六份 Copilot 指南覆盖变更取证、现状测试、分步修改、图示、风险分诊和交接。 | MIT | 6 | 仅索引 · 上游可访问 |
 | [tomjamesallen/skills](https://github.com/tomjamesallen/skills) | 0 | 两个对话技能分别汇总尚未回答的问题，并跨轮跟踪仍需处理的事项。 | BSD-3-Clause | 2 | 仅索引 · 上游可访问 |
 | [Chrisamansood/chris-ai-productivity](https://github.com/Chrisamansood/chris-ai-productivity) | 2 | 十个技能用于澄清需求、压缩工具输出、交接任务、拟定幻灯片和审查可复用技能。 | MIT | 10 | 仅索引 · 上游可访问 |
+| [jakoblaul10-byte/say-what-i-mean](https://github.com/jakoblaul10-byte/say-what-i-mean) | 2 | 将零散反馈整理为任务说明，再检查验收条件是否可能让错误结果过关。 | MIT | 2 | 仅索引 · 上游可访问 |
 
 ## 3. 垂直领域技能包
 
@@ -5675,6 +5678,68 @@ part139（2026-12-19）新增 77 个独立仓库身份；覆盖科研行业、�
 | [volverjs/zod-vue-i18n](https://github.com/volverjs/zod-vue-i18n) | 26 | 在 Vue 中为 Zod 3 和 4 选择对应的错误映射，按当前语言显示校验提示、自定义标签和字段路径。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [yjing2074-max/journal-submission-format-skill](https://github.com/yjing2074-max/journal-submission-format-skill) | 1 | 按期刊当期投稿规定核对 Word 或 LaTeX 稿件，获准后修改副本并记录版面变化。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [zaki030220/academic-agent-skills](https://github.com/zaki030220/academic-agent-skills) | 0 | 四份精简清单分别处理检索设计、文献初筛、审稿意见分级和修稿工作区管理。 | MIT | 4 | 仅索引 · 上游可访问 |
+| [326389540-jpg/music-education-research-skill](https://github.com/326389540-jpg/music-education-research-skill) | 0 | 从课堂问题出发规划音乐教育课题，梳理研究方法、评价方案、中期报告和结题答辩要点。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [3443550659-svg/git-safe-publish-skill](https://github.com/3443550659-svg/git-safe-publish-skill) | 0 | 在混合工作区限定 Git 提交和草稿拉取请求的范围，保留无关修改并说明回退方式。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [9d4/skills](https://github.com/9d4/skills) | 0 | 按项目约定检查 Go 格式、导入分组、结构体和控制流，并明确变更后的验证步骤。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [agentapplicationprotocol/skills](https://github.com/agentapplicationprotocol/skills) | 0 | 按主题查阅 Agent Application Protocol 文档，解释客户端工具、服务端工具与事件流。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
+| [AleFlyX/write-code-learning-guide-SKILL](https://github.com/AleFlyX/write-code-learning-guide-SKILL) | 1 | 沿源码梳理模块执行路径，制作带行号、流程图和中文代码注释的 Markdown 入门指南。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Attius-Digital-Art/lacudelph-skills](https://github.com/Attius-Digital-Art/lacudelph-skills) | 0 | 通过 Lacudelph 汇总访谈轮次的发现，并按需查阅访谈记录来核对证据。 | CC0-1.0 | 1 | 仅索引 · 上游可访问 |
+| [badmuriss/trim-code-comments](https://github.com/badmuriss/trim-code-comments) | 0 | 审查改动文件中的注释，经确认后删除重复说明，保留设计意图和工具指令。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Bill306/grill-me-research](https://github.com/Bill306/grill-me-research) | 0 | 逐项追问投资研究计划的假设、比较对象和证据缺口，整理成待核实的研究提纲。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [calvinxx/agent-skills](https://github.com/calvinxx/agent-skills) | 0 | 用 mise 固定项目运行时版本，排查命令缺失并迁移命令行工具。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Cem-Kaya/cstack](https://github.com/Cem-Kaya/cstack) | 0 | 检查差异或模块中的重复规则和边界问题，按需提出并验证小范围修复。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [chou-lei/cross-verify-skill](https://github.com/chou-lei/cross-verify-skill) | 1 | 用独立来源核查说法、软件选型和架构建议，用证据表记录尚未解决的问题。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Dometrain/mcp](https://github.com/Dometrain/mcp) | 8 | 通过 MCP 检索 Dometrain 视频课程和代码示例，引用对应时间点的课程链接。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [duke0317/powershell-command-guardian](https://github.com/duke0317/powershell-command-guardian) | 0 | 审查 PowerShell 5.1 与 7 及以上版本的引号、编码、路径和错误传播差异。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
+| [eddyg/Apple-UI-Copywriting-Skill](https://github.com/eddyg/Apple-UI-Copywriting-Skill) | 1 | 改写界面标签、权限提示与报错文案，明确操作后果并保留本地化占位符和产品术语。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [EdiSwift17/zotero-solid-state-skills](https://github.com/EdiSwift17/zotero-solid-state-skills) | 1 | 两份 Codex 指南用于筛选一篇固态电池论文，核对全文和补充材料，再将中文精读笔记写入 Zotero。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [ezechias1/claude-skill-explain-three-levels](https://github.com/ezechias1/claude-skill-explain-three-levels) | 0 | 围绕同一项已完成的技术任务，依次讲清直观现象、开发术语和系统约束。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [fastdeer4365-n4fst/lesson-plan-reviewer](https://github.com/fastdeer4365-n4fst/lesson-plan-reviewer) | 15 | 对照教案原文核查时间、目标与评估的一致性、无障碍安排及备用方案，按优先级给出修改建议。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [fcolors/read-and-express](https://github.com/fcolors/read-and-express) | 0 | 围绕论文段落练习英语表达，用中文反馈修改重点，并在私有笔记中记录待答问题。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [freejev/skills](https://github.com/freejev/skills) | 0 | 通过 MCP 或命令行调用 FreeJev，完成文本分类、是非判断概率估计和量表评分。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [HCW-AI2006/explain-engineering-plainly](https://github.com/HCW-AI2006/explain-engineering-plainly) | 2 | 把工程进展、报错和审查意见改写成通俗说明，保留用户影响、验证范围、不确定性和下一步。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [He0xD4C0/agent-memo](https://github.com/He0xD4C0/agent-memo) | 0 | 用本地 Markdown 备忘录按稳定编号跟踪未完成任务与交接事项，核实完成后再关闭。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [huzicuvas/verify-reel-claims](https://github.com/huzicuvas/verify-reel-claims) | 0 | 按出现顺序提取短视频中的具体条目，再逐项核对一手来源并记录未决说法。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [jackywjj/jk-farm-inspection](https://github.com/jackywjj/jk-farm-inspection) | 0 | 合并农场设施巡检表，保留原始行号，汇总逾期整改、复验与待核对记录。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [JakubIvacek/keno-skills](https://github.com/JakubIvacek/keno-skills) | 0 | 从功能分支准备 GitHub 拉取请求，在合并前核对变更范围、授权和检查结果。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [jbarros-gfvc/code-docs](https://github.com/jbarros-gfvc/code-docs) | 0 | 依据项目清单、源代码与数据库定义整理技术文档，按技术栈选择说明规范和模板。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [jimthompson5802/sas-skills](https://github.com/jimthompson5802/sas-skills) | 0 | 追溯 SAS 数据集结构、计算规则与边界条件，整理成可供其他语言重写的 Markdown 功能规格。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [jonymusky/waveshare-epaper-skill](https://github.com/jonymusky/waveshare-epaper-skill) | 0 | 面向微雪 ESP32-S3 黑白电子纸开发板的固件指南，涵盖硬件版本识别、屏幕刷新、音频与外设排查。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Kurumi-Chii/plan-selfcheck](https://github.com/Kurumi-Chii/plan-selfcheck) | 0 | 检查方案中的关键假设、依赖和步骤冲突，并为不确定条件设计可撤回的验证办法。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [loj963648-oss/source-code-learning-skills](https://github.com/loj963648-oss/source-code-learning-skills) | 0 | 围绕一项可观察的程序行为编写课程，或带学习者逐段读源码，用预测练习检验理解。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [lsyjwei/scene-hotspot-cutout-skill](https://github.com/lsyjwei/scene-hotspot-cutout-skill) | 0 | 指导使用本地 SAM 2.1 工具点选场景主体，导出全画幅蒙版和热点元数据。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [maigdgs/easyeda-pcb-rules](https://github.com/maigdgs/easyeda-pcb-rules) | 0 | 中文 Codex 指南，检查嘉立创 EDA 专业版的 PCB 规则，根据原始规则与网表复核指定改动。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [neocrab3987-2p28n/teacher-prep-assistant](https://github.com/neocrab3987-2p28n/teacher-prep-assistant) | 6 | 先比较不同教法，再用中文、英文或双语准备教材、课堂理解检查和教师复核问题。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [obsfx/trekker-skill](https://github.com/obsfx/trekker-skill) | 0 | 在 Codex 会话间用 Trekker 恢复任务上下文，记录进度并总结完成情况。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [omnidraw/skills](https://github.com/omnidraw/skills) | 1 | 通过 Vibecanvas 命令行查询本地画布，并预览元素变更。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Phantasma-22/-humanities-qualitative-paper](https://github.com/Phantasma-22/-humanities-qualitative-paper) | 1 | 为中文人文与叙事型质性论文设计论证结构，逐项核对引文，从修订记录提炼匿名写作规则。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [pingsheng1229/teach-embedded-firmware](https://github.com/pingsheng1229/teach-embedded-firmware) | 1 | 沿 MCU 和 RTOS 项目的控制流与数据流讲解固件，指导学习者逐个验证排错假设。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [pratyaydeep/cazz](https://github.com/pratyaydeep/cazz) | 2 | 面向操作人员说明代码变更或功能，提供简短步骤、ASCII 图、排错指引和验证范围。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Puss-M/cs-paper-deep-notes](https://github.com/Puss-M/cs-paper-deep-notes) | 0 | 阅读计算机科学论文时，将论断与公式、实验对应，并用复现清单记录尚缺的细节。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [QingbaoLi/word-scientific-typesetting](https://github.com/QingbaoLi/word-scientific-typesetting) | 0 | 用 Word 原生上下标和可编辑公式处理科学文档，核对中西文字体、单位和标点。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [raulhernandezherce/esp32-firmware-skill](https://github.com/raulhernandezherce/esp32-firmware-skill) | 0 | 西班牙语 ESP32 与 ESP32-C3 固件排错指南，用本地串口日志解析器定位重启原因、看门狗事件和回溯地址。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [redlion4625-ctglv/teacher-professional-growth-boundaries](https://github.com/redlion4625-ctglv/teacher-professional-growth-boundaries) | 29 | 为教师制定专业学习计划，约定同伴观课范围，整理可追溯的记录，并核对时间与工作量。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [RishaYun/adaptive-learning-skill](https://github.com/RishaYun/adaptive-learning-skill) | 0 | 把零散概念整理成课程，根据提问和小测调整节奏，最后制作可离线查阅的 HTML 术语手册。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [robbertvanempel/unslop](https://github.com/robbertvanempel/unslop) | 1 | 删去现有文稿里的套话和含糊归因，保留原始主张、直接引语和作者立场。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [rteazy/engineering-daybook](https://github.com/rteazy/engineering-daybook) | 0 | 按日期记录工程任务与学习事项，结转未完成工作并按项目汇总成果和阻碍。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Ryuketsukami/ste-plain-writing](https://github.com/Ryuketsukami/ste-plain-writing) | 7 | 按操作说明或一般文档两种模式改写技术英语，用 Python 比较不同稿件的句长和措辞。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [Santuzius/sci-text-research-skill](https://github.com/Santuzius/sci-text-research-skill) | 0 | 从项目书目和文献库定位论断对应的原文段落，标出仍需作者补录的引用。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [shameless774/learn-this-repo-skill](https://github.com/shameless774/learn-this-repo-skill) | 0 | 为初学者安排仓库阅读顺序、分级练习和检查点，提供 7 天、14 天或 30 天计划。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [superlowburn/agentrank-skill](https://github.com/superlowburn/agentrank-skill) | 0 | 通过 AgentRank 搜索结果和维护指标比较 MCP 服务、技能与代理工具。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [tbpfs/quant-math-test-vectors](https://github.com/tbpfs/quant-math-test-vectors) | 0 | 用六组样例核对头寸规模、凯利比例、回撤恢复、折现和期权到期损益。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [tejasashinde/troubleshooting-it-issues](https://github.com/tejasashinde/troubleshooting-it-issues) | 0 | 对 IT 故障进行分类，优先建议可撤销的检查，并在需要升级处理时整理交接记录。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
+| [thisisdhika/academic-research-lite](https://github.com/thisisdhika/academic-research-lite) | 0 | 单个智能体按研究问题选择公开来源，记录访问情况，核对引文并检查缺少依据的论断。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [thunderr67/shadcn-baseui](https://github.com/thunderr67/shadcn-baseui) | 0 | 检查 shadcn/ui 项目是否采用 Base UI，并核对组件组合方式和属性用法。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [tibbsa/accessible-document-skill](https://github.com/tibbsa/accessible-document-skill) | 0 | 将 PDF 或幻灯片整理成适合盲文转写和读屏复核的 Word 文档，保留标题、编号、图像说明并对照原稿检查。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [tobegit3hub/githubpage-builder](https://github.com/tobegit3hub/githubpage-builder) | 1 | 根据项目 README 和选定的源码文档生成静态站点，并提供 GitHub Pages 发布步骤。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
+| [unblurvideo/skills](https://github.com/unblurvideo/skills) | 0 | 用 UnblurVideo 估算视频增强费用，恢复经授权的处理任务并取回结果。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [viktoras25/plain-writing-skill](https://github.com/viktoras25/plain-writing-skill) | 0 | 精简文档与消息中的空泛表述，核对细节并补充具体例子。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [web3blind/hermes-skill-gentle-planning](https://github.com/web3blind/hermes-skill-gentle-planning) | 0 | 为工作计划设定停止条件和减量备选方案，根据实际进度复盘并决定哪些事项顺延。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [yatin-rai/fable-skill](https://github.com/yatin-rai/fable-skill) | 0 | 列出工程假设，限定实现范围，并在交付说明中区分已观察结果与未决问题。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ZENGXINGYANG/verify-rewrite-facts-against-source](https://github.com/ZENGXINGYANG/verify-rewrite-facts-against-source) | 0 | 逐项核对改写稿新增的事实、引文位置和数字，保留原文未能确定的内容。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [zhanglianjie3766/ai-collaboration-coach](https://github.com/zhanglianjie3766/ai-collaboration-coach) | 0 | 在指定对话范围内复盘任务交接，找出反复出现的问题，把常用请求整理成可复用的提示词。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ziyiding-ms/teach-step-by-step](https://github.com/ziyiding-ms/teach-step-by-step) | 0 | 从具体问题引出新概念，补齐缺失的前置知识，并区分示例的预期输出和实际观察结果。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [zuikaku666/knowledge-fast-learn-viz](https://github.com/zuikaku666/knowledge-fast-learn-viz) | 0 | 用本地 Python 工具生成带出处的离线学习卡片和分支示例，区分原文与推演。 | MIT | 1 | 仅索引 · 上游可访问 |
 
 ## 4. 安装器 / 注册表 / 基础设施
 
@@ -6949,6 +7014,17 @@ part139（2026-12-19）新增 77 个独立仓库身份；覆盖科研行业、�
 | [High56/short-video-skills](https://github.com/High56/short-video-skills) | 1 | 帮助 Claude Code 用户比较动画与短视频技能包，检查依赖和安装授权。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [paultendo/skills](https://github.com/paultendo/skills) | 0 | Claude Code 插件目录，列出两个用于辨别名称、文本及域名中形近 Unicode 字符的插件。 | MIT | 0 | 仅索引 · 上游可访问 |
 | [volverjs/claude-plugins](https://github.com/volverjs/claude-plugins) | 0 | Volver 的 Claude Code 插件市场，集中列出 Vue 组件、设计系统、数据工具和项目脚手架。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [artberri/claude-plugins](https://github.com/artberri/claude-plugins) | 0 | Claude Code 插件市场，提供命令侧栏、开发流程和求职工具的独立安装入口。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [CodingCossack/writing-minimal-prompts](https://github.com/CodingCossack/writing-minimal-prompts) | 2 | 压缩任务提示词，保留范围、关键证据、授权边界和停止条件。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [filippobuletto/claude-plugins](https://github.com/filippobuletto/claude-plugins) | 0 | 查找用于 Kubernetes 命令检查、MCP 输出转换和 Java 升级的 Claude Code 插件。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [haymon-ai/marketplace](https://github.com/haymon-ai/marketplace) | 0 | 通过 Claude Code 和 Codex 两份目录定位同一外部目录中的 dbmcp 数据库插件。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [keithmackay/findsafeskills-skill](https://github.com/keithmackay/findsafeskills-skill) | 0 | 检索第三方目录中的技能、插件和 MCP 服务，说明自动评级的来源与覆盖限制。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [nikobuhl/awesome-climate-skills](https://github.com/nikobuhl/awesome-climate-skills) | 1 | 按目录记录的复核日期和锁文件查找碳核算、气候趋势与信息披露相关外部技能。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [Otna993/mcp-help](https://github.com/Otna993/mcp-help) | 0 | 组织连接器分页检索，按来源和编号去重，在重试前核对写入结果。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [promptneurons/promptneurons-marketplace](https://github.com/promptneurons/promptneurons-marketplace) | 0 | Prompt Neurons 插件目录，列出公开的工作区初始化工具和受限的治理插件。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [reurgency/marketplace](https://github.com/reurgency/marketplace) | 0 | 查找 reUrgency 的工程工作流、自动编排、上下文交接和符号链接报告插件。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [saezbaldo/deploytoagents-skills](https://github.com/saezbaldo/deploytoagents-skills) | 0 | 规划软件产品的代理检索入口，区分自有页面与独立证据，并记录未命中的结果。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [ziduzichong/ziduzichong-tools](https://github.com/ziduzichong/ziduzichong-tools) | 0 | Claude Code 插件市场，提供七阶段开发流程插件 dev-workflow 的安装入口。 | MIT | 0 | 仅索引 · 上游可访问 |
 
 ## 5. 其他值得索引的技能库
 
