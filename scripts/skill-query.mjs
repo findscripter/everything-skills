@@ -1,19 +1,6 @@
 // Shared skill retrieval and composition. No filesystem, network or skill execution.
-import { rankedResult, compareResults, repositoryIdentityMatch, isRepositoryName } from './skill-ranking.mjs';
+import { rankedResult, compareResults, repositoryIdentityMatch, isRepositoryName, tokenize } from './skill-ranking.mjs';
 export { isRepositoryName };
-
-function tokenize(value) {
-  // Keep contiguous CJK phrases and their bigrams so short user wording
-  // still matches a skill that uses a nearby synonym or inflection.
-  const tokens = [];
-  for (const part of String(value || '').toLocaleLowerCase().match(/[a-z0-9][a-z0-9_+.#-]*|[\u3400-\u9fff]+/g) || []) {
-    tokens.push(part);
-    if (/^[\u3400-\u9fff]+$/.test(part)) {
-      for (let i = 0; i + 1 < part.length; i += 1) tokens.push(part.slice(i, i + 2));
-    }
-  }
-  return tokens;
-}
 
 function score(row, queryTokens) {
   const name = tokenize(row.name).join(' ');

@@ -17,22 +17,6 @@ source: sickn33/agentic-awesome-skills
 source_license: MIT
 source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence. Original adaptation revision unrecorded; this scope note is not an SPDX expression."
 ---
----
-name: microservices-patterns
-title: 微服务架构模式
-description: 当把单体拆分为微服务、设计服务边界与契约、选型服务间通信、处理分布式数据/事务、做韧性与可观测设计时使用；做出含边界划分、通信方式、Saga/熔断等模式与迁移步骤的架构方案；不适用于模块化单体可解决、纯原型或缺乏分布式运维能力的场景；触发词：微服务、服务拆分、Saga、熔断、事件驱动、API 网关。
-domain: 研发/misc
-tags: [microservices, architecture, distributed-systems, resilience, engineering]
-level: 精通
-status: stable
-version: 0.1.0
-agents: [claude-code, codex, cursor, gemini-cli]
-tools: []
-requires: []
-related: [code-reviewer]
-combines_with: []
-license: CC-BY-SA-4.0
----
 # 微服务架构模式
 
 ## 何时使用
@@ -184,3 +168,5 @@ class CircuitState(Enum):
 
 ---
 本条目采编自 sickn33/antigravity-awesome-skills（MIT 许可），经适配重写为中文。
+
+> 许可记录：此前[重复的元数据段](https://github.com/findscripter/everything-skills/blob/7653057524f223be59942b8dd10ad8f32ca6e995/02-engineering/microservices-patterns/SKILL.md)曾标注 `CC-BY-SA-4.0`，与文件首段不同。本次整理保留首段声明，未重新认定授权范围。再分发前请核对上游声明与署名要求。

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-10-23",
-  "identity_basis": "GitHub repository database ID; case-only canonical name changes are not new identities.",
+  "checked_at": "2026-12-20",
+  "identity_basis": "GitHub repository ID. checked_at is the latest identity check among alias-bearing rows. See individual shards for per-row dates.",
   "aliases": [
     {
       "repository_id": 1135891523,
@@ -15,27 +15,6 @@
       "canonical_name": "bevibing/tutor-skills",
       "previous_names": [
         "RoundTable02/tutor-skills"
-      ]
-    },
-    {
-      "repository_id": 1201476594,
-      "canonical_name": "career-ops-hq/career-ops",
-      "previous_names": [
-        "santifer/career-ops"
-      ]
-    },
-    {
-      "repository_id": 1193374549,
-      "canonical_name": "nowork-studio/notfair-plugin",
-      "previous_names": [
-        "nowork-studio/NotFair"
-      ]
-    },
-    {
-      "repository_id": 1073337396,
-      "canonical_name": "jeremylongshore/tons-of-skills-marketplace",
-      "previous_names": [
-        "jeremylongshore/claude-code-plugins-plus-skills"
       ]
     },
     {
@@ -88,13 +67,6 @@
       ]
     },
     {
-      "repository_id": 1147015603,
-      "canonical_name": "BrianRWagner/ai-marketing-claude-code-skills",
-      "previous_names": [
-        "BrianRWagner/ai-marketing-skills"
-      ]
-    },
-    {
       "repository_id": 1228449634,
       "canonical_name": "Mark393295827/third-brain-v7-skills",
       "previous_names": [
@@ -106,6 +78,13 @@
       "canonical_name": "crittylabs/critty",
       "previous_names": [
         "kevindutra/crit"
+      ]
+    },
+    {
+      "repository_id": 1193374549,
+      "canonical_name": "nowork-studio/notfair-plugin",
+      "previous_names": [
+        "nowork-studio/NotFair"
       ]
     },
     {
@@ -123,13 +102,6 @@
       ]
     },
     {
-      "repository_id": 1241959906,
-      "canonical_name": "leeguooooo/image-use",
-      "previous_names": [
-        "leeguooooo/chatgpt-imagegen"
-      ]
-    },
-    {
       "repository_id": 1302252210,
       "canonical_name": "mujingquan835/Dawang-ppt",
       "previous_names": [
@@ -137,10 +109,10 @@
       ]
     },
     {
-      "repository_id": 1084853233,
-      "canonical_name": "VoltAgent/awesome-agent-skills",
+      "repository_id": 1147015603,
+      "canonical_name": "BrianRWagner/ai-marketing-claude-code-skills",
       "previous_names": [
-        "VoltAgent/awesome-claude-skills"
+        "BrianRWagner/ai-marketing-skills"
       ]
     },
     {
@@ -172,6 +144,20 @@
       ]
     },
     {
+      "repository_id": 1084853233,
+      "canonical_name": "VoltAgent/awesome-agent-skills",
+      "previous_names": [
+        "VoltAgent/awesome-claude-skills"
+      ]
+    },
+    {
+      "repository_id": 1073337396,
+      "canonical_name": "jeremylongshore/tons-of-skills-marketplace",
+      "previous_names": [
+        "jeremylongshore/claude-code-plugins-plus-skills"
+      ]
+    },
+    {
       "repository_id": 1354702877,
       "canonical_name": "carnot-tech/jinba-consulting-pptx-skill",
       "previous_names": [
@@ -184,13 +170,6 @@
       "canonical_name": "godot-fun/gai",
       "previous_names": [
         "godot-fun/godot-agent"
-      ]
-    },
-    {
-      "repository_id": 1228101172,
-      "canonical_name": "jaakla/openmapstack-skills",
-      "previous_names": [
-        "jaakla/openmapstack"
       ]
     },
     {
@@ -222,17 +201,17 @@
       ]
     },
     {
-      "repository_id": 1341876019,
-      "canonical_name": "xjli360/sealeap-amazon-skills",
-      "previous_names": [
-        "xjli360/sealeap-amazon-ad-skills"
-      ]
-    },
-    {
       "repository_id": 1254241059,
       "canonical_name": "cooler333/awesome-claude-code",
       "previous_names": [
         "cooler333/cool-claude-code"
+      ]
+    },
+    {
+      "repository_id": 1228101172,
+      "canonical_name": "jaakla/openmapstack-skills",
+      "previous_names": [
+        "jaakla/openmapstack"
       ]
     },
     {
@@ -271,10 +250,10 @@
       ]
     },
     {
-      "repository_id": 1216087888,
-      "canonical_name": "GoogleCloudPlatform/google-cloud-storage-plugin",
+      "repository_id": 1241959906,
+      "canonical_name": "leeguooooo/image-use",
       "previous_names": [
-        "gemini-cli-extensions/google-cloud-storage"
+        "leeguooooo/chatgpt-imagegen"
       ]
     },
     {
@@ -282,6 +261,13 @@
       "canonical_name": "probabl-ai/skore-skills",
       "previous_names": [
         "probabl-ai/skills"
+      ]
+    },
+    {
+      "repository_id": 1341876019,
+      "canonical_name": "xjli360/sealeap-amazon-skills",
+      "previous_names": [
+        "xjli360/sealeap-amazon-ad-skills"
       ]
     },
     {
@@ -299,6 +285,13 @@
       ]
     },
     {
+      "repository_id": 1201476594,
+      "canonical_name": "career-ops-hq/career-ops",
+      "previous_names": [
+        "santifer/career-ops"
+      ]
+    },
+    {
       "repository_id": 1314248467,
       "canonical_name": "databricks-industry-solutions/vital-skills",
       "previous_names": [
@@ -310,6 +303,104 @@
       "canonical_name": "ai-job-search-dev/ai-job-search",
       "previous_names": [
         "MadsLorentzen/ai-job-search"
+      ]
+    },
+    {
+      "repository_id": 1216087888,
+      "canonical_name": "GoogleCloudPlatform/google-cloud-storage-plugin",
+      "previous_names": [
+        "gemini-cli-extensions/google-cloud-storage"
+      ]
+    },
+    {
+      "repository_id": 1487527017,
+      "canonical_name": "felipe05PL/suppicker-mcp",
+      "previous_names": [
+        "felipeperezlamana-sketch/suppicker-mcp"
+      ]
+    },
+    {
+      "repository_id": 1220859098,
+      "canonical_name": "michalflowers245-alt/chinese-writing-style-coach",
+      "previous_names": [
+        "michalflowers245-alt/personal-writing-voice-skill"
+      ]
+    },
+    {
+      "repository_id": 1172018715,
+      "canonical_name": "ehmo/typecraft-guide-skill",
+      "previous_names": [
+        "ehmo/typecraft-guide"
+      ]
+    },
+    {
+      "repository_id": 1300582389,
+      "canonical_name": "hornosj/agent-schools",
+      "previous_names": [
+        "raidenario/agent-schools"
+      ]
+    },
+    {
+      "repository_id": 1262815438,
+      "canonical_name": "MintSuAI/reading-list-research-skill",
+      "previous_names": [
+        "MintSoda23/reading-list-research-skill"
+      ]
+    },
+    {
+      "repository_id": 1452324018,
+      "canonical_name": "Alex18771873369/step-brep-repair",
+      "previous_names": [
+        "Alex18771873369/public"
+      ]
+    },
+    {
+      "repository_id": 1380982556,
+      "canonical_name": "darwin-studios/darwin-cursor-plugin",
+      "previous_names": [
+        "darwin-studios/navigator-cursor-plugin"
+      ]
+    },
+    {
+      "repository_id": 1456935357,
+      "canonical_name": "Quibble-AI/quibble-ai-plugin",
+      "previous_names": [
+        "ddesotto/quibble-ai-plugin"
+      ]
+    },
+    {
+      "repository_id": 1429355855,
+      "canonical_name": "Dva-NO1/markitdown-skill",
+      "previous_names": [
+        "xiaojiangxiaojin-prog/markitdown-skill"
+      ]
+    },
+    {
+      "repository_id": 1411297436,
+      "canonical_name": "L-Coco-12/shentwo-skills",
+      "previous_names": [
+        "liufulin66/shentwo-skills"
+      ]
+    },
+    {
+      "repository_id": 1373122115,
+      "canonical_name": "tamis-lab/sourceplease-skill",
+      "previous_names": [
+        "tamianchutkina-gif/sourceplease-skill"
+      ]
+    },
+    {
+      "repository_id": 1206835170,
+      "canonical_name": "omnidraw/skills",
+      "previous_names": [
+        "vibecanvas/skills"
+      ]
+    },
+    {
+      "repository_id": 1146472901,
+      "canonical_name": "thunderr67/shadcn-baseui",
+      "previous_names": [
+        "ThunderboltDev/shadcn-baseui"
       ]
     }
   ]

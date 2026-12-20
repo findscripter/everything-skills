@@ -358,7 +358,8 @@ function render() {
   const query = $('#query').value.trim();
   $('#results-title').textContent = isComparison ? w().comparisons
     : query ? w().searchResults : mode === 'skills' ? w().browseSkills : w().browseRepos;
-  $('#catalog-note').textContent = isComparison ? w().comparisonNote : mode === 'skills' ? w().nativeLanguage : w().leaderboardNote;
+  $('#catalog-note').textContent = isComparison ? w().comparisonNote : mode === 'skills' ? w().nativeLanguage
+    : sort === 'stars' ? w().leaderboardNote : w().repoNote;
   const results = $('#results');
   results.classList.toggle('comparison-results', isComparison);
   if (!catalog) {

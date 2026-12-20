@@ -1,14 +1,9 @@
 // Browser-safe search: source metadata is data, never HTML or executable instructions.
-import { rankedResult, compareResults, normalizeTask, repositoryIdentityMatch } from '../scripts/skill-ranking.mjs';
+import { rankedResult, compareResults, normalizeTask, repositoryIdentityMatch, tokenize } from '../scripts/skill-ranking.mjs';
 export const FEATURED = ['codebase-onboarding-doc', 'api-design-reviewer', 'academic-paper-explainer', 'api-test-suite-builder', 'citation-management', 'monorepo-navigator', 'accessibility-wcag-audit', 'spec-driven-workflow', 'agent-skill-security-scanner'];
 
 export function tokens(value) {
-  const out = [];
-  for (const word of String(value || '').toLowerCase().match(/[a-z0-9][a-z0-9_+.#-]*|[\u3400-\u9fff]+/g) || []) {
-    out.push(word);
-    if (/^[\u3400-\u9fff]+$/.test(word)) for (let i = 0; i + 1 < word.length; i++) out.push(word.slice(i, i + 2));
-  }
-  return [...new Set(out)];
+  return [...new Set(tokenize(value))];
 }
 
 const searchableRepository = row => row.status !== 'deprecated' && row.recommendation !== 'historical-only' && row.upstream_state !== 'unavailable';
@@ -58,6 +53,7 @@ export function searchComparisons(groups, query, lang = 'en') {
 
 export function search(rows, query, { category = '', mode = 'skills', sort = '' } = {}) {
   const terms = tokens(query);
+  if (!terms.length && String(query || '').trim()) return [];
   const byInstalls = mode === 'skills' && sort === 'installs';
   const compare = mode === 'repos' && sort === 'stars' ? (a, b) => compareRepositoryStars(a.row, b.row)
     : byInstalls ? (a, b) => compareSkillInstalls(a.row, b.row) : compareResults;

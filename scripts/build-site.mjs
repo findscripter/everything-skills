@@ -83,7 +83,7 @@ const catalog = {
     const hasStars = Number.isSafeInteger(snapshot?.stars) && snapshot.stars >= 0 && /^\d{4}-\d{2}-\d{2}$/.test(snapshot.checked_at);
     return {
       full_name: row.full_name, previous_names: row.previous_names, section: row.section || 'unnamed', summary: row.summary, summary_zh: row.summary_zh,
-      recommendation: row.recommendation || 'unreviewed', upstream_state: snapshot?.state || 'unknown',
+      recommendation: row.recommendation || 'unreviewed', upstream_state: row.availability?.state ?? snapshot?.state ?? 'unknown',
       stars: hasStars ? snapshot.stars : null, stars_checked_at: hasStars ? snapshot.checked_at : null,
     };
   }),

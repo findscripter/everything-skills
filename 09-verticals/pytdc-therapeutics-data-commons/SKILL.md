@@ -181,4 +181,4 @@ print(ecfp.shape)   # (1024,) 二进制指纹
 ---
 本条参考 jaechang-hits/SciAgent-Skills 的 [PyTDC 技能文件](https://github.com/jaechang-hits/SciAgent-Skills/blob/0e69ced23e49203d529ea3869a8a4868bbffb42a/skills/structural-biology-drug-discovery/pytdc-therapeutics-data-commons/SKILL.md)，已改写为中文。历史 [README 的 License 说明](https://github.com/jaechang-hits/SciAgent-Skills/blob/0e69ced23e49203d529ea3869a8a4868bbffb42a/README.md#license) 明确区分：原创指令文字为 CC-BY-4.0，技能前言记录底层工具的许可。这里的 `license` 与 `source_license` 因而记录文字改编的 CC-BY-4.0 范围，并保留 SciAgent-Skills 的署名与改写说明；上游技能前言中的 MIT 仍作为 PyTDC 工具声明保留，不能据此把全部技能文字改记为 MIT。各数据集、第三方代码及服务继续适用各自条款。
 
-此前按文件前言 MIT 概括全部文字的说明已纠正，原声明可由 Git 历史追溯。上述固定版本只证明本次参考范围；原始读取及采编版本没有恢复，不把比较提交冒认为原版。逐项证据见 [历史许可范围复核](../../data/historical-license-review-2026-10-23.md)。
+此前按文件前言 MIT 概括全部文字的说明已纠正，原声明可由 Git 历史追溯。上述固定版本只证明本次参考范围；原始读取及采编版本没有恢复，不把比较提交冒认为原版。逐项证据见 [历史许可范围复核](https://github.com/findscripter/everything-skills/blob/main/data/historical-license-review-2026-10-23.md)。

@@ -22,7 +22,12 @@ function render() {
   const button = document.querySelector('#developer-language');
   button.textContent = zh ? 'EN' : '中文';
   button.setAttribute('aria-label', zh ? 'Switch to English' : '切换为中文');
-  document.querySelector('[data-text="try"]').href = zh ? '../?lang=zh#online' : '../#online';
+  const catalog = zh ? '../?lang=zh' : '../';
+  document.querySelector('.wordmark').href = catalog;
+  document.querySelector('[data-text="back"]').href = catalog;
+  document.querySelector('[data-text="try"]').href = catalog + '#online';
+  const notes = document.querySelector('[data-text="operations"]');
+  notes.href = notes.href.replace(/online-api(?:\.zh)?\.md$/, zh ? 'online-api.zh.md' : 'online-api.md');
 }
 document.querySelector('#developer-language').addEventListener('click', () => {
   zh = !zh;

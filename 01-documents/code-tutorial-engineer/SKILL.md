@@ -16,24 +16,6 @@ license: MIT
 source: sickn33/agentic-awesome-skills
 source_license: MIT
 ---
----
-name: code-tutorial-engineer
-title: 代码教程与教学内容编写
-description: 当需要把代码、特性或库改写成循序渐进、动手实操的教程或教学内容时使用；做学习目标拆解、概念分层、带预期输出的练习与排错，产出 Markdown 教程（含 Try It Yourself、可折叠答案、Troubleshooting）；不适用于纯 API 参考、长篇架构叙事或营销文案。触发词：写教程、上手指南、onboarding 教学、动手实验、循序渐进、教学内容
-domain: 文书/misc
-triggers: [把代码或特性写成教程, 编写循序渐进的上手指南, 做新人 onboarding 教学材料, 设计带练习和答案的动手实验, 为博客/课程/工作坊写教学内容, 把复杂概念拆成可学的步骤]
-tags: [技术教程, 教学设计, onboarding, 动手实验, 技术写作, 文档工程]
-level: 进阶
-status: stable
-agents: [claude-code, codex, cursor, gemini-cli]
-tools: [Read, Glob, Grep, Write]
-requires: []
-related: [docs-architect, technical-reference-builder, readme-doc-writer]
-combines_with: []
-license: MIT
-source: sickn33/agentic-awesome-skills
-source_license: MIT
----
 ## 何时使用
 
 当需要把一段代码、一个特性或一个库，转化成**循序渐进、可动手跑通**的学习材料时使用。产物是教学型 Markdown：读者跟着做能从零到「会用」，而不仅是「看懂」。典型场景：
