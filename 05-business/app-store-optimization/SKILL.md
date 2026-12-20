@@ -504,9 +504,9 @@ print(json.dumps(result, ensure_ascii=False, indent=2))
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [conversion-copywriter](../conversion-copywriter/) | App description copywriting |
-| [product-launch-strategy](../product-launch-strategy/) | Launch promotion campaigns |
-| [product-marketing-gtm-strategy](../product-marketing-gtm-strategy/) | Go-to-market planning |
+| [conversion-copywriter](https://github.com/findscripter/everything-skills/blob/main/05-business/conversion-copywriter/SKILL.md) | App description copywriting |
+| [product-launch-strategy](https://github.com/findscripter/everything-skills/blob/main/05-business/product-launch-strategy/SKILL.md) | Launch promotion campaigns |
+| [product-marketing-gtm-strategy](https://github.com/findscripter/everything-skills/blob/main/05-business/product-marketing-gtm-strategy/SKILL.md) | Go-to-market planning |
 
 ## Proactive Triggers
 

@@ -80,8 +80,8 @@ node bin/everything-skills.mjs compose skill-distribution-audit --json
 在[浏览器中选择技能](https://findscripter.github.io/everything-skills/?lang=zh#online)，或准备 **Node.js 22+ 和 npm**，调用轻量 CLI：
 
 ```sh
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.5.tgz everything-skills search "评审 REST API" --json
-npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.5.tgz everything-skills bundle api-design-reviewer api-security-best-practices
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.6.tgz everything-skills search "评审 REST API" --json
+npx --yes --package=https://findscripter.github.io/everything-skills/everything-skills-remote-0.1.6.tgz everything-skills bundle api-design-reviewer api-security-best-practices
 ```
 
 搜索返回元数据和命中的技能 ID；`bundle` 读取选中的正文（最多 10 项），以 JSON 输出到标准输出。单项正文用 `show <id>`，组合方案用 `compose api-review --json`。`npx` 只缓存小客户端；你的 Agent 读取指令、核对依赖后，在自己的环境中处理任务。
@@ -197,5 +197,5 @@ node bin/everything-skills.mjs show api-design-reviewer --json
 | [其他技能库](INDEX/skill-repos.md#5-其他值得索引的技能库) | 25 |
 | [名称不含 skill / agent](INDEX/skill-repos.md#6-名称不含-skill--agent-的技能库本轮追加) | 199 |
 
-已记录的上游状态: 6 上游已归档 · 19 不可访问，保留历史 · 1 仅历史来源.
+已记录的上游状态: 5 上游已归档 · 3 上游可访问，仅历史来源 · 16 不可访问，保留历史 · 1 上游已归档，仅历史来源.
 <!-- END GENERATED:skill-repos -->

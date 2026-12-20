@@ -42,14 +42,35 @@ export function repositoryView(repo) {
 }
 
 export function upstreamStatus(repo, lang = 'en') {
-  if (repo.current_review?.status === 'historical-only') return lang === 'zh' ? '仅历史来源' : 'historical source only';
-  if (repo.current_review?.status === 'closed-unavailable') return lang === 'zh' ? '不可访问，保留历史' : 'unavailable; history preserved';
-  const snapshot = repo.upstream_snapshot;
-  if (!snapshot) return '';
   const labels = lang === 'zh'
     ? { active: '上游可访问', archived: '上游已归档', unavailable: '上游当前不可访问' }
     : { active: 'upstream accessible', archived: 'upstream archived', unavailable: 'upstream unavailable' };
-  return labels[snapshot.state] || '';
+  const historical = lang === 'zh' ? '仅历史来源' : 'historical source only';
+  if (repo.availability) {
+    const status = labels[repo.availability.state];
+    return repo.recommendation === 'historical-only' ? [status, historical].join(lang === 'zh' ? '，' : ', ') : status;
+  }
+  if (repo.current_review?.status === 'historical-only') return historical;
+  if (repo.current_review?.status === 'closed-unavailable') return lang === 'zh' ? '不可访问，保留历史' : 'unavailable; history preserved';
+  return labels[repo.upstream_snapshot?.state] || '';
+}
+
+// Later public identity checks do not constitute a content review. Keep the
+// original snapshot, review status, popularity and observation dates intact.
+function availabilityChecks(data) {
+  if (data.schema_version !== 1 || !Array.isArray(data.repositories)
+      || !/^\d{4}-\d{2}-\d{2}$/.test(data.checked_at) || Number.isNaN(Date.parse(data.checked_at)))
+    throw new Error('Invalid repository availability data');
+  const checks = new Map();
+  for (const row of data.repositories) {
+    if (!isRepositoryName(row.full_name) || checks.has(row.full_name)
+        || !Number.isSafeInteger(row.repository_id) || row.repository_id <= 0
+        || !HASH40.test(row.commit) || !HASH40.test(row.tree) || row.commit === row.tree
+        || !['active', 'archived'].includes(row.state))
+      throw new Error('Invalid or duplicate repository availability check');
+    checks.set(row.full_name, { ...row, checked_at: data.checked_at });
+  }
+  return checks;
 }
 
 function sortDataFiles(names) {
@@ -63,7 +84,12 @@ function sortDataFiles(names) {
 
 export async function loadSkillRepos(root = ROOT) {
   const DATA = path.join(root, 'data');
-  const dataFiles = sortDataFiles(await fs.readdir(DATA));
+  const files = await fs.readdir(DATA);
+  const dataFiles = sortDataFiles(files);
+  const checksFile = 'skill-repos.availability.json';
+  const checks = files.includes(checksFile)
+    ? availabilityChecks(JSON.parse(await fs.readFile(path.join(DATA, checksFile), 'utf8')))
+    : new Map();
   if (!dataFiles.includes('skill-repos.jsonl')) throw new Error('缺少 data/skill-repos.jsonl');
 
   const repos = [];
@@ -109,6 +135,17 @@ export async function loadSkillRepos(root = ROOT) {
         throw new Error(`${fileName}:${lineNo}: 重复 full_name "${obj.full_name}"（已在 ${previous.file}:${previous.line} 出现）`);
       }
       seen.set(key, { file: fileName, line: lineNo });
+      if (Object.hasOwn(obj, 'availability')) throw new Error(`${obj.full_name}: availability is reserved for independent checks`);
+      const check = checks.get(obj.full_name);
+      if (check) {
+        checks.delete(obj.full_name);
+        if ([obj.repository_id, obj.upstream_snapshot?.repository_id].some(id => id != null && id !== check.repository_id))
+          throw new Error(`${obj.full_name}: repository_id 与复核身份不符`);
+        if (check.checked_at >= (obj.upstream_snapshot?.checked_at || '') && check.checked_at >= (obj.current_review?.reviewed_at || '')) {
+          obj.availability = check;
+          obj.repository_id = check.repository_id;
+        }
+      }
       if (obj.repository_id !== undefined && obj.repository_id !== null) {
         if (!Number.isSafeInteger(obj.repository_id) || obj.repository_id <= 0)
           throw new Error(`${fileName}:${lineNo}: repository_id 须为正安全整数`);
@@ -121,5 +158,35 @@ export async function loadSkillRepos(root = ROOT) {
       repos.push(repositoryView(obj));
     }
   }
+  if (checks.size) throw new Error(`Unknown repository in availability checks: ${checks.keys().next().value}`);
   return repos;
+}
+
+// Explicit maintenance command. Normal builds and installed CLI reads never
+// rewrite this secondary index, whose source of truth is the versioned shards.
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const mode = process.argv[2];
+  if (!['--check', '--write'].includes(mode)) throw new Error('Usage: node scripts/load-skill-repos.mjs --check|--write');
+  const repos = await loadSkillRepos();
+  const renamed = repos.filter(repo => repo.previous_names?.length);
+  const names = new Set(repos.map(row => row.full_name.toLowerCase()));
+  const aliases = renamed.map(({ repository_id, full_name, previous_names }) => {
+    if (!repository_id) throw new Error(`${full_name}: missing repository ID for alias`);
+    for (const name of previous_names) {
+      if (names.has(name.toLowerCase())) throw new Error(`Duplicate name or alias: ${name}`);
+      names.add(name.toLowerCase());
+    }
+    return { repository_id, canonical_name: full_name, previous_names };
+  });
+  const table = {
+    schema_version: 1,
+    checked_at: renamed.map(repo => repo.identity_checked_at).filter(Boolean).sort().at(-1) ?? null,
+    identity_basis: 'GitHub repository ID. checked_at is the latest identity check among alias-bearing rows. See individual shards for per-row dates.',
+    aliases,
+  };
+  const file = path.join(ROOT, 'data/skill-repos.identity-aliases.json');
+  const raw = JSON.stringify(table, null, 2) + '\n';
+  if (mode === '--write') await fs.writeFile(file, raw);
+  else if (await fs.readFile(file, 'utf8') !== raw) throw new Error('Stale alias table. Run node scripts/load-skill-repos.mjs --write');
+  console.log(`Aliases: ${aliases.length} repository IDs, ${names.size - repos.length} previous names`);
 }

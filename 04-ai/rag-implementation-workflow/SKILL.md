@@ -16,22 +16,6 @@ license: MIT
 source: sickn33/agentic-awesome-skills
 source_license: MIT
 ---
----
-name: rag-implementation-workflow
-title: RAG 检索增强实现
-description: 当要把 RAG 系统从需求落到上线、按阶段推进（嵌入选型、向量库、分块、检索、生成、缓存、评估）时使用；做产出分阶段实施清单+质量门禁+各阶段交付物；不适用于已知栈只差编码（用 rag-pipeline-builder）、小语料直接塞上下文、需实时计算/查结构化库的场景；触发词：RAG 落地、检索增强工作流、嵌入选型、向量库搭建、RAG 评估。
-domain: 智能/misc
-tags: [rag, workflow, retrieval, embedding, evaluation, llm]
-level: 进阶
-status: stable
-version: 0.1.0
-agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python]
-requires: [rag-pipeline-builder]
-related: [prompt-template-designer]
-combines_with: [csv-data-cleaner]
-license: CC-BY-SA-4.0
----
 ## 何时使用
 
 当一个 RAG 系统需要**从零规划到上线**，要把工作拆成可验收的阶段、按里程碑推进时使用本技能。它给的是**实施编排骨架（要做哪些阶段、每阶段产出什么、什么时候算过关）**，而不是某一步的具体代码。
@@ -128,3 +112,5 @@ ans  = llm(prompt_template(question=query, context=ctx))         # 阶段 6
 ---
 
 采编自 sickn33/antigravity-awesome-skills（MIT 许可）。
+
+> 许可记录：此前[重复的元数据段](https://github.com/findscripter/everything-skills/blob/7653057524f223be59942b8dd10ad8f32ca6e995/04-ai/rag-implementation-workflow/SKILL.md)曾标注 `CC-BY-SA-4.0`，与文件首段不同。本次整理保留首段声明，未重新认定授权范围。再分发前请核对上游声明与署名要求。

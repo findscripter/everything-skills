@@ -102,7 +102,7 @@ Agent 发现技能靠 `description` 语义匹配，不浏览目录。规模化�
 
 独立维护数组，每组包含唯一 `id`、`title`、`title_en`、`reviewed_at`（YYYY-MM-DD）、非空 `triggers` 与有序 `entries`。每个条目包含现行 stable 技能 `skill`、已审阅正文 `sha256`、`reason` 与 `reason_en`。组内数组位置生成 `rank`，同一技能可在不同任务中有不同名次；重复触发词、重复成员、未知/非 stable 技能或正文哈希变化都会使生成器在写入前失败。
 
-`INDEX/search.json` 为成员内嵌 `task_rankings`，CLI 和网站只在整句触发词匹配时应用顺序；精确技能 ID 优先于任务排名，原关键词分仍独立保留。它是有理由的静态推荐，不是效果或安全认证。维护规则与首批范围见 [任务排名说明](docs/skill-ranking.md)。
+`INDEX/search.json` 为成员内嵌 `task_rankings`，CLI 和网站在任务 ID 或整句触发词精确匹配时应用顺序；精确技能 ID 优先于任务排名，原关键词分仍独立保留。它是有理由的静态推荐，不是效果或安全认证。维护规则与首批范围见 [任务排名说明](docs/skill-ranking.md)。
 
 全库覆盖文件 `data/skill-ranking-review.json` 包含 `schema_version:1`、固定 `baseline_commit`、实际 UTC 完成时间 `completed_at`、`method`，以及与实际集合精确对应的 `skills` 和 `archived`。现行记录包括 `name/sha256/task/decision/review_scope/reason/compared_with`：`decision` 为 `ranked` 或 `distinct`，须与组员身份一致；入组项须为 `full-body-comparison`，独立项按实际范围可为 `metadata` 或 `metadata-and-usage-section`。归档保留 `name/sha256/reason`。遗漏、重复、未知名称、正文变化或分类矛盾会在写入前失败。总目生成于 `INDEX/task-rankings.md`。
 

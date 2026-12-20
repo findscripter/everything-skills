@@ -16,24 +16,6 @@ license: MIT
 source: sickn33/agentic-awesome-skills
 source_license: MIT
 ---
----
-name: scikit-learn-ml
-title: scikit-learn 机器学习
-description: 当用 Python 做经典机器学习（分类/回归/聚类/降维/特征预处理/模型评估/超参调优）时使用；用 scikit-learn 搭建可复现的 Pipeline 并产出训练好的模型与评估报告；不适用于深度学习/大模型、GPU 训练、超内存的大规模分布式训练。触发词：scikit-learn、sklearn、机器学习、分类、回归、聚类、Pipeline、交叉验证、超参调优
-domain: 数据/misc
-triggers: [scikit-learn, sklearn, 机器学习, 分类, 回归, 聚类, 降维, Pipeline, 交叉验证, GridSearchCV, 超参调优, 特征预处理, 模型评估]
-tags: [scikit-learn, sklearn, machine-learning, classification, regression, clustering, pipeline, python, 数据/misc]
-level: 进阶
-status: stable
-agents: [claude-code, codex, cursor, gemini-cli]
-tools: [python, scikit-learn, pandas, numpy, matplotlib]
-requires: []
-related: [csv-data-cleaner]
-combines_with: []
-license: MIT
-source: sickn33/agentic-awesome-skills
-source_license: MIT
----
 ## 何时使用
 
 适用场景：

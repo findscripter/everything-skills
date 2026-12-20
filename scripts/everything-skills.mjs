@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadSkillRepos } from './load-skill-repos.mjs';
+import { loadSkillRepos, upstreamStatus } from './load-skill-repos.mjs';
 import { searchRows, composePlan } from './skill-query.mjs';
 import { repositoryIdentityMatch } from './skill-ranking.mjs';
 export { searchRows } from './skill-query.mjs';
@@ -229,10 +229,15 @@ export async function main(argv = process.argv.slice(2)) {
     return node || edges.length ? 0 : 1;
   }
   if (command === 'repo') {
-    const repo = findRepo(await loadSkillRepos(root), args._[1] || '');
+    const query = args._[1]?.trim();
+    if (!query || args._.length !== 2) throw new Error('用法: repo <owner/name> [--json]');
+    const repo = findRepo(await loadSkillRepos(root), query);
     if (!repo) { if (json) console.log(JSON.stringify(null)); else console.log('没有找到该仓库。'); return 1; }
     if (json) console.log(JSON.stringify(repo));
-    else console.log(`${repo.full_name}\n${repo.html_url || ''}\n${repo.summary || ''}\n许可: ${repo.license || '未标注'}\n状态: ${repo.status || '未标注'}`);
+    else {
+      const state = [repo.status, upstreamStatus(repo, 'zh')].filter(Boolean).join(' · ');
+      console.log(`${repo.full_name}\n状态: ${state}\n${repo.html_url}\n${repo.summary}\n许可: ${repo.license}`);
+    }
     return 0;
   }
   if (command === 'eval') {

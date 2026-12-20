@@ -430,6 +430,6 @@ python scripts/gap_analyzer.py --controls current_controls.json --type type2 --j
 
 ## Cross-References
 
-- **[gdpr-dsgvo-expert](../gdpr-data-handling/SKILL.md)** — SOC 2 Privacy criteria overlaps significantly with GDPR requirements; use together when processing EU personal data
-- **[information-security-manager-iso27001](../iso27001-isms-implementer/SKILL.md)** — ISO 27001 Annex A controls map closely to SOC 2 Security criteria; organizations pursuing both can share evidence
-- **[isms-audit-expert](../compliance-readiness-review/SKILL.md)** — Audit methodology and finding management patterns transfer directly to SOC 2 audit preparation
+- **[gdpr-dsgvo-expert](https://github.com/findscripter/everything-skills/blob/main/08-security/gdpr-data-handling/SKILL.md)** — SOC 2 Privacy criteria overlaps significantly with GDPR requirements; use together when processing EU personal data
+- **[information-security-manager-iso27001](https://github.com/findscripter/everything-skills/blob/main/08-security/iso27001-isms-implementer/SKILL.md)** — ISO 27001 Annex A controls map closely to SOC 2 Security criteria; organizations pursuing both can share evidence
+- **[isms-audit-expert](https://github.com/findscripter/everything-skills/blob/main/08-security/compliance-readiness-review/SKILL.md)** — Audit methodology and finding management patterns transfer directly to SOC 2 audit preparation

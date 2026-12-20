@@ -17,25 +17,6 @@ source: sickn33/agentic-awesome-skills
 source_license: MIT
 source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence. Original adaptation revision unrecorded; this scope note is not an SPDX expression."
 ---
----
-name: ai-engineering-toolkit
-title: AI 工程工作流工具箱
-description: 当需要在上线前用结构化方法评估提示词、规划上下文预算、设计 RAG 架构、红队审计 Agent、搭建评测框架或推演产品判断时使用；做六套可复现的 AI 工程工作流（量化打分+清单+决策树），产出评分、优化建议与可写入 CI 的模板；不适用于直接生产代码、替代环境内真实测试，或无授权对线上系统做攻击；触发词：提示词评估、上下文预算、RAG 设计、Agent 安全审计、评测框架、产品判断
-domain: 智能/评测
-triggers: [提示词评估, 上下文预算, RAG 设计, Agent 安全审计, 评测框架, LLM-as-Judge, 产品判断, prompt evaluation, context budget, red team]
-tags: [prompt-engineering, rag, evaluation, ai-engineering, llm, security]
-level: 精通
-status: stable
-version: 0.1.0
-agents: [claude-code, codex, cursor, gemini-cli, copilot]
-tools: [claude, cursor, gemini, copilot]
-requires: []
-related: [llm-prompt-optimizer, llm-judge-evaluation, context-window-management, rag-pipeline-builder, ai-system-security-audit]
-combines_with: [prompt-template-designer, rag-pipeline-builder, ai-system-security-audit, llm-judge-evaluation]
-license: CC-BY-4.0
-source: sickn33/agentic-awesome-skills
-source_license: MIT
----
 ## 何时使用
 
 把 AI 助手当成「资深 AI 工程伙伴」，用**可复现的方法论**而非临场发挥处理六类任务。每套工作流都给出量化打分/清单/决策树，**同样的输入，谁跑、何时跑，结论一致**——可作为团队基线写进 CI/CD。六套工作流：
@@ -117,3 +98,5 @@ source_license: MIT
 
 ---
 采编自 [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills)（原作者 viliawang-pm，MIT 许可）。
+
+> 许可记录：此前[重复的元数据段](https://github.com/findscripter/everything-skills/blob/7653057524f223be59942b8dd10ad8f32ca6e995/04-ai/ai-engineering-toolkit/SKILL.md)曾标注 `CC-BY-4.0`，与文件首段不同。本次整理保留首段声明，未重新认定授权范围。再分发前请核对上游声明与署名要求。
