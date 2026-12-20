@@ -119,8 +119,9 @@ test('availability rechecks preserve review eligibility and reject conflicting i
   assert.equal(result.status, 0, result.stderr);
   const row = JSON.parse(result.stdout);
   assert.equal(row.repository_id, 123);
-  assert.equal(row.upstream_snapshot.state, 'active');
-  assert.equal(row.recorded_snapshot.upstream_snapshot.state, 'unavailable');
+  assert.equal(row.availability.state, 'active');
+  assert.equal(row.availability.checked_at, '2026-02-01');
+  assert.deepEqual(row.upstream_snapshot, repoRow.upstream_snapshot);
   assert.equal(row.recommendation, 'historical-only');
   assert.equal(row.stars, repoRow.stars);
   assert.match(invoke('repo', 'demo/entry').stdout, /可访问.*历史/);
@@ -128,12 +129,32 @@ test('availability rechecks preserve review eligibility and reject conflicting i
   assert.notEqual(invoke('repo', 'demo/entry', '--json').status, 0);
 });
 
-test('repository index keeps summary links inert and derives the latest batch from metadata', t => {
-  const { dir, write } = catalogFixture(t);
-  write('data/skill-repos.jsonl', repoRow);
+function copyRepoScripts(dir) {
   fs.mkdirSync(path.join(dir, 'scripts'));
   for (const name of ['build-skill-repos.mjs', 'load-skill-repos.mjs', 'skill-ranking.mjs'])
     fs.copyFileSync(path.join(root, 'scripts', name), path.join(dir, 'scripts', name));
+}
+
+test('alias snapshot can be regenerated and checked after a repository rename', t => {
+  const { dir, write } = catalogFixture(t);
+  copyRepoScripts(dir);
+  const invoke = flag => spawnSync(process.execPath, ['scripts/load-skill-repos.mjs', flag], { cwd: dir, encoding: 'utf8' });
+  const current = { ...repoRow, repository_id: 123, previous_names: ['demo/first'], identity_checked_at: '2026-01-03' };
+  write('data/skill-repos.jsonl', current);
+  assert.notEqual(invoke('--check').status, 0);
+  assert.equal(invoke('--write').status, 0);
+  assert.equal(invoke('--check').status, 0);
+  write('data/skill-repos.jsonl', { ...current, previous_names: ['demo/first', 'demo/second'] });
+  assert.notEqual(invoke('--check').status, 0);
+  assert.equal(invoke('--write').status, 0);
+  const saved = JSON.parse(fs.readFileSync(path.join(dir, 'data/skill-repos.identity-aliases.json'), 'utf8'));
+  assert.deepEqual(saved.aliases[0].previous_names, ['demo/first', 'demo/second']);
+});
+
+test('repository index keeps summary links inert and derives the latest batch from metadata', t => {
+  const { dir, write } = catalogFixture(t);
+  write('data/skill-repos.jsonl', repoRow);
+  copyRepoScripts(dir);
   fs.writeFileSync(path.join(dir, 'data/skill-repos.meta.md'), '{{LATEST_BATCH}}\n\npart93（2026-01-02）新增 1\n\npart101（2026-02-03）新增 1\n');
   const output = execFileSync(process.execPath, ['scripts/build-skill-repos.mjs', '--lang=en'], { cwd: dir, encoding: 'utf8' });
   assert.match(output, /1 indexed/);
@@ -245,6 +266,10 @@ test('Arch package staging preserves runtime queries, source licenses and resour
   assert.equal(direct.recipe.id, 'api-review');
   const repository = JSON.parse(execFileSync(process.execPath, [entry, 'repo', 'anthropics/skills', '--json'], { cwd: os.tmpdir(), encoding: 'utf8' }));
   assert.equal(repository.full_name, 'anthropics/skills');
+  const recovered = JSON.parse(execFileSync(process.execPath, [entry, 'repo', 'KieranGao/general-readme-skill', '--json'], { cwd: os.tmpdir(), encoding: 'utf8' }));
+  assert.equal(recovered.availability.state, 'active');
+  assert.equal(recovered.repository_id, 1255215630);
+  assert.equal(recovered.recommendation, 'historical-only');
   const ranked = JSON.parse(execFileSync(process.execPath, [entry, 'search', '做PPT', '--limit', '1', '--json'], {cwd:os.tmpdir(), encoding:'utf8'}));
   assert.equal(ranked[0].name, 'pptx-document-processing');
   assert.equal(ranked[0].recommendation.rank, 1);
