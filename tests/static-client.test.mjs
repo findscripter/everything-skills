@@ -230,6 +230,18 @@ test('development bundles fail closed when detail or resource revision differs f
   await assert.rejects(resourceApi.client.getResource('alpha', 'references/note.txt'), /revision|version/i);
 });
 
+test('static client matches comparison IDs and Unicode repository summaries', async t => {
+  const api = await serve(t);
+  api.files.get('repositories.json').data[0].summary = '한국어 カタカナ Москва café';
+  const ranked = await api.client.search('fixture-task');
+  assert.deepEqual(ranked.data.map(row => row.name), ['beta', 'alpha']);
+  for (const query of ['한국어', 'カタカナ', 'МОСКВА', 'café']) {
+    const result = await api.client.repositories(query);
+    assert.deepEqual(result.data.map(row => row.repository_id), [101], query);
+  }
+  assert.deepEqual((await api.client.repositories('???')).data, []);
+});
+
 test('repositories load a separate metadata file and preserve stable IDs and pagination', async t => {
   const api = await serve(t);
   const rows = await api.client.repositories('fixture', { limit: 1, offset: 1 });
