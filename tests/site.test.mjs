@@ -188,7 +188,7 @@ test('published catalog preserves upstream status and keeps historical/unavailab
   }
   const knownHistorical = published.repositories.find(row => row.full_name === 'KieranGao/general-readme-skill');
   assert.equal(knownHistorical.recommendation, 'historical-only');
-  assert.equal(knownHistorical.upstream_state, 'unavailable');
+  assert.equal(knownHistorical.upstream_state, 'active');
   assert.deepEqual(search([knownHistorical], 'general-readme', { mode:'repos' }), []);
   assert.deepEqual(search([{ full_name:'example/missing', upstream_state:'unavailable' }], '', { mode:'repos' }), []);
   assert.equal(published.stats.repositories, published.repositories.length);

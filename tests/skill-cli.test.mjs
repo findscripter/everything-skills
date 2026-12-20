@@ -88,6 +88,61 @@ function catalogFixture(t) {
   return { dir, rows, write, invoke };
 }
 
+const repoRow = {
+  full_name: 'demo/entry', html_url: 'https://github.com/demo/entry', stars: 2,
+  summary: 'Try [skill](SKILL.md) and ![image](../logo.png).', license: 'MIT',
+  status: '仅索引', section: 'other', skill_count: 1,
+  upstream_snapshot: { state: 'unavailable', checked_at: '2026-01-01' },
+  current_review: { schema_version: 1, status: 'closed-unavailable', reviewed_at: '2026-01-01', commit: null, tree: null, fields: {} },
+};
+
+test('repo requires a nonempty query and warns on historical records', t => {
+  const { write, invoke } = catalogFixture(t);
+  write('data/skill-repos.jsonl', repoRow);
+  for (const args of [[], ['   '], ['--json']]) {
+    const invalid = invoke('repo', ...args);
+    assert.notEqual(invalid.status, 0);
+    assert.doesNotMatch(invalid.stdout, /demo\/entry/);
+    assert.match(invalid.stderr, /repo/);
+  }
+  const result = invoke('repo', 'demo/entry');
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /不可访问.*历史/);
+});
+
+test('availability rechecks preserve review eligibility and reject conflicting identities', t => {
+  const { write, invoke } = catalogFixture(t);
+  write('data/skill-repos.jsonl', repoRow);
+  const check = { full_name: repoRow.full_name, repository_id: 123, state: 'active' };
+  write('data/skill-repos.availability.json', { schema_version: 1, checked_at: '2026-02-01', repositories: [check] });
+  const result = invoke('repo', 'demo/entry', '--json');
+  assert.equal(result.status, 0, result.stderr);
+  const row = JSON.parse(result.stdout);
+  assert.equal(row.repository_id, 123);
+  assert.equal(row.upstream_snapshot.state, 'active');
+  assert.equal(row.recorded_snapshot.upstream_snapshot.state, 'unavailable');
+  assert.equal(row.recommendation, 'historical-only');
+  assert.equal(row.stars, repoRow.stars);
+  assert.match(invoke('repo', 'demo/entry').stdout, /可访问.*历史/);
+  write('data/skill-repos.jsonl', { ...repoRow, repository_id: 456 });
+  assert.notEqual(invoke('repo', 'demo/entry', '--json').status, 0);
+});
+
+test('repository index keeps summary links inert and derives the latest batch from metadata', t => {
+  const { dir, write } = catalogFixture(t);
+  write('data/skill-repos.jsonl', repoRow);
+  fs.mkdirSync(path.join(dir, 'scripts'));
+  for (const name of ['build-skill-repos.mjs', 'load-skill-repos.mjs', 'skill-ranking.mjs'])
+    fs.copyFileSync(path.join(root, 'scripts', name), path.join(dir, 'scripts', name));
+  fs.writeFileSync(path.join(dir, 'data/skill-repos.meta.md'), '{{LATEST_BATCH}}\n\npart93（2026-01-02）新增 1\n\npart101（2026-02-03）新增 1\n');
+  const output = execFileSync(process.execPath, ['scripts/build-skill-repos.mjs', '--lang=en'], { cwd: dir, encoding: 'utf8' });
+  assert.match(output, /1 indexed/);
+  const index = fs.readFileSync(path.join(dir, 'INDEX/skill-repos.md'), 'utf8');
+  assert.doesNotMatch(index, /\]\((?:SKILL\.md|\.\.\/logo\.png)\)/);
+  assert.match(index, /\[demo\/entry\]\(https:\/\/github.com\/demo\/entry\)/);
+  assert.match(index.split('part93')[0], /2026-02-03.*part101/);
+});
+
 test('task recommendations rank alternatives, explain the choice and preserve exact IDs', t => {
   const { rows, write, invoke } = catalogFixture(t);
   for (const [index, row] of rows.entries()) row.task_rankings = [{ task: 'fixture-task', title: 'Fixture task', title_en: 'Fixture task', triggers: ['fixture task', 'alpha'], rank: index === 0 ? 2 : 1, reason: 'Reviewed scope', reason_en: 'Reviewed scope' }];
