@@ -1201,7 +1201,7 @@
     {
       "name": "query-decomposition-search",
       "local_path": "00-meta/query-decomposition-search/SKILL.md",
-      "local_sha256": "b36c0194d7a6d2e959da6a0817565aa44404973c0a8d1d382588e5abe69a5fb5",
+      "local_sha256": "5115f0417981539a85f3069e3758afab9010a00194764932b70849b345878b65",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/knowledge-work-plugins",
@@ -1540,7 +1540,7 @@
     {
       "name": "code-tutorial-engineer",
       "local_path": "01-documents/code-tutorial-engineer/SKILL.md",
-      "local_sha256": "51821a4fd20087c6f470cf2c55f6fd9d8b3407283bad2dd09e8d95813b8a25f6",
+      "local_sha256": "41d96c0cb3af0ebcfe8ffbc6fac7ba165803095c8ba7331e56cbef9c58907ed1",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -6756,7 +6756,7 @@
     {
       "name": "microservices-patterns",
       "local_path": "02-engineering/microservices-patterns/SKILL.md",
-      "local_sha256": "94db7307a31c30a45834d9fc503054dfd4f8302823ab1827c4861b3fe9340227",
+      "local_sha256": "531d4ef54dd3578843dea9256ada4c35ef635b66ac72df3a1a4d8d3132675ea9",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -7189,7 +7189,7 @@
     {
       "name": "php-pro",
       "local_path": "02-engineering/php-pro/SKILL.md",
-      "local_sha256": "d33d41cef27423c735150d0601ca50fc342ea7525748116f2fc4bcfe7e0499a1",
+      "local_sha256": "743dbfd7ced99a85568b31b8833444d5fa44292a6611e15eb308259450260675",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -10543,7 +10543,7 @@
     {
       "name": "scikit-learn-ml",
       "local_path": "03-data/scikit-learn-ml/SKILL.md",
-      "local_sha256": "6002a90ed019b9d3064c77f6e074fa087831f913cb48eeba9782d84389fed0c8",
+      "local_sha256": "b9fd5c1947fd6569ac6292b2afae2aa5be60e5c584bbd5f8a6ac16e64884c1c1",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -11314,7 +11314,7 @@
     {
       "name": "ai-engineering-toolkit",
       "local_path": "04-ai/ai-engineering-toolkit/SKILL.md",
-      "local_sha256": "a762b9a58f43aa6564235af842feb2bbb9f8d3d7c44fcd30fd4edc54b5edb984",
+      "local_sha256": "f1c146b4b8efcb9292f941fcfe8041cbcf9dc2e6805ecba015057839f68cfda6",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -12957,7 +12957,7 @@
     {
       "name": "rag-implementation-workflow",
       "local_path": "04-ai/rag-implementation-workflow/SKILL.md",
-      "local_sha256": "6688f1a1735723cdd264b5e46ac52bcea50509fcf3166fafae75418779107749",
+      "local_sha256": "824f7b1f5ca8995026e08266163621fba6de6038236fd830f2697f13d9a422cb",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -13819,7 +13819,7 @@
     {
       "name": "app-store-optimization",
       "local_path": "05-business/app-store-optimization/SKILL.md",
-      "local_sha256": "bc615a40a66ab25f34fbb8a65e6ad06ea6a371ccbeac2e0d88f7ec85dda4b320",
+      "local_sha256": "f542e562008cc8d6c1a5e8bf62111dedf028eace0834433ddef06305c3a45aa2",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -15283,7 +15283,7 @@
     {
       "name": "ib-pitch-deck-builder",
       "local_path": "05-business/ib-pitch-deck-builder/SKILL.md",
-      "local_sha256": "1fb25c65a7e69340b1b46dbf95efeacb62833a099cfa6e0a4a1cc004947fd076",
+      "local_sha256": "73a9233e2684c6f3113ab6bbcf3ebd4d713e56adcf13bc1cdc34016c166cd54f",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/financial-services",
@@ -16573,7 +16573,7 @@
     {
       "name": "pitch-deck-refresh",
       "local_path": "05-business/pitch-deck-refresh/SKILL.md",
-      "local_sha256": "738effc9e32dc2782e890f478138840fdc472ba36253f6c98a4c55b09d820696",
+      "local_sha256": "5a5c6a674f572115e98029035ad82bae903ae30d89bb3cc4f2dc6cc4ee8c4db6",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/financial-services",
@@ -18030,7 +18030,7 @@
     {
       "name": "technical-seo-checker",
       "local_path": "05-business/technical-seo-checker/SKILL.md",
-      "local_sha256": "77a96a36c0e2d9e5ccf8ef791c244915be9ab8279ad8fca419f4668c4ba87ef7",
+      "local_sha256": "ffd8a22a527ac418fa981f020c272aff35df1c15fe08fb6743b06339f124d42c",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "aaron-he-zhu/seo-geo-claude-skills",
@@ -23943,7 +23943,7 @@
     {
       "name": "soc2-compliance-preparer",
       "local_path": "08-security/soc2-compliance-preparer/SKILL.md",
-      "local_sha256": "80e5c63ffe8ca01ef6a2f5630cffab49fba6159ba2e98e2ca780f6f2368d18e8",
+      "local_sha256": "87e102e39b13bfe373885397b730138c246562aa3b0d99f5cc19523ae26864c4",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "alirezarezvani/claude-skills",
@@ -26058,7 +26058,7 @@
     {
       "name": "customs-trade-compliance",
       "local_path": "09-verticals/customs-trade-compliance/SKILL.md",
-      "local_sha256": "94479d77ac6ad66b6b836069c4c9cb155dce9603c45bf39698daf1e9cc718b81",
+      "local_sha256": "7e5c86300d64401e0d21baa865ccbc93e5f5f6f0819515b956367a1977b750ba",
       "kind": "curated",
       "declared_license": "MIT",
       "source_repository": "sickn33/agentic-awesome-skills",
@@ -26208,7 +26208,7 @@
     {
       "name": "dbsnp-database",
       "local_path": "09-verticals/dbsnp-database/SKILL.md",
-      "local_sha256": "bf2891a9e6b7f752944b1c3aca722812bd2d0aee766e367eac2e66de483c03c9",
+      "local_sha256": "1bc56dd9bf67b4064e93b19eafbf39d9b2c6e9034ae6ab2e9ddaf0711bcc94c5",
       "kind": "curated",
       "declared_license": "CC-BY-4.0",
       "source_repository": "jaechang-hits/SciAgent-Skills",
@@ -33764,7 +33764,7 @@
     {
       "name": "pytdc-therapeutics-data-commons",
       "local_path": "09-verticals/pytdc-therapeutics-data-commons/SKILL.md",
-      "local_sha256": "243c0dc89a235a454c29ae0b5599419d0a5fad5ccd8601f443f11f9902e2e3fd",
+      "local_sha256": "6dba5210ab9d78da78771f89bfde33d40fb27d2f89f46453aa029e5e6d2c21cc",
       "kind": "curated",
       "declared_license": "CC-BY-4.0",
       "source_repository": "jaechang-hits/SciAgent-Skills",
@@ -37757,7 +37757,7 @@
     {
       "name": "zoom-oauth-setup",
       "local_path": "10-platform/zoom-oauth-setup/SKILL.md",
-      "local_sha256": "1521f5192bf2338c8b1d8128791db4236f86bc0e65589455b0536507e62c4822",
+      "local_sha256": "a389139713d95eede7352babde596ccd5eb785ccb50fbda6757ff1afe6c6893d",
       "kind": "curated",
       "declared_license": "Apache-2.0",
       "source_repository": "anthropics/knowledge-work-plugins",
@@ -37915,5 +37915,5 @@
       }
     }
   ],
-  "refreshed_at": "2026-12-04T07:40:40.260Z"
+  "refreshed_at": "2026-12-20T10:13:48.505Z"
 }

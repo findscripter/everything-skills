@@ -434,7 +434,7 @@
     },
     {
       "name": "ai-engineering-toolkit",
-      "sha256": "a762b9a58f43aa6564235af842feb2bbb9f8d3d7c44fcd30fd4edc54b5edb984",
+      "sha256": "f1c146b4b8efcb9292f941fcfe8041cbcf9dc2e6805ecba015057839f68cfda6",
       "task": "用六套框架分析 AI 工程方案",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -778,7 +778,7 @@
     },
     {
       "name": "app-store-optimization",
-      "sha256": "bc615a40a66ab25f34fbb8a65e6ad06ea6a371ccbeac2e0d88f7ec85dda4b320",
+      "sha256": "f542e562008cc8d6c1a5e8bf62111dedf028eace0834433ddef06305c3a45aa2",
       "task": "应用商店关键词与元数据优化方案",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -2094,7 +2094,7 @@
     },
     {
       "name": "code-tutorial-engineer",
-      "sha256": "51821a4fd20087c6f470cf2c55f6fd9d8b3407283bad2dd09e8d95813b8a25f6",
+      "sha256": "41d96c0cb3af0ebcfe8ffbc6fac7ba165803095c8ba7331e56cbef9c58907ed1",
       "task": "生成循序渐进代码教程",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -2688,11 +2688,11 @@
     },
     {
       "name": "customs-trade-compliance",
-      "sha256": "94479d77ac6ad66b6b836069c4c9cb155dce9603c45bf39698daf1e9cc718b81",
+      "sha256": "7e5c86300d64401e0d21baa865ccbc93e5f5f6f0819515b956367a1977b750ba",
       "task": "Codified expertise for customs documentation, tariff classification, duty optimisation, restricted party screening, and regulatory compliance across multiple jurisdictions.",
       "decision": "distinct",
-      "review_scope": "metadata",
-      "reason": "保留独立任务“海关报关与关税合规”：Codified expertise for customs documentation, tariff classification, duty optimisation, restricted party screening, and regulatory compliance across multiple jurisdictions.。",
+      "review_scope": "metadata-and-usage-section",
+      "reason": "海关事务准备与核对的独立任务。已补充决策框架、特殊情况和沟通模板，使用前仍须核对交易地与适用日期。",
       "compared_with": []
     },
     {
@@ -2873,7 +2873,7 @@
     },
     {
       "name": "dbsnp-database",
-      "sha256": "bf2891a9e6b7f752944b1c3aca722812bd2d0aee766e367eac2e66de483c03c9",
+      "sha256": "1bc56dd9bf67b4064e93b19eafbf39d9b2c6e9034ae6ab2e9ddaf0711bcc94c5",
       "task": "dbSNP标识坐标频率查询",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -4773,11 +4773,11 @@
     },
     {
       "name": "ib-pitch-deck-builder",
-      "sha256": "1fb25c65a7e69340b1b46dbf95efeacb62833a099cfa6e0a4a1cc004947fd076",
+      "sha256": "73a9233e2684c6f3113ab6bbcf3ebd4d713e56adcf13bc1cdc34016c166cd54f",
       "task": "投行 PPT 模板填充",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "投行 PPT 模板填充：正文集中给出抽数、映射、排版、财务校验与有限修复循环；使用前核对演示与渲染工具。",
+      "reason": "投行 PPT 模板填充：中文流程集中提供数据校验、模板映射、财务复算和三轮修复上限，适合常规模板填充。",
       "compared_with": [
         "pitch-deck-refresh"
       ]
@@ -6163,7 +6163,7 @@
     },
     {
       "name": "microservices-patterns",
-      "sha256": "94db7307a31c30a45834d9fc503054dfd4f8302823ab1827c4861b3fe9340227",
+      "sha256": "531d4ef54dd3578843dea9256ada4c35ef635b66ac72df3a1a4d8d3132675ea9",
       "task": "规划服务边界、通信和分布式数据一致性架构",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -7683,7 +7683,7 @@
     },
     {
       "name": "php-pro",
-      "sha256": "d33d41cef27423c735150d0601ca50fc342ea7525748116f2fc4bcfe7e0499a1",
+      "sha256": "743dbfd7ced99a85568b31b8833444d5fa44292a6611e15eb308259450260675",
       "task": "开发 PHP 8 后端/CLI 与现代类型代码",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -7703,11 +7703,11 @@
     },
     {
       "name": "pitch-deck-refresh",
-      "sha256": "738effc9e32dc2782e890f478138840fdc472ba36253f6c98a4c55b09d820696",
+      "sha256": "5a5c6a674f572115e98029035ad82bae903ae30d89bb3cc4f2dc6cc4ee8c4db6",
       "task": "投行 PPT 模板填充",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
-      "reason": "投行 PPT 模板填充：同类英文详细流程；要求先读的四份 reference 文件未随目录提供，补齐后才可采用。",
+      "reason": "投行 PPT 模板填充：英文流程附四份参考，适合按页型映射数据、核对公式和调整 OOXML。先确认 LibreOffice 与 pdftoppm 可用。",
       "compared_with": [
         "ib-pitch-deck-builder"
       ]
@@ -8231,7 +8231,7 @@
     },
     {
       "name": "pytdc-therapeutics-data-commons",
-      "sha256": "243c0dc89a235a454c29ae0b5599419d0a5fad5ccd8601f443f11f9902e2e3fd",
+      "sha256": "6dba5210ab9d78da78771f89bfde33d40fb27d2f89f46453aa029e5e6d2c21cc",
       "task": "PyTDC数据集与评估协议",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
@@ -8300,7 +8300,7 @@
     },
     {
       "name": "query-decomposition-search",
-      "sha256": "b36c0194d7a6d2e959da6a0817565aa44404973c0a8d1d382588e5abe69a5fb5",
+      "sha256": "5115f0417981539a85f3069e3758afab9010a00194764932b70849b345878b65",
       "task": "分解内部跨源检索查询",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -8363,7 +8363,7 @@
     },
     {
       "name": "rag-implementation-workflow",
-      "sha256": "6688f1a1735723cdd264b5e46ac52bcea50509fcf3166fafae75418779107749",
+      "sha256": "824f7b1f5ca8995026e08266163621fba6de6038236fd830f2697f13d9a422cb",
       "task": "编排 RAG 从立项到上线的里程碑",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -8817,7 +8817,7 @@
     },
     {
       "name": "scikit-learn-ml",
-      "sha256": "6002a90ed019b9d3064c77f6e074fa087831f913cb48eeba9782d84389fed0c8",
+      "sha256": "b9fd5c1947fd6569ac6292b2afae2aa5be60e5c584bbd5f8a6ac16e64884c1c1",
       "task": "构建经典机器学习 Pipeline",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -9345,7 +9345,7 @@
     },
     {
       "name": "soc2-compliance-preparer",
-      "sha256": "80e5c63ffe8ca01ef6a2f5630cffab49fba6159ba2e98e2ca780f6f2368d18e8",
+      "sha256": "87e102e39b13bfe373885397b730138c246562aa3b0d99f5cc19523ae26864c4",
       "task": "准备 SOC2 TSC 控制矩阵、证据和 TypeI/II 差距评估",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
@@ -9852,7 +9852,7 @@
     },
     {
       "name": "technical-seo-checker",
-      "sha256": "77a96a36c0e2d9e5ccf8ef791c244915be9ab8279ad8fca419f4668c4ba87ef7",
+      "sha256": "ffd8a22a527ac418fa981f020c272aff35df1c15fe08fb6743b06339f124d42c",
       "task": "审计技术 SEO 健康度",
       "decision": "ranked",
       "review_scope": "full-body-comparison",
@@ -10794,11 +10794,11 @@
     },
     {
       "name": "zoom-oauth-setup",
-      "sha256": "1521f5192bf2338c8b1d8128791db4236f86bc0e65589455b0536507e62c4822",
+      "sha256": "a389139713d95eede7352babde596ccd5eb785ccb50fbda6757ff1afe6c6893d",
       "task": "为 Zoom 集成选择凭据、grant、scope 与刷新令牌路径",
       "decision": "distinct",
       "review_scope": "metadata-and-usage-section",
-      "reason": "认证参考层面，使用摘录只覆盖 PKCE 表，description补足OAuth范围；不将其冒充已阅读全文的实现审查。",
+      "reason": "依据元数据和使用场景核对 Zoom OAuth 凭据、授权方式及范围选择。修订了参考表与跳转，不代表验证了授权流程或各接口的运行效果。",
       "compared_with": []
     },
     {

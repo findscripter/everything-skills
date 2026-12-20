@@ -2646,10 +2646,11 @@
         },
         {
           "path": "10-platform/zoom-oauth-setup/examples/s2s-oauth-redis.md",
-          "sha256": "b72238966db57e676b780118e155ac7a882d76373faa5d4c95d3d3c48c6324e7",
+          "sha256": "fb6acbedfbb30a71c1169e7fefab0d10d49adc6a968549424c9506ef8eb66e62",
           "source_url": "https://github.com/anthropics/knowledge-work-plugins/blob/250bdfd752d7f006ef93cc1aa2c58ec998ead871/partner-built/zoom-plugin/skills/oauth/examples/s2s-oauth-redis.md",
           "license": "MIT",
-          "license_path": "10-platform/zoom-oauth-setup/UPSTREAM-LICENSE.txt"
+          "license_path": "10-platform/zoom-oauth-setup/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "b72238966db57e676b780118e155ac7a882d76373faa5d4c95d3d3c48c6324e7"
         },
         {
           "path": "10-platform/zoom-oauth-setup/examples/token-refresh.md",
@@ -2674,10 +2675,11 @@
         },
         {
           "path": "10-platform/zoom-oauth-setup/references/classic-scopes.md",
-          "sha256": "708b88ad18d8f6f51eb8c7e36a8b02136a9d1be1ce49e593216db00d96b59f92",
+          "sha256": "15676bf2c0d925ead324d9ef13f272d010a0b2f1d6d0b31a1f1d94b5455cda8b",
           "source_url": "https://github.com/anthropics/knowledge-work-plugins/blob/250bdfd752d7f006ef93cc1aa2c58ec998ead871/partner-built/zoom-plugin/skills/oauth/references/classic-scopes.md",
           "license": "MIT",
-          "license_path": "10-platform/zoom-oauth-setup/UPSTREAM-LICENSE.txt"
+          "license_path": "10-platform/zoom-oauth-setup/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "708b88ad18d8f6f51eb8c7e36a8b02136a9d1be1ce49e593216db00d96b59f92"
         },
         {
           "path": "10-platform/zoom-oauth-setup/references/environment-variables.md",
@@ -2688,10 +2690,11 @@
         },
         {
           "path": "10-platform/zoom-oauth-setup/references/granular-scopes.md",
-          "sha256": "87f45367596242350287ef344a40472f05547def69939696817402c38ee41b24",
+          "sha256": "bb00fea403d97cea6b0bf1b2a3baf6440f3c74a81b02ce67b925c17515f64e23",
           "source_url": "https://github.com/anthropics/knowledge-work-plugins/blob/250bdfd752d7f006ef93cc1aa2c58ec998ead871/partner-built/zoom-plugin/skills/oauth/references/granular-scopes.md",
           "license": "MIT",
-          "license_path": "10-platform/zoom-oauth-setup/UPSTREAM-LICENSE.txt"
+          "license_path": "10-platform/zoom-oauth-setup/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "87f45367596242350287ef344a40472f05547def69939696817402c38ee41b24"
         },
         {
           "path": "10-platform/zoom-oauth-setup/references/oauth-errors.md",
@@ -2742,7 +2745,8 @@
       "notes": [
         "Resources copied byte-for-byte from tracked Git blobs; not executed during packaging.",
         "This snapshot restores missing resources and does not establish the revision used for the original SKILL.md adaptation.",
-        "Zoom plugin-local MIT license governs restored resources; the parent repository root Apache-2.0 label is not used as a substitute for that license."
+        "Zoom plugin-local MIT license governs restored resources; the parent repository root Apache-2.0 label is not used as a substitute for that license.",
+        "The two scope tables link to current developer site API families and retain the upstream operation IDs as link titles. The Redis example points to the numbered S2S heading. The original snapshot hashes are preserved in upstream_sha256."
       ],
       "audit_references": [
         {
@@ -5390,6 +5394,130 @@
           "reference": "scripts/migration_planner.py",
           "resolution": "bundled"
         }
+      ]
+    },
+    {
+      "name": "pitch-deck-refresh",
+      "skill_path": "05-business/pitch-deck-refresh",
+      "resolution": "bundle",
+      "source": {
+        "repository": "anthropics/financial-services",
+        "repository_id": 1165056385,
+        "commit": "120a31dcede4affa1d771cbf286a63ee331f92a4",
+        "tree": "118d45fc056bd250c55a451d368085872dc009b1",
+        "path": "plugins/vertical-plugins/investment-banking/skills/pitch-deck",
+        "url": "https://github.com/anthropics/financial-services/blob/120a31dcede4affa1d771cbf286a63ee331f92a4/plugins/vertical-plugins/investment-banking/skills/pitch-deck/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "05-business/pitch-deck-refresh/reference/calculation-standards.md",
+          "sha256": "1fc501a9683c89dc5ea9feaa2aeea19891d83acf5fa3e3657ba6310b664c772b",
+          "source_url": "https://github.com/anthropics/financial-services/blob/120a31dcede4affa1d771cbf286a63ee331f92a4/plugins/vertical-plugins/investment-banking/skills/pitch-deck/reference/calculation-standards.md",
+          "source_git_blob": "d62a761ac7ee3d464c7d50d70e2b30f770a4c216",
+          "license": "Apache-2.0",
+          "license_path": "05-business/pitch-deck-refresh/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "0100c51eecd0269ade54ad26f2459921d084cbdcee7ceb0965a8e1124091ac52"
+        },
+        {
+          "path": "05-business/pitch-deck-refresh/reference/formatting-standards.md",
+          "sha256": "f732c4004315174dba77e4ab9851cc71940c9a0bbf6dc9ae7d542d7c95a15116",
+          "source_url": "https://github.com/anthropics/financial-services/blob/120a31dcede4affa1d771cbf286a63ee331f92a4/plugins/vertical-plugins/investment-banking/skills/pitch-deck/reference/formatting-standards.md",
+          "source_git_blob": "2352c72e92cfb28b03d870a53411b921739ef0af",
+          "license": "Apache-2.0",
+          "license_path": "05-business/pitch-deck-refresh/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/pitch-deck-refresh/reference/slide-templates.md",
+          "sha256": "c0a0056745f2b576b7472ee8b6bad2ff88f4ceb1911ea23e25464c682c0577a4",
+          "source_url": "https://github.com/anthropics/financial-services/blob/120a31dcede4affa1d771cbf286a63ee331f92a4/plugins/vertical-plugins/investment-banking/skills/pitch-deck/reference/slide-templates.md",
+          "source_git_blob": "bac14319ef16a9a031dde9adb6dd37e466d8d26d",
+          "license": "Apache-2.0",
+          "license_path": "05-business/pitch-deck-refresh/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "05-business/pitch-deck-refresh/reference/xml-reference.md",
+          "sha256": "b56cbed905546483222dcfbab074e7c4635685109ccbb93839a2cb003fc4a939",
+          "source_url": "https://github.com/anthropics/financial-services/blob/120a31dcede4affa1d771cbf286a63ee331f92a4/plugins/vertical-plugins/investment-banking/skills/pitch-deck/reference/xml-reference.md",
+          "source_git_blob": "9c611a25750d6f6aa336e3190402518b6199724e",
+          "license": "Apache-2.0",
+          "license_path": "05-business/pitch-deck-refresh/UPSTREAM-LICENSE.txt",
+          "upstream_sha256": "7129951657df5795aa08a22d81cffc5cd1c35a21180aeb31273fcfbc99d487de"
+        },
+        {
+          "path": "05-business/pitch-deck-refresh/UPSTREAM-LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "source_url": "https://github.com/anthropics/financial-services/blob/120a31dcede4affa1d771cbf286a63ee331f92a4/LICENSE",
+          "source_git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "license": "Apache-2.0",
+          "license_path": "05-business/pitch-deck-refresh/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "User-provided PowerPoint template and source data",
+        "PowerPoint editing tool, LibreOffice (soffice) and Poppler (pdftoppm) for the documented rendering workflow"
+      ],
+      "notes": [
+        "The four reference files and license come from the pitch-deck skill in the investment banking plugin. Before this repair the local skill body matched the pinned SKILL.md after frontmatter and outer whitespace were removed. The historical adaptation revision remains unknown.",
+        "The companion pitch-agent plugin contains the same pitch-deck tree. No PowerPoint or rendering tests were performed.",
+        "The distributed XML reference marks its edit. Two trailing spaces were removed from the image relationship example. The calculation reference marks two corrected rounding examples. The remaining files retain upstream bytes."
+      ]
+    },
+    {
+      "name": "customs-trade-compliance",
+      "skill_path": "09-verticals/customs-trade-compliance",
+      "resolution": "bundle",
+      "source": {
+        "repository": "robyscar/ML_LLM_SKILLS_agent-skills_ai_evos",
+        "repository_id": 1168329042,
+        "commit": "1eda1feb184cfde82175d4ffa5feccf6501a4394",
+        "tree": "7d45b6e892e812edf66ef6b0f6065a7a9ac0c13f",
+        "path": "capabilities/customs-trade-compliance",
+        "url": "https://github.com/robyscar/ML_LLM_SKILLS_agent-skills_ai_evos/blob/1eda1feb184cfde82175d4ffa5feccf6501a4394/capabilities/customs-trade-compliance/SKILL.md",
+        "role": "resource-restoration-snapshot"
+      },
+      "resources": [
+        {
+          "path": "09-verticals/customs-trade-compliance/references/communication-templates.md",
+          "sha256": "df567df3de7f116ffab669f8c7b262dbef56e9da12de7b98ea5a21a755f96742",
+          "source_url": "https://github.com/robyscar/ML_LLM_SKILLS_agent-skills_ai_evos/blob/1eda1feb184cfde82175d4ffa5feccf6501a4394/capabilities/customs-trade-compliance/references/communication-templates.md",
+          "source_git_blob": "1e8f581764515fa1601cd57c9351f1f6d1502ada",
+          "license": "Apache-2.0",
+          "license_path": "09-verticals/customs-trade-compliance/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/customs-trade-compliance/references/decision-frameworks.md",
+          "sha256": "b8da39af51ef6920ac44e3de0ee5a743b1b581554eede78dcae1cb18c7938b74",
+          "source_url": "https://github.com/robyscar/ML_LLM_SKILLS_agent-skills_ai_evos/blob/1eda1feb184cfde82175d4ffa5feccf6501a4394/capabilities/customs-trade-compliance/references/decision-frameworks.md",
+          "source_git_blob": "ac9ed87adde0e60c1924a3ca3f86c925737f8104",
+          "license": "Apache-2.0",
+          "license_path": "09-verticals/customs-trade-compliance/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/customs-trade-compliance/references/edge-cases.md",
+          "sha256": "d67b98034b41bc6e55528e81d5f6fde31683c930997d7ed56339cc7ffc2c44a1",
+          "source_url": "https://github.com/robyscar/ML_LLM_SKILLS_agent-skills_ai_evos/blob/1eda1feb184cfde82175d4ffa5feccf6501a4394/capabilities/customs-trade-compliance/references/edge-cases.md",
+          "source_git_blob": "69b9074787aa2b0e40b2fdeb056e6f1edf83387c",
+          "license": "Apache-2.0",
+          "license_path": "09-verticals/customs-trade-compliance/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "path": "09-verticals/customs-trade-compliance/UPSTREAM-LICENSE.txt",
+          "sha256": "eecb16f2501d4a3d0fd0b3d5068d897d47627f240c6b26d42d69a05b5954721b",
+          "source_url": "https://github.com/robyscar/ML_LLM_SKILLS_agent-skills_ai_evos/blob/1eda1feb184cfde82175d4ffa5feccf6501a4394/LICENSE",
+          "source_git_blob": "2a6d82534be0262947287a0be5353bb2012d59b9",
+          "license": "Apache-2.0",
+          "license_path": "09-verticals/customs-trade-compliance/UPSTREAM-LICENSE.txt"
+        }
+      ],
+      "dependencies": [
+        "Product and shipment facts, applicable official guidance and qualified review for the relevant jurisdiction and filing date"
+      ],
+      "notes": [
+        "The three references are by Evos AI, copyright 2026 Evos AI. The pinned SKILL.md and LICENSE specify Apache-2.0. That scope applies to the restored files independently of the historical source declaration for the adapted guide.",
+        "The reference directory matches the Sickn33 distribution at https://github.com/sickn33/agentic-awesome-skills/tree/df309ba1c51f7aefddfb0cdc3457c7345595e281/skills/customs-trade-compliance/references (tree 41201266c3f492531401ae943e6a301b2d7af8b8). The original adaptation revision remains unknown.",
+        "Static reference material only. Check current law, deadlines, jurisdiction and filing authority with qualified reviewers before use.",
+        "The Evos AI release commit and the organization's profile update https://github.com/ai-evos/.github/commit/7ccb0768f2b919b5907f4a426ec1eb06799c87ca have the same GitHub author. The profile points to the former skills project. The resource source URL identifies the surviving snapshot, not an asserted transfer of repository identity."
       ]
     }
   ]

@@ -6,12 +6,12 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- 编制日期：2026-10-25（Asia/Shanghai）；分支整合至 part74，范围扩展增量至 part90
+- 最新扩充 · 2026-12-20 (Asia/Shanghai) · [part140](../data/skill-repos.part140.audit.md) · [审核记录](../data/discovery/2026-12-20/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
 - 收录条数：7084 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
-范围扩展与本轮候选核验见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[今日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[今日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
+历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
 
 ## 检索与截断
 
@@ -44,11 +44,12 @@ part85 扩展：农业食品与绿色软件、细分语言和认知/信息无障
 
 - `summary`：English one-line blurb（目录英文版）
 - `summary_zh`：Chinese one-line blurb（原摘要迁入；目录中文版优先）
-- `repository_id`：GitHub 稳定身份；已解析记录按 ID 唯一，旧名保存在 `previous_names` 与 `skill-repos.identity-aliases.json`，不作为新仓库计数。
-- `identity_checked_at` / `upstream_snapshot`：最近一次官方 API 链接检查；快照记录规范名称、归档/不可访问状态、默认分支提交、根许可证及待复核标记。首次观察是今后比较的起点，不代表曾核实原采编版本。
+- `repository_id`：GitHub 稳定身份；已解析记录按 ID 唯一，旧名保存在 `previous_names`，不作为新仓库计数。更新旧名后运行 `node scripts/load-skill-repos.mjs --write` 同步[别名表](../data/skill-repos.identity-aliases.json)，再运行 `node scripts/load-skill-repos.mjs --check` 对账。
+- `identity_checked_at` / `upstream_snapshot`：原分片中的 GitHub 快照记录规范名称、采集时的可用性、默认分支提交、根许可证及待复核标记。首次观察是今后比较的起点，不代表曾核实原采编版本。
+- [后续可用性复查](../data/skill-repos.availability.json)单列公开身份和归档状态。历史条目重新可访问时，保留原处置，待正文与许可复核后再考虑推荐。此类复查不增加仓库数，也不刷新 Stars。
 - `stars`、`source_commit_sha`、`last_reviewed`：保留原批次快照；链接检查不会伪装成技能全文/许可审阅，也不会把历史 MIT 快照追溯改成上游今天的许可证。
 - `current_review`：已完成的固定版本内容/分发/许可复审，记录独立 commit、真实 Tree、明确复审字段和证据台账。生成目录与 CLI 使用其当前视图，原批次字段仍保留在 JSONL；CLI 的 `recorded_snapshot` 返回旧值，Stars 与仓库身份不随内容复审改写。不可访问项没有当前 commit/tree，停止当前推荐并保留历史，不推断删除、私有或迁移。
-- 2026-10-23 身份纠正后共 2,673 条记录：2,654 个可解析不同 ID，19 条当前不可访问；不可访问不等同已删除。12 条重复行的原值、分片位置和证据更正保存在 [纠正回执](../data/catalog-corrections-2026-10-23.audit.json)，旧审计回执保留原样。
+- 2026-10-23 身份纠正后共 2,673 条记录：2,654 个可解析不同 ID，19 条当时不可访问；不可访问不等同已删除。12 条重复行的原值、分片位置和证据更正保存在 [纠正回执](../data/catalog-corrections-2026-10-23.audit.json)，旧审计回执保留原样。
 - README：`node scripts/refresh-readme-skill-repos-directory.mjs --lang=en|zh`
 
 part91（2026-10-26）扩展产品内嵌技能、医疗、求职、OpenWrt、幻灯片、工作流和技能基础设施；使用固定 commit/tree/blob 证据，排除测试/教程/演示薄仓库。
@@ -409,7 +410,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [momentic-ai/skills](https://github.com/momentic-ai/skills) | 14 | Momentic 官方 Agent Skills/MCP：让编码代理编写、运行并修复 Momentic E2E 测试。 | Unknown | 多 | 仅索引 · 上游可访问 |
 | [CrowdStrike/fusion-skills](https://github.com/CrowdStrike/fusion-skills) | 20 | CrowdStrike Falcon Fusion 官方社区技能包，用于工作流自动化（MIT）。 | MIT | 6 | 仅索引 · 上游可访问 |
 | [D-Robotics/rdk-skills](https://github.com/D-Robotics/rdk-skills) | 3 | 地瓜机器人 RDK 官方技能枢纽：板卡诊断、BSP、模型部署与 OE 工具链；代码与技能文档分开授权。 | Apache-2.0 (code); CC-BY-4.0 (skills/docs) | 97 | 仅索引 · 上游可访问 |
-| [ForgeCAD/forgecad-public-kit](https://github.com/ForgeCAD/forgecad-public-kit) | 941 | ForgeCAD历史GitHub技能来源；当前固定公开Git快照无SKILL.md，README引导至产品文档。 | MIT | 0 | 仅索引 · 仅历史来源 |
+| [ForgeCAD/forgecad-public-kit](https://github.com/ForgeCAD/forgecad-public-kit) | 941 | ForgeCAD历史GitHub技能来源；当前固定公开Git快照无SKILL.md，README引导至产品文档。 | MIT | 0 | 仅索引 · 上游已归档，仅历史来源 |
 | [fastah/ip-geofeed-skills](https://github.com/fastah/ip-geofeed-skills) | 7 | Fastah IP 地理馈送编写与审查技能，面向公开 RFC 8805 CSV，附可选地名检索 MCP。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
 | [Amazon-Quick/Amazon-Quick-official-catalog](https://github.com/Amazon-Quick/Amazon-Quick-official-catalog) | 50 | Amazon-Quick/Amazon-Quick-official-catalog：当前复审口径为 103，具体公开分发范围见固定版本证据。 复审： 补充复审：当前103个技能清单路径含已弃用的skill-builder改名入口；skill-architect继承并更新固定检查评测、运行指标与资源布局。其他已审变化为图标/校验和及已核实的README迁移，改名不算双份新增能力。 | MIT-0 | 103 | 仅索引 · 上游可访问 |
 | [lightpanda-io/agent-skill](https://github.com/lightpanda-io/agent-skill) | 102 | Apache Lightpanda 浏览器技能，覆盖 MCP、CLI 抓取、CDP 自动化及跨编码 Agent 的确定性 PandaScript 回放。 | Apache-2.0 | 2 | 仅索引 · 上游可访问 |
@@ -503,7 +504,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | 16,900 | 操作 OpenShell CLI、沙箱策略、推理路由与集群故障诊断。 复审：去掉OpenShift sandbox授予privileged SCC的旧建议，改排查UID/GID覆盖并使用restricted-v2 补充复审：内部helm-dev说明shared supervisor已从占位变真实assignment stream：TLS/JWT签名、受限token Secret读写/续期与health listener；新增internal release-captain的qualified pre-release→approved promotion→next-train维护流程，sync路由相应补齐，snap canary补prover alias。均属维护，不计公开4技能。 | Apache-2.0 | 4 | 仅索引 · 上游可访问 |
 | [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) | 9,161 | 使用 OpenPencil 检查和编辑 Figma .fig文件、导出资源并分析设计令牌。 复审：替换旧“figma无绑定方法”的说法，补Figma variables/getLocalVariables/createVariable/setValueForMode及node.setBoundVariable，区分Figma字段与OpenPencil字段 | MIT（skill；Cloud server Apache-2.0） | 1 | 仅索引 · 上游可访问 |
 | [qawolf/cli](https://github.com/qawolf/cli) | 3,455 | 通过 CLI 操作 QA Wolf 覆盖需求、缺陷报告、测试运行、环境与浏览器工作流。 复审：补多会话workspace隔离参数以免auth switch改变整机默认 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
-| [TanStack/ai](https://github.com/TanStack/ai) | 3,209 | 通过用户级集成技能选择 TanStack AI包并迁移应用。 复审：migration明确0.x→1.0：1.0删除所有0.x deprecated API，应先在0.x移到替代接口、再同时升级@tanstack/ai*；provider表增加-neon 补充复审：包级指南同步1.0 required threadId/runContext、AG-UI RUN_FINISHED而非[DONE]、REASONING事件、body→forwardedProps、移除旧interrupt APIs/monolithic adapter；artifact blobKey必填，旧0.x需backfill。MCP新增harness plugin/OAuth connector/events webhook/raw HMAC/dedup；CredentialStore按tenant+user非thread、secret静态加密/不记录。media输入走generationParamsFromRequest并补多模态角色/expiry边界。docs维护默认tone不再审批，客户端镜像不增count。 | MIT | 2 | 仅索引 · 上游可访问 |
+| [TanStack/ai](https://github.com/TanStack/ai) | 3,209 | 通过用户级集成技能选择 TanStack AI包并迁移应用。 复审：migration明确0.x→1.0：1.0删除所有0.x deprecated API，应先在0.x移到替代接口、再同时升级@tanstack/ai*；provider表增加-neon 补充复审：包级指南同步1.0 required threadId/runContext、AG-UI RUN_FINISHED而非&#91;DONE&#93;、REASONING事件、body→forwardedProps、移除旧interrupt APIs/monolithic adapter；artifact blobKey必填，旧0.x需backfill。MCP新增harness plugin/OAuth connector/events webhook/raw HMAC/dedup；CredentialStore按tenant+user非thread、secret静态加密/不记录。media输入走generationParamsFromRequest并补多模态角色/expiry边界。docs维护默认tone不再审批，客户端镜像不增count。 | MIT | 2 | 仅索引 · 上游可访问 |
 | [rhesis-ai/rhesis](https://github.com/rhesis-ai/rhesis) | 398 | 通过 Rhesis MCP 工作流设计 AI 测试套件、执行评估并检查反馈。 | MIT（skill；ee和品牌资产除外） | 1 | 仅索引 · 上游可访问 |
 | [vercel/sandbox](https://github.com/vercel/sandbox) | 212 | 使用 Vercel Sandbox SDK 构建隔离 Linux MicroVM执行和开发环境。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
 | [tensorlakeai/tensorlake-skills](https://github.com/tensorlakeai/tensorlake-skills) | 172 | 基于实时SDK文档集成 Tensorlake 沙箱、存储与编排。 | MIT | 1 | 仅索引 · 上游可访问 |
@@ -514,7 +515,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [anycap-ai/anycap](https://github.com/anycap-ai/anycap) | 45 | 使用 AnyCap 运行时处理媒体、网络研究、内容工作流和人工协作。 | MIT | 9 | 仅索引 · 上游可访问 |
 | [GregorLueg/bixverse](https://github.com/GregorLueg/bixverse) | 37 | 使用bixverse R接口开展单细胞分析、富集、bulk差异表达、网络及本体相似性分析。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [Seeed-Studio/ai-skills](https://github.com/Seeed-Studio/ai-skills) | 25 | 在明确工具依赖下提取有证据的数据手册信息，分析KiCad和OrCAD电路原理图。 | MIT (first-party skill packages); attributed upstream skills retain MIT notices | 2 | 仅索引 · 上游可访问 |
-| [uiverify/uiverify](https://github.com/uiverify/uiverify) | 23 | 设置视觉测试、编写确定性截图、分析界面变化并协调评审工作流。 复审：字体存在性检查由document.fonts.check改为(await document.fonts.load(...)).length>0 | MIT | 17 | 仅索引 · 上游可访问 |
+| [uiverify/uiverify](https://github.com/uiverify/uiverify) | 23 | 设置视觉测试、编写确定性截图、分析界面变化并协调评审工作流。 复审：字体存在性检查由document.fonts.check改为(await document.fonts.load(...)).length&gt;0 | MIT | 17 | 仅索引 · 上游可访问 |
 | [zvec-ai/zvec-agent-skills](https://github.com/zvec-ai/zvec-agent-skills) | 21 | 在 Python 和 Node.js 中构建 Zvec 向量检索与 RAG 应用。 | Apache-2.0 | 1 | 仅索引 · 上游可访问 |
 | [fastfold-ai/sandwalk](https://github.com/fastfold-ai/sandwalk) | 20 | 使用集成知识图谱、公开技能发现、定时工作流与远程计算的科研Agent工作区。 复审：SSH技能从HPC/Slurm manager改为通用OpenSSH远程访问，增加key/config/ProxyJump/tunnels/rsync与安全边界 补充复审：sandwalk-dev-loop/testing从.cursor移.agents，内容为双进程API/UI端口/HMR、密钥不打印与按变更选择CI/bench；属于开发维护面而非CLI运行时8个first-party技能，新目录不增用户技能数量。 | Apache-2.0 (product/first-party runtime skills); vendored integrations retain their licenses | 8 | 仅索引 · 上游可访问 |
 | [SocialGouv/iterion](https://github.com/SocialGouv/iterion) | 17 | 编写 Iterion Agent 工作流，使用含校验与收敛边界的可移植对抗审查流程。 复审：tool schema新增env_expansion braced\|none可选字段，其它DSL命令表不变。 | MIT (own code/skills); vendored components retain separate licenses | 2 | 仅索引 · 上游可访问 |
@@ -522,7 +523,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [event-catalog/skills](https://github.com/event-catalog/skills) | 13 | 将架构、C4模型、代码、流程和架构适应度规则写入 EventCatalog。 | MIT | 6 | 仅索引 · 上游可访问 |
 | [nylas/skills](https://github.com/nylas/skills) | 11 | 集成 Nylas 邮件、日历、联系人、CLI操作与邮件模板。 | MIT | 3 | 仅索引 · 上游可访问 |
 | [autonomous-ai/autonomous-circuit](https://github.com/autonomous-ai/autonomous-circuit) | 10 | 用角色分工技能、circuitcode和带验证闸门的KiCad harness设计与审查电路板。 | MIT | 7 | 仅索引 · 上游可访问 |
-| [drnachio/postext](https://github.com/drnachio/postext) | 8 | 将现有书籍、报告、幻灯片和扫描出版物转为具有测量版式的 Postext 项目。 复审：Postext port扩展乐谱ABC/MusicXML/MEI/Humdrum（>=1.54）及growWith/label corners等composed pages | MIT | 1 | 仅索引 · 上游可访问 |
+| [drnachio/postext](https://github.com/drnachio/postext) | 8 | 将现有书籍、报告、幻灯片和扫描出版物转为具有测量版式的 Postext 项目。 复审：Postext port扩展乐谱ABC/MusicXML/MEI/Humdrum（&gt;=1.54）及growWith/label corners等composed pages | MIT | 1 | 仅索引 · 上游可访问 |
 | [uselemma/lemma](https://github.com/uselemma/lemma) | 8 | 通过 Lemma 可观测工作流为应用添加追踪并诊断 AI 调用链。 | MIT | 2 | 仅索引 · 上游可访问 |
 | [scylladb/agent-skills](https://github.com/scylladb/agent-skills) | 7 | 构建与运维 ScyllaDB 数据模型、云端、Kubernetes、基准及向量和DynamoDB兼容集成。 复审：基准默认由目标两次改一次，第二次重复性检查仅用户要求 | Apache-2.0 | 8 | 仅索引 · 上游可访问 |
 | [PatterAI/skills](https://github.com/PatterAI/skills) | 6 | 构建 Patter 语音 Agent、电话集成、工具交接与通话诊断。 | MIT | 6 | 仅索引 · 上游可访问 |
@@ -1237,7 +1238,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [gbasin/stress-test-skill](https://github.com/gbasin/stress-test-skill) | 42 | 压力测试 Agent Skill。 | MIT | 1+ | 仅索引 · 上游可访问 |
 | [yujiachen-y/codebase-recon-skill](https://github.com/yujiachen-y/codebase-recon-skill) | 36 | 代码库侦察/概览 Agent Skill。 | MIT | 1+ | 仅索引 · 上游可访问 |
 | [awrshift/agent-memory-kit](https://github.com/awrshift/agent-memory-kit) | 33 | Claude Memory Kit 记忆技能包。 | MIT | 8 | 仅索引 · 上游可访问 |
-| [xberg-io/plugins](https://github.com/xberg-io/plugins) | 27 | Kreuzberg 文档处理 Codex/Claude 插件。 | MIT | 1+ | 仅索引 · 上游已归档 |
+| [xberg-io/plugins](https://github.com/xberg-io/plugins) | 27 | Kreuzberg 文档处理 Codex/Claude 插件。 | MIT | 1+ | 仅索引 · 上游可访问 |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 46,307 | 学术研究全流程 Claude Skills：检索→写作→审稿→修改→定稿。 | Other | 1+ | 仅索引 · 上游可访问 |
 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 39,270 | 面向 Nature 风格论文写作/绘图/审稿的科研 Agent Skills 大库（npx skills）。 | Apache-2.0 | 1+ | 仅索引 · 上游可访问 |
 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 32,065 | 女娲：蒸馏任意公开人物思维方式为可安装 Agent Skill。 | MIT | 1+ | 仅索引 · 上游可访问 |
@@ -1330,7 +1331,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | 5,533 | Nous Hermes Agent 独立目录：技能、插件、记忆、工具与指南。 | README 未单列 SPDX | 精选目录 | 仅索引 · 上游可访问 |
 | [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) | 5,034 | Agent Skills 中文终极指南：规范、安装、官方项目表与精选技能。 | Apache-2.0 | 精选+教程 | 仅索引 · 上游可访问 |
 | [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) | 2,691 | Tons of Skills 市场：440 插件、2984 条可见技能、347 代理定义；ccpi CLI 与 tonsofskills.com。 | MIT（脚手架） | 2984 / 440 插件 | 仅索引 · 上游可访问 |
-| [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | 2,619 | 67 套 DESIGN.md + SKILL.md 设计系统技能，用 npx typeui.sh pull <slug> 拉到 Cursor/Claude 等。 | MIT | 67 | 仅索引 · 上游可访问 |
+| [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | 2,619 | 67 套 DESIGN.md + SKILL.md 设计系统技能，用 npx typeui.sh pull &lt;slug&gt; 拉到 Cursor/Claude 等。 | MIT | 67 | 仅索引 · 上游可访问 |
 | [obra/superpowers-marketplace](https://github.com/obra/superpowers-marketplace) | 1,239 | Superpowers 的 Claude Code 插件市场：核心 superpowers、Elements of Style、插件开发技能、Private Journal MCP。 | MIT | 4 插件 | 仅索引 · 上游可访问 |
 | [numman-ali/n-skills](https://github.com/numman-ali/n-skills) | 1,041 | 跨代理精选市场（SKILL.md + AGENTS.md + openskills）：orchestration、gastown、dev-browser 等。 | Apache-2.0 | 5 | 仅索引 · 上游可访问 |
 | [hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) | 878 | Codex/ChatGPT 插件与技能精选，自称 Codex Marketplace，配套 hol.org/registry。 | README 未单列 SPDX | 精选列表 | 仅索引 · 上游可访问 |
@@ -1405,7 +1406,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [BZDmathclub/bzd-math-modeling-skills](https://github.com/BZDmathclub/bzd-math-modeling-skills) | 224 | 全国大学生数学建模竞赛全流程 Agent Skills（读题/建模/自查/评审） | Unknown | 约 15 | 仅索引 · 上游可访问 |
 | [fabricioctelles/skills](https://github.com/fabricioctelles/skills) | 75 | 跨 Kiro/Cursor/Windsurf/Claude/Codex 的可复用 Agent Skills 集合 | Unknown | 多 | 仅索引 · 上游可访问 |
 | [Unknown-333/awesome-data-engineering-skills](https://github.com/Unknown-333/awesome-data-engineering-skills) | 17 | 数据工程（dbt/Airflow/Spark 等）Agent Skills 精选 | Unknown | 约 36 | 仅索引 · 上游可访问 |
-| [naderelewa/Product-to-Prod](https://github.com/naderelewa/Product-to-Prod) | 41 | 产品管理全链路 Claude/Codex 技能与插件（PRD/路线图/GTM） | Unknown | 多 | 仅索引 · 不可访问，保留历史 |
+| [naderelewa/Product-to-Prod](https://github.com/naderelewa/Product-to-Prod) | 41 | 产品管理全链路 Claude/Codex 技能与插件（PRD/路线图/GTM） | Unknown | 多 | 仅索引 · 上游可访问，仅历史来源 |
 | [ConnorGriffin/skills](https://github.com/ConnorGriffin/skills) | 20 | UI mockup/浏览器验证/Codebase Memory/worktree 等便携编码技能 | Unknown | 多 | 仅索引 · 上游可访问 |
 | [codejunkie99/x-article-skills](https://github.com/codejunkie99/x-article-skills) | 21 | 研究、写作与打包 X 平台长文的 8 个 Agent Skills | Unknown | 8 | 仅索引 · 上游可访问 |
 | [aka-kika/akakika-skills](https://github.com/aka-kika/akakika-skills) | 10 | 40 个面向冷静原生软件与 Agent 工作流的 SKILL.md 集合 | Unknown | 40 | 仅索引 · 上游可访问 |
@@ -2177,7 +2178,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 
 | 仓库 | Stars | README 摘要 | 许可 | 技能数 | 采编 |
 |---|---:|---|---|---|---|
-| [vostride/agent-qa](https://github.com/vostride/agent-qa) | 914 | [agent-qa](https://vostride.com) 官方技能包：编写网页和移动端测试、基于证据排障、检查 memidex 记忆；QA 运行器保留经验证的经验并淘汰过时知识。 | FSL-1.1-ALv2 (commercial competition restricted) | 4 | 仅索引 · 上游可访问 |
+| [vostride/agent-qa](https://github.com/vostride/agent-qa) | 914 | agent-qa 官方技能包：编写网页和移动端测试、基于证据排障、检查 memidex 记忆；QA 运行器保留经验证的经验并淘汰过时知识。 | FSL-1.1-ALv2 (commercial competition restricted) | 4 | 仅索引 · 上游可访问 |
 | [cooldk/kunavo-claude-plugin](https://github.com/cooldk/kunavo-claude-plugin) | 0 | Kunavo 官方 Claude Code 插件与独立技能，可查询模型、生成文本、图片、视频和音乐，跟踪任务并按密钥查询用量。生成内容需要 API 密钥和预付余额。本地源图会上传，任何持有链接的人都能查看。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [inference-sh/skills](https://github.com/inference-sh/skills) | 722 | inference.sh 官方技能：图像/视频生成、LLM、搜索、SDK/UI 组件。 | MIT | 工具+指南技能包 | 仅索引 · 上游可访问 |
 | [giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) | 337 | 模块化 Claude Code 插件市场：150+ 技能、45+ 代理，覆盖 Java/TS/Python/PHP/AWS。 | MIT | 150+ | 仅索引 · 上游可访问 |
@@ -2369,7 +2370,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [HeshamFS/materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) | 66 | 计算材料学 Agent Skills。 | Apache-2.0 | 1+ | 仅索引 · 上游可访问 |
 | [Dianel555/DSkills](https://github.com/Dianel555/DSkills) | 64 | CLI 工具类 AI 编程助手 Skills。 | MIT | 1+ | 仅索引 · 上游可访问 |
 | [heleninsights-dot/phd-deepread-workflow](https://github.com/heleninsights-dot/phd-deepread-workflow) | 61 | 博士生精读文献 CLI 工作流 Skills。 | MIT | 1+ | 仅索引 · 上游可访问 |
-| [KieranGao/general-readme-skill](https://github.com/KieranGao/general-readme-skill) | 61 | 为任意项目生成专业 README 的 Skill。 | MIT | 1+ | 仅索引 · 不可访问，保留历史 |
+| [KieranGao/general-readme-skill](https://github.com/KieranGao/general-readme-skill) | 61 | 为任意项目生成专业 README 的 Skill。 | MIT | 1+ | 仅索引 · 上游可访问，仅历史来源 |
 | [Equilateral-AI/equilateral-agents-open-core](https://github.com/Equilateral-AI/equilateral-agents-open-core) | 59 | 多 Agent 编排开源核心（含可安装 Skills）。 | MIT | 1+ | 仅索引 · 上游可访问 |
 | [btachinardi/church](https://github.com/btachinardi/church) | 58 | 整洁代码「教团」式 subagents/插件包。 | MIT | 1+ | 仅索引 · 上游可访问 |
 | [suntay44/buildable-plugin-skills](https://github.com/suntay44/buildable-plugin-skills) | 53 | 本地优先 AI 应用构建脑（Claude 插件 Skills）。 | MIT | 1+ | 仅索引 · 上游可访问 |
@@ -3456,7 +3457,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [HKTITAN/cursor-sdk](https://github.com/HKTITAN/cursor-sdk) | 2 | 开发 Cursor SDK和CLI集成、运行、钩子、规则、MCP及子Agent配置。 | MIT | 11 | 仅索引 · 上游可访问 |
 | [CAS-CLab/EasyFoam](https://github.com/CAS-CLab/EasyFoam) | 1 | 以基于证据且受人工治理的流程规划、编写、运行、恢复和验证OpenFOAM v13算例。 | Apache-2.0 (skill library); OpenFOAM and separate benchmark datasets retain their licenses | 1 | 仅索引 · 上游可访问 |
 | [Gabriel-Dalton/digital-sustainability-skill](https://github.com/Gabriel-Dalton/digital-sustainability-skill) | 1 | 审查数字可持续性、估算软件碳影响，并形成附来源证据的改进与报告流程。 | MIT (authored skill); cited standards and provider data retain source terms | 1 | 仅索引 · 上游可访问 |
-| [locize/locize-agents](https://github.com/locize/locize-agents) | 1 | 使用项目术语表、风格指南、翻译记忆与截图上下文评审 Locize 翻译。 复审：i18next-localization翻译后补npx i18next-cli lint检查{{name}}/$t()/<0>占位差异，status提示仍与原语言相同的值。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [locize/locize-agents](https://github.com/locize/locize-agents) | 1 | 使用项目术语表、风格指南、翻译记忆与截图上下文评审 Locize 翻译。 复审：i18next-localization翻译后补npx i18next-cli lint检查{{name}}/$t()/&lt;0&gt;占位差异，status提示仍与原语言相同的值。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [tempu-village/taskmate](https://github.com/tempu-village/taskmate) | 1 | 将明确选定的 Obsidian 笔记转为可评审的 TaskMate 任务并维护 Markdown 记录。 复审：增加在TaskMate内复审Source抽取候选的source-review-workflow和source_review.py | MIT | 1 | 仅索引 · 上游可访问 |
 | [CNaught-Inc/eco-first](https://github.com/CNaught-Inc/eco-first) | 0 | 利用带来源说明的可持续性清单审查项目、规划架构并给出排序后的发现。 | MIT (authored skills); cited cloud carbon datasets retain provider terms | 2 | 仅索引 · 上游可访问 |
 | [DigitalPebble/spruce-sql-advisor](https://github.com/DigitalPebble/spruce-sql-advisor) | 0 | 编写和优化结合 SPRUCE 数据的 AWS CUR 2.0 查询，用于 FinOps 与 GreenOps 分析。 | Apache-2.0 (skill/code); external AWS billing and SPRUCE data retain their terms | 1 | 仅索引 · 上游可访问 |
@@ -5176,7 +5177,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [LcpMarvel/motion-director](https://github.com/LcpMarvel/motion-director) | 0 | Motion-director skill for planning and implementing animation/motion design workflows. | MIT | 1 public skill | 仅索引 · 上游可访问 |
 | [lis022892-dot/promptforge-ai](https://github.com/lis022892-dot/promptforge-ai) | 1 | Local-first AI short-video storyboard generator + Agent Skill validator + MCP server. No API key required. | MIT | 2 public skills | 仅索引 · 上游可访问 |
 | [mehulsingh721/nestjs-microservices-skill](https://github.com/mehulsingh721/nestjs-microservices-skill) | 0 | A Claude skill for building scalable NestJS microservices: Nest CLI monorepo, typed gRPC contracts from one zod registry, owner-side Redis caching, BullMQ jobs, strict TypeScript, DRY, Docker, and a hardened API gateway. Write the rules once; Claude follows them in every project. | MIT | 1 public skills | 仅索引 · 上游可访问 |
-| [MostafaTabiefar/grafana-dashboard-workflow](https://github.com/MostafaTabiefar/grafana-dashboard-workflow) | 0 | Safe dashboards-as-code workflow for live Grafana dashboards, from scripts or an AI agent (Claude Code skill): validate every SQL query via /api/ds/query, test ECharts and Business Text panel JavaScript on empty data, stage a [PREVIEW] copy and promote with a version guard. ویرایش امن داشبورد Grafana | MIT | 1 public skills | 仅索引 · 上游可访问 |
+| [MostafaTabiefar/grafana-dashboard-workflow](https://github.com/MostafaTabiefar/grafana-dashboard-workflow) | 0 | Safe dashboards-as-code workflow for live Grafana dashboards, from scripts or an AI agent (Claude Code skill): validate every SQL query via /api/ds/query, test ECharts and Business Text panel JavaScript on empty data, stage a &#91;PREVIEW&#93; copy and promote with a version guard. ویرایش امن داشبورد Grafana | MIT | 1 public skills | 仅索引 · 上游可访问 |
 | [Nayan/kasturi-design-system](https://github.com/Nayan/kasturi-design-system) | 0 | Kasturi design-system skill for consistent UI design and implementation guidance. | Apache-2.0 | 1 public skill | 仅索引 · 上游可访问 |
 | [nsasoft/nsauditor-ai-agent-skill](https://github.com/nsasoft/nsauditor-ai-agent-skill) | 4 | AI Agent Skill for NSAuditor AI — gives any AI coding agent built-in knowledge of NSAuditor's MCP tools, schemas, plugins, and security audit workflows. Works with Claude Code, Cursor, Windsurf, and any MCP-aware agent. | MIT | 1 public skills | 仅索引 · 上游可访问 |
 | [realarmaansidhu/xpilot-mcp](https://github.com/realarmaansidhu/xpilot-mcp) | 0 | XPilot by Realize Labs: Official Remote MCP Server (19 tools) & Universal Agent Skill for Claude Code, OpenCode, Codex, and Cursor | MIT | 1 public skills | 仅索引 · 上游可访问 |
@@ -5807,7 +5808,7 @@ part140（2026-12-20）新增 74 个独立仓库身份；覆盖科研行业、�
 | [NulightJens/rocket-fuel-skill](https://github.com/NulightJens/rocket-fuel-skill) | 75 | Fable+Codex 联合创始人式 V/I 操作系统技能。 | 其他 | 1 | 仅索引 · 上游可访问 |
 | [adewale/skill-eval-harness](https://github.com/adewale/skill-eval-harness) | 73 | Agent Skill 成对变体评测与轨迹产物 harness。 | 其他 | 工具 | 仅索引 · 上游可访问 |
 | [Tasihi89/build-to-learn](https://github.com/Tasihi89/build-to-learn) | 72 | 以学习为目标、构建为测验的 Claude 技能。 | 其他 | 1 | 仅索引 · 上游可访问 |
-| [levi-qiao/longgraph-skill](https://github.com/levi-qiao/longgraph-skill) | 71 | 长程多任务账本循环 Agent Skill（跨宿主）。 | 其他 | 1 | 仅索引 · 不可访问，保留历史 |
+| [levi-qiao/longgraph-skill](https://github.com/levi-qiao/longgraph-skill) | 71 | 长程多任务账本循环 Agent Skill（跨宿主）。 | 其他 | 1 | 仅索引 · 上游可访问，仅历史来源 |
 | [Lyn-77/ProMentor](https://github.com/Lyn-77/ProMentor) | 70 | 把 AI 编程助手变成阶梯式导师的 Skill。 | 其他 | 1 | 仅索引 · 上游可访问 |
 | [lingbol088-spec/auto-skill-installer](https://github.com/lingbol088-spec/auto-skill-installer) | 68 | AI Agent 技能自动发现与安装器。 | 其他 | 工具 | 仅索引 · 不可访问，保留历史 |
 | [pc-style/skill-view](https://github.com/pc-style/skill-view) | 68 | 本地 Web GUI 检视各来源 SKILL.md。 | 其他 | 工具 | 仅索引 · 上游可访问 |

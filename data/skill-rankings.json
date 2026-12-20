@@ -1728,7 +1728,7 @@
     "id": "ib-template-fill",
     "title": "投行 PPT 模板填充",
     "title_en": "Populate an investment-banking template",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-20",
     "triggers": [
       "投行模板填充",
       "PPT模板填充",
@@ -1741,15 +1741,15 @@
     "entries": [
       {
         "skill": "ib-pitch-deck-builder",
-        "sha256": "1fb25c65a7e69340b1b46dbf95efeacb62833a099cfa6e0a4a1cc004947fd076",
-        "reason": "正文集中给出抽数、映射、排版、财务校验与有限修复循环；使用前核对演示与渲染工具。",
-        "reason_en": "The body includes extraction, mapping, formatting, financial checks and a bounded repair loop; verify presentation/rendering tools first."
+        "sha256": "73a9233e2684c6f3113ab6bbcf3ebd4d713e56adcf13bc1cdc34016c166cd54f",
+        "reason": "中文流程集中提供数据校验、模板映射、财务复算和三轮修复上限，适合常规模板填充。",
+        "reason_en": "The Chinese guide brings source checks, template mapping, financial formulas and a three-round repair limit together for routine template fills."
       },
       {
         "skill": "pitch-deck-refresh",
-        "sha256": "738effc9e32dc2782e890f478138840fdc472ba36253f6c98a4c55b09d820696",
-        "reason": "同类英文详细流程；要求先读的四份 reference 文件未随目录提供，补齐后才可采用。",
-        "reason_en": "A detailed English alternative; four required reference files are absent from its directory and must be supplied before use."
+        "sha256": "5a5c6a674f572115e98029035ad82bae903ae30d89bb3cc4f2dc6cc4ee8c4db6",
+        "reason": "英文流程附四份参考，适合按页型映射数据、核对公式和调整 OOXML。先确认 LibreOffice 与 pdftoppm 可用。",
+        "reason_en": "The English workflow includes four guides for slide-specific mapping, formula checks and OOXML edits. Check LibreOffice and pdftoppm first."
       }
     ]
   },
@@ -2037,7 +2037,7 @@
       },
       {
         "skill": "pytdc-therapeutics-data-commons",
-        "sha256": "243c0dc89a235a454c29ae0b5599419d0a5fad5ccd8601f443f11f9902e2e3fd",
+        "sha256": "6dba5210ab9d78da78771f89bfde33d40fb27d2f89f46453aa029e5e6d2c21cc",
         "reason": "补充缓存和格式转换；测试标签充当预测的示例占位必须替换，不能据其报告模型效果。",
         "reason_en": "Adds caching and conversion notes; placeholders using test labels as predictions must be replaced and cannot substantiate model quality."
       }
@@ -2439,7 +2439,7 @@
     "id": "technical-seo-health-audit",
     "title": "审计技术 SEO 健康度",
     "title_en": "Audit technical SEO health",
-    "reviewed_at": "2026-11-15",
+    "reviewed_at": "2026-12-20",
     "triggers": [
       "技术SEO体检",
       "抓取索引SEO检查",
@@ -2448,7 +2448,7 @@
     "entries": [
       {
         "skill": "technical-seo-checker",
-        "sha256": "77a96a36c0e2d9e5ccf8ef791c244915be9ab8279ad8fca419f4668c4ba87ef7",
+        "sha256": "ffd8a22a527ac418fa981f020c272aff35df1c15fe08fb6743b06339f124d42c",
         "reason": "基础设施九步证据报告，含迁移、批量URL及不可信页面内容边界。",
         "reason_en": "A focused nine-step evidence audit with migration, bulk-URL and untrusted-page boundaries."
       },

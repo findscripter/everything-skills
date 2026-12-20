@@ -18,11 +18,8 @@ if (!['en', 'zh'].includes(LANG)) {
 }
 const STATUS_EN = { '仅索引': 'indexed-only', '已采编': 'curated', '本项目': 'this-project' };
 function pickSummary(o) {
-  if (LANG === 'zh') {
-    const zh = o.summary_zh;
-    if (zh != null && String(zh).trim()) return zh;
-  }
-  return o.summary;
+  const summary = LANG === 'zh' && String(o.summary_zh ?? '').trim() ? o.summary_zh : o.summary;
+  return String(summary).replace(/!?\[([^\]\n]+)\]\([^()\n]+\)/g, '$1');
 }
 function pickStatus(s) {
   const v = String(s ?? '');
@@ -70,7 +67,10 @@ function fmtStars(n) {
 }
 
 function cell(s) {
-  return String(s).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
+  // Upstream summaries are plain text. A relative Markdown link would resolve
+  // under INDEX/ in this repository rather than in the source repository.
+  return String(s).replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/\[/g, '&#91;').replace(/\]/g, '&#93;').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
 }
 
 const COLS = LANG === 'en'
@@ -86,6 +86,13 @@ function table(list) {
 }
 
 let meta = await fs.readFile(META, 'utf8');
+if (meta.includes('{{LATEST_BATCH}}')) {
+  const latest = [...meta.matchAll(/^part(\d+)（(\d{4}-\d{2}-\d{2})）/gm)].at(-1);
+  if (!latest) throw new Error('Missing dated batch in data/skill-repos.meta.md');
+  const [, part, date] = latest;
+  const label = LANG === 'en' ? 'Latest batch' : '最新扩充';
+  meta = meta.replace('{{LATEST_BATCH}}', `${label} · ${date} (Asia/Shanghai) · [part${part}](../data/skill-repos.part${part}.audit.md) · [${LANG === 'en' ? 'Review records' : '审核记录'}](../data/discovery/${date}/)`);
+}
 meta = meta.replaceAll('{{COUNT}}', String(repos.length));
 meta = meta.replace(/^# 技能仓库总目\s*\n+/ , '');
 

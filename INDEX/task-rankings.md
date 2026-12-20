@@ -981,14 +981,14 @@ Humanize Chinese prose while preserving register · 2026-12-04
 
 ## 投行 PPT 模板填充 · ib-template-fill
 
-Populate an investment-banking template · 2026-11-15
+Populate an investment-banking template · 2026-12-20
 
 检索任务：`投行模板填充`、`PPT模板填充`、`投行路演`、`pitch deck`、`pitch deck template`、`populate slides`、`季度数据刷新`
 
 | 顺序 | 技能 | 推荐理由与条件 |
 | --- | --- | --- |
-| 1 | [`ib-pitch-deck-builder`](../05-business/ib-pitch-deck-builder/SKILL.md) | 正文集中给出抽数、映射、排版、财务校验与有限修复循环；使用前核对演示与渲染工具。 |
-| 2 | [`pitch-deck-refresh`](../05-business/pitch-deck-refresh/SKILL.md) | 同类英文详细流程；要求先读的四份 reference 文件未随目录提供，补齐后才可采用。 |
+| 1 | [`ib-pitch-deck-builder`](../05-business/ib-pitch-deck-builder/SKILL.md) | 中文流程集中提供数据校验、模板映射、财务复算和三轮修复上限，适合常规模板填充。 |
+| 2 | [`pitch-deck-refresh`](../05-business/pitch-deck-refresh/SKILL.md) | 英文流程附四份参考，适合按页型映射数据、核对公式和调整 OOXML。先确认 LibreOffice 与 pdftoppm 可用。 |
 
 <a id="income-statement-yoy"></a>
 
@@ -1335,7 +1335,7 @@ Integrate Stripe subscription payments · 2026-11-15
 
 ## 审计技术 SEO 健康度 · technical-seo-health-audit
 
-Audit technical SEO health · 2026-11-15
+Audit technical SEO health · 2026-12-20
 
 检索任务：`技术SEO体检`、`抓取索引SEO检查`、`technical seo health audit`
 

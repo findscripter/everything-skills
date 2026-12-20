@@ -17,24 +17,6 @@ source: sickn33/agentic-awesome-skills
 source_license: MIT
 source_license_scope: "Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence. Original adaptation revision unrecorded; this scope note is not an SPDX expression."
 ---
----
-name: php-pro
-title: PHP 进阶开发
-description: 当用 PHP 8+ 写高性能后端、处理大数据集或重构遗留 OOP 代码时使用；产出用生成器/迭代器/SPL 节省内存、强类型且 PSR 合规、含完善异常处理的惯用实现；不适用于其他语言、仅需基础 PHP 语法解释、或无法改动运行时与依赖配置的场景；触发词：生成器、SPL、PHP 8 枚举、严格类型、性能剖析
-domain: 研发/misc
-triggers: [PHP 8 开发, 生成器 yield, 迭代器, SPL 数据结构, match 表达式, 枚举 enum, 构造器属性提升, 联合类型, 严格类型 strict_types, 内存优化, PHP 性能剖析, PSR 规范, trait 复用, 魔术方法, 自定义异常]
-tags: [php, 性能优化, 内存管理, 面向对象, 类型系统, spl, psr, 研发]
-level: 精通
-status: stable
-agents: [claude-code, codex, cursor, gemini-cli]
-tools: [php, composer, Xdebug, Blackfire, PHPStan, Psalm, PHP_CodeSniffer, PHPUnit, OPcache]
-requires: []
-related: []
-combines_with: []
-license: MIT
-source: sickn33/agentic-awesome-skills
-source_license: MIT
----
 ## 何时使用
 
 适用：
