@@ -113,7 +113,7 @@ test('repo requires a nonempty query and warns on historical records', t => {
 test('availability rechecks preserve review eligibility and reject conflicting identities', t => {
   const { write, invoke } = catalogFixture(t);
   write('data/skill-repos.jsonl', repoRow);
-  const check = { full_name: repoRow.full_name, repository_id: 123, state: 'active' };
+  const check = { full_name: repoRow.full_name, repository_id: 123, state: 'active', commit: 'a'.repeat(40), tree: 'b'.repeat(40) };
   write('data/skill-repos.availability.json', { schema_version: 1, checked_at: '2026-02-01', repositories: [check] });
   const result = invoke('repo', 'demo/entry', '--json');
   assert.equal(result.status, 0, result.stderr);
@@ -125,7 +125,12 @@ test('availability rechecks preserve review eligibility and reject conflicting i
   assert.equal(row.recommendation, 'historical-only');
   assert.equal(row.stars, repoRow.stars);
   assert.match(invoke('repo', 'demo/entry').stdout, /可访问.*历史/);
+  write('data/skill-repos.jsonl', { ...repoRow, upstream_snapshot: { state: 'unavailable', checked_at: '2026-03-02' } });
+  assert.match(invoke('repo', 'demo/entry').stdout, /不可访问.*历史/);
   write('data/skill-repos.jsonl', { ...repoRow, repository_id: 456 });
+  assert.notEqual(invoke('repo', 'demo/entry', '--json').status, 0);
+  write('data/skill-repos.jsonl', repoRow);
+  write('data/skill-repos.availability.json', { schema_version: 1, checked_at: '2026-02-01', repositories: [{ ...check, tree: check.commit }] });
   assert.notEqual(invoke('repo', 'demo/entry', '--json').status, 0);
 });
 
