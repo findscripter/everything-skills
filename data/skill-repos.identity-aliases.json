@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20",
+  "checked_at": "2026-12-21",
   "identity_basis": "GitHub repository ID. checked_at is the latest identity check among alias-bearing rows. See individual shards for per-row dates.",
   "aliases": [
     {
@@ -401,6 +401,20 @@
       "canonical_name": "thunderr67/shadcn-baseui",
       "previous_names": [
         "ThunderboltDev/shadcn-baseui"
+      ]
+    },
+    {
+      "repository_id": 1272652921,
+      "canonical_name": "calebikhuohon/popperian-reasoning",
+      "previous_names": [
+        "calebikhuohon/popperian"
+      ]
+    },
+    {
+      "repository_id": 1163890915,
+      "canonical_name": "collabute/collabute-agent-skills",
+      "previous_names": [
+        "muperdev/collabute-agent-skills"
       ]
     }
   ]
