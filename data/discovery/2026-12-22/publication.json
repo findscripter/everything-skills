@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "status": "published",
+  "published_at": "2026-12-22T09:30:56.710621+08:00",
+  "baseline_rows": 7168,
+  "added_new_repository_ids": 86,
+  "final_catalog_rows": 7254,
+  "selected_unique_identities": 215,
+  "held_count": 110,
+  "excluded_count": 19,
+  "unreviewed_reserve_count": 3096,
+  "verified_reference_count": 388,
+  "unchanged_baseline_data_blobs": 137,
+  "source_data_equal_across_languages": true,
+  "publication": {
+    "main": {
+      "pr": 221,
+      "url": "https://github.com/findscripter/everything-skills/pull/221",
+      "data_commit": "20bc85788a0958678cf1036e38009878752a7e99",
+      "merge_commit": "17e50e54f96f00f4278ca438c78f5cd0ddfef64f",
+      "tree": "729903a04f089b6a69905a119fdd6b798f29afbc"
+    },
+    "zh": {
+      "pr": 222,
+      "url": "https://github.com/findscripter/everything-skills/pull/222",
+      "data_commit": "54a486cfa94763710db33a026b45b9a6b88f0435",
+      "merge_commit": "182bb60cce2479bdd840d61167129830588aaae9",
+      "tree": "1be2053a76a56377a62be34e67451645e9d32230"
+    }
+  },
+  "validation": {
+    "local_windows_tests": {
+      "main": {
+        "tests": 295,
+        "pass": 292,
+        "fail": 0,
+        "skipped": 3
+      },
+      "zh": {
+        "tests": 295,
+        "pass": 292,
+        "fail": 0,
+        "skipped": 3
+      }
+    },
+    "linux_pr_tests": {
+      "main": {
+        "pr": 221,
+        "head_sha": "20bc85788a0958678cf1036e38009878752a7e99",
+        "run_id": 50944369674,
+        "url": "https://github.com/findscripter/everything-skills/actions/runs/50944369674",
+        "counts": {
+          "tests": 295,
+          "pass": 295,
+          "fail": 0,
+          "skipped": 0
+        }
+      },
+      "zh": {
+        "pr": 222,
+        "head_sha": "54a486cfa94763710db33a026b45b9a6b88f0435",
+        "run_id": 50944380378,
+        "url": "https://github.com/findscripter/everything-skills/actions/runs/50944380378",
+        "counts": {
+          "tests": 295,
+          "pass": 295,
+          "fail": 0,
+          "skipped": 0
+        }
+      }
+    },
+    "checks": [
+      "provenance",
+      "packaged assets",
+      "standard YAML distribution",
+      "both language builds",
+      "examples",
+      "site build",
+      "staged Git bytes/coverage/privacy",
+      "post-commit read-only generation"
+    ],
+    "windows_skip": "Windows platform skips are retained in the actual counts above; exact-head Linux PR CI must pass all tests with zero skips.",
+    "retry": {
+      "initial_windows_suite": {
+        "log_sha256": "b5b44fa6edb9d39d4a7b35820b4c498db94d820a98d80a8993e184b2ac0f2bd3",
+        "counts": {
+          "tests": 295,
+          "pass": 291,
+          "fail": 1,
+          "skipped": 3,
+          "cancelled": 0,
+          "todo": 0
+        }
+      },
+      "isolated_test": {
+        "log_sha256": "b5f43c3716c2745339ec9081bcafb280b981254138cc75ea7fc8c0b299f67e34",
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "skipped": 0,
+          "cancelled": 0,
+          "todo": 0
+        }
+      },
+      "same_tree_full_rerun": {
+        "log_sha256": "4bc729715846a0d46ee36b0f89d2a854fb34d6a48e96fb2167339140da01d5cf",
+        "counts": {
+          "tests": 295,
+          "pass": 292,
+          "fail": 0,
+          "skipped": 3,
+          "cancelled": 0,
+          "todo": 0
+        }
+      },
+      "tree": "729903a04f089b6a69905a119fdd6b798f29afbc",
+      "test": "server wrapper drains large output, rejects occupied ports and cleans its process tree",
+      "scope": "One normal server assertion failed during parallel Windows suites. The unchanged test passed alone and the complete English suite passed when run separately. No timeout, test, implementation or source change. Cause unconfirmed."
+    }
+  },
+  "required_ci": [
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "20bc85788a0958678cf1036e38009878752a7e99",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/50944369674",
+      "run_id": 50944369674,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "20bc85788a0958678cf1036e38009878752a7e99",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/50944369689",
+      "run_id": 50944369689,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "17e50e54f96f00f4278ca438c78f5cd0ddfef64f",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/50944814652",
+      "run_id": 50944814652,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "publish-site",
+      "head_sha": "17e50e54f96f00f4278ca438c78f5cd0ddfef64f",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/50944814718",
+      "run_id": 50944814718,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "54a486cfa94763710db33a026b45b9a6b88f0435",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/50944380378",
+      "run_id": 50944380378,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "54a486cfa94763710db33a026b45b9a6b88f0435",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/50944380374",
+      "run_id": 50944380374,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "182bb60cce2479bdd840d61167129830588aaae9",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/50944816361",
+      "run_id": 50944816361,
+      "conclusion": "success"
+    }
+  ],
+  "remote_branch_cleanup": {
+    "main": {
+      "pr": 221,
+      "branch": "findscripter/discovery-20261222",
+      "verified_merged_head": "20bc85788a0958678cf1036e38009878752a7e99",
+      "merge_commit": "17e50e54f96f00f4278ca438c78f5cd0ddfef64f",
+      "target_verified_at": "17e50e54f96f00f4278ca438c78f5cd0ddfef64f",
+      "deleted": true,
+      "open_dependency_check": true,
+      "protected": false
+    },
+    "zh": {
+      "pr": 222,
+      "branch": "findscripter/discovery-20261222-zh",
+      "verified_merged_head": "54a486cfa94763710db33a026b45b9a6b88f0435",
+      "merge_commit": "182bb60cce2479bdd840d61167129830588aaae9",
+      "target_verified_at": "182bb60cce2479bdd840d61167129830588aaae9",
+      "deleted": true,
+      "open_dependency_check": true,
+      "protected": false
+    }
+  },
+  "live_catalog": {
+    "url": "https://findscripter.github.io/everything-skills/",
+    "published_repository_count": 7254,
+    "published_repository_rows": 7254,
+    "published_bundled_skill_count": 1115,
+    "verified_new_repositories": 86,
+    "verified_sample": [
+      "07rjain/launch-check",
+      "0xbbdd/Codex-Render-Tables-Skills",
+      "13constant/lazy-but-smart",
+      "2859493743/scientific-figure-rebuilder"
+    ],
+    "api_source_commit": "17e50e54f96f00f4278ca438c78f5cd0ddfef64f",
+    "api_revision": "7992cba01607639aabc6d3e0d5d6307ddaec7a02e6b147b89c7d0d84fe68d4a7",
+    "http_objects": {
+      "api/v1/manifest.json": {
+        "url": "https://findscripter.github.io/everything-skills/api/v1/manifest.json",
+        "sha256": "9a120e74728ab4038eb27fea72a80e7c53f66ebaa211808be2418971bec1a3a0",
+        "bytes": 1024
+      },
+      "index.html": {
+        "url": "https://findscripter.github.io/everything-skills/index.html",
+        "sha256": "85fa1eeddd455628acbbf724547839c3866a6612c604b1274b987c8d54fa4482",
+        "bytes": 17546
+      },
+      "app.mjs?v=ff12c97b6d09": {
+        "url": "https://findscripter.github.io/everything-skills/app.mjs?v=ff12c97b6d09",
+        "sha256": "ff12c97b6d0953db15ab3a20943969a5277708cd54e9186833a9fa9b6a6b94ad",
+        "bytes": 30295
+      },
+      "api/v1/repositories.json": {
+        "url": "https://findscripter.github.io/everything-skills/api/v1/repositories.json",
+        "sha256": "19032c4540f52fb4489639f72a89fbd8a5b01e71eed6bb2094a9e37e3774eeb2",
+        "bytes": 4174908
+      },
+      "catalog.json?v=fc5acdd434c3": {
+        "url": "https://findscripter.github.io/everything-skills/catalog.json?v=fc5acdd434c3",
+        "sha256": "fc5acdd434c3d24753b65ff50cb2f596febb47cf6d9b68ed8070333a17e2f1a9",
+        "bytes": 4147040
+      }
+    },
+    "verified_at": "2026-12-22T01:30:22.050511+00:00",
+    "method": "Checked the versioned catalog referenced by the deployed web application plus the API manifest and repository index. Confirmed unique stable IDs, bilingual summaries, category, URL and license scope against every new entry."
+  },
+  "limitations": [
+    "Repository metadata only: no skill bodies copied and no bundled-skill or ranking change.",
+    "Complete dispositions cover the selected identities, not the unreviewed search reserve or all upstream bodies.",
+    "No candidate installation/execution, external message or paid service call; no runtime, scientific, financial, accessibility, privacy or media-rights certification.",
+    "Each row records the applicable license scope and its source links."
+  ],
+  "selected_identity_occurrences": 215,
+  "cross_stream_duplicates": [],
+  "baseline_duplicate_count": 0,
+  "search_source": "../../skill-repos.part142.search-provenance.json",
+  "search_windows": {
+    "science": 47,
+    "product": 24,
+    "breadth": 40,
+    "parent": 12,
+    "related": 9
+  },
+  "attachment_attempts": {
+    "prs": [
+      221,
+      222
+    ],
+    "attached": false,
+    "reason": "The chat attachment service rejected both requests at its 100-identity limit. Both URLs are in the publication table."
+  },
+  "admission_breakdown": {
+    "infrastructure_without_skill_entries": 12,
+    "public_instruction_paths_including_routers": 77,
+    "baseline_hit_occurrences": 411
+  },
+  "publication_transport": {
+    "method": "Git atomic push",
+    "identity": "Git atomically pushed both reviewed commits. GitHub confirmed the exact commit and tree IDs.",
+    "forced": false
+  },
+  "other_disposition_reference_count": 565,
+  "verified_selected_references": 953,
+  "identity_links": [
+    {
+      "repository_id": 1220679011,
+      "canonical_name": "0xbbdd/Codex-Render-Tables-Skills",
+      "previous_names": [
+        "qianfei11/Codex-Render-Tables-Skills"
+      ]
+    },
+    {
+      "repository_id": 1198734945,
+      "canonical_name": "ilia-pluzhnikov/box-diagram",
+      "previous_names": [
+        "RaiconY/box-diagram"
+      ]
+    }
+  ],
+  "search_candidate_associations": 3997,
+  "excess_cross_stream_associations": 686,
+  "streams": {
+    "science": {
+      "held": 25,
+      "accepted": 23,
+      "rejected": 2
+    },
+    "product": {
+      "accepted": 15,
+      "held": 32,
+      "rejected": 5
+    },
+    "breadth": {
+      "accepted": 24,
+      "held": 32,
+      "rejected": 3
+    },
+    "parent": {
+      "accepted": 13,
+      "held": 13,
+      "rejected": 5
+    },
+    "related": {
+      "rejected": 4,
+      "accepted": 11,
+      "held": 8
+    }
+  },
+  "review_notes": [
+    "Only public independent repositories that passed review count as additions.",
+    "The review covers a representative file for each admitted repository. Public paths and repository additions are counted separately.",
+    "Searches include bounded page, size and license filters. They do not represent the entire ecosystem."
+  ],
+  "independent_holds": 2,
+  "manifest_routes": 34,
+  "marketplace_target_scope": "External target checks from the related stream include all its outcomes. Only directories with verified targets were eligible.",
+  "external_manifest_checks": 30,
+  "missing_manifest_targets": 4,
+  "matching_manifest_names": 29,
+  "rejected_matching_exports": 1,
+  "matching_export_ids": [
+    1302028695
+  ],
+  "unique_nonbaseline_candidates": 3311,
+  "search_hit_occurrences": 5411,
+  "repeated_nonbaseline_hits_within_streams": 1003,
+  "sibling_checks": 6,
+  "corrections_applied": 29,
+  "raw_baseline_ids": 7150,
+  "effective_baseline_ids": 7153,
+  "effective_final_ids": 7239,
+  "alias_index_updated": true,
+  "search_verification": {
+    "source_commit": "17e50e54f96f00f4278ca438c78f5cd0ddfef64f",
+    "terms_checked": 88,
+    "scope": "Applied the website and client search functions locally to the deployed catalog and API data. Each new name and alias ranked its canonical repository first."
+  }
+}
