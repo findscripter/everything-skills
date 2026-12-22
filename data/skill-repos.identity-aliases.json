@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21",
+  "checked_at": "2026-12-22",
   "identity_basis": "GitHub repository ID. checked_at is the latest identity check among alias-bearing rows. See individual shards for per-row dates.",
   "aliases": [
     {
@@ -415,6 +415,20 @@
       "canonical_name": "collabute/collabute-agent-skills",
       "previous_names": [
         "muperdev/collabute-agent-skills"
+      ]
+    },
+    {
+      "repository_id": 1220679011,
+      "canonical_name": "0xbbdd/Codex-Render-Tables-Skills",
+      "previous_names": [
+        "qianfei11/Codex-Render-Tables-Skills"
+      ]
+    },
+    {
+      "repository_id": 1198734945,
+      "canonical_name": "ilia-pluzhnikov/box-diagram",
+      "previous_names": [
+        "RaiconY/box-diagram"
       ]
     }
   ]
