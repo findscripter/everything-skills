@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "identity_basis": "GitHub repository ID. checked_at is the latest identity check among alias-bearing rows. See individual shards for per-row dates.",
   "aliases": [
     {
@@ -429,6 +429,27 @@
       "canonical_name": "ilia-pluzhnikov/box-diagram",
       "previous_names": [
         "RaiconY/box-diagram"
+      ]
+    },
+    {
+      "repository_id": 1204055351,
+      "canonical_name": "freestylefly/learn-flow-skill",
+      "previous_names": [
+        "freestylefly/learn-flow"
+      ]
+    },
+    {
+      "repository_id": 1204052352,
+      "canonical_name": "freestylefly/paper-reader-skill",
+      "previous_names": [
+        "freestylefly/paper-reader"
+      ]
+    },
+    {
+      "repository_id": 1358845705,
+      "canonical_name": "heyseven7/lean-codex",
+      "previous_names": [
+        "root071/lean-codex"
       ]
     }
   ]
