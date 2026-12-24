@@ -396,7 +396,8 @@
       1338962867,
       1181503064,
       1222587475,
-      1229818152
+      1229818152,
+      1495811144
     ],
     "scope": "Fixed README/SKILL/license evidence and identity checks; no execution.",
     "checked": [
@@ -679,6 +680,14 @@
         "tree": "88af9e25e027a1d4a368b3b90e50548c76fa9590",
         "decision": "accepted",
         "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "healthvietnam/healthvietnam.com",
+        "repository_id": 1495811144,
+        "commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+        "tree": "81b4223a9cd6fd6622e19af3a8d03fa195c0a5c4",
+        "decision": "accepted",
+        "reason": "Ported from PR #212 after fixed object and five skill paths review"
       }
     ],
     "objections": [],
