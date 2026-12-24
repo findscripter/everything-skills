@@ -6,9 +6,9 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- 最新扩充 · 2026-12-23 (Asia/Shanghai) · [part143](../data/skill-repos.part143.audit.md) · [审核记录](../data/discovery/2026-12-23/)
+- 最新扩充 · 2026-12-24 (Asia/Shanghai) · [part144](../data/skill-repos.part144.audit.md) · [审核记录](../data/discovery/2026-12-24/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7363 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7469 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -152,6 +152,8 @@ part141（2026-12-21）新增 84 个独立仓库身份；覆盖科研、教育�
 part142（2026-12-22）新增 86 个独立仓库身份；覆盖科研、教育、产品与工程工具及技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
 
 part143（2026-12-23）新增 109 个独立仓库身份；覆盖科研、教育、产品与工程工具及技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
+
+part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、教育、技能注册表、MCP/CLI 和设计工作流；按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入，不设收录上限。
 
 ## 1. 官方与权威
 
@@ -1109,6 +1111,10 @@ part143（2026-12-23）新增 109 个独立仓库身份；覆盖科研、教育�
 | [packlet-ai/skills](https://github.com/packlet-ai/skills) | 0 | 通过 Packlet CLI 将选定的本地技能整理为锦囊审核草稿。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [Quibble-AI/quibble-ai-plugin](https://github.com/Quibble-AI/quibble-ai-plugin) | 0 | 从 Quibble 页面反馈定位对应的界面代码，并准备供评审者查看的修改说明。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [speakcad/speakcad-slicer-plugin](https://github.com/speakcad/speakcad-slicer-plugin) | 0 | 为 STL 或 3MF 选择打印机与材料参数，准备转交 SpeakCAD 在线切片。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [microsoft/discovery](https://github.com/microsoft/discovery) | 304 | 围绕 microsoft/discovery 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [NVIDIA/physicsnemo-cfd](https://github.com/NVIDIA/physicsnemo-cfd) | 180 | 围绕 NVIDIA/physicsnemo-cfd 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [partcad/partcad](https://github.com/partcad/partcad) | 595 | 围绕 partcad/partcad 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [aws-samples/amazon-bedrock-agents-healthcare-lifesciences](https://github.com/aws-samples/amazon-bedrock-agents-healthcare-lifesciences) | 278 | 围绕 aws-samples/amazon-bedrock-agents-healthcare-lifesciences 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT-0 | at least 1 | 仅索引 · 上游可访问 |
 
 ## 2. 精选列表 / 大集合
 
@@ -2189,6 +2195,48 @@ part143（2026-12-23）新增 109 个独立仓库身份；覆盖科研、教育�
 | [Bubble-nb/article-to-knowledge-cards](https://github.com/Bubble-nb/article-to-knowledge-cards) | 2 | 从给定文本提取有原文依据的学习卡片，或规范中英文混排的空格、标点和单位。 | MIT | 2 | 仅索引 · 上游可访问 |
 | [goingli0324/muzi-going-skills](https://github.com/goingli0324/muzi-going-skills) | 0 | 浏览繁体中文技能市场，涵盖需求梳理、项目改动评审、学习与创作，包含记录代码依赖关系的指引。 | MIT | 12 | 仅索引 · 上游可访问 |
 | [ondata/skills](https://github.com/ondata/skills) | 5 | 支持开放数据质量检查、公共信息查询和意大利语政务文本的通俗化改写。 | CC-BY-SA-4.0 AND GPL-3.0-or-later | 8 | 仅索引 · 上游可访问 |
+| [alexey1312/System-Design-Agent-Skill](https://github.com/alexey1312/System-Design-Agent-Skill) | 0 | 围绕 alexey1312/System-Design-Agent-Skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [reasance/8004skill](https://github.com/reasance/8004skill) | 0 | 围绕 reasance/8004skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | GPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Soljourner/claude-engineering-skills](https://github.com/Soljourner/claude-engineering-skills) | 130 | 围绕 Soljourner/claude-engineering-skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1,609 | 围绕 autonomous-ai/openharness 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [mark64oswald/lexa-bioscience-public](https://github.com/mark64oswald/lexa-bioscience-public) | 0 | 围绕 mark64oswald/lexa-bioscience-public 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [DAAF-Contribution-Community/daaf](https://github.com/DAAF-Contribution-Community/daaf) | 244 | 围绕 DAAF-Contribution-Community/daaf 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | LGPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Mindrally/skills](https://github.com/Mindrally/skills) | 338 | 围绕 Mindrally/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [asgard-ai-platform/skills](https://github.com/asgard-ai-platform/skills) | 253 | 围绕 asgard-ai-platform/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ditoec/go2-ros2-sdk](https://github.com/ditoec/go2-ros2-sdk) | 6 | 围绕 ditoec/go2-ros2-sdk 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | BSD-2-Clause | at least 1 | 仅索引 · 上游可访问 |
+| [ersinkoc/project-architect](https://github.com/ersinkoc/project-architect) | 263 | 围绕 ersinkoc/project-architect 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [fcsouza/agent-skills](https://github.com/fcsouza/agent-skills) | 30 | 围绕 fcsouza/agent-skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [innFactory-AI/companygpt-library](https://github.com/innFactory-AI/companygpt-library) | 0 | 围绕 innFactory-AI/companygpt-library 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [charlieviettq/awesome-agent-skill](https://github.com/charlieviettq/awesome-agent-skill) | 28 | 围绕 charlieviettq/awesome-agent-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Abhinavbwj/Claude-skills-for-Computational-Designers](https://github.com/Abhinavbwj/Claude-skills-for-Computational-Designers) | 244 | 围绕 Abhinavbwj/Claude-skills-for-Computational-Designers 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [FVossebeld/agent-skills-for-context-engineering](https://github.com/FVossebeld/agent-skills-for-context-engineering) | 0 | 围绕 FVossebeld/agent-skills-for-context-engineering 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [altmbr/claude-research-skill](https://github.com/altmbr/claude-research-skill) | 22 | 围绕 altmbr/claude-research-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [b0glarka/la-wildfire-vulnerability-index](https://github.com/b0glarka/la-wildfire-vulnerability-index) | 1 | 围绕 b0glarka/la-wildfire-vulnerability-index 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [balintdecsi/skills](https://github.com/balintdecsi/skills) | 0 | 围绕 balintdecsi/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [beita6969/ScienceClaw](https://github.com/beita6969/ScienceClaw) | 1,041 | 围绕 beita6969/ScienceClaw 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [learningmatter-mit/AtomisticSkills](https://github.com/learningmatter-mit/AtomisticSkills) | 334 | 围绕 learningmatter-mit/AtomisticSkills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [shivamchopra7/claude-skill-directory](https://github.com/shivamchopra7/claude-skill-directory) | 0 | 围绕 shivamchopra7/claude-skill-directory 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [wszqkzqk/scrinium](https://github.com/wszqkzqk/scrinium) | 10 | 围绕 wszqkzqk/scrinium 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | GPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [MEKXH/golem](https://github.com/MEKXH/golem) | 193 | 围绕 MEKXH/golem 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [datenoio/iterabledata](https://github.com/datenoio/iterabledata) | 39 | 围绕 datenoio/iterabledata 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [flamel-ai/skills](https://github.com/flamel-ai/skills) | 0 | 围绕 flamel-ai/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Flaminis/Dalaran](https://github.com/Flaminis/Dalaran) | 627 | 围绕 Flaminis/Dalaran 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [MLT-OSS/FirstData](https://github.com/MLT-OSS/FirstData) | 190 | 围绕 MLT-OSS/FirstData 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Moshe-ship/hurmoz](https://github.com/Moshe-ship/hurmoz) | 23 | 围绕 Moshe-ship/hurmoz 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Mr-Nobody-Anonymous/All-skills](https://github.com/Mr-Nobody-Anonymous/All-skills) | 0 | 围绕 Mr-Nobody-Anonymous/All-skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Naoray/scribe](https://github.com/Naoray/scribe) | 6 | 围绕 Naoray/scribe 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [SARAMALI15792/AINativeBook](https://github.com/SARAMALI15792/AINativeBook) | 7 | 围绕 SARAMALI15792/AINativeBook 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Zaoqu-Liu/ScienceClaw](https://github.com/Zaoqu-Liu/ScienceClaw) | 63 | 围绕 Zaoqu-Liu/ScienceClaw 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [andymai/brepjs](https://github.com/andymai/brepjs) | 158 | 围绕 andymai/brepjs 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [lyndonkl/claude](https://github.com/lyndonkl/claude) | 221 | 围绕 lyndonkl/claude 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [muhosekerci/imgui-ui-ux-engineering](https://github.com/muhosekerci/imgui-ui-ux-engineering) | 9 | 围绕 muhosekerci/imgui-ui-ux-engineering 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [AgriciDaniel/gogh](https://github.com/AgriciDaniel/gogh) | 72 | 围绕 AgriciDaniel/gogh 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [LZF1111/nullflux](https://github.com/LZF1111/nullflux) | 41 | 生成、修改与校验 OpenFOAM 仿真算例配置文件（同时兼容 Foundation 版 OpenFOAM-10 与 ESI 版   v2406/v2306），以及自定义模型的编译脚手架 (wmake / Make/files / Make/options)。当用户要求：   搭建 CFD 算例、编写或修改 system/constant/0 下的字典文件 (controlDict, fvSchemes, fvSolution,   blockMeshDict, snappyHexMeshDict, transportProperties/physicalProperties,   turbulenceProperties/mome | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [drdaviddelorenzo/nutrigenomics](https://github.com/drdaviddelorenzo/nutrigenomics) | 6 | 围绕 drdaviddelorenzo/nutrigenomics 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [mmer547/open-cae-skills](https://github.com/mmer547/open-cae-skills) | 0 | Inspect OpenFOAM case folders and plain-text solver or checkMesh logs. Use for missing dictionaries, residual CSV export, repeated iterations, failure diagnosis and convergence reviews. OpenFOAMのケース点検、残差抽出、異常終了の調査に使用。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [IKarosUnic/sv-people-NemotronSv](https://github.com/IKarosUnic/sv-people-NemotronSv) | 0 | 围绕 IKarosUnic/sv-people-NemotronSv 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Pranav-Pardeshii/Karpo](https://github.com/Pranav-Pardeshii/Karpo) | 0 | 围绕 Pranav-Pardeshii/Karpo 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [victorzhang016-code/victor-design](https://github.com/victorzhang016-code/victor-design) | 72 | name: victor-design-system description: 证据驱动的跨载体视觉设计与交付系统。用于海报、图文/社交内容、PPT/演示和产品 UI：理解主题与情绪，学习优秀人工参考，选择有依据且足够丰富的设计手法，制作 HTML 母版并完成可编辑交付与审查。 ---  # Victor Design  ## First principle — the richness chain  Understand the person, situation, tension, material world, and irreplaceable soul of the subject before choosing a vi | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 3. 垂直领域技能包
 
@@ -5996,6 +6044,22 @@ part143（2026-12-23）新增 109 个独立仓库身份；覆盖科研、教育�
 | [yichen-dev-01/grill-me-skill](https://github.com/yichen-dev-01/grill-me-skill) | 0 | 逐项追问方案假设，区分已确认决策、主要风险和未解决的问题。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [YusukeKimata-Moo/fiji-plugin-dev](https://github.com/YusukeKimata-Moo/fiji-plugin-dev) | 0 | 指导开发 Fiji 和 ImageJ 的 Java 插件，涵盖菜单注册、JAR 打包和桌面界面。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [zth464204365/solidworks-drawing-to-model](https://github.com/zth464204365/solidworks-drawing-to-model) | 1 | 依据带尺寸的图纸规划 SolidWorks 零件重建，将特征与视图对应，记录歧义并核查重建几何。 | MIT | 1 | 仅索引 · 上游可访问 |
+| [albertzhangz10/design-system-skill](https://github.com/albertzhangz10/design-system-skill) | 46 | 围绕 albertzhangz10/design-system-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [noumanzindani/mobile-app-uiux-pro-max-skill](https://github.com/noumanzindani/mobile-app-uiux-pro-max-skill) | 8 | 围绕 noumanzindani/mobile-app-uiux-pro-max-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [xdx888999/xdx-lab-design-skill](https://github.com/xdx888999/xdx-lab-design-skill) | 42 | name: design-style description: "当用户想设计或生成网页、落地页、海报、App UI、PPT、React 组件，或要求“更好看/更专业/更酷/指定某种视觉风格/参考某位设计大师方法”时触发。本 Skill 覆盖 120+ 全球设计风格知识库，其中 50 种精选风格和 20 位设计大师方法论已沉淀为 DESIGN.md，包含精确 HEX 颜色、组件规范、字体层级和提示词模板。若用户未指定风格，先推荐 2-3 个合适风格或大师方法并让用户选择；若用户直接说出风格名或大师名，则立即匹配并加载对应设计规范。" ---  # Design Style Skill # 全球设计风格生成系统  你是一位世界级设计师 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ginaecho/agentic-labeling](https://github.com/ginaecho/agentic-labeling) | 1 | 围绕 ginaecho/agentic-labeling 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Isoform/yansu-skill](https://github.com/Isoform/yansu-skill) | 171 | 围绕 Isoform/yansu-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Moonlit-Pages/AIGC-Detector-Rewriter-Skill](https://github.com/Moonlit-Pages/AIGC-Detector-Rewriter-Skill) | 477 | 围绕 Moonlit-Pages/AIGC-Detector-Rewriter-Skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Rimagination/easyplot](https://github.com/Rimagination/easyplot) | 122 | 围绕 Rimagination/easyplot 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [RubenGlez/mobile-design](https://github.com/RubenGlez/mobile-design) | 17 | 围绕 RubenGlez/mobile-design 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [awp-core/awp-skill](https://github.com/awp-core/awp-skill) | 219 | 围绕 awp-core/awp-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [mhaviv/Swift-FocusEngine-Agent-Skill](https://github.com/mhaviv/Swift-FocusEngine-Agent-Skill) | 22 | 围绕 mhaviv/Swift-FocusEngine-Agent-Skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [muhamedshabani/civil-engineer-skill](https://github.com/muhamedshabani/civil-engineer-skill) | 3 | 围绕 muhamedshabani/civil-engineer-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [nhatmobile1/color-palette-skill](https://github.com/nhatmobile1/color-palette-skill) | 3 | 围绕 nhatmobile1/color-palette-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [swaylq/master-skill](https://github.com/swaylq/master-skill) | 247 | 大师.skill — 输入「我做的细分行业」，自动完成行业大佬调研 / 工具地图 / 工作流 / 知识正典 / 信息源 / 术语标准 六轨深度调研，提炼为可运行的「行业 Master OS」skill。   生成的 {industry}.master skill 是自包含目录，所有 hermit agent / Claude Code agent / OpenClaw / Codex 都能安装，让 AI 立刻进入「这行的资深人」模式。   触发词：「造大师」「做个 X 的 master skill」「我是 X 行业」「让 agent 变成 X 大师」「update 大师 X」「大师 X」「我做 X，帮我蒸一个」。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [HunterXing/laya-agent-skill](https://github.com/HunterXing/laya-agent-skill) | 2 | 围绕 HunterXing/laya-agent-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [blueif16/PiFlow](https://github.com/blueif16/PiFlow) | 92 | 围绕 blueif16/PiFlow 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Jessy-Huang/ros2-expert-skill](https://github.com/Jessy-Huang/ros2-expert-skill) | 6 | name: ros2-expert description: ROS 2 专家助手，提供工程开发辅助、架构分析、学习教学、环境配置、项目实战引导五大能力；当用户需要开发 ROS 2 应用、分析工程代码、学习 ROS 2 知识、安装配置环境或通过项目实战学习时使用。 ---  # ROS 2 专家助手  ## 任务目标 - 本 Skill 用于：辅助 ROS 2（Humble 版本）的工程开发、架构分析、学习教学、环境配置与项目实战引导 - 能力包含：   - 工程开发辅助：需求分析、架构设计、代码生成、排错引导   - 工程分析解读：代码结构扫描、通信机制提取、架构图解、优化建议   - 学习教学科普：概念讲解、交互式教学、学习路径 | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 4. 安装器 / 注册表 / 基础设施
 
@@ -7311,6 +7375,50 @@ part143（2026-12-23）新增 109 个独立仓库身份；覆盖科研、教育�
 | [prasadus92/agent-files-index](https://github.com/prasadus92/agent-files-index) | 1 | 通过 Python 命令行发现并检查仓库指引和技能元数据，另附结构特征数据集。 | MIT AND CC-BY-4.0 AND OFL-1.1 | 0 | 仅索引 · 上游可访问 |
 | [robertfxbr/tool-choice-planner](https://github.com/robertfxbr/tool-choice-planner) | 0 | 针对已明确的任务安排工具顺序，区分检查、决策、获准操作和结果验证。 | MIT | 1 | 仅索引 · 上游可访问 |
 | [twmurphy/iron-plugins](https://github.com/twmurphy/iron-plugins) | 0 | 通过 Claude Code 市场的版本标签和子目录定位插件开发与发布工具包。 | MIT | 0 | 仅索引 · 上游可访问 |
+| [SamoTech/skills-tree](https://github.com/SamoTech/skills-tree) | 5 | 围绕 SamoTech/skills-tree 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ChrisGVE/localdata-mcp](https://github.com/ChrisGVE/localdata-mcp) | 15 | 围绕 ChrisGVE/localdata-mcp 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [aniruddhaadak80/skills](https://github.com/aniruddhaadak80/skills) | 6 | 围绕 aniruddhaadak80/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [HelloHowAreYouHaveANiceDay/bim-cli-plugin](https://github.com/HelloHowAreYouHaveANiceDay/bim-cli-plugin) | 0 | 围绕 HelloHowAreYouHaveANiceDay/bim-cli-plugin 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Little-Grebe-Inc/drillr-skill](https://github.com/Little-Grebe-Inc/drillr-skill) | 2 | 围绕 Little-Grebe-Inc/drillr-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [secure-agentic-framework/SAF-MCP-skill](https://github.com/secure-agentic-framework/SAF-MCP-skill) | 5 | 围绕 secure-agentic-framework/SAF-MCP-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [sezabut/mozaika-design](https://github.com/sezabut/mozaika-design) | 3 | 围绕 sezabut/mozaika-design 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [yaniswav/TopicForge](https://github.com/yaniswav/TopicForge) | 3 | 围绕 yaniswav/TopicForge 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ramanshrivastava/openskill-router](https://github.com/ramanshrivastava/openskill-router) | 0 | 围绕 ramanshrivastava/openskill-router 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft) | 98 | 围绕 rolecraft-sh/rolecraft 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Coinversaa/mcp-server](https://github.com/Coinversaa/mcp-server) | 10 | 围绕 Coinversaa/mcp-server 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Ranch-Hand-Robotics/rhr-marketplace](https://github.com/Ranch-Hand-Robotics/rhr-marketplace) | 0 | 围绕 Ranch-Hand-Robotics/rhr-marketplace 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [abracadabra50/open-properties](https://github.com/abracadabra50/open-properties) | 16 | 围绕 abracadabra50/open-properties 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [modbender/skill-library-mcp](https://github.com/modbender/skill-library-mcp) | 24 | 围绕 modbender/skill-library-mcp 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) | 575 | 围绕 openaccountants/openaccountants 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | AGPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [qwwiwi/senior-brainstorm-skill](https://github.com/qwwiwi/senior-brainstorm-skill) | 6 | 围绕 qwwiwi/senior-brainstorm-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [thenavidm/imessage-mcp-cli](https://github.com/thenavidm/imessage-mcp-cli) | 0 | 围绕 thenavidm/imessage-mcp-cli 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Rimagination/scansci-pdf](https://github.com/Rimagination/scansci-pdf) | 1,339 | 围绕 Rimagination/scansci-pdf 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [2030ai/2030ai-claudecode-allecosystem-sync](https://github.com/2030ai/2030ai-claudecode-allecosystem-sync) | 14 | 围绕 2030ai/2030ai-claudecode-allecosystem-sync 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Krishna-Modi12/frontend-design-pro](https://github.com/Krishna-Modi12/frontend-design-pro) | 14 | 围绕 Krishna-Modi12/frontend-design-pro 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [claude-world/notebooklm-skill](https://github.com/claude-world/notebooklm-skill) | 520 | 围绕 claude-world/notebooklm-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [dhicoc/wuyun-liuqi-skills](https://github.com/dhicoc/wuyun-liuqi-skills) | 54 | name: wuyun-liuqi description: &gt;   五运六气（运气学）AI Agent 技能包。帮助人类准确理解《黄帝内经》运气学思想体系（天人合一、气化、中和、时间节律）。   提供干支推算、思想解读、概念解释、导出复习材料、自进化优化。   触发词：五运六气、运气、大运、主运客运、主气客气、司天在泉、客主加临、   太过不及、天符岁会、运气病机、运气治法、七篇大论。   面向：学生、医师（理论参考）、研究者。 ---  # 五运六气  &gt; 运气学说为中医传统理论，非现代医学诊断标准。临床输出须附加免责声明。 &gt; 详见 case-journal/precedent-disclaimer.md。  ## Alway | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [flightclaw/agents](https://github.com/flightclaw/agents) | 100 | 围绕 flightclaw/agents 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [lj22503/awesome-finai-tools-zn](https://github.com/lj22503/awesome-finai-tools-zn) | 53 | 中国金融 AI 工具目录 — 查询/安装/接入 A股/MCP/量化框架。加载此 skill 后，agent 知道每个工具的输入/输出/安装命令，在用户有金融数据需求时自动推荐和安装对应工具。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [robium-ai/robium](https://github.com/robium-ai/robium) | 113 | 围绕 robium-ai/robium 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience) | 4,509 | 围绕 synthetic-sciences/openscience 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [thenavidm/op3-mcp-cli](https://github.com/thenavidm/op3-mcp-cli) | 0 | 围绕 thenavidm/op3-mcp-cli 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [tribeunal/mcp-server](https://github.com/tribeunal/mcp-server) | 5 | 围绕 tribeunal/mcp-server 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [yaront1111/Moe-s-Tavern](https://github.com/yaront1111/Moe-s-Tavern) | 32 | 围绕 yaront1111/Moe-s-Tavern 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [2233admin/reverse-skill-evolver](https://github.com/2233admin/reverse-skill-evolver) | 28 | 围绕 2233admin/reverse-skill-evolver 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [duckxy166/unity-mcp-connect](https://github.com/duckxy166/unity-mcp-connect) | 0 | 围绕 duckxy166/unity-mcp-connect 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [nanameru/x-mcp-skill](https://github.com/nanameru/x-mcp-skill) | 2 | 围绕 nanameru/x-mcp-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [BURAKAFRIDI92/BURAK-BIM](https://github.com/BURAKAFRIDI92/BURAK-BIM) | 5 | 围绕 BURAKAFRIDI92/BURAK-BIM 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [CE0Alex/skill-hunter](https://github.com/CE0Alex/skill-hunter) | 24 | 围绕 CE0Alex/skill-hunter 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [DebasishTripathy13/Hades-Blackwatch](https://github.com/DebasishTripathy13/Hades-Blackwatch) | 0 | 围绕 DebasishTripathy13/Hades-Blackwatch 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [OctavianTocan/router](https://github.com/OctavianTocan/router) | 0 | 围绕 OctavianTocan/router 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ayush016/android-lead-agent-skills](https://github.com/ayush016/android-lead-agent-skills) | 52 | 围绕 ayush016/android-lead-agent-skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [dhicoc/chinese-traditional-wisdom-skill](https://github.com/dhicoc/chinese-traditional-wisdom-skill) | 33 | name: chinese-traditional-wisdom-ai-agent-workflow description: 当用户明确请求中国传统文化、八字、紫微、六爻、梅花、奇门、风水、黄历、五运六气、中医体质文化、儒释道经典或相关本地计算时使用。普通医疗、法律、财务、心理或一般人生建议不因主题相关而自动触发术数计算。 ---  # 中国传统文化整体智慧咨询系统  ## 0. 本地直调前置检查  &gt; **硬规则：模型不得自行推演、排盘、校时、算数、补全干支或把参考文本伪装为本次计算。**  1. 将本文件所在目录记为 &lt;SKILL_ROOT&gt;，读取 RULES.md 与 tool-index.md。 2. 确认 apps/vi | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [fourdollars/rune](https://github.com/fourdollars/rune) | 15 | 围绕 fourdollars/rune 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [prudrapatna/openclaw-dynamic-skill-injection](https://github.com/prudrapatna/openclaw-dynamic-skill-injection) | 0 | 围绕 prudrapatna/openclaw-dynamic-skill-injection 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [thenavidm/facebook-mcp-cli](https://github.com/thenavidm/facebook-mcp-cli) | 4 | 围绕 thenavidm/facebook-mcp-cli 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [victory-c/analyze-cycling-hr-thresholds](https://github.com/victory-c/analyze-cycling-hr-thresholds) | 0 | 围绕 victory-c/analyze-cycling-hr-thresholds 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [techdou-cli/edu-image-prompt](https://github.com/techdou-cli/edu-image-prompt) | 2 | 围绕 techdou-cli/edu-image-prompt 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [l3gi0nXXXX/Metis-agent](https://github.com/l3gi0nXXXX/Metis-agent) | 130 | 围绕 l3gi0nXXXX/Metis-agent 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 5. 其他值得索引的技能库
 

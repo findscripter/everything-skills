@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-24",
+  "backend": "GitHub authenticated code search plus official repository metadata and raw immutable files",
+  "search_windows": {
+    "science": {
+      "queries": [
+        "filename:SKILL.md geospatial",
+        "filename:SKILL.md ROS2",
+        "filename:SKILL.md OpenFOAM",
+        "filename:SKILL.md genomics"
+      ],
+      "hits": "dynamic",
+      "candidate_associations": 35
+    },
+    "product": {
+      "queries": [
+        "filename:SKILL.md MCP CLI",
+        "filename:SKILL.md skill registry",
+        "filename:SKILL.md plugin skills"
+      ],
+      "hits": "dynamic",
+      "candidate_associations": 35
+    },
+    "breadth": {
+      "queries": [
+        "filename:SKILL.md agriculture",
+        "filename:SKILL.md education",
+        "filename:SKILL.md accessibility"
+      ],
+      "hits": "dynamic",
+      "candidate_associations": 36
+    }
+  },
+  "policy": {
+    "stable_identity": "repository_id",
+    "selection": "complete review of 106 fixed candidates; unreviewed search results remain reserve",
+    "execution": "No candidate installed or executed",
+    "limitations": [
+      "GitHub code-search totals are dynamic and query pages are capped; the saved candidate evidence is the authoritative reviewed subset."
+    ]
+  }
+}
