@@ -12,10 +12,104 @@
   "initial_aliases": [],
   "initial_alias_table_sha256": "1520bb4977283d3df18a1a227dd561fdcebaa17858b104e0d5040b17867da0a9",
   "identity_recheck": {
-    "observed_date": "2026-12-24",
-    "official_endpoint": "GitHub REST repository metadata",
-    "legacy_unresolved_count": 0,
-    "checks": []
+    "observed_date": "2026-12-23",
+    "official_endpoint": "GitHub repository API",
+    "legacy_unresolved_count": 18,
+    "checks": [
+      {
+        "full_name": "KieranGao/general-readme-skill",
+        "canonical": "KieranGao/general-readme-skill",
+        "repository_id": 1255215630,
+        "public": true
+      },
+      {
+        "full_name": "AaravKashyap12/safe-project-approach",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "Jamie-BitFlight/claude_skills",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "shajith003/awesome-claude-skills",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "1102tools-dev/federal-contracting-skills",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "Tygb99/claude-code-session-skills",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "levi-qiao/longgraph-skill",
+        "canonical": "levi-qiao/longgraph-skill",
+        "repository_id": 1305361794,
+        "public": true
+      },
+      {
+        "full_name": "lingbol088-spec/auto-skill-installer",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "Mann1988/awesome-claude-skills",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "PureTokens/andrej-karpathy-skills-codex",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "vasilyu1983/AI-Agents-public",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "naderelewa/Product-to-Prod",
+        "canonical": "naderelewa/Product-to-Prod",
+        "repository_id": 1349471322,
+        "public": true
+      },
+      {
+        "full_name": "harebeats/cannonball",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "h4vzz/awesome-ai-agent-skills",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "axelfreeman/marketing-mindset",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "Faizalimam990/Startup_builder_pro",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "minosdevs/cinematic-film",
+        "http_status": 404,
+        "public": null
+      },
+      {
+        "full_name": "seoo-tools/seoo-skills",
+        "http_status": 404,
+        "public": null
+      }
+    ]
   },
   "identity_set_sha256": "5f447687276e6aa3b947ca5d020de68792a33351be415b3e1ac87a5de654e1f0",
   "git_data_files_sha256": {
