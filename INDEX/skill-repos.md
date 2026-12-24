@@ -6,9 +6,9 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- Latest batch · 2026-12-24 (Asia/Shanghai) · [part145](../data/skill-repos.part145.audit.md) · [Review records](../data/discovery/2026-12-24/)
+- Latest batch · 2026-12-24 (Asia/Shanghai) · [part146](../data/skill-repos.part146.audit.md) · [Review records](../data/discovery/2026-12-24/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7501 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7502 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -156,6 +156,8 @@ part143（2026-12-23）新增 109 个独立仓库身份；覆盖科研、教育�
 part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、教育、技能注册表、MCP/CLI 和设计工作流；按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入，不设收录上限。
 
 part145（2026-12-24）追加产品/技能基础设施、科研和机器人方向的固定对象准入；按 repository_id 去重并保留独立证据。
+
+part146（2026-12-24）迁移 Health Vietnam PR #212 的固定对象目录记录；按当前分片、许可范围和医疗内容的元数据索引边界处理。
 
 ## 1. Official
 
@@ -6087,6 +6089,7 @@ part145（2026-12-24）追加产品/技能基础设施、科研和机器人方�
 | [radjinisrin-spec/robot-connect](https://github.com/radjinisrin-spec/robot-connect) | 0 | Autodesk Robot Structural Analysis connection skill and setup scripts. | MIT | at least 1 | indexed-only · upstream accessible |
 | [YZDame/GeoGebra-Studio](https://github.com/YZDame/GeoGebra-Studio) | 31 | GeoGebra construction, export and visual-standard skill with examples. | GPL | at least 1 | indexed-only · upstream accessible |
 | [junxi-lab/study-stack](https://github.com/junxi-lab/study-stack) | 30 | Study-stack distribution with micro-lessons, diagnosis and evidence-first learning skills. | MIT | at least 1 | indexed-only · upstream accessible |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | 4 | CC-BY-4.0 bilingual and 15-locale health directory with 5 standalone Agent Skills (medical-qa-research, lab-result-interpreter, nutrition-and-diet-planner, maternal-and-family-wellness, sea-multilingual-health-navigator), 16 WHO Asia-Pacific clinical calculators, and a keyless read-only remote MCP server (educational health information, not medical advice). | CC-BY-4.0 | 5 | indexed-only · upstream accessible |
 
 ## 4. Infra
 
