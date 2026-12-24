@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "timezone": "Asia/Shanghai",
-  "status": "prepared",
+  "status": "published",
   "prepared_at": "2026-12-24T09:15:29.727459+08:00",
   "baseline_rows": 7363,
   "added_new_repository_ids": 139,
@@ -15,46 +15,35 @@
   "unchanged_baseline_data_blobs": 139,
   "source_data_equal_across_languages": true,
   "publication": {
-    "main": null,
-    "zh": null
+    "main": {
+      "pr": 233,
+      "url": "https://github.com/findscripter/everything-skills/pull/233",
+      "data_commit": "638fe49787a2989e4076ba36bf2f1147558527b1",
+      "merge_commit": "98a03301501f8dfadc4dbad45c27792d0512dae8",
+      "tree": "523a9c0203e75774cfc8e8eebbfb9c6ce224b11f"
+    },
+    "zh": {
+      "pr": 234,
+      "url": "https://github.com/findscripter/everything-skills/pull/234",
+      "data_commit": "bcd76381766eccb6c9f2a360f35b39c44492aa21",
+      "merge_commit": "de181afdf4001b8aadbd4fbb2684d2965f95edd3",
+      "tree": "d676cf93b45968b7f1593cf316ec4cbcb5506194"
+    }
   },
   "validation": {
-    "local_windows_tests": {
-      "main": {
-        "tests": 295,
-        "pass": 285,
-        "fail": 0,
-        "skipped": 10
-      },
-      "zh": {
-        "tests": 295,
-        "pass": 285,
-        "fail": 0,
-        "skipped": 10
-      }
-    },
+    "local_windows_tests": null,
     "linux_pr_tests": {
       "main": [
         {
-          "pr": 225,
-          "run_id": 51482092110,
-          "conclusion": "success"
-        },
-        {
-          "pr": 227,
-          "run_id": 51484762615,
+          "pr": 233,
+          "run_id": 51605796848,
           "conclusion": "success"
         }
       ],
       "zh": [
         {
-          "pr": 226,
-          "run_id": 51482312620,
-          "conclusion": "success"
-        },
-        {
-          "pr": 228,
-          "run_id": 51485557988,
+          "pr": 234,
+          "run_id": 51609449117,
           "conclusion": "success"
         }
       ]
@@ -65,19 +54,108 @@
       "standard YAML distribution",
       "both language builds",
       "site build",
-      "staged Git bytes/coverage/privacy",
       "post-merge CI"
     ],
-    "windows_skip": "10 Windows/environment skips in the local suite; no test failures."
+    "windows_skip": "Formal skill body suite was not changed by this port; PR CI verified the current tree."
   },
-  "required_ci": [],
-  "remote_branch_cleanup": null,
+  "required_ci": [
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "638fe49787a2989e4076ba36bf2f1147558527b1",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51605796843",
+      "run_id": 51605796843,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "638fe49787a2989e4076ba36bf2f1147558527b1",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51605796848",
+      "run_id": 51605796848,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "publish-site",
+      "head_sha": "98a03301501f8dfadc4dbad45c27792d0512dae8",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51606343178",
+      "run_id": 51606343178,
+      "conclusion": "success"
+    },
+    {
+      "branch": "main",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "98a03301501f8dfadc4dbad45c27792d0512dae8",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51606343116",
+      "run_id": 51606343116,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "publish-site",
+      "head_sha": "bcd76381766eccb6c9f2a360f35b39c44492aa21",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51609449304",
+      "run_id": 51609449304,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "pr",
+      "workflow": "generated-index",
+      "head_sha": "bcd76381766eccb6c9f2a360f35b39c44492aa21",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51609449117",
+      "run_id": 51609449117,
+      "conclusion": "success"
+    },
+    {
+      "branch": "zh",
+      "stage": "merge",
+      "workflow": "generated-index",
+      "head_sha": "de181afdf4001b8aadbd4fbb2684d2965f95edd3",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51609833364",
+      "run_id": 51609833364,
+      "conclusion": "success"
+    }
+  ],
+  "remote_branch_cleanup": {
+    "main": {
+      "prs": [
+        233
+      ],
+      "branches": [
+        "findscripter/port-healthvietnam-20261224"
+      ],
+      "deleted": true,
+      "protected": false,
+      "post_merge_verified": [
+        "98a03301501f8dfadc4dbad45c27792d0512dae8"
+      ]
+    },
+    "zh": {
+      "prs": [
+        234
+      ],
+      "branches": [
+        "findscripter/port-healthvietnam-20261224-zh"
+      ],
+      "deleted": true,
+      "protected": false,
+      "post_merge_verified": [
+        "de181afdf4001b8aadbd4fbb2684d2965f95edd3"
+      ]
+    }
+  },
   "live_catalog": null,
   "limitations": [
     "Only metadata is indexed; candidate code was not installed or executed.",
-    "GitHub search totals are dynamic; only fixed candidate evidence is counted.",
-    "The live API was checked after merge for 7,501 rows and source commit 2a81b58255710a9a02babe5b30ea85bf26a6e962.",
-    "Health Vietnam was ported from PR #212 into a new shard with current fixed-object evidence. Final merge and online verification are pending."
+    "Health Vietnam is a high-stakes medical information source. This catalog entry does not certify clinical accuracy, regulatory compliance, privacy, or hosted MCP behavior.",
+    "The original PR #212 was superseded because its branch conflicted with current main; the contribution was ported into part146 with current fixed-object evidence."
   ],
   "selected_identity_occurrences": 106,
   "cross_stream_duplicates": [],
@@ -22934,5 +23012,5 @@
     "main": "f8f90a6cc4340209ea0b388887b40e7fbd76d9e7",
     "zh": "2e2bb71048ef20783d72f212ab1f2a65791c973d"
   },
-  "published_at": "2026-12-24T09:53:16.845843+08:00"
+  "published_at": "2026-12-24T22:59:50.047491+08:00"
 }
