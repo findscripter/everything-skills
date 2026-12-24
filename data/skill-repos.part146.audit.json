@@ -138,7 +138,14 @@
         }
       ],
       "distribution_evidence": "The fixed README documents Claude Code marketplace/plugin install and npx skills add healthvietnam/healthvietnam.com plus 5 standalone SKILL.md bundles and a read-only MCP endpoint; no API key is required for MCP or skill installation.",
-      "review_scope": "Read the fixed README, all 5 public SKILL.md files, plugin and marketplace manifests, and root LICENSE. Verified every listed Git blob and SHA-256 against the fixed tree. Static source and metadata review only."
+      "review_scope": "Read the fixed README, all 5 public SKILL.md files, plugin and marketplace manifests, and root LICENSE. Verified every listed Git blob and SHA-256 against the fixed tree. Static source and metadata review only.",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "4fd3845f569dd5b2706f7dff6b429da9113b5046",
+        "sha256": "31561e489acaea4a6d9057fadacb602d69a82301f66fc0c9ebf5d6d327985bb9",
+        "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+        "bytes": 43652
+      }
     }
   ],
   "held": [],
