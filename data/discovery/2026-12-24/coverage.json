@@ -3,12 +3,12 @@
   "date": "2026-12-24",
   "timezone": "Asia/Shanghai",
   "baseline_rows": 7363,
-  "accepted_new_repository_ids": 106,
-  "final_catalog_rows": 7469,
+  "accepted_new_repository_ids": 138,
+  "final_catalog_rows": 7501,
   "streams": {
     "science": {
-      "selected_count": 35,
-      "accounted_count": 35,
+      "selected_count": 50,
+      "accounted_count": 50,
       "missing_ids": [],
       "input_identities": [
         {
@@ -185,12 +185,87 @@
           "full_name": "charlieviettq/awesome-agent-skill",
           "repository_id": 1248169776,
           "source": "today_search"
+        },
+        {
+          "full_name": "tarun-sane/no-smoke-mcu",
+          "repository_id": 1495105162,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "Fuenfgeld/stackchan-skill",
+          "repository_id": 1507332269,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "heyixuan2/bambu-studio-ai",
+          "repository_id": 1170544822,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "gokturkboraa/cad-preflight",
+          "repository_id": 1496204484,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "jin-dalrae/cadinal-terminal-mcp",
+          "repository_id": 1503820537,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "ciotorcristian/3d-print-editor",
+          "repository_id": 1499773263,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "Aedonyx/cad-taxmap",
+          "repository_id": 1210050528,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "RyanR3/TAKParcelsTemplate",
+          "repository_id": 1466686491,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "netarz/gisoo-skills",
+          "repository_id": 1433285196,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "ildargiv/city3d-skill",
+          "repository_id": 1430371236,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "idris-botics/stepscribe-cad",
+          "repository_id": 1404333200,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "kariminem/elrobot-claude",
+          "repository_id": 1467399628,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "radjinisrin-spec/robot-connect",
+          "repository_id": 1485183382,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "YZDame/GeoGebra-Studio",
+          "repository_id": 1175669919,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "junxi-lab/study-stack",
+          "repository_id": 1484901249,
+          "source": "agent_discovery"
         }
       ]
     },
     "product": {
-      "selected_count": 35,
-      "accounted_count": 35,
+      "selected_count": 52,
+      "accounted_count": 52,
       "missing_ids": [],
       "input_identities": [
         {
@@ -367,6 +442,91 @@
           "full_name": "Moonlit-Pages/AIGC-Detector-Rewriter-Skill",
           "repository_id": 1265021119,
           "source": "today_search"
+        },
+        {
+          "full_name": "itsthecsguy/ratchet",
+          "repository_id": 1475142672,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "christiananagnostou/skillbox",
+          "repository_id": 1137052507,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "constructelligence-lab/construction-agent-skills",
+          "repository_id": 1387553017,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "nearai/ironhub",
+          "repository_id": 1222220231,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "anylegal-ai/anylegal-oss",
+          "repository_id": 1232006927,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "kesslernity/awesome-copilot-agent-skills",
+          "repository_id": 1373631345,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "frankxai/awesome-hermes-agent-skills",
+          "repository_id": 1276791067,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "Sagargupta16/awesome-skills",
+          "repository_id": 1441693143,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "skillland-io/skill-validator",
+          "repository_id": 1465630265,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "metraflaxtech-png/agent-toolbelt",
+          "repository_id": 1483338899,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "louisfb01/oreilly-skills",
+          "repository_id": 1446122784,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "adsorgcn/WorkBuddy",
+          "repository_id": 1410501635,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "ZeeMaicee/project-blueprint",
+          "repository_id": 1500096522,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "Yunnijian/android-kernel-lkm",
+          "repository_id": 1338962867,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "Lethe044/agentskill-kit",
+          "repository_id": 1181503064,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "Trystan-SA/product-engineer-skills",
+          "repository_id": 1222587475,
+          "source": "agent_discovery"
+        },
+        {
+          "full_name": "Jianing1117/jianing-skills",
+          "repository_id": 1229818152,
+          "source": "agent_discovery"
         }
       ]
     },
@@ -946,6 +1106,261 @@
       "review_scope": "Static candidate triage; not admitted.",
       "additional_evidence": [],
       "review_stream": "search-code"
+    },
+    {
+      "full_name": "hashgraph-online/skill-publish",
+      "repository_id": 1159350832,
+      "commit": "af745ef996469efe9ea404985e5552621f2ca562",
+      "tree": "1845bd245c084c7e3283ffc5920bd3994eb63e0a",
+      "readme": "README.md",
+      "license": "未声明",
+      "representative": "bin/lib/skill-package.mjs",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "Not accepted because no license and no distributed leaf skill were found.",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "Helpercraft/helpercraft",
+      "repository_id": 1396873089,
+      "commit": "92047d0ea8faefcb257eb5f69675da38473ff493",
+      "tree": "bd170e5eb2fd9d43ef7e65d30151661e26aa1d34",
+      "readme": "README.md",
+      "license": "MIT",
+      "representative": "tests/fixtures/sample-team/helpers/clover-nurse-helper/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "Blocked because the tree lacks a distributed leaf SKILL.md outside fixtures.",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "doanbactam/agent-skills-directory",
+      "repository_id": 1145777923,
+      "commit": "09df0c606ed85d18ae4749d0ffe990c595c270bf",
+      "tree": "3feb7179fec0aa621bf3831e2286fe0f3015f323",
+      "readme": "README.md",
+      "license": "MIT",
+      "representative": null,
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "Blocked because this is a web directory without distributed skill bytes in the fixed tree.",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "okjpg/skill-audit",
+      "repository_id": 1215124088,
+      "commit": "6094cee92326a234baf282952f5e3a7f1a51f426",
+      "tree": "eb65010230ec50cdae3ab50bf1cc2d68f71c66ed",
+      "readme": "README.md",
+      "license": "未声明",
+      "representative": "SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "Blocked for missing license evidence.",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "tinyhumansai/skill-registry",
+      "repository_id": 1261773709,
+      "commit": "52eb2d8f5f16d95e43014e01995f7c3e90985a45",
+      "tree": "d5bde8ba68b1bdcff88d96349b754be9d4563319",
+      "readme": "README.md",
+      "license": "未声明",
+      "representative": "skills/git-summary/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "Blocked for missing license evidence.",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "rahulbachina/robotics-skills",
+      "repository_id": 1266698987,
+      "commit": "e69d9828fbd549883913a871900fa7472f5f121a",
+      "tree": "b02601b48bf9dfc3d9b691c2f381dab331df674d",
+      "readme": "README.md",
+      "license": null,
+      "representative": "skills/actuators/dc-motors-l298n/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "illanamonroe2-dev/embedded-agent-skills",
+      "repository_id": 1481675134,
+      "commit": "02e86b021dd3fab7a3cdc53edd1e09ed8c67cd03",
+      "tree": "e6721d152b8b220b18eee6ae56ef221db3dfb753",
+      "readme": "README.md",
+      "license": null,
+      "representative": "skills/embedded-safety-guard/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "mikbalarikan/agentic_STL-to-CAD",
+      "repository_id": 1386882668,
+      "commit": "921c48bcf0a1db8f0294035db33eaa7dc6e5aa1c",
+      "tree": "83a29b775abe1d8f5ec9a897821c3042827426d4",
+      "readme": "README.md",
+      "license": null,
+      "representative": "skills/stl-re-deliver/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "jkinman/cad-skills",
+      "repository_id": 1486547485,
+      "commit": "8970d9a1e2ecf5e2eb659a695113d6bd1e944299",
+      "tree": "dac591ff7bea9dcf8f861b14e6c19c3cc1065ebe",
+      "readme": "README.md",
+      "license": null,
+      "representative": "skills/solidcraft-3d-print/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "ojacques/ia-skill-3d-with-cadquery",
+      "repository_id": 1317692901,
+      "commit": "ec8b69ee3e7a7aa9b80d47f28fbf9e56bb1689e1",
+      "tree": "34a9128c91a8dbf1e8292555431e8284f65d3166",
+      "readme": "README.md",
+      "license": null,
+      "representative": "SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "papuagigi/disassembly-planner-research",
+      "repository_id": 1425462765,
+      "commit": "614a968a80172988fff086e9fe87eddce80d0b24",
+      "tree": "e9d0090c1ab91c02f958daef800f3757834304aa",
+      "readme": "README.md",
+      "license": null,
+      "representative": "disassembly_final_v4/memory/candidate/physical-long-horizon-clearance/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "lyx100275-alt/ftth-address-extractor",
+      "repository_id": 1375657299,
+      "commit": "90798553e829466891b632bbf431ce04c26c8f16",
+      "tree": "b59855de9d5171c3d6cd058a224d20725a5495f2",
+      "readme": "README.md",
+      "license": null,
+      "representative": "SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "ljdstechva/qgent-cli",
+      "repository_id": 1420990402,
+      "commit": "0d38e0e6b63b93cdad691f21bd719d59d39e6298",
+      "tree": "319b96a835c7334922f4958c21b25bd6e9b60cc7",
+      "readme": "README.md",
+      "license": null,
+      "representative": "src/qgent_cli/runtime/skills/cartography-print-layout/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "RobotRegistryFoundation/claude-code-plugins",
+      "repository_id": 1219999556,
+      "commit": "22439e3aba6210dcd51cf17c81383d195595409a",
+      "tree": "8fd6e77b15c18f4bb7f99cccfcfdd719fa430c2b",
+      "readme": "README.md",
+      "license": null,
+      "representative": "plugins/bounded-embodiment/skills/bounded-embodiment/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "di-omics/robotics-devkit",
+      "repository_id": 1299006957,
+      "commit": "b531b7cc11570188e7c11e225d90a29a9f415e61",
+      "tree": "33c89441898903f9470455afa24d3ba1b64c8cd8",
+      "readme": "README.md",
+      "license": null,
+      "representative": "plugins/robotics-kit/.claude-plugin/plugin.json",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "README 与仓库基础设施可访问，但固定树未观察到 SKILL.md，暂不按技能候选 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "najikay/claude-simlab",
+      "repository_id": 1402402926,
+      "commit": "20c0907163fc195732e629a8812a591b16f4c704",
+      "tree": "9dfe5e15e6dd9dbc30255de46f273e80948f9000",
+      "readme": "README.md",
+      "license": "License-file-present",
+      "representative": "skills/simlab-findings/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "README、代表 SKILL.md 和许可证文件可读取，但许可证文本未能归一到明确 SPDX 标识，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
+    },
+    {
+      "full_name": "minicoohei/ai-agent-camp",
+      "repository_id": 1210124282,
+      "commit": "048ba4cfff8eccbffc18e39e61b6ce7b681cb1ff",
+      "tree": "f2ad152d324cae35c7c58910eceef49aed5b4f86",
+      "readme": ".claude/hooks/README.md",
+      "license": null,
+      "representative": ".claude/skills/ab-test-setup/SKILL.md",
+      "disposition": "held",
+      "reviewed_at": "2026-12-24",
+      "reason": "已固定 commit/tree 并读取 README/代表路径，但许可证文件或代表技能证据不完整，暂缓 accepted。",
+      "review_scope": "Static candidate triage; not admitted.",
+      "additional_evidence": [],
+      "review_stream": "agent-discovery"
     }
   ],
   "rejected": [
