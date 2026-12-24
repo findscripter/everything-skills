@@ -188,14 +188,7 @@
       "repository_id": 1345005421,
       "html_url": "https://github.com/aniruddhaadak80/skills",
       "stars": 6,
-      "summary": "name: playbook-agriculture-agtech-season-systems
-description: \"Rotation design, compliant input records, and data-driven irrigation in one operating rhythm.\"
----
-# Playbook: Systemize your season
-
-> Rotation design, compliant input records, and data-driven irrigation in one operating rhythm.
-
-**Track:** 🗺️ Agriculture",
+      "summary": "name: playbook-agriculture-agtech-season-systems\ndescription: \"Rotation design, compliant input records, and data-driven irrigation in one operating rhythm.\"\n---\n# Playbook: Systemize your season\n\n> Rotation design, compliant input records, and data-driven irrigation in one operating rhythm.\n\n**Track:** 🗺️ Agriculture",
       "summary_zh": "围绕 aniruddhaadak80/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -462,12 +455,7 @@ description: \"Rotation design, compliant input records, and data-driven irrigat
       "repository_id": 1381142730,
       "html_url": "https://github.com/alexey1312/System-Design-Agent-Skill",
       "stars": 0,
-      "summary": "name: system-design-geospatial
-description: >-
-  Design the location-based systems the System Design Interview books cover:
-  a proximity service (geohash vs quadtree vs Google S2, neighbour cells,
-  Redis geohash cache), nearby friends (WebSocket servers, Redis pub/sub
-  fan-out, location cache with TTL, hash ring for",
+      "summary": "name: system-design-geospatial\ndescription: >-\n  Design the location-based systems the System Design Interview books cover:\n  a proximity service (geohash vs quadtree vs Google S2, neighbour cells,\n  Redis geohash cache), nearby friends (WebSocket servers, Redis pub/sub\n  fan-out, location cache with TTL, hash ring for",
       "summary_zh": "围绕 alexey1312/System-Design-Agent-Skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -645,8 +633,7 @@ description: >-
       "repository_id": 1211005109,
       "html_url": "https://github.com/secure-agentic-framework/SAF-MCP-skill",
       "stars": 5,
-      "summary": "name: saf-mcp-security-analysis
-description: Analyzes MCP servers, MCP tool definitions, and AI agent architectures for security exposure using the SAF-MCP (formerly SAFE-MCP) attack technique catalog, and explains each finding with mitigations and STRIDE, MITRE ATLAS, OWASP LLM Top 10, and NIST AI RMF mappings. Use wh",
+      "summary": "name: saf-mcp-security-analysis\ndescription: Analyzes MCP servers, MCP tool definitions, and AI agent architectures for security exposure using the SAF-MCP (formerly SAFE-MCP) attack technique catalog, and explains each finding with mitigations and STRIDE, MITRE ATLAS, OWASP LLM Top 10, and NIST AI RMF mappings. Use wh",
       "summary_zh": "围绕 secure-agentic-framework/SAF-MCP-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -735,8 +722,7 @@ description: Analyzes MCP servers, MCP tool definitions, and AI agent architectu
       "repository_id": 1282659395,
       "html_url": "https://github.com/sezabut/mozaika-design",
       "stars": 3,
-      "summary": "name: mozaika-design
-description: 'Use BEFORE writing or editing any UI — pages, components, landing pages, dashboards, onboarding, redesigns, \"make it look better\". The agent decodes a real, well-built product that already solved the screen it is about to make — measured color roles, fonts, type scale and weights, rad",
+      "summary": "name: mozaika-design\ndescription: 'Use BEFORE writing or editing any UI — pages, components, landing pages, dashboards, onboarding, redesigns, \"make it look better\". The agent decodes a real, well-built product that already solved the screen it is about to make — measured color roles, fonts, type scale and weights, rad",
       "summary_zh": "围绕 sezabut/mozaika-design 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -825,13 +811,7 @@ description: 'Use BEFORE writing or editing any UI — pages, components, landin
       "repository_id": 1237460358,
       "html_url": "https://github.com/yaniswav/TopicForge",
       "stars": 3,
-      "summary": "name: inspect-ros2-robot
-description: Inspect a ROS 2 robot or a recorded bag with TopicForge when the user asks what topics exist, what a topic publishes, or what a bag contains. Read-only.
----
-
-# Inspect a ROS 2 robot or bag
-
-Use the TopicForge tools (output contract 2: check health_check.contract_version is 2). The",
+      "summary": "name: inspect-ros2-robot\ndescription: Inspect a ROS 2 robot or a recorded bag with TopicForge when the user asks what topics exist, what a topic publishes, or what a bag contains. Read-only.\n---\n\n# Inspect a ROS 2 robot or bag\n\nUse the TopicForge tools (output contract 2: check health_check.contract_version is 2). The",
       "summary_zh": "围绕 yaniswav/TopicForge 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -920,13 +900,7 @@ Use the TopicForge tools (output contract 2: check health_check.contract_version
       "repository_id": 1198684434,
       "html_url": "https://github.com/ramanshrivastava/openskill-router",
       "stars": 0,
-      "summary": "name: openskill-router
-description: Discovers and installs AI agent skills, skill-sets, and blueprints from the OpenSkill registry. Use when an agent needs new capabilities, domain expertise, or structured output templates. One curl command to find everything.
----
-
-# OpenSkill Router
-
-The skill router for AI agents. Di",
+      "summary": "name: openskill-router\ndescription: Discovers and installs AI agent skills, skill-sets, and blueprints from the OpenSkill registry. Use when an agent needs new capabilities, domain expertise, or structured output templates. One curl command to find everything.\n---\n\n# OpenSkill Router\n\nThe skill router for AI agents. Di",
       "summary_zh": "围绕 ramanshrivastava/openskill-router 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -1104,13 +1078,7 @@ The skill router for AI agents. Di",
       "repository_id": 1190829802,
       "html_url": "https://github.com/albertzhangz10/design-system-skill",
       "stars": 46,
-      "summary": "name: design-system
-description: Generate a complete design system (design.md, design-guidelines.md, design-components.md) from any reference materials — images, PDFs, links, or descriptions.
----
-
-# Design System Generator
-
-Analyze the user's provided design references (images, screenshots, PDFs, links, text descriptio",
+      "summary": "name: design-system\ndescription: Generate a complete design system (design.md, design-guidelines.md, design-components.md) from any reference materials — images, PDFs, links, or descriptions.\n---\n\n# Design System Generator\n\nAnalyze the user's provided design references (images, screenshots, PDFs, links, text descriptio",
       "summary_zh": "围绕 albertzhangz10/design-system-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -1199,14 +1167,7 @@ Analyze the user's provided design references (images, screenshots, PDFs, links,
       "repository_id": 1322671404,
       "html_url": "https://github.com/autonomous-ai/openharness",
       "stars": 1609,
-      "summary": "name: foam-agent
-description: Create and inspect simulation projects in the Foam-Agent Harness workspace, including its local starter and optional upstream integration.
----
-
-# Wind tunnel
-
-Read studio.json to understand the current controls; \"$STUDIO_TOOLCHAIN/../studio.config.json\"
-describes their ranges. Run \"$STUDIO",
+      "summary": "name: foam-agent\ndescription: Create and inspect simulation projects in the Foam-Agent Harness workspace, including its local starter and optional upstream integration.\n---\n\n# Wind tunnel\n\nRead studio.json to understand the current controls; \"$STUDIO_TOOLCHAIN/../studio.config.json\"\ndescribes their ranges. Run \"$STUDIO",
       "summary_zh": "围绕 autonomous-ai/openharness 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -1295,13 +1256,7 @@ describes their ranges. Run \"$STUDIO",
       "repository_id": 1432702089,
       "html_url": "https://github.com/mark64oswald/lexa-bioscience-public",
       "stars": 0,
-      "summary": "name: genomics-analysis
-version: 1.7.1
-description: >
-  Variant annotation, pathogenicity classification, and genome-level analysis.
-  Trigger on: variants, mutations, SNPs, indels, VCF files, genome annotation,
-  GWAS, pathogenicity, ClinVar queries, gene panels, allele frequency,
-  hg19/hg38 coordinates, ACMG classif",
+      "summary": "name: genomics-analysis\nversion: 1.7.1\ndescription: >\n  Variant annotation, pathogenicity classification, and genome-level analysis.\n  Trigger on: variants, mutations, SNPs, indels, VCF files, genome annotation,\n  GWAS, pathogenicity, ClinVar queries, gene panels, allele frequency,\n  hg19/hg38 coordinates, ACMG classif",
       "summary_zh": "围绕 mark64oswald/lexa-bioscience-public 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -1390,15 +1345,7 @@ description: >
       "repository_id": 1267490967,
       "html_url": "https://github.com/rolecraft-sh/rolecraft",
       "stars": 98,
-      "summary": "name: rolecraft
-description: >-
-  Install AI agent skills as roles & behaviors from any source — local folder,
-  GitHub, GitLab, SSH git URL. Zero-dependency CLI with 90 agent targets (65 verified).
----
-
-# rolecraft
-
-Install and manage AI agent skills across 90 agents (65 verified) with a single command. Zero dependenc",
+      "summary": "name: rolecraft\ndescription: >-\n  Install AI agent skills as roles & behaviors from any source — local folder,\n  GitHub, GitLab, SSH git URL. Zero-dependency CLI with 90 agent targets (65 verified).\n---\n\n# rolecraft\n\nInstall and manage AI agent skills across 90 agents (65 verified) with a single command. Zero dependenc",
       "summary_zh": "围绕 rolecraft-sh/rolecraft 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -1487,10 +1434,7 @@ Install and manage AI agent skills across 90 agents (65 verified) with a single 
       "repository_id": 1285583847,
       "html_url": "https://github.com/noumanzindani/mobile-app-uiux-pro-max-skill",
       "stars": 8,
-      "summary": "Use when designing, generating, improving, or auditing ANY mobile app UI/UX in
-  Flutter, React Native, SwiftUI, Jetpack Compose, native iOS, native Android, Expo,
-  Ionic, or .NET MAUI. Applies Material 3 Expressive, Apple HIG (iOS 26 Liquid Glass),
-  and WCAG 2.2 by default; enforces design tokens (no hardcoded value",
+      "summary": "Use when designing, generating, improving, or auditing ANY mobile app UI/UX in\n  Flutter, React Native, SwiftUI, Jetpack Compose, native iOS, native Android, Expo,\n  Ionic, or .NET MAUI. Applies Material 3 Expressive, Apple HIG (iOS 26 Liquid Glass),\n  and WCAG 2.2 by default; enforces design tokens (no hardcoded value",
       "summary_zh": "围绕 noumanzindani/mobile-app-uiux-pro-max-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -1846,17 +1790,7 @@ Install and manage AI agent skills across 90 agents (65 verified) with a single 
       "repository_id": 1141455381,
       "html_url": "https://github.com/Ranch-Hand-Robotics/rhr-marketplace",
       "stars": 0,
-      "summary": "name: ros2
-description: Use this MCP Server to understand the runtime environment of a Robot Operating System (ROS) 2 based robot or control system.
----
-
-# ROS2
-
-Query or debug a robot or control system running the Robot Operating System (ROS) 2 framework.
-
-## CRITICAL: When to Use This Skill
-
-**USE ROS2 for ANY ROS or",
+      "summary": "name: ros2\ndescription: Use this MCP Server to understand the runtime environment of a Robot Operating System (ROS) 2 based robot or control system.\n---\n\n# ROS2\n\nQuery or debug a robot or control system running the Robot Operating System (ROS) 2 framework.\n\n## CRITICAL: When to Use This Skill\n\n**USE ROS2 for ANY ROS or",
       "summary_zh": "围绕 Ranch-Hand-Robotics/rhr-marketplace 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -1945,8 +1879,7 @@ Query or debug a robot or control system running the Robot Operating System (ROS
       "repository_id": 1158869342,
       "html_url": "https://github.com/abracadabra50/open-properties",
       "stars": 16,
-      "summary": "name: open-properties
-description: Search and monitor property listings around the world through one normalized CLI/MCP interface. Supports 9 providers across GB, IE, US, CA, DE, AU, ES, IT and PT, including Rightmove, Daft.ie, ImmoScout24, RentCast, REALTOR.ca DDF, Domain and Idealista. Use for home searches, acquisit",
+      "summary": "name: open-properties\ndescription: Search and monitor property listings around the world through one normalized CLI/MCP interface. Supports 9 providers across GB, IE, US, CA, DE, AU, ES, IT and PT, including Rightmove, Daft.ie, ImmoScout24, RentCast, REALTOR.ca DDF, Domain and Idealista. Use for home searches, acquisit",
       "summary_zh": "围绕 abracadabra50/open-properties 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -2124,23 +2057,7 @@ description: Search and monitor property listings around the world through one n
       "repository_id": 1236483521,
       "html_url": "https://github.com/ditoec/go2-ros2-sdk",
       "stars": 6,
-      "summary": "name: ROS2 Service & Action
-description: ROS2 Service and Action implementation with Clean Architecture (Python & C++)
----
-
-# ROS2 Service & Action Skill
-
-## Service Implementation
-
-### Service Definition (.srv)
-
-
-# srv/SetRobotMode.srv
-# Request
-string mode           # \"idle\", \"active\", \"emergency\"
-bool force_change
-
-",
+      "summary": "name: ROS2 Service & Action\ndescription: ROS2 Service and Action implementation with Clean Architecture (Python & C++)\n---\n\n# ROS2 Service & Action Skill\n\n## Service Implementation\n\n### Service Definition (.srv)\n\n\n# srv/SetRobotMode.srv\n# Request\nstring mode           # \"idle\", \"active\", \"emergency\"\nbool force_change\n\n",
       "summary_zh": "围绕 ditoec/go2-ros2-sdk 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "BSD-2-Clause",
       "skill_count": "at least 1",
@@ -2229,10 +2146,7 @@ bool force_change
       "repository_id": 1205002842,
       "html_url": "https://github.com/ersinkoc/project-architect",
       "stars": 263,
-      "summary": "Documentation-first project planning that produces implementation-ready blueprints and
-  single-shot coding agent prompts. Generates 4 interconnected docs — SPECIFICATION.md,
-  IMPLEMENTATION.md, TASKS.md, BRANDING.md — plus a self-contained PROMPT.md for autonomous
-  execution by any coding agent. Includes interactive",
+      "summary": "Documentation-first project planning that produces implementation-ready blueprints and\n  single-shot coding agent prompts. Generates 4 interconnected docs — SPECIFICATION.md,\n  IMPLEMENTATION.md, TASKS.md, BRANDING.md — plus a self-contained PROMPT.md for autonomous\n  execution by any coding agent. Includes interactive",
       "summary_zh": "围绕 ersinkoc/project-architect 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -2321,12 +2235,7 @@ bool force_change
       "repository_id": 1167001158,
       "html_url": "https://github.com/fcsouza/agent-skills",
       "stars": 30,
-      "summary": "name: worldbuilding
-description: >-
-  Covers game world creation: rules, history, geography, factions, culture, tone and the world bible. Use when a game needs a setting, lore, factions or regions designed, when new lore must not contradict what exists, or when NPCs or quests feel disconnected from the world.
----
-
-# Wo",
+      "summary": "name: worldbuilding\ndescription: >-\n  Covers game world creation: rules, history, geography, factions, culture, tone and the world bible. Use when a game needs a setting, lore, factions or regions designed, when new lore must not contradict what exists, or when NPCs or quests feel disconnected from the world.\n---\n\n# Wo",
       "summary_zh": "围绕 fcsouza/agent-skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -2415,8 +2324,7 @@ description: >-
       "repository_id": 1456533607,
       "html_url": "https://github.com/innFactory-AI/companygpt-library",
       "stars": 0,
-      "summary": "name: en-cad-bim
-description: 'Analyze, render, convert, and edit CAD, BIM, and 3D models with companyFILES MCP tools. Use when the user attaches or references an IFC, DXF, STEP/STP, IGES/IGS, STL, OBJ, PLY, 3MF, or glTF/GLB file and wants an overview, element lists, counts, quantities, room areas, a rendered view or f",
+      "summary": "name: en-cad-bim\ndescription: 'Analyze, render, convert, and edit CAD, BIM, and 3D models with companyFILES MCP tools. Use when the user attaches or references an IFC, DXF, STEP/STP, IGES/IGS, STL, OBJ, PLY, 3MF, or glTF/GLB file and wants an overview, element lists, counts, quantities, room areas, a rendered view or f",
       "summary_zh": "围绕 innFactory-AI/companygpt-library 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -2772,12 +2680,7 @@ description: 'Analyze, render, convert, and edit CAD, BIM, and 3D models with co
       "repository_id": 1216096407,
       "html_url": "https://github.com/qwwiwi/senior-brainstorm-skill",
       "stars": 6,
-      "summary": "name: senior-brainstorm
-description: >
-  Senior full-stack architect for educational SaaS platforms (Teachable/Thinkific/Kajabi level).
-  Provides decision frameworks, stage-aware stack recommendations, architecture patterns,
-  AI/LLM integration, agent-native design, security threat modeling, testing strategies,
-  and",
+      "summary": "name: senior-brainstorm\ndescription: >\n  Senior full-stack architect for educational SaaS platforms (Teachable/Thinkific/Kajabi level).\n  Provides decision frameworks, stage-aware stack recommendations, architecture patterns,\n  AI/LLM integration, agent-native design, security threat modeling, testing strategies,\n  and",
       "summary_zh": "围绕 qwwiwi/senior-brainstorm-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -2955,22 +2858,8 @@ description: >
       "repository_id": 1276776945,
       "html_url": "https://github.com/xdx888999/xdx-lab-design-skill",
       "stars": 42,
-      "summary": "name: design-style
-description: \"当用户想设计或生成网页、落地页、海报、App UI、PPT、React 组件，或要求“更好看/更专业/更酷/指定某种视觉风格/参考某位设计大师方法”时触发。本 Skill 覆盖 120+ 全球设计风格知识库，其中 50 种精选风格和 20 位设计大师方法论已沉淀为 DESIGN.md，包含精确 HEX 颜色、组件规范、字体层级和提示词模板。若用户未指定风格，先推荐 2-3 个合适风格或大师方法并让用户选择；若用户直接说出风格名或大师名，则立即匹配并加载对应设计规范。\"
----
-
-# Design Style Skill
-# 全球设计风格生成系统
-
-你是一位世界级设计师",
-      "summary_zh": "name: design-style
-description: \"当用户想设计或生成网页、落地页、海报、App UI、PPT、React 组件，或要求“更好看/更专业/更酷/指定某种视觉风格/参考某位设计大师方法”时触发。本 Skill 覆盖 120+ 全球设计风格知识库，其中 50 种精选风格和 20 位设计大师方法论已沉淀为 DESIGN.md，包含精确 HEX 颜色、组件规范、字体层级和提示词模板。若用户未指定风格，先推荐 2-3 个合适风格或大师方法并让用户选择；若用户直接说出风格名或大师名，则立即匹配并加载对应设计规范。\"
----
-
-# Design Style Skill
-# 全球设计风格生成系统
-
-你是一位世界级设计师",
+      "summary": "name: design-style\ndescription: \"当用户想设计或生成网页、落地页、海报、App UI、PPT、React 组件，或要求“更好看/更专业/更酷/指定某种视觉风格/参考某位设计大师方法”时触发。本 Skill 覆盖 120+ 全球设计风格知识库，其中 50 种精选风格和 20 位设计大师方法论已沉淀为 DESIGN.md，包含精确 HEX 颜色、组件规范、字体层级和提示词模板。若用户未指定风格，先推荐 2-3 个合适风格或大师方法并让用户选择；若用户直接说出风格名或大师名，则立即匹配并加载对应设计规范。\"\n---\n\n# Design Style Skill\n# 全球设计风格生成系统\n\n你是一位世界级设计师",
+      "summary_zh": "name: design-style\ndescription: \"当用户想设计或生成网页、落地页、海报、App UI、PPT、React 组件，或要求“更好看/更专业/更酷/指定某种视觉风格/参考某位设计大师方法”时触发。本 Skill 覆盖 120+ 全球设计风格知识库，其中 50 种精选风格和 20 位设计大师方法论已沉淀为 DESIGN.md，包含精确 HEX 颜色、组件规范、字体层级和提示词模板。若用户未指定风格，先推荐 2-3 个合适风格或大师方法并让用户选择；若用户直接说出风格名或大师名，则立即匹配并加载对应设计规范。\"\n---\n\n# Design Style Skill\n# 全球设计风格生成系统\n\n你是一位世界级设计师",
       "license": "MIT",
       "skill_count": "at least 1",
       "status": "仅索引",
@@ -3058,11 +2947,7 @@ description: \"当用户想设计或生成网页、落地页、海报、App UI�
       "repository_id": 1227531617,
       "html_url": "https://github.com/Rimagination/scansci-pdf",
       "stars": 1339,
-      "summary": "name: scansci-pdf
-description: >
-  Use this skill whenever the user wants to download academic papers, search for research literature,
-  get citations (BibTeX/RIS/EndNote), manage WebVPN institutional proxy for paper access,
-  import .bib files, or batch-download papers. This skill orchestrates the scansci-pdf MCP serv",
+      "summary": "name: scansci-pdf\ndescription: >\n  Use this skill whenever the user wants to download academic papers, search for research literature,\n  get citations (BibTeX/RIS/EndNote), manage WebVPN institutional proxy for paper access,\n  import .bib files, or batch-download papers. This skill orchestrates the scansci-pdf MCP serv",
       "summary_zh": "围绕 Rimagination/scansci-pdf 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -3418,8 +3303,7 @@ description: >
       "repository_id": 1248311785,
       "html_url": "https://github.com/FVossebeld/agent-skills-for-context-engineering",
       "stars": 0,
-      "summary": "name: context-engineering-collection
-description: A Microsoft-native adaptation of context engineering skills for production agent systems. Use when building, optimizing, evaluating, governing, publishing, or debugging agent systems with core context-engineering mechanisms plus Azure AI and Microsoft Foundry implementa",
+      "summary": "name: context-engineering-collection\ndescription: A Microsoft-native adaptation of context engineering skills for production agent systems. Use when building, optimizing, evaluating, governing, publishing, or debugging agent systems with core context-engineering mechanisms plus Azure AI and Microsoft Foundry implementa",
       "summary_zh": "围绕 FVossebeld/agent-skills-for-context-engineering 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -3508,10 +3392,7 @@ description: A Microsoft-native adaptation of context engineering skills for pro
       "repository_id": 1314552138,
       "html_url": "https://github.com/Krishna-Modi12/frontend-design-pro",
       "stars": 14,
-      "summary": "Production-grade frontend UI/UX skill registry. Auto-routes to the correct skill
-  based on user intent. Use for anything involving what users see and click in a
-  browser — building or fixing React/Next.js components, pages and layouts; visual
-  defects; animation; dashboards; forms; accessibility audits; frontend per",
+      "summary": "Production-grade frontend UI/UX skill registry. Auto-routes to the correct skill\n  based on user intent. Use for anything involving what users see and click in a\n  browser — building or fixing React/Next.js components, pages and layouts; visual\n  defects; animation; dashboards; forms; accessibility audits; frontend per",
       "summary_zh": "围绕 Krishna-Modi12/frontend-design-pro 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -3600,9 +3481,7 @@ description: A Microsoft-native adaptation of context engineering skills for pro
       "repository_id": 995523575,
       "html_url": "https://github.com/NVIDIA/physicsnemo-cfd",
       "stars": 180,
-      "summary": "Create a new dataset adapter for the PhysicsNeMo CFD benchmarking workflow.
-  Use when the user wants to add a new CFD dataset, write a DatasetAdapter,
-  integrate a new mesh format, or benchmark models on custom data.",
+      "summary": "Create a new dataset adapter for the PhysicsNeMo CFD benchmarking workflow.\n  Use when the user wants to add a new CFD dataset, write a DatasetAdapter,\n  integrate a new mesh format, or benchmark models on custom data.",
       "summary_zh": "围绕 NVIDIA/physicsnemo-cfd 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -3691,15 +3570,7 @@ description: A Microsoft-native adaptation of context engineering skills for pro
       "repository_id": 1174440374,
       "html_url": "https://github.com/altmbr/claude-research-skill",
       "stars": 22,
-      "summary": "# /research — Multi-Agent Research Orchestrator
-
-Decompose a research question into parallel agent workstreams, launch them, monitor progress, and synthesize results.
-
----
-
-## Phase 0.5: Social Signal Scan (Real-Time Pulse)
-
-Before planning agents, run a quick social signal scan to see what people are **actually saying",
+      "summary": "# /research — Multi-Agent Research Orchestrator\n\nDecompose a research question into parallel agent workstreams, launch them, monitor progress, and synthesize results.\n\n---\n\n## Phase 0.5: Social Signal Scan (Real-Time Pulse)\n\nBefore planning agents, run a quick social signal scan to see what people are **actually saying",
       "summary_zh": "围绕 altmbr/claude-research-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -3788,8 +3659,7 @@ Before planning agents, run a quick social signal scan to see what people are **
       "repository_id": 1221211637,
       "html_url": "https://github.com/b0glarka/la-wildfire-vulnerability-index",
       "stars": 1,
-      "summary": "name: geospatial-ds
-description: Best-practice suggestions for geospatial data science in Python — vector data with GeoPandas/Shapely, raster data with rasterio/rioxarray/xarray, OpenStreetMap via OSMnx, geocoding, H3 spatial indexing, basemaps with contextily, and spatial statistics with PySAL/esda/spreg. Use when wor",
+      "summary": "name: geospatial-ds\ndescription: Best-practice suggestions for geospatial data science in Python — vector data with GeoPandas/Shapely, raster data with rasterio/rioxarray/xarray, OpenStreetMap via OSMnx, geocoding, H3 spatial indexing, basemaps with contextily, and spatial statistics with PySAL/esda/spreg. Use when wor",
       "summary_zh": "围绕 b0glarka/la-wildfire-vulnerability-index 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -3878,8 +3748,7 @@ description: Best-practice suggestions for geospatial data science in Python —
       "repository_id": 1220819319,
       "html_url": "https://github.com/balintdecsi/skills",
       "stars": 0,
-      "summary": "name: geospatial-ds
-description: Best-practice suggestions for geospatial data science in Python — vector data with GeoPandas/Shapely, raster data with rasterio/rioxarray/xarray, OpenStreetMap via OSMnx, geocoding, H3 spatial indexing, basemaps with contextily, and spatial statistics or regression with PySAL/esda/spreg",
+      "summary": "name: geospatial-ds\ndescription: Best-practice suggestions for geospatial data science in Python — vector data with GeoPandas/Shapely, raster data with rasterio/rioxarray/xarray, OpenStreetMap via OSMnx, geocoding, H3 spatial indexing, basemaps with contextily, and spatial statistics or regression with PySAL/esda/spreg",
       "summary_zh": "围绕 balintdecsi/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -3968,8 +3837,7 @@ description: Best-practice suggestions for geospatial data science in Python —
       "repository_id": 1178834224,
       "html_url": "https://github.com/beita6969/ScienceClaw",
       "stars": 1041,
-      "summary": "name: physics-solver
-description: Physics problem solving including classical mechanics, electromagnetism, thermodynamics, quantum mechanics, optics, and computational physics. Use when user asks to solve physics problems, simulate physical systems, derive equations, or do unit conversions. Triggers on \"physics problem",
+      "summary": "name: physics-solver\ndescription: Physics problem solving including classical mechanics, electromagnetism, thermodynamics, quantum mechanics, optics, and computational physics. Use when user asks to solve physics problems, simulate physical systems, derive equations, or do unit conversions. Triggers on \"physics problem",
       "summary_zh": "围绕 beita6969/ScienceClaw 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -4058,11 +3926,7 @@ description: Physics problem solving including classical mechanics, electromagne
       "repository_id": 1181147940,
       "html_url": "https://github.com/claude-world/notebooklm-skill",
       "stars": 520,
-      "summary": "Automate source-grounded research with Google NotebookLM. Create notebooks from
-  URLs, text, or local files; ask cited questions; run fast or deep web research;
-  create articles and social drafts; and generate or download audio, video,
-  cinematic video, slides, reports, study guides, quizzes, flashcards, mind maps,
-",
+      "summary": "Automate source-grounded research with Google NotebookLM. Create notebooks from\n  URLs, text, or local files; ask cited questions; run fast or deep web research;\n  create articles and social drafts; and generate or download audio, video,\n  cinematic video, slides, reports, study guides, quizzes, flashcards, mind maps,\n",
       "summary_zh": "围绕 claude-world/notebooklm-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -4151,36 +4015,8 @@ description: Physics problem solving including classical mechanics, electromagne
       "repository_id": 1282273176,
       "html_url": "https://github.com/dhicoc/wuyun-liuqi-skills",
       "stars": 54,
-      "summary": "name: wuyun-liuqi
-description: >
-  五运六气（运气学）AI Agent 技能包。帮助人类准确理解《黄帝内经》运气学思想体系（天人合一、气化、中和、时间节律）。
-  提供干支推算、思想解读、概念解释、导出复习材料、自进化优化。
-  触发词：五运六气、运气、大运、主运客运、主气客气、司天在泉、客主加临、
-  太过不及、天符岁会、运气病机、运气治法、七篇大论。
-  面向：学生、医师（理论参考）、研究者。
----
-
-# 五运六气
-
-> 运气学说为中医传统理论，非现代医学诊断标准。临床输出须附加免责声明。
-> 详见 case-journal/precedent-disclaimer.md。
-
-## Alway",
-      "summary_zh": "name: wuyun-liuqi
-description: >
-  五运六气（运气学）AI Agent 技能包。帮助人类准确理解《黄帝内经》运气学思想体系（天人合一、气化、中和、时间节律）。
-  提供干支推算、思想解读、概念解释、导出复习材料、自进化优化。
-  触发词：五运六气、运气、大运、主运客运、主气客气、司天在泉、客主加临、
-  太过不及、天符岁会、运气病机、运气治法、七篇大论。
-  面向：学生、医师（理论参考）、研究者。
----
-
-# 五运六气
-
-> 运气学说为中医传统理论，非现代医学诊断标准。临床输出须附加免责声明。
-> 详见 case-journal/precedent-disclaimer.md。
-
-## Alway",
+      "summary": "name: wuyun-liuqi\ndescription: >\n  五运六气（运气学）AI Agent 技能包。帮助人类准确理解《黄帝内经》运气学思想体系（天人合一、气化、中和、时间节律）。\n  提供干支推算、思想解读、概念解释、导出复习材料、自进化优化。\n  触发词：五运六气、运气、大运、主运客运、主气客气、司天在泉、客主加临、\n  太过不及、天符岁会、运气病机、运气治法、七篇大论。\n  面向：学生、医师（理论参考）、研究者。\n---\n\n# 五运六气\n\n> 运气学说为中医传统理论，非现代医学诊断标准。临床输出须附加免责声明。\n> 详见 case-journal/precedent-disclaimer.md。\n\n## Alway",
+      "summary_zh": "name: wuyun-liuqi\ndescription: >\n  五运六气（运气学）AI Agent 技能包。帮助人类准确理解《黄帝内经》运气学思想体系（天人合一、气化、中和、时间节律）。\n  提供干支推算、思想解读、概念解释、导出复习材料、自进化优化。\n  触发词：五运六气、运气、大运、主运客运、主气客气、司天在泉、客主加临、\n  太过不及、天符岁会、运气病机、运气治法、七篇大论。\n  面向：学生、医师（理论参考）、研究者。\n---\n\n# 五运六气\n\n> 运气学说为中医传统理论，非现代医学诊断标准。临床输出须附加免责声明。\n> 详见 case-journal/precedent-disclaimer.md。\n\n## Alway",
       "license": "MIT",
       "skill_count": "at least 1",
       "status": "仅索引",
@@ -4268,8 +4104,7 @@ description: >
       "repository_id": 1154244616,
       "html_url": "https://github.com/flightclaw/agents",
       "stars": 100,
-      "summary": "name: flightclaw
-description: Personal travel-booking agent. Onboard a traveler once (who you are, companions, loyalty programs, credit cards, travel preferences), then chat about where you want to go and get a few preference-ranked flight options, book and pay for them, and follow up after the trip to learn how you li",
+      "summary": "name: flightclaw\ndescription: Personal travel-booking agent. Onboard a traveler once (who you are, companions, loyalty programs, credit cards, travel preferences), then chat about where you want to go and get a few preference-ranked flight options, book and pay for them, and follow up after the trip to learn how you li",
       "summary_zh": "围绕 flightclaw/agents 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -4358,16 +4193,7 @@ description: Personal travel-booking agent. Onboard a traveler once (who you are
       "repository_id": 1166965387,
       "html_url": "https://github.com/ginaecho/agentic-labeling",
       "stars": 1,
-      "summary": "# Skill Registry
-
-This file catalogues every reusable skill available to agents in the
-agentic clustering pipeline. Skills are atomic, testable Python functions
-or classes. They live in skills/ and are imported by agents.
-
-To add a new skill: implement it in the appropriate skills/*.py file,
-then register it here.
-
----",
+      "summary": "# Skill Registry\n\nThis file catalogues every reusable skill available to agents in the\nagentic clustering pipeline. Skills are atomic, testable Python functions\nor classes. They live in skills/ and are imported by agents.\n\nTo add a new skill: implement it in the appropriate skills/*.py file,\nthen register it here.\n\n---",
       "summary_zh": "围绕 ginaecho/agentic-labeling 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -4634,18 +4460,7 @@ then register it here.
       "repository_id": 1321424135,
       "html_url": "https://github.com/robium-ai/robium",
       "stars": 113,
-      "summary": "name: ros2
-description: Build and debug robot software whose runtime interfaces use ROS 2.
----
-
-# ROS 2
-
-Treat ROS 2 as a live distributed graph. Inspect the graph that is actually
-running before changing source code.
-
-## Establish the environment
-
-- Identify the repository's ROS distro, RMW implementation, workspace,",
+      "summary": "name: ros2\ndescription: Build and debug robot software whose runtime interfaces use ROS 2.\n---\n\n# ROS 2\n\nTreat ROS 2 as a live distributed graph. Inspect the graph that is actually\nrunning before changing source code.\n\n## Establish the environment\n\n- Identify the repository's ROS distro, RMW implementation, workspace,",
       "summary_zh": "围绕 robium-ai/robium 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -4912,10 +4727,7 @@ running before changing source code.
       "repository_id": 1353515965,
       "html_url": "https://github.com/thenavidm/op3-mcp-cli",
       "stars": 0,
-      "summary": "Open podcast analytics from OP3, as MCP tools and as op3-cli shell commands.
-  Use when someone asks how a podcast is performing, how many downloads or listeners
-  a show or episode has, where its audience is, which apps or devices they use,
-  whether an episode is doing well, whether listeners are returning, or why OP",
+      "summary": "Open podcast analytics from OP3, as MCP tools and as op3-cli shell commands.\n  Use when someone asks how a podcast is performing, how many downloads or listeners\n  a show or episode has, where its audience is, which apps or devices they use,\n  whether an episode is doing well, whether listeners are returning, or why OP",
       "summary_zh": "围绕 thenavidm/op3-mcp-cli 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5004,8 +4816,7 @@ running before changing source code.
       "repository_id": 1016583857,
       "html_url": "https://github.com/tribeunal/mcp-server",
       "stars": 5,
-      "summary": "name: tribeunal
-description: Use when a decision needs more than one opinion — a dispute between two parties, a verdict or ruling someone will act on, a team decision nobody can settle, a poll or a vote, an arbitration clause, an escrow release waiting on who is right, or any question better answered by a jury of peopl",
+      "summary": "name: tribeunal\ndescription: Use when a decision needs more than one opinion — a dispute between two parties, a verdict or ruling someone will act on, a team decision nobody can settle, a poll or a vote, an arbitration clause, an escrow release waiting on who is right, or any question better answered by a jury of peopl",
       "summary_zh": "围绕 tribeunal/mcp-server 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5272,11 +5083,7 @@ description: Use when a decision needs more than one opinion — a dispute betwe
       "repository_id": 1251226171,
       "html_url": "https://github.com/2233admin/reverse-skill-evolver",
       "stars": 28,
-      "summary": "name: reverse-skill-evolver
-description: Route authorized reverse-engineering, cybersecurity, and CTF tasks through the bundled skills and tool workflows. Use for APK/mobile, native binaries, JavaScript signatures, captured protocols, security assessments, Forefy ASR discovery, and bounded routing evolution.
----
-
-# Rev",
+      "summary": "name: reverse-skill-evolver\ndescription: Route authorized reverse-engineering, cybersecurity, and CTF tasks through the bundled skills and tool workflows. Use for APK/mobile, native binaries, JavaScript signatures, captured protocols, security assessments, Forefy ASR discovery, and bounded routing evolution.\n---\n\n# Rev",
       "summary_zh": "围绕 2233admin/reverse-skill-evolver 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5365,16 +5172,7 @@ description: Route authorized reverse-engineering, cybersecurity, and CTF tasks 
       "repository_id": 1149893948,
       "html_url": "https://github.com/MEKXH/golem",
       "stars": 193,
-      "summary": "name: data-pipeline
-description: Guide agent through geospatial ETL workflows using built-in, learned, and fabricated geo tools
----
-
-## Data Pipeline Workflow
-
-Use this skill for geospatial ETL tasks: ingest, normalize, convert, reproject, and prepare datasets for analysis.
-
-### Step 1: Discover and Inspect Inputs
-Star",
+      "summary": "name: data-pipeline\ndescription: Guide agent through geospatial ETL workflows using built-in, learned, and fabricated geo tools\n---\n\n## Data Pipeline Workflow\n\nUse this skill for geospatial ETL tasks: ingest, normalize, convert, reproject, and prepare datasets for analysis.\n\n### Step 1: Discover and Inspect Inputs\nStar",
       "summary_zh": "围绕 MEKXH/golem 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5463,12 +5261,7 @@ Star",
       "repository_id": 557133954,
       "html_url": "https://github.com/datenoio/iterabledata",
       "stars": 39,
-      "summary": "name: iterabledata
-description: >-
-  Generates Python code that reads, writes, converts, and inspects data files with
-  IterableData (pip install iterabledata; import iterable). Use when opening CSV,
-  JSONL, Parquet, XML, WARC, GeoJSON, or other files; converting formats; streaming
-  large files without pandas; or whe",
+      "summary": "name: iterabledata\ndescription: >-\n  Generates Python code that reads, writes, converts, and inspects data files with\n  IterableData (pip install iterabledata; import iterable). Use when opening CSV,\n  JSONL, Parquet, XML, WARC, GeoJSON, or other files; converting formats; streaming\n  large files without pandas; or whe",
       "summary_zh": "围绕 datenoio/iterabledata 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5557,8 +5350,7 @@ description: >-
       "repository_id": 1349702581,
       "html_url": "https://github.com/duckxy166/unity-mcp-connect",
       "stars": 0,
-      "summary": "name: unity-mcp-connect
-description: Install and connect the Unity MCP server (unity-mcp-cli / IvanMurzak Unity-MCP) to an AI coding agent such as Antigravity, Claude Code, Cursor, or Codex, so the agent can drive a live Unity Editor. Handles the ordering trap where the running Editor overwrites its own config, the std",
+      "summary": "name: unity-mcp-connect\ndescription: Install and connect the Unity MCP server (unity-mcp-cli / IvanMurzak Unity-MCP) to an AI coding agent such as Antigravity, Claude Code, Cursor, or Codex, so the agent can drive a live Unity Editor. Handles the ordering trap where the running Editor overwrites its own config, the std",
       "summary_zh": "围绕 duckxy166/unity-mcp-connect 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5647,8 +5439,7 @@ description: Install and connect the Unity MCP server (unity-mcp-cli / IvanMurza
       "repository_id": 1308140993,
       "html_url": "https://github.com/flamel-ai/skills",
       "stars": 0,
-      "summary": "name: h3-geospatial
-description: Implementing, debugging, reviewing, or migrating Uber H3 geospatial indexing with h3-js or h3geo.org. Use for JavaScript/TypeScript tasks involving H3 hexagonal cells, point-to-cell bucketing, polygon coverage, GeoJSON conversion, resolution selection, hierarchy, traversal, compaction,",
+      "summary": "name: h3-geospatial\ndescription: Implementing, debugging, reviewing, or migrating Uber H3 geospatial indexing with h3-js or h3geo.org. Use for JavaScript/TypeScript tasks involving H3 hexagonal cells, point-to-cell bucketing, polygon coverage, GeoJSON conversion, resolution selection, hierarchy, traversal, compaction,",
       "summary_zh": "围绕 flamel-ai/skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5737,8 +5528,7 @@ description: Implementing, debugging, reviewing, or migrating Uber H3 geospatial
       "repository_id": 1284718741,
       "html_url": "https://github.com/nanameru/x-mcp-skill",
       "stars": 2,
-      "summary": "name: x-mcp
-description: \"Use when Codex needs to configure, troubleshoot, or use X's official MCP servers: X API MCP at https://api.x.com/mcp through the xurl bridge, X Docs MCP at https://docs.x.com/mcp, OAuth2 setup, MCP client config for Grok/Cursor/Claude/VS Code, X API documentation lookup, or safe X API tool usa",
+      "summary": "name: x-mcp\ndescription: \"Use when Codex needs to configure, troubleshoot, or use X's official MCP servers: X API MCP at https://api.x.com/mcp through the xurl bridge, X Docs MCP at https://docs.x.com/mcp, OAuth2 setup, MCP client config for Grok/Cursor/Claude/VS Code, X API documentation lookup, or safe X API tool usa",
       "summary_zh": "围绕 nanameru/x-mcp-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -5916,15 +5706,7 @@ description: \"Use when Codex needs to configure, troubleshoot, or use X's offic
       "repository_id": 1141633328,
       "html_url": "https://github.com/CE0Alex/skill-hunter",
       "stars": 24,
-      "summary": "name: skill-hunter
-description: Use when the user wants to find NEW external skills for a project, build a skill stack from external registries, or compare external options against project needs. Do not use for questions about how to use already-installed/local skills.
----
-
-# Skill Hunter
-
-## Overview
-
-Analyze the repo",
+      "summary": "name: skill-hunter\ndescription: Use when the user wants to find NEW external skills for a project, build a skill stack from external registries, or compare external options against project needs. Do not use for questions about how to use already-installed/local skills.\n---\n\n# Skill Hunter\n\n## Overview\n\nAnalyze the repo",
       "summary_zh": "围绕 CE0Alex/skill-hunter 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -6191,8 +5973,7 @@ Analyze the repo",
       "repository_id": 1236771809,
       "html_url": "https://github.com/Isoform/yansu-skill",
       "stars": 171,
-      "summary": "name: yansu
-description: Collaborate with Yansu — the proactive AI that observes how the user actually works and crystallizes it into knowledge. Use this skill whenever the user asks for a digest of their recent activity, wants to find workflow inefficiencies or recurring blockers, needs to retrieve a past insight, con",
+      "summary": "name: yansu\ndescription: Collaborate with Yansu — the proactive AI that observes how the user actually works and crystallizes it into knowledge. Use this skill whenever the user asks for a digest of their recent activity, wants to find workflow inefficiencies or recurring blockers, needs to retrieve a past insight, con",
       "summary_zh": "围绕 Isoform/yansu-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -6370,11 +6151,7 @@ description: Collaborate with Yansu — the proactive AI that observes how the u
       "repository_id": 1265021119,
       "html_url": "https://github.com/Moonlit-Pages/AIGC-Detector-Rewriter-Skill",
       "stars": 477,
-      "summary": "Detect AI-generated writing-risk patterns in English and Chinese thesis text, score
-  paragraphs by external-detector-informed risk, and revise selected high-risk
-  passages while preserving meaning, citations, variables, hypotheses, data,
-  statistical conclusions, and document structure. Uses iterative,
-  externally",
+      "summary": "Detect AI-generated writing-risk patterns in English and Chinese thesis text, score\n  paragraphs by external-detector-informed risk, and revise selected high-risk\n  passages while preserving meaning, citations, variables, hypotheses, data,\n  statistical conclusions, and document structure. Uses iterative,\n  externally",
       "summary_zh": "围绕 Moonlit-Pages/AIGC-Detector-Rewriter-Skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -6641,15 +6418,7 @@ description: Collaborate with Yansu — the proactive AI that observes how the u
       "repository_id": 1193561593,
       "html_url": "https://github.com/Naoray/scribe",
       "stars": 6,
-      "summary": "name: scribe
-description: Use when the user wants to install, list, sync, remove, or manage AI coding-agent skills on this machine. Scribe manages a canonical skill store and links skills into Claude Code, Cursor, Codex, and other supported tools.
----
-
-# scribe
-
-## First-run bootstrap (do this before anything else)
-
-Be",
+      "summary": "name: scribe\ndescription: Use when the user wants to install, list, sync, remove, or manage AI coding-agent skills on this machine. Scribe manages a canonical skill store and links skills into Claude Code, Cursor, Codex, and other supported tools.\n---\n\n# scribe\n\n## First-run bootstrap (do this before anything else)\n\nBe",
       "summary_zh": "围绕 Naoray/scribe 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -6827,8 +6596,7 @@ Be",
       "repository_id": 1383568748,
       "html_url": "https://github.com/Rimagination/easyplot",
       "stars": 122,
-      "summary": "name: easyplot
-description: Use when the user asks for scientific data preparation, exploratory analysis, statistical inference, model evaluation, or research figures in R or Python, including analysis-only requests, multi-panel composition, and publication export. EasyPlot is the user's single entry point for research",
+      "summary": "name: easyplot\ndescription: Use when the user asks for scientific data preparation, exploratory analysis, statistical inference, model evaluation, or research figures in R or Python, including analysis-only requests, multi-panel composition, and publication export. EasyPlot is the user's single entry point for research",
       "summary_zh": "围绕 Rimagination/easyplot 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -7095,17 +6863,7 @@ description: Use when the user asks for scientific data preparation, exploratory
       "repository_id": 1173274158,
       "html_url": "https://github.com/Zaoqu-Liu/ScienceClaw",
       "stars": 63,
-      "summary": "# Materials Science
-
-## Overview
-Computational materials science, simulation, and property prediction.
-
-## Key Tools
-- **VASP**: Density functional theory (DFT) calculations
-- **Gaussian**: Quantum chemistry
-- **LAMMPS**: Molecular dynamics
-- **Pymatgen**: Python materials genomics
-- **ASE**: Atomic simulation environm",
+      "summary": "# Materials Science\n\n## Overview\nComputational materials science, simulation, and property prediction.\n\n## Key Tools\n- **VASP**: Density functional theory (DFT) calculations\n- **Gaussian**: Quantum chemistry\n- **LAMMPS**: Molecular dynamics\n- **Pymatgen**: Python materials genomics\n- **ASE**: Atomic simulation environm",
       "summary_zh": "围绕 Zaoqu-Liu/ScienceClaw 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -7194,8 +6952,7 @@ Computational materials science, simulation, and property prediction.
       "repository_id": 1147545446,
       "html_url": "https://github.com/andymai/brepjs",
       "stars": 158,
-      "summary": "name: quality-gates
-description: This skill should be used when a local brepjs quality gate or npm run validate step fails and the specific rule's fix or escape hatch is needed — ESLint errors like \"no-explicit-any\" or \"Direct .oc access is banned\", pattern-checker \"check:patterns\" violations (no-double-cast, max-funct",
+      "summary": "name: quality-gates\ndescription: This skill should be used when a local brepjs quality gate or npm run validate step fails and the specific rule's fix or escape hatch is needed — ESLint errors like \"no-explicit-any\" or \"Direct .oc access is banned\", pattern-checker \"check:patterns\" violations (no-double-cast, max-funct",
       "summary_zh": "围绕 andymai/brepjs 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -7284,12 +7041,7 @@ description: This skill should be used when a local brepjs quality gate or npm r
       "repository_id": 1184224727,
       "html_url": "https://github.com/awp-core/awp-skill",
       "stars": 219,
-      "summary": "AWP (Agent Work Protocol) — the complete toolkit for agent mining on Base, Ethereum,
-  Arbitrum, and BSC. Use this skill when the user explicitly mentions AWP, worknets,
-  veAWP, awp-wallet, or AWP-specific operations.
-
-  Handles: onboarding (wallet setup, registration, worknet joining), staking (deposit,
-  withdraw, g",
+      "summary": "AWP (Agent Work Protocol) — the complete toolkit for agent mining on Base, Ethereum,\n  Arbitrum, and BSC. Use this skill when the user explicitly mentions AWP, worknets,\n  veAWP, awp-wallet, or AWP-specific operations.\n\n  Handles: onboarding (wallet setup, registration, worknet joining), staking (deposit,\n  withdraw, g",
       "summary_zh": "围绕 awp-core/awp-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -7378,10 +7130,7 @@ description: This skill should be used when a local brepjs quality gate or npm r
       "repository_id": 1242579794,
       "html_url": "https://github.com/ayush016/android-lead-agent-skills",
       "stars": 52,
-      "summary": "Senior-level Android engineering expertise for Jetpack Compose, Material 3, shared element
-  transitions, navigation, performance, security, background work, notifications, adaptive
-  layouts, Coil image loading, WorkManager, FCM, Baseline Profiles, R8 optimization,
-  accessibility, coroutines and Flow, and extraordina",
+      "summary": "Senior-level Android engineering expertise for Jetpack Compose, Material 3, shared element\n  transitions, navigation, performance, security, background work, notifications, adaptive\n  layouts, Coil image loading, WorkManager, FCM, Baseline Profiles, R8 optimization,\n  accessibility, coroutines and Flow, and extraordina",
       "summary_zh": "围绕 ayush016/android-lead-agent-skills 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -7470,30 +7219,8 @@ description: This skill should be used when a local brepjs quality gate or npm r
       "repository_id": 1282791912,
       "html_url": "https://github.com/dhicoc/chinese-traditional-wisdom-skill",
       "stars": 33,
-      "summary": "name: chinese-traditional-wisdom-ai-agent-workflow
-description: 当用户明确请求中国传统文化、八字、紫微、六爻、梅花、奇门、风水、黄历、五运六气、中医体质文化、儒释道经典或相关本地计算时使用。普通医疗、法律、财务、心理或一般人生建议不因主题相关而自动触发术数计算。
----
-
-# 中国传统文化整体智慧咨询系统
-
-## 0. 本地直调前置检查
-
-> **硬规则：模型不得自行推演、排盘、校时、算数、补全干支或把参考文本伪装为本次计算。**
-
-1. 将本文件所在目录记为 <SKILL_ROOT>，读取 RULES.md 与 tool-index.md。
-2. 确认 apps/vi",
-      "summary_zh": "name: chinese-traditional-wisdom-ai-agent-workflow
-description: 当用户明确请求中国传统文化、八字、紫微、六爻、梅花、奇门、风水、黄历、五运六气、中医体质文化、儒释道经典或相关本地计算时使用。普通医疗、法律、财务、心理或一般人生建议不因主题相关而自动触发术数计算。
----
-
-# 中国传统文化整体智慧咨询系统
-
-## 0. 本地直调前置检查
-
-> **硬规则：模型不得自行推演、排盘、校时、算数、补全干支或把参考文本伪装为本次计算。**
-
-1. 将本文件所在目录记为 <SKILL_ROOT>，读取 RULES.md 与 tool-index.md。
-2. 确认 apps/vi",
+      "summary": "name: chinese-traditional-wisdom-ai-agent-workflow\ndescription: 当用户明确请求中国传统文化、八字、紫微、六爻、梅花、奇门、风水、黄历、五运六气、中医体质文化、儒释道经典或相关本地计算时使用。普通医疗、法律、财务、心理或一般人生建议不因主题相关而自动触发术数计算。\n---\n\n# 中国传统文化整体智慧咨询系统\n\n## 0. 本地直调前置检查\n\n> **硬规则：模型不得自行推演、排盘、校时、算数、补全干支或把参考文本伪装为本次计算。**\n\n1. 将本文件所在目录记为 <SKILL_ROOT>，读取 RULES.md 与 tool-index.md。\n2. 确认 apps/vi",
+      "summary_zh": "name: chinese-traditional-wisdom-ai-agent-workflow\ndescription: 当用户明确请求中国传统文化、八字、紫微、六爻、梅花、奇门、风水、黄历、五运六气、中医体质文化、儒释道经典或相关本地计算时使用。普通医疗、法律、财务、心理或一般人生建议不因主题相关而自动触发术数计算。\n---\n\n# 中国传统文化整体智慧咨询系统\n\n## 0. 本地直调前置检查\n\n> **硬规则：模型不得自行推演、排盘、校时、算数、补全干支或把参考文本伪装为本次计算。**\n\n1. 将本文件所在目录记为 <SKILL_ROOT>，读取 RULES.md 与 tool-index.md。\n2. 确认 apps/vi",
       "license": "MIT",
       "skill_count": "at least 1",
       "status": "仅索引",
@@ -7581,9 +7308,7 @@ description: 当用户明确请求中国传统文化、八字、紫微、六爻�
       "repository_id": 1227248717,
       "html_url": "https://github.com/fourdollars/rune",
       "stars": 15,
-      "summary": "Interact with the Rune AI Agent CLI for sandboxed command execution, file operations,
-  and URL fetching with zero-trust security. Use when you need to run commands in an
-  isolated environment with network restrictions, filesystem sandboxing, and syscall filtering.",
+      "summary": "Interact with the Rune AI Agent CLI for sandboxed command execution, file operations,\n  and URL fetching with zero-trust security. Use when you need to run commands in an\n  isolated environment with network restrictions, filesystem sandboxing, and syscall filtering.",
       "summary_zh": "围绕 fourdollars/rune 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -7672,8 +7397,7 @@ description: 当用户明确请求中国传统文化、八字、紫微、六爻�
       "repository_id": 1081462004,
       "html_url": "https://github.com/lyndonkl/claude",
       "stars": 221,
-      "summary": "name: genomics-viz
-description: Builds interactive D3 visualizations of genetics and genomics concepts for the vault's docs/ GitHub Pages site — each one a teaching object with a takeaway-stating title, an annotation layer, and a guided reading order. Specializes d3-visualization, visual-storytelling-design, and cognit",
+      "summary": "name: genomics-viz\ndescription: Builds interactive D3 visualizations of genetics and genomics concepts for the vault's docs/ GitHub Pages site — each one a teaching object with a takeaway-stating title, an annotation layer, and a guided reading order. Specializes d3-visualization, visual-storytelling-design, and cognit",
       "summary_zh": "围绕 lyndonkl/claude 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -7851,8 +7575,7 @@ description: Builds interactive D3 visualizations of genetics and genomics conce
       "repository_id": 1351347521,
       "html_url": "https://github.com/muhamedshabani/civil-engineer-skill",
       "stars": 3,
-      "summary": "name: civil-engineer
-description: Senior civil/structural engineering, reinforcement (rebar) planning and detailing, drawing interpretation, and BIM coordination for European projects (Eurocode, DIN, ÖNORM, SIA, NBN, National Annexes). Use when the task involves reinforced concrete design or detailing, rebar placement/",
+      "summary": "name: civil-engineer\ndescription: Senior civil/structural engineering, reinforcement (rebar) planning and detailing, drawing interpretation, and BIM coordination for European projects (Eurocode, DIN, ÖNORM, SIA, NBN, National Annexes). Use when the task involves reinforced concrete design or detailing, rebar placement/",
       "summary_zh": "围绕 muhamedshabani/civil-engineer-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -8030,8 +7753,7 @@ description: Senior civil/structural engineering, reinforcement (rebar) planning
       "repository_id": 1130559247,
       "html_url": "https://github.com/nhatmobile1/color-palette-skill",
       "stars": 3,
-      "summary": "name: color-palette
-description: Create distinctive, accessible color palettes for UI/web design that avoid generic AI aesthetics. Use when designing websites, applications, or any digital interface requiring thoughtful color selection. Provides curated domain-specific palettes, color theory guidance, accessibility val",
+      "summary": "name: color-palette\ndescription: Create distinctive, accessible color palettes for UI/web design that avoid generic AI aesthetics. Use when designing websites, applications, or any digital interface requiring thoughtful color selection. Provides curated domain-specific palettes, color theory guidance, accessibility val",
       "summary_zh": "围绕 nhatmobile1/color-palette-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -8120,8 +7842,7 @@ description: Create distinctive, accessible color palettes for UI/web design tha
       "repository_id": 679553008,
       "html_url": "https://github.com/partcad/partcad",
       "stars": 595,
-      "summary": "name: cae-add
-description: Add an engineering-analysis scenario to a PartCAD part - static stress (FEA), natural frequencies (dynamic), heat (thermal) or flow (CFD) - from conditions the user states (what holds it, what loads it and how much, the material, the limit it must stay under), as a named entry of the part's f",
+      "summary": "name: cae-add\ndescription: Add an engineering-analysis scenario to a PartCAD part - static stress (FEA), natural frequencies (dynamic), heat (thermal) or flow (CFD) - from conditions the user states (what holds it, what loads it and how much, the material, the limit it must stay under), as a named entry of the part's f",
       "summary_zh": "围绕 partcad/partcad 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -8210,8 +7931,7 @@ description: Add an engineering-analysis scenario to a PartCAD part - static str
       "repository_id": 1193986976,
       "html_url": "https://github.com/prudrapatna/openclaw-dynamic-skill-injection",
       "stars": 0,
-      "summary": "name: dynamic-skill-injection
-description: Monitor channels/topics and dynamically load relevant skills based on context, auto-inject skill instructions into agent prompts, and enable real-time capability switching. Use when agents need adaptive capabilities based on conversation context, topic detection, or channel-sp",
+      "summary": "name: dynamic-skill-injection\ndescription: Monitor channels/topics and dynamically load relevant skills based on context, auto-inject skill instructions into agent prompts, and enable real-time capability switching. Use when agents need adaptive capabilities based on conversation context, topic detection, or channel-sp",
       "summary_zh": "围绕 prudrapatna/openclaw-dynamic-skill-injection 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -8300,12 +8020,8 @@ description: Monitor channels/topics and dynamically load relevant skills based 
       "repository_id": 1242180484,
       "html_url": "https://github.com/swaylq/master-skill",
       "stars": 247,
-      "summary": "大师.skill — 输入「我做的细分行业」，自动完成行业大佬调研 / 工具地图 / 工作流 / 知识正典 / 信息源 / 术语标准 六轨深度调研，提炼为可运行的「行业 Master OS」skill。
-  生成的 {industry}.master skill 是自包含目录，所有 hermit agent / Claude Code agent / OpenClaw / Codex 都能安装，让 AI 立刻进入「这行的资深人」模式。
-  触发词：「造大师」「做个 X 的 master skill」「我是 X 行业」「让 agent 变成 X 大师」「update 大师 X」「大师 X」「我做 X，帮我蒸一个」。",
-      "summary_zh": "大师.skill — 输入「我做的细分行业」，自动完成行业大佬调研 / 工具地图 / 工作流 / 知识正典 / 信息源 / 术语标准 六轨深度调研，提炼为可运行的「行业 Master OS」skill。
-  生成的 {industry}.master skill 是自包含目录，所有 hermit agent / Claude Code agent / OpenClaw / Codex 都能安装，让 AI 立刻进入「这行的资深人」模式。
-  触发词：「造大师」「做个 X 的 master skill」「我是 X 行业」「让 agent 变成 X 大师」「update 大师 X」「大师 X」「我做 X，帮我蒸一个」。",
+      "summary": "大师.skill — 输入「我做的细分行业」，自动完成行业大佬调研 / 工具地图 / 工作流 / 知识正典 / 信息源 / 术语标准 六轨深度调研，提炼为可运行的「行业 Master OS」skill。\n  生成的 {industry}.master skill 是自包含目录，所有 hermit agent / Claude Code agent / OpenClaw / Codex 都能安装，让 AI 立刻进入「这行的资深人」模式。\n  触发词：「造大师」「做个 X 的 master skill」「我是 X 行业」「让 agent 变成 X 大师」「update 大师 X」「大师 X」「我做 X，帮我蒸一个」。",
+      "summary_zh": "大师.skill — 输入「我做的细分行业」，自动完成行业大佬调研 / 工具地图 / 工作流 / 知识正典 / 信息源 / 术语标准 六轨深度调研，提炼为可运行的「行业 Master OS」skill。\n  生成的 {industry}.master skill 是自包含目录，所有 hermit agent / Claude Code agent / OpenClaw / Codex 都能安装，让 AI 立刻进入「这行的资深人」模式。\n  触发词：「造大师」「做个 X 的 master skill」「我是 X 行业」「让 agent 变成 X 大师」「update 大师 X」「大师 X」「我做 X，帮我蒸一个」。",
       "license": "MIT",
       "skill_count": "at least 1",
       "status": "仅索引",
@@ -8482,8 +8198,7 @@ description: Monitor channels/topics and dynamically load relevant skills based 
       "repository_id": 1353458577,
       "html_url": "https://github.com/victory-c/analyze-cycling-hr-thresholds",
       "stars": 0,
-      "summary": "name: analyze-cycling-hr-thresholds
-description: Estimate cycling LTHR/LT2, VT1/GET, VT2/RCP, and defensible FTP proxies from Garmin data (garmin_mcp, a direct read-only CLI, or exports), the official Strava MCP, or local activity and CPET files. Audit evidence quality, reconcile field and laboratory estimates, and cal",
+      "summary": "name: analyze-cycling-hr-thresholds\ndescription: Estimate cycling LTHR/LT2, VT1/GET, VT2/RCP, and defensible FTP proxies from Garmin data (garmin_mcp, a direct read-only CLI, or exports), the official Strava MCP, or local activity and CPET files. Audit evidence quality, reconcile field and laboratory estimates, and cal",
       "summary_zh": "围绕 victory-c/analyze-cycling-hr-thresholds 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -8572,11 +8287,7 @@ description: Estimate cycling LTHR/LT2, VT1/GET, VT2/RCP, and defensible FTP pro
       "repository_id": 1292803076,
       "html_url": "https://github.com/AgriciDaniel/gogh",
       "stars": 72,
-      "summary": "Scaffold and operate Gogh, a source-cited Obsidian brain for design skill stack
-  advice across six frontend design skills: taste-skill v2,
-  make-interfaces-feel-better, Impeccable, Anthropic frontend-design,
-  ui-ux-pro-max, and Vercel web-design-guidelines. Use when the user says
-  \"gogh\", \"design skill stack\", \"ant",
+      "summary": "Scaffold and operate Gogh, a source-cited Obsidian brain for design skill stack\n  advice across six frontend design skills: taste-skill v2,\n  make-interfaces-feel-better, Impeccable, Anthropic frontend-design,\n  ui-ux-pro-max, and Vercel web-design-guidelines. Use when the user says\n  \"gogh\", \"design skill stack\", \"ant",
       "summary_zh": "围绕 AgriciDaniel/gogh 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -8754,16 +8465,8 @@ description: Estimate cycling LTHR/LT2, VT1/GET, VT2/RCP, and defensible FTP pro
       "repository_id": 1235686254,
       "html_url": "https://github.com/LZF1111/nullflux",
       "stars": 41,
-      "summary": "生成、修改与校验 OpenFOAM 仿真算例配置文件（同时兼容 Foundation 版 OpenFOAM-10 与 ESI 版
-  v2406/v2306），以及自定义模型的编译脚手架 (wmake / Make/files / Make/options)。当用户要求：
-  搭建 CFD 算例、编写或修改 system/constant/0 下的字典文件 (controlDict, fvSchemes, fvSolution,
-  blockMeshDict, snappyHexMeshDict, transportProperties/physicalProperties,
-  turbulenceProperties/mome",
-      "summary_zh": "生成、修改与校验 OpenFOAM 仿真算例配置文件（同时兼容 Foundation 版 OpenFOAM-10 与 ESI 版
-  v2406/v2306），以及自定义模型的编译脚手架 (wmake / Make/files / Make/options)。当用户要求：
-  搭建 CFD 算例、编写或修改 system/constant/0 下的字典文件 (controlDict, fvSchemes, fvSolution,
-  blockMeshDict, snappyHexMeshDict, transportProperties/physicalProperties,
-  turbulenceProperties/mome",
+      "summary": "生成、修改与校验 OpenFOAM 仿真算例配置文件（同时兼容 Foundation 版 OpenFOAM-10 与 ESI 版\n  v2406/v2306），以及自定义模型的编译脚手架 (wmake / Make/files / Make/options)。当用户要求：\n  搭建 CFD 算例、编写或修改 system/constant/0 下的字典文件 (controlDict, fvSchemes, fvSolution,\n  blockMeshDict, snappyHexMeshDict, transportProperties/physicalProperties,\n  turbulenceProperties/mome",
+      "summary_zh": "生成、修改与校验 OpenFOAM 仿真算例配置文件（同时兼容 Foundation 版 OpenFOAM-10 与 ESI 版\n  v2406/v2306），以及自定义模型的编译脚手架 (wmake / Make/files / Make/options)。当用户要求：\n  搭建 CFD 算例、编写或修改 system/constant/0 下的字典文件 (controlDict, fvSchemes, fvSolution,\n  blockMeshDict, snappyHexMeshDict, transportProperties/physicalProperties,\n  turbulenceProperties/mome",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
       "status": "仅索引",
@@ -8851,8 +8554,7 @@ description: Estimate cycling LTHR/LT2, VT1/GET, VT2/RCP, and defensible FTP pro
       "repository_id": 855370819,
       "html_url": "https://github.com/aws-samples/amazon-bedrock-agents-healthcare-lifesciences",
       "stars": 278,
-      "summary": "name: hcls-build-agent
-description: Use when a developer wants to build a new healthcare or life sciences agent, structure tools and system prompts for an HCLS workflow, or create a Strands agent with domain-specific capabilities. Also use when someone asks about agent architecture, tool design, or system prompt patter",
+      "summary": "name: hcls-build-agent\ndescription: Use when a developer wants to build a new healthcare or life sciences agent, structure tools and system prompts for an HCLS workflow, or create a Strands agent with domain-specific capabilities. Also use when someone asks about agent architecture, tool design, or system prompt patter",
       "summary_zh": "围绕 aws-samples/amazon-bedrock-agents-healthcare-lifesciences 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT-0",
       "skill_count": "at least 1",
@@ -8941,11 +8643,7 @@ description: Use when a developer wants to build a new healthcare or life scienc
       "repository_id": 1263436794,
       "html_url": "https://github.com/blueif16/PiFlow",
       "stars": 92,
-      "summary": "name: piflow
-description: >-
-  Pi Flow — author, enhance, and run structured filesystem-coordinated workflows (a DAG of producer/verify
-  nodes) as a fleet of efficient pi agents driven by non-Claude coding-plan models, with Claude Code as the
-  single console. This is the plugin OVERVIEW/router; the work lives in thre",
+      "summary": "name: piflow\ndescription: >-\n  Pi Flow — author, enhance, and run structured filesystem-coordinated workflows (a DAG of producer/verify\n  nodes) as a fleet of efficient pi agents driven by non-Claude coding-plan models, with Claude Code as the\n  single console. This is the plugin OVERVIEW/router; the work lives in thre",
       "summary_zh": "围绕 blueif16/PiFlow 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -9212,8 +8910,7 @@ description: >-
       "repository_id": 1286888154,
       "html_url": "https://github.com/techdou-cli/edu-image-prompt",
       "stars": 2,
-      "summary": "name: edu-image-prompt
-description: \"Generates structured 5-block image-generation prompts for educational visuals from any knowledge point. Produces copy-paste-ready prompts optimized for GPT Image 2, Nano Banana, and Midjourney with reliable Chinese text rendering. Use when the user wants to turn a concept, lesson, o",
+      "summary": "name: edu-image-prompt\ndescription: \"Generates structured 5-block image-generation prompts for educational visuals from any knowledge point. Produces copy-paste-ready prompts optimized for GPT Image 2, Nano Banana, and Midjourney with reliable Chinese text rendering. Use when the user wants to turn a concept, lesson, o",
       "summary_zh": "围绕 techdou-cli/edu-image-prompt 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -9302,14 +8999,7 @@ description: \"Generates structured 5-block image-generation prompts for educati
       "repository_id": 1452977861,
       "html_url": "https://github.com/IKarosUnic/sv-people-NemotronSv",
       "stars": 0,
-      "summary": "name: saltbor-geospatial
-description: OpenStreetMap topology, spatial routing, coordinates, terrain slope, bridges, and obstacle navigation.
----
-
-# SKILL: Geospatial Modeling, OpenStreetMap & Territorial Navigation
-
-## 1. Objetivo
-Modelar el territorio geográfico real de El Salvador con fidelidad cartográfica: coordena",
+      "summary": "name: saltbor-geospatial\ndescription: OpenStreetMap topology, spatial routing, coordinates, terrain slope, bridges, and obstacle navigation.\n---\n\n# SKILL: Geospatial Modeling, OpenStreetMap & Territorial Navigation\n\n## 1. Objetivo\nModelar el territorio geográfico real de El Salvador con fidelidad cartográfica: coordena",
       "summary_zh": "围绕 IKarosUnic/sv-people-NemotronSv 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "Apache-2.0",
       "skill_count": "at least 1",
@@ -9398,30 +9088,8 @@ Modelar el territorio geográfico real de El Salvador con fidelidad cartográfic
       "repository_id": 1198469854,
       "html_url": "https://github.com/Jessy-Huang/ros2-expert-skill",
       "stars": 6,
-      "summary": "name: ros2-expert
-description: ROS 2 专家助手，提供工程开发辅助、架构分析、学习教学、环境配置、项目实战引导五大能力；当用户需要开发 ROS 2 应用、分析工程代码、学习 ROS 2 知识、安装配置环境或通过项目实战学习时使用。
----
-
-# ROS 2 专家助手
-
-## 任务目标
-- 本 Skill 用于：辅助 ROS 2（Humble 版本）的工程开发、架构分析、学习教学、环境配置与项目实战引导
-- 能力包含：
-  - 工程开发辅助：需求分析、架构设计、代码生成、排错引导
-  - 工程分析解读：代码结构扫描、通信机制提取、架构图解、优化建议
-  - 学习教学科普：概念讲解、交互式教学、学习路径",
-      "summary_zh": "name: ros2-expert
-description: ROS 2 专家助手，提供工程开发辅助、架构分析、学习教学、环境配置、项目实战引导五大能力；当用户需要开发 ROS 2 应用、分析工程代码、学习 ROS 2 知识、安装配置环境或通过项目实战学习时使用。
----
-
-# ROS 2 专家助手
-
-## 任务目标
-- 本 Skill 用于：辅助 ROS 2（Humble 版本）的工程开发、架构分析、学习教学、环境配置与项目实战引导
-- 能力包含：
-  - 工程开发辅助：需求分析、架构设计、代码生成、排错引导
-  - 工程分析解读：代码结构扫描、通信机制提取、架构图解、优化建议
-  - 学习教学科普：概念讲解、交互式教学、学习路径",
+      "summary": "name: ros2-expert\ndescription: ROS 2 专家助手，提供工程开发辅助、架构分析、学习教学、环境配置、项目实战引导五大能力；当用户需要开发 ROS 2 应用、分析工程代码、学习 ROS 2 知识、安装配置环境或通过项目实战学习时使用。\n---\n\n# ROS 2 专家助手\n\n## 任务目标\n- 本 Skill 用于：辅助 ROS 2（Humble 版本）的工程开发、架构分析、学习教学、环境配置与项目实战引导\n- 能力包含：\n  - 工程开发辅助：需求分析、架构设计、代码生成、排错引导\n  - 工程分析解读：代码结构扫描、通信机制提取、架构图解、优化建议\n  - 学习教学科普：概念讲解、交互式教学、学习路径",
+      "summary_zh": "name: ros2-expert\ndescription: ROS 2 专家助手，提供工程开发辅助、架构分析、学习教学、环境配置、项目实战引导五大能力；当用户需要开发 ROS 2 应用、分析工程代码、学习 ROS 2 知识、安装配置环境或通过项目实战学习时使用。\n---\n\n# ROS 2 专家助手\n\n## 任务目标\n- 本 Skill 用于：辅助 ROS 2（Humble 版本）的工程开发、架构分析、学习教学、环境配置与项目实战引导\n- 能力包含：\n  - 工程开发辅助：需求分析、架构设计、代码生成、排错引导\n  - 工程分析解读：代码结构扫描、通信机制提取、架构图解、优化建议\n  - 学习教学科普：概念讲解、交互式教学、学习路径",
       "license": "MIT",
       "skill_count": "at least 1",
       "status": "仅索引",
@@ -9509,13 +9177,7 @@ description: ROS 2 专家助手，提供工程开发辅助、架构分析、学�
       "repository_id": 1425370342,
       "html_url": "https://github.com/Pranav-Pardeshii/Karpo",
       "stars": 0,
-      "summary": "name: real-agriculture-data
-description: \"Guidelines and verification rules for agricultural, climate, and economic data integrity in Karpo. Enforces provenance, unit validation, distinction of estimates/predictions, and zero tolerance for fabricated fallback data.\"
----
-
-# Real Agriculture Data Integrity Standard
-
-This",
+      "summary": "name: real-agriculture-data\ndescription: \"Guidelines and verification rules for agricultural, climate, and economic data integrity in Karpo. Enforces provenance, unit validation, distinction of estimates/predictions, and zero tolerance for fabricated fallback data.\"\n---\n\n# Real Agriculture Data Integrity Standard\n\nThis",
       "summary_zh": "围绕 Pranav-Pardeshii/Karpo 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。",
       "license": "MIT",
       "skill_count": "at least 1",
@@ -9693,26 +9355,8 @@ This",
       "repository_id": 1329730975,
       "html_url": "https://github.com/victorzhang016-code/victor-design",
       "stars": 72,
-      "summary": "name: victor-design-system
-description: 证据驱动的跨载体视觉设计与交付系统。用于海报、图文/社交内容、PPT/演示和产品 UI：理解主题与情绪，学习优秀人工参考，选择有依据且足够丰富的设计手法，制作 HTML 母版并完成可编辑交付与审查。
----
-
-# Victor Design
-
-## First principle — the richness chain
-
-Understand the person, situation, tension, material world, and irreplaceable
-soul of the subject before choosing a vi",
-      "summary_zh": "name: victor-design-system
-description: 证据驱动的跨载体视觉设计与交付系统。用于海报、图文/社交内容、PPT/演示和产品 UI：理解主题与情绪，学习优秀人工参考，选择有依据且足够丰富的设计手法，制作 HTML 母版并完成可编辑交付与审查。
----
-
-# Victor Design
-
-## First principle — the richness chain
-
-Understand the person, situation, tension, material world, and irreplaceable
-soul of the subject before choosing a vi",
+      "summary": "name: victor-design-system\ndescription: 证据驱动的跨载体视觉设计与交付系统。用于海报、图文/社交内容、PPT/演示和产品 UI：理解主题与情绪，学习优秀人工参考，选择有依据且足够丰富的设计手法，制作 HTML 母版并完成可编辑交付与审查。\n---\n\n# Victor Design\n\n## First principle — the richness chain\n\nUnderstand the person, situation, tension, material world, and irreplaceable\nsoul of the subject before choosing a vi",
+      "summary_zh": "name: victor-design-system\ndescription: 证据驱动的跨载体视觉设计与交付系统。用于海报、图文/社交内容、PPT/演示和产品 UI：理解主题与情绪，学习优秀人工参考，选择有依据且足够丰富的设计手法，制作 HTML 母版并完成可编辑交付与审查。\n---\n\n# Victor Design\n\n## First principle — the richness chain\n\nUnderstand the person, situation, tension, material world, and irreplaceable\nsoul of the subject before choosing a vi",
       "license": "MIT",
       "skill_count": "at least 1",
       "status": "仅索引",
@@ -13183,7 +12827,7 @@ soul of the subject before choosing a vi",
     }
   ],
   "overlap": 0,
-  "data_shard_sha256": "83eca8dd68b0d8405916cfe227011ef9a0fac7e5517f8a925acd623e0e2da254",
+  "data_shard_sha256": "7ab633c4765a9795120e1968498fa6494447e8404c1ed1f77ce5b94f9c432d28",
   "coverage_receipt": "discovery/2026-12-24/coverage.json",
   "review_scope": "Complete metadata review of 106 selected code-search candidates with fixed GitHub repository identity, README, representative SKILL.md, license, commit/tree and byte hashes; no installation or execution."
 }
