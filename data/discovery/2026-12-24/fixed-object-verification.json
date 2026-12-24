@@ -5998,9 +5998,88 @@
       "distinct_blob_fetches": 3,
       "supporting_symlink_paths": [],
       "tree_reference_method": "complete recursive tree"
+    },
+    {
+      "passed": true,
+      "full_name": "healthvietnam/healthvietnam.com",
+      "repository_id": 1495811144,
+      "commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+      "tree": "81b4223a9cd6fd6622e19af3a8d03fa195c0a5c4",
+      "public_source_verified": true,
+      "fork": false,
+      "refs_sha256": "6ba057d85b6c12b1780048a27f25b4bfcd1d7208a0f49d62c3c791c2089e4269",
+      "verified_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "4fd3845f569dd5b2706f7dff6b429da9113b5046",
+          "sha256": "31561e489acaea4a6d9057fadacb602d69a82301f66fc0c9ebf5d6d327985bb9",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+          "bytes": 43652
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "5d2bb50465682feeb1795069439cb77806f089fd",
+          "sha256": "5a3f76ae81ef348eb81be6e703474ca3fd417006fc53e7c797c6eb6b0d1ebdc3",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/LICENSE",
+          "bytes": 953
+        },
+        {
+          "path": "skills/medical-qa-research/SKILL.md",
+          "blob_sha": "9c9004f383826198c4766e183afe366fe789b2e7",
+          "sha256": "74e886a846aaf9914f59994f110655754a86a05e4da8931ec3fac4c629e22068",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/medical-qa-research/SKILL.md",
+          "bytes": 3481
+        },
+        {
+          "path": "skills/lab-result-interpreter/SKILL.md",
+          "blob_sha": "c06cea7799d169284caccd5cfe9e2fd9ba6d36f2",
+          "sha256": "087e9eb1db14843f7a223b4a2230f4a241af10fbe52f1c678170fce5c6b206ef",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/lab-result-interpreter/SKILL.md",
+          "bytes": 3968
+        },
+        {
+          "path": "skills/maternal-and-family-wellness/SKILL.md",
+          "blob_sha": "133519bb2a6d5f87d69d14dbdec6a21f1bb2c2b9",
+          "sha256": "4bc67cc2e82a25f959f442c9c71972381d7238c7cbf625664b92cb083b634bd0",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/maternal-and-family-wellness/SKILL.md",
+          "bytes": 3050
+        },
+        {
+          "path": "skills/nutrition-and-diet-planner/SKILL.md",
+          "blob_sha": "1f67e687268d257793ad6a8687d1c32c43b501e6",
+          "sha256": "8ee5bf1268f68427c2eb419d7e1bca49778027c744eaec4b1d50e7f5c2c47727",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/nutrition-and-diet-planner/SKILL.md",
+          "bytes": 3391
+        },
+        {
+          "path": "skills/sea-multilingual-health-navigator/SKILL.md",
+          "blob_sha": "1e3067e48f38861b0e0029e511c825420b82ba88",
+          "sha256": "7f5f0b2307e6fa951ff902dfa539d6b9445b9b019168d74651446a5a688b2417",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/sea-multilingual-health-navigator/SKILL.md",
+          "bytes": 2267
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "f0826f31b7da8199a0757be53051cb59662b8434",
+          "sha256": "79b9c871a8dde2cfef4ecf5415885651e138546a2c2a1e542f6551eb4796d2e6",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/.claude-plugin/plugin.json",
+          "bytes": 1184
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "77d47d3b2d4c8cc7ca4a4e64121be0d82bf65501",
+          "sha256": "38568ec54a63a2aef76736294e5bd41d100892be185029307afe42de6346418e",
+          "url": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/.claude-plugin/marketplace.json",
+          "bytes": 984
+        }
+      ],
+      "reference_count": 9,
+      "distinct_blob_fetches": 9,
+      "supporting_symlink_paths": [],
+      "tree_reference_method": "complete recursive tree"
     }
   ],
-  "verified_repositories": 138,
-  "verified_reference_count": 414,
+  "verified_repositories": 139,
+  "verified_reference_count": 423,
   "failures": []
 }

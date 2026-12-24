@@ -3,8 +3,8 @@
   "date": "2026-12-24",
   "timezone": "Asia/Shanghai",
   "baseline_rows": 7363,
-  "accepted_new_repository_ids": 138,
-  "final_catalog_rows": 7501,
+  "accepted_new_repository_ids": 139,
+  "final_catalog_rows": 7502,
   "streams": {
     "science": {
       "selected_count": 50,
@@ -264,8 +264,8 @@
       ]
     },
     "product": {
-      "selected_count": 52,
-      "accounted_count": 52,
+      "selected_count": 53,
+      "accounted_count": 53,
       "missing_ids": [],
       "input_identities": [
         {
@@ -527,6 +527,11 @@
           "full_name": "Jianing1117/jianing-skills",
           "repository_id": 1229818152,
           "source": "agent_discovery"
+        },
+        {
+          "full_name": "healthvietnam/healthvietnam.com",
+          "repository_id": 1495811144,
+          "source": "port_pr_212"
         }
       ]
     },
