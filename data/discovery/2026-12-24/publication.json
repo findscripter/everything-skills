@@ -5,72 +5,45 @@
   "status": "published",
   "prepared_at": "2026-12-24T09:15:29.727459+08:00",
   "baseline_rows": 7363,
-  "added_new_repository_ids": 138,
-  "final_catalog_rows": 7501,
-  "selected_unique_identities": 138,
+  "added_new_repository_ids": 139,
+  "final_catalog_rows": 7502,
+  "selected_unique_identities": 139,
   "held_count": 42,
   "excluded_count": 17,
   "unreviewed_reserve_count": 550,
-  "verified_reference_count": 414,
+  "verified_reference_count": 423,
   "unchanged_baseline_data_blobs": 139,
   "source_data_equal_across_languages": true,
   "publication": {
     "main": {
-      "pr": 227,
-      "url": "https://github.com/findscripter/everything-skills/pull/227",
-      "data_commit": "5426361c05a926cbf78393cd69539c4c28fe1b5e",
-      "merge_commit": "2a81b58255710a9a02babe5b30ea85bf26a6e962",
-      "tree": "8422dff628dabe169fc269599784397c017c2df7",
-      "prior_pr": 225,
-      "prior_merge_commit": "bd82d4d530a7e78a5437688f23e90b3d238142a0"
+      "pr": 233,
+      "url": "https://github.com/findscripter/everything-skills/pull/233",
+      "data_commit": "638fe49787a2989e4076ba36bf2f1147558527b1",
+      "merge_commit": "98a03301501f8dfadc4dbad45c27792d0512dae8",
+      "tree": "523a9c0203e75774cfc8e8eebbfb9c6ce224b11f"
     },
     "zh": {
-      "pr": 228,
-      "url": "https://github.com/findscripter/everything-skills/pull/228",
-      "data_commit": "d15b82c12b76c921e6641aec47d538258c0fb526",
-      "merge_commit": "c3538a744dae1ccf1fab0890457a8bb39bb3fe54",
-      "tree": "67f78d31bd66782414024bdf3a25bb31f505f3a5",
-      "prior_pr": 226,
-      "prior_merge_commit": "f60bef8ee06dda7564c1903d630abecabdfb89c4"
+      "pr": 234,
+      "url": "https://github.com/findscripter/everything-skills/pull/234",
+      "data_commit": "bcd76381766eccb6c9f2a360f35b39c44492aa21",
+      "merge_commit": "de181afdf4001b8aadbd4fbb2684d2965f95edd3",
+      "tree": "d676cf93b45968b7f1593cf316ec4cbcb5506194"
     }
   },
   "validation": {
-    "local_windows_tests": {
-      "main": {
-        "tests": 295,
-        "pass": 285,
-        "fail": 0,
-        "skipped": 10
-      },
-      "zh": {
-        "tests": 295,
-        "pass": 285,
-        "fail": 0,
-        "skipped": 10
-      }
-    },
+    "local_windows_tests": null,
     "linux_pr_tests": {
       "main": [
         {
-          "pr": 225,
-          "run_id": 51482092110,
-          "conclusion": "success"
-        },
-        {
-          "pr": 227,
-          "run_id": 51484762615,
+          "pr": 233,
+          "run_id": 51605796848,
           "conclusion": "success"
         }
       ],
       "zh": [
         {
-          "pr": 226,
-          "run_id": 51482312620,
-          "conclusion": "success"
-        },
-        {
-          "pr": 228,
-          "run_id": 51485557988,
+          "pr": 234,
+          "run_id": 51609449117,
           "conclusion": "success"
         }
       ]
@@ -81,187 +54,108 @@
       "standard YAML distribution",
       "both language builds",
       "site build",
-      "staged Git bytes/coverage/privacy",
       "post-merge CI"
     ],
-    "windows_skip": "10 Windows/environment skips in the local suite; no test failures."
+    "windows_skip": "Formal skill body suite was not changed by this port; PR CI verified the current tree."
   },
   "required_ci": [
     {
       "branch": "main",
       "stage": "pr",
       "workflow": "publish-site",
-      "head_sha": "fd3c9f1229b0aa1bc66c04d4b749332336bbcbad",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51482092108",
-      "run_id": 51482092108,
+      "head_sha": "638fe49787a2989e4076ba36bf2f1147558527b1",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51605796843",
+      "run_id": 51605796843,
       "conclusion": "success"
     },
     {
       "branch": "main",
       "stage": "pr",
       "workflow": "generated-index",
-      "head_sha": "fd3c9f1229b0aa1bc66c04d4b749332336bbcbad",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51482092110",
-      "run_id": 51482092110,
-      "conclusion": "success"
-    },
-    {
-      "branch": "main",
-      "stage": "merge",
-      "workflow": "publish-site",
-      "head_sha": "bd82d4d530a7e78a5437688f23e90b3d238142a0",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51482563051",
-      "run_id": 51482563051,
-      "conclusion": "success"
-    },
-    {
-      "branch": "main",
-      "stage": "merge",
-      "workflow": "generated-index",
-      "head_sha": "bd82d4d530a7e78a5437688f23e90b3d238142a0",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51482563106",
-      "run_id": 51482563106,
-      "conclusion": "success"
-    },
-    {
-      "branch": "main",
-      "stage": "pr",
-      "workflow": "publish-site",
-      "head_sha": "5426361c05a926cbf78393cd69539c4c28fe1b5e",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51484762806",
-      "run_id": 51484762806,
-      "conclusion": "success"
-    },
-    {
-      "branch": "main",
-      "stage": "pr",
-      "workflow": "generated-index",
-      "head_sha": "5426361c05a926cbf78393cd69539c4c28fe1b5e",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51484762615",
-      "run_id": 51484762615,
+      "head_sha": "638fe49787a2989e4076ba36bf2f1147558527b1",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51605796848",
+      "run_id": 51605796848,
       "conclusion": "success"
     },
     {
       "branch": "main",
       "stage": "merge",
       "workflow": "publish-site",
-      "head_sha": "2a81b58255710a9a02babe5b30ea85bf26a6e962",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51485269374",
-      "run_id": 51485269374,
+      "head_sha": "98a03301501f8dfadc4dbad45c27792d0512dae8",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51606343178",
+      "run_id": 51606343178,
       "conclusion": "success"
     },
     {
       "branch": "main",
       "stage": "merge",
       "workflow": "generated-index",
-      "head_sha": "2a81b58255710a9a02babe5b30ea85bf26a6e962",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51485269340",
-      "run_id": 51485269340,
+      "head_sha": "98a03301501f8dfadc4dbad45c27792d0512dae8",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51606343116",
+      "run_id": 51606343116,
       "conclusion": "success"
     },
     {
       "branch": "zh",
       "stage": "pr",
       "workflow": "publish-site",
-      "head_sha": "b515bbc3707011cb461e46df1639a50af5a538f8",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51482312609",
-      "run_id": 51482312609,
+      "head_sha": "bcd76381766eccb6c9f2a360f35b39c44492aa21",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51609449304",
+      "run_id": 51609449304,
       "conclusion": "success"
     },
     {
       "branch": "zh",
       "stage": "pr",
       "workflow": "generated-index",
-      "head_sha": "b515bbc3707011cb461e46df1639a50af5a538f8",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51482312620",
-      "run_id": 51482312620,
+      "head_sha": "bcd76381766eccb6c9f2a360f35b39c44492aa21",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51609449117",
+      "run_id": 51609449117,
       "conclusion": "success"
     },
     {
       "branch": "zh",
       "stage": "merge",
       "workflow": "generated-index",
-      "head_sha": "f60bef8ee06dda7564c1903d630abecabdfb89c4",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51482783092",
-      "run_id": 51482783092,
-      "conclusion": "success"
-    },
-    {
-      "branch": "zh",
-      "stage": "pr",
-      "workflow": "publish-site",
-      "head_sha": "d15b82c12b76c921e6641aec47d538258c0fb526",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51485557932",
-      "run_id": 51485557932,
-      "conclusion": "success"
-    },
-    {
-      "branch": "zh",
-      "stage": "pr",
-      "workflow": "generated-index",
-      "head_sha": "d15b82c12b76c921e6641aec47d538258c0fb526",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51485557988",
-      "run_id": 51485557988,
-      "conclusion": "success"
-    },
-    {
-      "branch": "zh",
-      "stage": "merge",
-      "workflow": "generated-index",
-      "head_sha": "c3538a744dae1ccf1fab0890457a8bb39bb3fe54",
-      "url": "https://github.com/findscripter/everything-skills/actions/runs/51486002040",
-      "run_id": 51486002040,
+      "head_sha": "de181afdf4001b8aadbd4fbb2684d2965f95edd3",
+      "url": "https://github.com/findscripter/everything-skills/actions/runs/51609833364",
+      "run_id": 51609833364,
       "conclusion": "success"
     }
   ],
   "remote_branch_cleanup": {
     "main": {
       "prs": [
-        225,
-        227
+        233
       ],
       "branches": [
-        "findscripter/discovery-20261224",
-        "findscripter/discovery-20261224-extra"
+        "findscripter/port-healthvietnam-20261224"
       ],
       "deleted": true,
       "protected": false,
       "post_merge_verified": [
-        "bd82d4d530a7e78a5437688f23e90b3d238142a0",
-        "2a81b58255710a9a02babe5b30ea85bf26a6e962"
+        "98a03301501f8dfadc4dbad45c27792d0512dae8"
       ]
     },
     "zh": {
       "prs": [
-        226,
-        228
+        234
       ],
       "branches": [
-        "findscripter/discovery-20261224-zh"
+        "findscripter/port-healthvietnam-20261224-zh"
       ],
       "deleted": true,
       "protected": false,
       "post_merge_verified": [
-        "f60bef8ee06dda7564c1903d630abecabdfb89c4",
-        "c3538a744dae1ccf1fab0890457a8bb39bb3fe54"
+        "de181afdf4001b8aadbd4fbb2684d2965f95edd3"
       ]
     }
   },
-  "live_catalog": {
-    "url": "https://findscripter.github.io/everything-skills/",
-    "published_repository_count": 7501,
-    "published_repository_rows": 7501,
-    "published_bundled_skill_count": 1115,
-    "verified_new_repositories": 138,
-    "api_source_commit": "2a81b58255710a9a02babe5b30ea85bf26a6e962",
-    "api_revision": "b2202cb49b71f9ec36aff6bf6b7103a3fc6a2a1e6fc4facd3ba039c233cdb97e",
-    "verified_at": "2026-12-24T09:53:16.845843+08:00",
-    "method": "HTTP 200 response from static API; JSON data count and source commit matched merged main."
-  },
+  "live_catalog": null,
   "limitations": [
     "Only metadata is indexed; candidate code was not installed or executed.",
-    "GitHub search totals are dynamic; only fixed candidate evidence is counted.",
-    "The live API was checked after merge for 7,501 rows and source commit 2a81b58255710a9a02babe5b30ea85bf26a6e962."
+    "Health Vietnam is a high-stakes medical information source. This catalog entry does not certify clinical accuracy, regulatory compliance, privacy, or hosted MCP behavior.",
+    "The original PR #212 was superseded because its branch conflicted with current main; the contribution was ported into part146 with current fixed-object evidence."
   ],
   "selected_identity_occurrences": 106,
   "cross_stream_duplicates": [],
@@ -23093,19 +22987,22 @@
     "selected_rows_fixed": true
   },
   "source_sha256": {
-    "data/skill-repos.meta.md": "5e92fdde27b51d6d874cc0c8ed296195a2e95732cd69ec0e4d52ff919ce1ab71",
+    "data/skill-repos.meta.md": "394fa159390eaadaf7c10feb18d57f6ce0b16c64fe7e98be3f8dfd3b023dcc6c",
     "data/skill-repos.part144.jsonl": "7ab633c4765a9795120e1968498fa6494447e8404c1ed1f77ce5b94f9c432d28",
-    "data/skill-repos.part144.audit.json": "2183930ddeedd55569aa074eeb81d0f423ae847948794dc14433014d126ed488",
+    "data/skill-repos.part144.audit.json": "23afa0b9b5218f10ef3e62fbe160278e0a0cf5fa509f9d9bd9fe555563d1cfbd",
     "data/skill-repos.part144.audit.md": "09ecd1c24906179dc47cc1912d961012eb103f03fcc813b17a8af561eb1ee7ff",
-    "data/skill-repos.part145.jsonl": "3c30f91f16a4420496461377f55984ae73d4c508c57d99d7e78343fe01be6c57",
-    "data/skill-repos.part145.audit.json": "bfcad64cec43224a5c2ee51eb47bda28c21717afef197f0c4505fec37f3243a4",
-    "data/skill-repos.part145.audit.md": "88172393901579cc400ec13fcdd9a298d499c8f8e687f0dd8d399bdc8b4b43fc",
-    "data/discovery/2026-12-24/baseline-identities.json": "2a077d6f64169d5522c62e0139912d7686f5782d80bd2eafacd27d540e06a1c1",
-    "data/discovery/2026-12-24/baseline.json": "9915965dabbeca0381b37a4fff9cbdc12cc0ac0b05dccb745d09325c22643120",
-    "data/discovery/2026-12-24/coverage.json": "fe8c67de11867cca7958457b779050f4ca4f732b54bf3a21ce61c4684d95364c",
-    "data/discovery/2026-12-24/fixed-object-verification.json": "aa25a321a80c4b4925fe7aea8d7b78e8f7ede5e43e05bcd4e73d1e09c40a1975",
-    "data/discovery/2026-12-24/quality-review.json": "547b112d04735a4df49ca2eb4df723eb11f7f66076542ab1f094a6377a35d36d",
-    "data/discovery/2026-12-24/search-provenance.json": "774805bbb8d4591cbf901bd1bba2ed5bb8e8b76da659994bd7752cf2b42325ac"
+    "data/skill-repos.part145.jsonl": "95767d09921338e3d55283067858ecc9f7cacb1e5c7cb5825f2e1627bc80a939",
+    "data/skill-repos.part145.audit.json": "699257f5b4b3d9e2a89956f3dfb889acadd03af7a8f1726cb04ec688db6a6567",
+    "data/skill-repos.part145.audit.md": "f214b2f7e4c87729a34e24e4b26811737c27f3118eae516552cebcc73ca1f2b4",
+    "data/skill-repos.part146.jsonl": "2053c79b59848d99d81120c09ecbc5ddfe9ea3c224b3b624626a18af156bac68",
+    "data/skill-repos.part146.audit.json": "b7c3b363b9d31c5a3e1006e9782268e5fbdb6711d6668ac90735bacfdcb4accb",
+    "data/skill-repos.part146.audit.md": "d5d27b33df70e791e52a07cebc9e34fe7b6ed096610509173e91860f2d43da77",
+    "data/discovery/2026-12-24/coverage.json": "4aa2fd09df0c6123bf4dc192c4c131f873d422bdba243457e3ccb86cc33a8ffb",
+    "data/discovery/2026-12-24/fixed-object-verification.json": "7a4e81dd8808555a9d5971ce80788117a63b679bc35a6bfe5a0c184aee0b980b",
+    "data/discovery/2026-12-24/quality-review.json": "986dd6faa1317896629ea10dbbfe7b677e7b50967181ec499b7b9f58d9331097",
+    "data/discovery/2026-12-24/baseline.json": "479c29fcad9a0f7abf7a662d7dc25e66fae595d5dbb777897c76a58a00524dc3",
+    "data/discovery/2026-12-24/baseline-identities.json": "4ba5622b5104d313547de38b1d859868107241abc4a958378e6271919882011e",
+    "data/discovery/2026-12-24/search-provenance.json": "593704a6c147aece199449cda8f9f734a94b0e56271f2a94764680cc31afbde7"
   },
   "ranking_and_body_changed": false,
   "sibling_checks_scope": "No formal skill body changes; external repositories are metadata only.",
@@ -23115,5 +23012,5 @@
     "main": "f8f90a6cc4340209ea0b388887b40e7fbd76d9e7",
     "zh": "2e2bb71048ef20783d72f212ab1f2a65791c973d"
   },
-  "published_at": "2026-12-24T09:53:16.845843+08:00"
+  "published_at": "2026-12-24T22:59:50.047491+08:00"
 }
