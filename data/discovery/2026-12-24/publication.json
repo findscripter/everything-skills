@@ -5,13 +5,13 @@
   "status": "prepared",
   "prepared_at": "2026-12-24T09:15:29.727459+08:00",
   "baseline_rows": 7363,
-  "added_new_repository_ids": 106,
-  "final_catalog_rows": 7469,
-  "selected_unique_identities": 106,
-  "held_count": 25,
+  "added_new_repository_ids": 138,
+  "final_catalog_rows": 7501,
+  "selected_unique_identities": 138,
+  "held_count": 42,
   "excluded_count": 17,
   "unreviewed_reserve_count": 550,
-  "verified_reference_count": 318,
+  "verified_reference_count": 414,
   "unchanged_baseline_data_blobs": 139,
   "source_data_equal_across_languages": null,
   "publication": {
@@ -104,7 +104,7 @@
   "other_disposition_reference_count": 42,
   "verified_selected_references": 318,
   "identity_links": [],
-  "search_candidate_associations": 106,
+  "search_candidate_associations": 139,
   "excess_cross_stream_associations": 0,
   "streams": {
     "science": {
@@ -673,7 +673,8 @@
   },
   "review_notes": [
     "All selected candidates have fixed repository ID, commit, tree, README, representative SKILL.md, license, Git blob and SHA-256 evidence.",
-    "No candidate installation or execution was performed."
+    "No candidate installation or execution was performed.",
+    "追加 part145 通过两条独立发现流补入 33 个固定对象候选，均未与 baseline repository_id 冲突。"
   ],
   "independent_holds": [],
   "manifest_routes": [],
@@ -686,8 +687,8 @@
   "marketplaces_inspected": 0,
   "rejected_matching_exports": [],
   "matching_export_ids": [],
-  "unique_nonbaseline_candidates": 148,
-  "search_hit_occurrences": 148,
+  "unique_nonbaseline_candidates": 181,
+  "search_hit_occurrences": 139,
   "repeated_nonbaseline_hits_within_streams": 0,
   "sibling_checks": [],
   "corrections_applied": [],
@@ -22866,16 +22867,19 @@
     "selected_rows_fixed": true
   },
   "source_sha256": {
-    "data\\skill-repos.meta.md": "0b9d3deaf530a53e6b0a9a26225927045b440c98dfe7ba61fdb405116f517067",
-    "data\\skill-repos.part144.jsonl": "7ab633c4765a9795120e1968498fa6494447e8404c1ed1f77ce5b94f9c432d28",
-    "data\\skill-repos.part144.audit.json": "2183930ddeedd55569aa074eeb81d0f423ae847948794dc14433014d126ed488",
-    "data\\skill-repos.part144.audit.md": "09ecd1c24906179dc47cc1912d961012eb103f03fcc813b17a8af561eb1ee7ff",
-    "data\\discovery\\2026-12-24\\baseline-identities.json": "2a077d6f64169d5522c62e0139912d7686f5782d80bd2eafacd27d540e06a1c1",
-    "data\\discovery\\2026-12-24\\baseline.json": "9915965dabbeca0381b37a4fff9cbdc12cc0ac0b05dccb745d09325c22643120",
-    "data\\discovery\\2026-12-24\\coverage.json": "dfc8da3abcdcecc6f303c7448b9b7b7c33439bf3eb9b56cfc95ed9ef88d3d8a6",
-    "data\\discovery\\2026-12-24\\fixed-object-verification.json": "584c24705297f88a91ca26bcc67556732c212f35e009714ceaec8c89daca0058",
-    "data\\discovery\\2026-12-24\\quality-review.json": "f71fc82121fdc45d800587edbe30b167d5a3129df818fa239094e99bd67a079c",
-    "data\\discovery\\2026-12-24\\search-provenance.json": "774805bbb8d4591cbf901bd1bba2ed5bb8e8b76da659994bd7752cf2b42325ac"
+    "data/skill-repos.meta.md": "5e92fdde27b51d6d874cc0c8ed296195a2e95732cd69ec0e4d52ff919ce1ab71",
+    "data/skill-repos.part144.jsonl": "7ab633c4765a9795120e1968498fa6494447e8404c1ed1f77ce5b94f9c432d28",
+    "data/skill-repos.part144.audit.json": "2183930ddeedd55569aa074eeb81d0f423ae847948794dc14433014d126ed488",
+    "data/skill-repos.part144.audit.md": "09ecd1c24906179dc47cc1912d961012eb103f03fcc813b17a8af561eb1ee7ff",
+    "data/skill-repos.part145.jsonl": "3c30f91f16a4420496461377f55984ae73d4c508c57d99d7e78343fe01be6c57",
+    "data/skill-repos.part145.audit.json": "bfcad64cec43224a5c2ee51eb47bda28c21717afef197f0c4505fec37f3243a4",
+    "data/skill-repos.part145.audit.md": "88172393901579cc400ec13fcdd9a298d499c8f8e687f0dd8d399bdc8b4b43fc",
+    "data/discovery/2026-12-24/baseline-identities.json": "2a077d6f64169d5522c62e0139912d7686f5782d80bd2eafacd27d540e06a1c1",
+    "data/discovery/2026-12-24/baseline.json": "9915965dabbeca0381b37a4fff9cbdc12cc0ac0b05dccb745d09325c22643120",
+    "data/discovery/2026-12-24/coverage.json": "fe8c67de11867cca7958457b779050f4ca4f732b54bf3a21ce61c4684d95364c",
+    "data/discovery/2026-12-24/fixed-object-verification.json": "aa25a321a80c4b4925fe7aea8d7b78e8f7ede5e43e05bcd4e73d1e09c40a1975",
+    "data/discovery/2026-12-24/quality-review.json": "547b112d04735a4df49ca2eb4df723eb11f7f66076542ab1f094a6377a35d36d",
+    "data/discovery/2026-12-24/search-provenance.json": "774805bbb8d4591cbf901bd1bba2ed5bb8e8b76da659994bd7752cf2b42325ac"
   },
   "ranking_and_body_changed": false,
   "sibling_checks_scope": "No formal skill body changes; external repositories are metadata only.",
