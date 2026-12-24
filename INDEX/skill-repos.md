@@ -6,9 +6,9 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- 最新扩充 · 2026-12-24 (Asia/Shanghai) · [part144](../data/skill-repos.part144.audit.md) · [审核记录](../data/discovery/2026-12-24/)
+- 最新扩充 · 2026-12-24 (Asia/Shanghai) · [part145](../data/skill-repos.part145.audit.md) · [审核记录](../data/discovery/2026-12-24/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7469 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7501 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -154,6 +154,8 @@ part142（2026-12-22）新增 86 个独立仓库身份；覆盖科研、教育�
 part143（2026-12-23）新增 109 个独立仓库身份；覆盖科研、教育、产品与工程工具及技能基础设施，按固定对象、公开分发、许可范围和稳定 ID 核验并去重。
 
 part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、教育、技能注册表、MCP/CLI 和设计工作流；按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入，不设收录上限。
+
+part145（2026-12-24）追加产品/技能基础设施、科研和机器人方向的固定对象准入；按 repository_id 去重并保留独立证据。
 
 ## 1. 官方与权威
 
@@ -2237,6 +2239,12 @@ part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、
 | [IKarosUnic/sv-people-NemotronSv](https://github.com/IKarosUnic/sv-people-NemotronSv) | 0 | 围绕 IKarosUnic/sv-people-NemotronSv 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
 | [Pranav-Pardeshii/Karpo](https://github.com/Pranav-Pardeshii/Karpo) | 0 | 围绕 Pranav-Pardeshii/Karpo 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [victorzhang016-code/victor-design](https://github.com/victorzhang016-code/victor-design) | 72 | name: victor-design-system description: 证据驱动的跨载体视觉设计与交付系统。用于海报、图文/社交内容、PPT/演示和产品 UI：理解主题与情绪，学习优秀人工参考，选择有依据且足够丰富的设计手法，制作 HTML 母版并完成可编辑交付与审查。 ---  # Victor Design  ## First principle — the richness chain  Understand the person, situation, tension, material world, and irreplaceable soul of the subject before choosing a vi | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [constructelligence-lab/construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) | 52 | Construction Agent Skills 提供 46 条建筑工程工作流技能，涵盖投标、估算、RFI、安全、合同、BIM 与竣工。 | CC-BY-4.0 | at least 1 | 仅索引 · 上游可访问 |
+| [kesslernity/awesome-copilot-agent-skills](https://github.com/kesslernity/awesome-copilot-agent-skills) | 34 | 该集合发布 137 条可上传到 Microsoft 365 Copilot 的代理技能，覆盖客服、分析、隐私和运营。 | CC-BY-SA-4.0 | at least 1 | 仅索引 · 上游可访问 |
+| [louisfb01/oreilly-skills](https://github.com/louisfb01/oreilly-skills) | 25 | O’Reilly Skills Live 发布每周可移植代理技能与设置材料，覆盖演讲、工作坊、原型和评估。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills) | 2,090 | Product Engineer Skills 发布 15 条产品管理与 UX 研究工作流技能，覆盖实验、无障碍、发布和访谈。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Jianing1117/jianing-skills](https://github.com/Jianing1117/jianing-skills) | 330 | Jianing Skills 是面向中文创作者的技能集合，覆盖内容引擎、定位、幻灯片、微信排版和思维导图。 | 未单列 SPDX | at least 1 | 仅索引 · 上游可访问 |
+| [netarz/gisoo-skills](https://github.com/netarz/gisoo-skills) | 0 | Gisoo 多模型网关技能，含 Python 辅助程序和打包的 SKILL.md。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 3. 垂直领域技能包
 
@@ -6060,6 +6068,25 @@ part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、
 | [HunterXing/laya-agent-skill](https://github.com/HunterXing/laya-agent-skill) | 2 | 围绕 HunterXing/laya-agent-skill 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
 | [blueif16/PiFlow](https://github.com/blueif16/PiFlow) | 92 | 围绕 blueif16/PiFlow 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [Jessy-Huang/ros2-expert-skill](https://github.com/Jessy-Huang/ros2-expert-skill) | 6 | name: ros2-expert description: ROS 2 专家助手，提供工程开发辅助、架构分析、学习教学、环境配置、项目实战引导五大能力；当用户需要开发 ROS 2 应用、分析工程代码、学习 ROS 2 知识、安装配置环境或通过项目实战学习时使用。 ---  # ROS 2 专家助手  ## 任务目标 - 本 Skill 用于：辅助 ROS 2（Humble 版本）的工程开发、架构分析、学习教学、环境配置与项目实战引导 - 能力包含：   - 工程开发辅助：需求分析、架构设计、代码生成、排错引导   - 工程分析解读：代码结构扫描、通信机制提取、架构图解、优化建议   - 学习教学科普：概念讲解、交互式教学、学习路径 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [nearai/ironhub](https://github.com/nearai/ironhub) | 8 | IronHub 为 IronClaw 代理运行时打包技能与 WASM 工具，并提供生成的跟踪注册表。 | MIT OR Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [anylegal-ai/anylegal-oss](https://github.com/anylegal-ai/anylegal-oss) | 19 | AnyLegal OSS 是已归档的开源法律代理框架，加载 Anthropic 格式技能以支持研究、起草和审阅。 | MIT + additional terms | at least 1 | 仅索引 · 上游可访问 |
+| [adsorgcn/WorkBuddy](https://github.com/adsorgcn/WorkBuddy) | 154 | WorkBuddy 是中文多专家技能包，覆盖公众号文章、X 账号、记忆体和远程调度。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint) | 130 | Project Blueprint 将想法或现有代码库转化为安全、可顺序执行的项目计划，并生成证据链接记忆和准备度门禁。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Yunnijian/android-kernel-lkm](https://github.com/Yunnijian/android-kernel-lkm) | 19 | Android Kernel LKM 是面向 Android 内核可加载模块开发的专用代理技能，覆盖 kprobe 与 kretprobe 工作流。 | 未单列 SPDX | at least 1 | 仅索引 · 上游可访问 |
+| [tarun-sane/no-smoke-mcu](https://github.com/tarun-sane/no-smoke-mcu) | 2 | 面向 ESP32/Arduino 的防幻觉电子技能与 MCP，强调硬件安全检查。 | CC-BY-4.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Fuenfgeld/stackchan-skill](https://github.com/Fuenfgeld/stackchan-skill) | 0 | StackChan 机器人技能，覆盖 BLE、OTA、语音桥接和 MCP 集成。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [heyixuan2/bambu-studio-ai](https://github.com/heyixuan2/bambu-studio-ai) | 350 | 拓竹 3D 打印技能，覆盖模型检索、CAD、可打印性检查和打印机交接。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [gokturkboraa/cad-preflight](https://github.com/gokturkboraa/cad-preflight) | 1 | CAD 几何与 DFM 预检技能，附 Blender、Rhino、NX 和 SolidWorks 参考。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [jin-dalrae/cadinal-terminal-mcp](https://github.com/jin-dalrae/cadinal-terminal-mcp) | 0 | Cadinal Terminal 的 MCP 连接器、发现清单和代理技能。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ciotorcristian/3d-print-editor](https://github.com/ciotorcristian/3d-print-editor) | 1 | FreeCAD 参数化打印技能，含可打印性审计和切片器集成。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Aedonyx/cad-taxmap](https://github.com/Aedonyx/cad-taxmap) | 2 | 将 ArcGIS REST 地块和税图转换为 CAD DXF 的 GIS 技能。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [RyanR3/TAKParcelsTemplate](https://github.com/RyanR3/TAKParcelsTemplate) | 5 | 带 ArcGIS/GIS 字段映射技能的 ATAK 地块插件模板。 | GPL | at least 1 | 仅索引 · 上游可访问 |
+| [ildargiv/city3d-skill](https://github.com/ildargiv/city3d-skill) | 8 | 把 OpenStreetMap 城市转换为三维场景的技能，附 Blender、DEM 和摄影测量工具。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [idris-botics/stepscribe-cad](https://github.com/idris-botics/stepscribe-cad) | 15 | STEP CAD 上下文包技能，含访谈、导出和审查插件。 | GPL | at least 1 | 仅索引 · 上游可访问 |
+| [kariminem/elrobot-claude](https://github.com/kariminem/elrobot-claude) | 0 | 通过摄像头驱动机器人手臂任务的 ElRobot 操作技能。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [radjinisrin-spec/robot-connect](https://github.com/radjinisrin-spec/robot-connect) | 0 | Autodesk Robot Structural Analysis 连接技能和设置脚本。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [YZDame/GeoGebra-Studio](https://github.com/YZDame/GeoGebra-Studio) | 31 | GeoGebra 构造、导出和视觉标准技能，附示例。 | GPL | at least 1 | 仅索引 · 上游可访问 |
+| [junxi-lab/study-stack](https://github.com/junxi-lab/study-stack) | 30 | 学习栈发行包，包含微课程、诊断和证据优先学习技能。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 4. 安装器 / 注册表 / 基础设施
 
@@ -7419,6 +7446,13 @@ part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、
 | [victory-c/analyze-cycling-hr-thresholds](https://github.com/victory-c/analyze-cycling-hr-thresholds) | 0 | 围绕 victory-c/analyze-cycling-hr-thresholds 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [techdou-cli/edu-image-prompt](https://github.com/techdou-cli/edu-image-prompt) | 2 | 围绕 techdou-cli/edu-image-prompt 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [l3gi0nXXXX/Metis-agent](https://github.com/l3gi0nXXXX/Metis-agent) | 130 | 围绕 l3gi0nXXXX/Metis-agent 的公开 Agent 技能或技能基础设施，固定版本中提供可复核的使用入口。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | 611 | Ratchet 是技能类型检查与 lint 工具，随示例项目分发 Claude 技能并校验结构。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [christiananagnostou/skillbox](https://github.com/christiananagnostou/skillbox) | 23 | Skillbox 是本地 CLI，可在多个代理客户端间管理同一套 SKILL.md 库。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [frankxai/awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) | 8 | Awesome Hermes Agent Skills 是带安全门禁的 Hermes 兼容技能索引与技能包，包含命名工作和会话防护。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Sagargupta16/awesome-skills](https://github.com/Sagargupta16/awesome-skills) | 74 | Awesome Agent Skills, Checked 是经 CI 审计的技能目录，并附带用于查找兼容技能的本地技能。 | CC0-1.0 | at least 1 | 仅索引 · 上游可访问 |
+| [skillland-io/skill-validator](https://github.com/skillland-io/skill-validator) | 71 | Skillland skill-validator 是 TypeScript 验证器与 CLI，用于检查 Agent Skill 元数据和结构。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [metraflaxtech-png/agent-toolbelt](https://github.com/metraflaxtech-png/agent-toolbelt) | 0 | agent-toolbelt 可预览技能安装，并提供经 CI 校验的软件工程与无障碍技能工具箱。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Lethe044/agentskill-kit](https://github.com/Lethe044/agentskill-kit) | 54 | agentskill-kit 是用于创建、验证、测试、打包和安装 Agent Skills 的 CLI 工具包。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 5. 其他值得索引的技能库
 
