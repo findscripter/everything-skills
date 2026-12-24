@@ -1,0 +1,990 @@
+{
+  "quality-science.json": {
+    "stage": "independent metadata review",
+    "reviewed_at": "2026-12-24",
+    "reviewed_ids": [
+      1208117230,
+      1038667687,
+      1345005421,
+      1275818970,
+      1222505854,
+      1381142730,
+      1146039749,
+      1211005109,
+      1282659395,
+      1237460358,
+      1198684434,
+      1091999996,
+      1190829802,
+      1322671404,
+      1432702089,
+      1267490967,
+      1285583847,
+      1168090702,
+      1152411514,
+      1140911350,
+      1141455381,
+      1158869342,
+      1203667901,
+      1236483521,
+      1205002842,
+      1167001158,
+      1456533607,
+      1240188557,
+      1157742134,
+      1206029526,
+      1216096407,
+      1353518752,
+      1276776945,
+      1227531617,
+      1248169776
+    ],
+    "scope": "Fixed README/SKILL/license evidence and identity checks; no execution.",
+    "checked": [
+      {
+        "full_name": "SamoTech/skills-tree",
+        "repository_id": 1208117230,
+        "commit": "e05261ab97fab36507fa840fdf9ba80ced5b7c58",
+        "tree": "7b8a452aab99dd22ff4844a8ff51fc150762e2e1",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "ChrisGVE/localdata-mcp",
+        "repository_id": 1038667687,
+        "commit": "d32951d473d9f4169a10133f8ea4cccdb2c19e4c",
+        "tree": "6beedbbf035bef6c83a999cd1904c610deabed12",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "aniruddhaadak80/skills",
+        "repository_id": 1345005421,
+        "commit": "9e05ab4c383b66b352bd7aa0271d2fe28408f315",
+        "tree": "0879c352664dfb475878d63222586f64753b1978",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "HelloHowAreYouHaveANiceDay/bim-cli-plugin",
+        "repository_id": 1275818970,
+        "commit": "966e4160f1f2ead3afbf76398e427d65dae3f2e1",
+        "tree": "ea90437679fa7b2ead6bd8a0ae49db6c1e035d31",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Little-Grebe-Inc/drillr-skill",
+        "repository_id": 1222505854,
+        "commit": "fee5fc46dbfa93287ba055fbf3e7a10c8e5dfd84",
+        "tree": "b28e02625d88a862dded8b5d36e4c15abc7551f7",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "alexey1312/System-Design-Agent-Skill",
+        "repository_id": 1381142730,
+        "commit": "7b8aba76c8013bbd8e2f94cda7ff4c2f8a9c75d7",
+        "tree": "291433d4fc086a3e8a2fa80fec7eba559cef9dde",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "reasance/8004skill",
+        "repository_id": 1146039749,
+        "commit": "e17c804a2d4e6073d2cc1647b98016f5d1699824",
+        "tree": "5d01e45493a0a50b53a080c5f6e5a92303430540",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "secure-agentic-framework/SAF-MCP-skill",
+        "repository_id": 1211005109,
+        "commit": "4c2410fb78830329567ace2a771506344cd4346e",
+        "tree": "4c83061ad777e2748d64aa6b29cec12012372630",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "sezabut/mozaika-design",
+        "repository_id": 1282659395,
+        "commit": "b9ba7c5acb99bc7fa8fcc723560da9aa2910ca40",
+        "tree": "651d2191a3d9f11bf7f4ede3a1e174eef6b3c81e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "yaniswav/TopicForge",
+        "repository_id": 1237460358,
+        "commit": "eedbe37e02a3aaf08c63837cff245cca20ee8bc5",
+        "tree": "d8e35eaf76fe5e2cb3b1e4a14ee428dd351d9772",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "ramanshrivastava/openskill-router",
+        "repository_id": 1198684434,
+        "commit": "31150e5d3863b0bc6cb902a14020ea838b67454a",
+        "tree": "d4165822dd7e70d473fbd78fbb96d9b309c4f654",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Soljourner/claude-engineering-skills",
+        "repository_id": 1091999996,
+        "commit": "1c3340ba171b475fb0ecd7b1699e41dac6acd986",
+        "tree": "e38ff1885e06d4ff83c1fc9800822e9e5e197b60",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "albertzhangz10/design-system-skill",
+        "repository_id": 1190829802,
+        "commit": "dc0ad3fb8240353da114427bee256c5e9ae93333",
+        "tree": "d087877541d74f8e738d3027dc04fe591a0d87f4",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "autonomous-ai/openharness",
+        "repository_id": 1322671404,
+        "commit": "9737cceae34d4c155b7d85a159ea120736c7d296",
+        "tree": "31083e7fda204652b9ce42073edd8014b94df107",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "mark64oswald/lexa-bioscience-public",
+        "repository_id": 1432702089,
+        "commit": "e651045107d6fd667bcb07f76d62ecf7a001d0be",
+        "tree": "2a2f27fa6ac005d6af0e0cca9f8bae43f0dc28e6",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "rolecraft-sh/rolecraft",
+        "repository_id": 1267490967,
+        "commit": "bb95e52c3c883898b80cfa1c0c39efa3a9cdaf5f",
+        "tree": "2e59812c2b0f9ebbcb994bb022ca295505e7b27d",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "noumanzindani/mobile-app-uiux-pro-max-skill",
+        "repository_id": 1285583847,
+        "commit": "9501388411dca7439cd2a7a066a6cf41b39808d1",
+        "tree": "7f0ba5818c670a4dac7a5b85fec38ef37a6a6f6b",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Coinversaa/mcp-server",
+        "repository_id": 1168090702,
+        "commit": "5fb2de8b08816cac9b3f32be6169ca4c95512ef3",
+        "tree": "2e4165c9b6b71b02a47e7468adc754dc90225385",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "DAAF-Contribution-Community/daaf",
+        "repository_id": 1152411514,
+        "commit": "99ac264e893419a8ea8202bd1c70fa3b456d44b0",
+        "tree": "0c01cd543acd04dec8de14d923514d146c1270b5",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Mindrally/skills",
+        "repository_id": 1140911350,
+        "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+        "tree": "67e75453b645afc7694c163bb7c0a26e962d06bf",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Ranch-Hand-Robotics/rhr-marketplace",
+        "repository_id": 1141455381,
+        "commit": "51ac7801ad938504db9febe4f61ed56943dfb2c6",
+        "tree": "d851691560d1f25462ef4c8d95ac2c5f8efbf428",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "abracadabra50/open-properties",
+        "repository_id": 1158869342,
+        "commit": "d007c9911d06cc948018fbcf0d28900f3c38aab8",
+        "tree": "02a4e744c3b4f07487b3662887edb9ef670e895f",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "asgard-ai-platform/skills",
+        "repository_id": 1203667901,
+        "commit": "4e7f4f8e389847757a5a4236c2f1ed9813359179",
+        "tree": "c7989a1d0234a160e054542fa4a54a4c0cd475e2",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "ditoec/go2-ros2-sdk",
+        "repository_id": 1236483521,
+        "commit": "144ea920d2f780cfd4a8ffe5dc565252e185ef73",
+        "tree": "8033fcdaa630d6284e1c82fca3a7ead0d22d106e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "ersinkoc/project-architect",
+        "repository_id": 1205002842,
+        "commit": "220653ca9a0c47f8bf3f0c2cc35f9faf688e4169",
+        "tree": "d79cb9e62f29d88e7fe218f3e2c18cac5d01e2d4",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "fcsouza/agent-skills",
+        "repository_id": 1167001158,
+        "commit": "8504c4a26faeba7f513fed63ced2237a8226ea73",
+        "tree": "b0129f5ca09df9fb7f311f2193f9b15d94380cfe",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "innFactory-AI/companygpt-library",
+        "repository_id": 1456533607,
+        "commit": "f994e98b5b0f3a4a04b2585b382758c1319b9b77",
+        "tree": "d84e4e64799271d694df75c0b623c93bfce59142",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "microsoft/discovery",
+        "repository_id": 1240188557,
+        "commit": "a9e2edb0ec69ab2b4bf1bafb60eda0817e0d90a1",
+        "tree": "788d770e5ad5a23b76b9873472621de19be66579",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "modbender/skill-library-mcp",
+        "repository_id": 1157742134,
+        "commit": "d9c8fe903b5b4e82237dbe8d0df8567783022e18",
+        "tree": "285ac6fec36a6e038985a0745de4d5afa96b6c1a",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "openaccountants/openaccountants",
+        "repository_id": 1206029526,
+        "commit": "ad8eeab60b6ab918f1991298da1553149b08b8df",
+        "tree": "5a46034fa73c0f1fd2f939f61daeee6b300a00ee",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "qwwiwi/senior-brainstorm-skill",
+        "repository_id": 1216096407,
+        "commit": "eaf09b407d15e5e8ad44d20833bbd06b88eea2ab",
+        "tree": "f5c41b283707afb8e5927c7e96ab1ffa1d35ddbf",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "thenavidm/imessage-mcp-cli",
+        "repository_id": 1353518752,
+        "commit": "282df1d35ec9d8e2682f47c00cd41c1138c934ef",
+        "tree": "f59be7be2a166991ecfba1fb35db6babb90633a6",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "xdx888999/xdx-lab-design-skill",
+        "repository_id": 1276776945,
+        "commit": "b849c1f77dc7b87734c4411015ec6154cd86fc48",
+        "tree": "9b1b492f63009a827c6433234ead71603a03c44c",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Rimagination/scansci-pdf",
+        "repository_id": 1227531617,
+        "commit": "41c6388cbee19b011235e25bde9fe343c23a8b87",
+        "tree": "0f163caf7a3e79d2602fd4c59682c2b044aaccdd",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "charlieviettq/awesome-agent-skill",
+        "repository_id": 1248169776,
+        "commit": "c567ae426d55fa498e919fc0f5a37c582d5c7a2c",
+        "tree": "e96def7bd5592f1f358e8e68d51ddc036cb91559",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      }
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "quality-product.json": {
+    "stage": "independent metadata review",
+    "reviewed_at": "2026-12-24",
+    "reviewed_ids": [
+      1209083672,
+      1192326101,
+      1248311785,
+      1314552138,
+      995523575,
+      1174440374,
+      1221211637,
+      1220819319,
+      1178834224,
+      1181147940,
+      1282273176,
+      1154244616,
+      1166965387,
+      1130548049,
+      1280037832,
+      1321424135,
+      1348713060,
+      1288402762,
+      1353515965,
+      1016583857,
+      1319928877,
+      1148055137,
+      1251226171,
+      1149893948,
+      557133954,
+      1349702581,
+      1308140993,
+      1284718741,
+      1433001686,
+      1141633328,
+      1252033008,
+      1326480303,
+      1236771809,
+      1143280063,
+      1265021119
+    ],
+    "scope": "Fixed README/SKILL/license evidence and identity checks; no execution.",
+    "checked": [
+      {
+        "full_name": "2030ai/2030ai-claudecode-allecosystem-sync",
+        "repository_id": 1209083672,
+        "commit": "fc829e50aea2c7906d02580c4e17d31aa4341ea9",
+        "tree": "c9ea1a9ec4b3a0d12be7c41209c0efd38b71901e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+        "repository_id": 1192326101,
+        "commit": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+        "tree": "6d1c8b5f5547e23b4fbc37d6ab1d5b1586b43b02",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "FVossebeld/agent-skills-for-context-engineering",
+        "repository_id": 1248311785,
+        "commit": "a05dbae42fcb4a17b6f99f4e4343f17d615757a6",
+        "tree": "f0ca9b0fefa723b3faee84c684716c59ad1e7464",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Krishna-Modi12/frontend-design-pro",
+        "repository_id": 1314552138,
+        "commit": "8ff612f36fe5166c87d40bbe7790ca34e8d319f5",
+        "tree": "331d9cd13de16971e62e5d014ca9bd89fe7be239",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "NVIDIA/physicsnemo-cfd",
+        "repository_id": 995523575,
+        "commit": "06846c9fbc08b8e82551841897b5294f7e5ef82d",
+        "tree": "8779cb387e96c475249a93d6f2c3746a199adf86",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "altmbr/claude-research-skill",
+        "repository_id": 1174440374,
+        "commit": "bb5a51889787a1e3c00af48896cb815e4ca24a39",
+        "tree": "ef488158d263f5b643ed96c6e846269cb5c4335e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "b0glarka/la-wildfire-vulnerability-index",
+        "repository_id": 1221211637,
+        "commit": "e727cf29c6c8a7be04ad42a509e0a01656f19f7c",
+        "tree": "9968decf3a0addcb0f36b179a9f6040436b0ba97",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "balintdecsi/skills",
+        "repository_id": 1220819319,
+        "commit": "d9eb355a27ee1bca3951c067211209d65a1beb58",
+        "tree": "cecaa7bd2b3e15101ce3edd93c7ab67143a13144",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "beita6969/ScienceClaw",
+        "repository_id": 1178834224,
+        "commit": "6a9907dc27b67b2e743395a4cc90a670704bf310",
+        "tree": "f514bfee86e04a6ac84af3a2dea57ff0841e3efd",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "claude-world/notebooklm-skill",
+        "repository_id": 1181147940,
+        "commit": "e6094355fb58d770b18312d57d3d045c425cb271",
+        "tree": "be8af3f7915e027721fc91560c8a95d1c4a37763",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "dhicoc/wuyun-liuqi-skills",
+        "repository_id": 1282273176,
+        "commit": "42e18fa8a8743a24b6c4f2488f5cd76e4e8f09f8",
+        "tree": "6900b4c0c0cd38c7738c74e5f6b2a810fe87a396",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "flightclaw/agents",
+        "repository_id": 1154244616,
+        "commit": "29ecd3839538f84addb8ebb31ee2cd4a1d949af3",
+        "tree": "89e48181b4f6383d26c45bf3f3ab9e7d2ba522e6",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "ginaecho/agentic-labeling",
+        "repository_id": 1166965387,
+        "commit": "efca794b3df6c15549e67ca8ac8dc26fed13dc3c",
+        "tree": "315c07d1aa3fdf9d6c7af6ec42a8a55e86381622",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "learningmatter-mit/AtomisticSkills",
+        "repository_id": 1130548049,
+        "commit": "5a870a583c179d9b9ee843e7cbde116a6110b4c7",
+        "tree": "2715d7883d80615f7caffeba059e0eecef1e1074",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "lj22503/awesome-finai-tools-zn",
+        "repository_id": 1280037832,
+        "commit": "f930fc402e97b2ddc962f1f46db6b876112eeea9",
+        "tree": "6a33272242f0c89f478f549a02798afa1a00ecce",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "robium-ai/robium",
+        "repository_id": 1321424135,
+        "commit": "ce944953d11ccdbd32613c4746389bc78a24e8c5",
+        "tree": "59d785013fb58518a16648b14cd4ae05edd191c5",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "shivamchopra7/claude-skill-directory",
+        "repository_id": 1348713060,
+        "commit": "4eef67c9d815268fea5b9cd27217bf11e6a0d4f1",
+        "tree": "2f730a1aff02eadd44e5947281b6bfffb4e72633",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "synthetic-sciences/openscience",
+        "repository_id": 1288402762,
+        "commit": "b76a7f038082c35927d410364e5b40309a983191",
+        "tree": "381d7035aca4956cf2bf5eaa5a6b5597893bc058",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "thenavidm/op3-mcp-cli",
+        "repository_id": 1353515965,
+        "commit": "cd47ef666e2b2f1fb3ce507b231cc137f6e08209",
+        "tree": "22256faefda72285f88127879e66e2f06752c68f",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "tribeunal/mcp-server",
+        "repository_id": 1016583857,
+        "commit": "6b6349ed6b1c314ea4eb2566efd396412419dbe2",
+        "tree": "b158d07df1782fe1f5a071fd55a3e01747909409",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "wszqkzqk/scrinium",
+        "repository_id": 1319928877,
+        "commit": "8fb16c01ed8934749b11bcdeb00044cd878785f6",
+        "tree": "a77ad05f85d3ba54889a9e033cc26e79f5737a3b",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "yaront1111/Moe-s-Tavern",
+        "repository_id": 1148055137,
+        "commit": "08f6b275106ec0b68ec2eaa8c78e0801dcf484bd",
+        "tree": "11517618512a739732362cab59d1111010ea3bf8",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "2233admin/reverse-skill-evolver",
+        "repository_id": 1251226171,
+        "commit": "21ad5a59e8161749ea03f8c8cc1beee18d07f467",
+        "tree": "08869996470713c0d575514dc4e4f4a3ebda37c9",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "MEKXH/golem",
+        "repository_id": 1149893948,
+        "commit": "1dfbe80329b3ff4c665edfad2c5de30d6e2c1c71",
+        "tree": "26202d1f6e12bc1fceff22327cd6c269254ebbd2",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "datenoio/iterabledata",
+        "repository_id": 557133954,
+        "commit": "c7efbe9660619a8602782169b4698e653936ae64",
+        "tree": "169ee72a7f87102d404a2669db7dd9438df5bc2b",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "duckxy166/unity-mcp-connect",
+        "repository_id": 1349702581,
+        "commit": "ecdd3778a5551e3e22b355ff5f022c54e357d5d5",
+        "tree": "a8c75506153dcbc00d1f2e699ca15598ddd20456",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "flamel-ai/skills",
+        "repository_id": 1308140993,
+        "commit": "f6b7b4529ed8be66a7dd6beda17c88ad6eb0ee7e",
+        "tree": "23423ce77c1e4aefe829bb62848dfce7829a0e9c",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "nanameru/x-mcp-skill",
+        "repository_id": 1284718741,
+        "commit": "bbd7701eaa974008e84bbe83146fb466c05490bf",
+        "tree": "8b704de85d469346e5253d8593538550ae85c6ea",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "BURAKAFRIDI92/BURAK-BIM",
+        "repository_id": 1433001686,
+        "commit": "74a25df74f2b91b3f4dd16a287c68793f97fd179",
+        "tree": "ea336c004e8711617179ce4669066599d887b6b2",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "CE0Alex/skill-hunter",
+        "repository_id": 1141633328,
+        "commit": "05fe1cbc4d8f56a7c3674f7c4573519fc3fb4db3",
+        "tree": "4c05e37a2f4c1bf9014b0c546cafebefe6142f75",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "DebasishTripathy13/Hades-Blackwatch",
+        "repository_id": 1252033008,
+        "commit": "bdeb181d7a998f88d2c9ccced9d35d4e76998072",
+        "tree": "5ab046256bfe413a44b499e61339dbd7c4a4484b",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Flaminis/Dalaran",
+        "repository_id": 1326480303,
+        "commit": "da14440f40a86b3035832827de740ec28538ef4b",
+        "tree": "615aa1e60827806a1004e4f9f84b35b26302ba15",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Isoform/yansu-skill",
+        "repository_id": 1236771809,
+        "commit": "3a32419d284be4361fbf1f58c7f82384ba4cf7d0",
+        "tree": "f2ebb578a4bfb4015cbf0b21dea493608a96a44a",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "MLT-OSS/FirstData",
+        "repository_id": 1143280063,
+        "commit": "e4a6687efbc0b59c28412d1ac81549f17a1fcf30",
+        "tree": "5ab00be964c9ffac5bd1fbddd6f4eaa1b88f73f1",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Moonlit-Pages/AIGC-Detector-Rewriter-Skill",
+        "repository_id": 1265021119,
+        "commit": "84f93cd4ac15477e363229e0dfa690091bb689d9",
+        "tree": "88af9e25e027a1d4a368b3b90e50548c76fa9590",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      }
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "quality-breadth.json": {
+    "stage": "independent metadata review",
+    "reviewed_at": "2026-12-24",
+    "reviewed_ids": [
+      1203352970,
+      1354556167,
+      1193561593,
+      1254703550,
+      1383568748,
+      1274767881,
+      1157970625,
+      1173274158,
+      1147545446,
+      1184224727,
+      1242579794,
+      1282791912,
+      1227248717,
+      1081462004,
+      1205359795,
+      1351347521,
+      1334519875,
+      1130559247,
+      679553008,
+      1193986976,
+      1242180484,
+      1353660369,
+      1353458577,
+      1292803076,
+      1381354061,
+      1235686254,
+      855370819,
+      1263436794,
+      1169930142,
+      1505556402,
+      1286888154,
+      1452977861,
+      1198469854,
+      1425370342,
+      1217588885,
+      1329730975
+    ],
+    "scope": "Fixed README/SKILL/license evidence and identity checks; no execution.",
+    "checked": [
+      {
+        "full_name": "Moshe-ship/hurmoz",
+        "repository_id": 1203352970,
+        "commit": "e053ba8a324984b326710769151d4ae155e40041",
+        "tree": "1ab423f9f30478cfd780a4ced27080ba1395442c",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Mr-Nobody-Anonymous/All-skills",
+        "repository_id": 1354556167,
+        "commit": "19a7ca6e2556a9bb9d507c35cb7d85d72def50a7",
+        "tree": "037b45fcaf109131c5e97c71ba8b66ec239e14c9",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Naoray/scribe",
+        "repository_id": 1193561593,
+        "commit": "1d435a9ce485319ff1130d3c8ae735aa8def3031",
+        "tree": "3ca5180a240fa55dd4212d8c90558a0c073f266e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "OctavianTocan/router",
+        "repository_id": 1254703550,
+        "commit": "c97691ac9b5e8df01b8017d5f2e21e383231ff63",
+        "tree": "c2f2c48fdafe29557a4ad83553e242808794ec2a",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Rimagination/easyplot",
+        "repository_id": 1383568748,
+        "commit": "4b7561ea7e3cdc5ea3f73712d9c32a29c7fa9d6c",
+        "tree": "f47880a44c4d3a73cbd8f6386fa31e1ca82f762c",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "RubenGlez/mobile-design",
+        "repository_id": 1274767881,
+        "commit": "fac8ab400594e278c1580e8e8e8c7deece1f161a",
+        "tree": "e49d8d066825fb032a00affc4f9daa9fd968f989",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "SARAMALI15792/AINativeBook",
+        "repository_id": 1157970625,
+        "commit": "94973a9aaeaaef016f0e10b173b55adb208c0315",
+        "tree": "54aae2a0c6988e54a6e43c591579de4c1aaa12a2",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Zaoqu-Liu/ScienceClaw",
+        "repository_id": 1173274158,
+        "commit": "99079ce01e057272b2adf8773fe4aaab0b49a218",
+        "tree": "daa5877a373261a89bea88dab5138236aa3e0cf1",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "andymai/brepjs",
+        "repository_id": 1147545446,
+        "commit": "220224910d18bda9c25be428d26107479a1ecf0e",
+        "tree": "65fa0a819d9453c91dc09476becb7e9bae68a68f",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "awp-core/awp-skill",
+        "repository_id": 1184224727,
+        "commit": "b7dbddf19e81c6e45772b8331d8177d31353e3e3",
+        "tree": "89389cbb8a2c2ab2bcab998717452ec03a49456e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "ayush016/android-lead-agent-skills",
+        "repository_id": 1242579794,
+        "commit": "02117266519385bc5fc771f3afc1c8c024f6639b",
+        "tree": "fa8f94fb21cb6bb0274c78cf16b38570c3851258",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "dhicoc/chinese-traditional-wisdom-skill",
+        "repository_id": 1282791912,
+        "commit": "81da7d610d64566d0a55bb3d351d0312a87953bc",
+        "tree": "bceb66908129798310955af99a22d967068f1d9b",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "fourdollars/rune",
+        "repository_id": 1227248717,
+        "commit": "91c77aaaf593bf3cdc88cfaddcee127f6442ad02",
+        "tree": "70d2eb381035cd30efb105f43be32f3e133e6078",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "lyndonkl/claude",
+        "repository_id": 1081462004,
+        "commit": "7fbde7f079d8d91b1698522e5bf41d269ebbf182",
+        "tree": "e5f9d22791b8e8afdd32633594ffc5978460eaa4",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "mhaviv/Swift-FocusEngine-Agent-Skill",
+        "repository_id": 1205359795,
+        "commit": "903d58d0ed03d4b85251d34dd96687eb822b3291",
+        "tree": "833cff6fd735fc4fdb0c9323142794225c601e77",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "muhamedshabani/civil-engineer-skill",
+        "repository_id": 1351347521,
+        "commit": "ab7b3d2bd971b2f7e5ff7fc16fe65af67f4c72d9",
+        "tree": "e42eaf7f4f5c484f5bda21c100deb92a7feec50d",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "muhosekerci/imgui-ui-ux-engineering",
+        "repository_id": 1334519875,
+        "commit": "97e7afd7e08b583a138ca3b6bb602f892e120002",
+        "tree": "926642afca866a54acb9dd3d2c92da560af45dee",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "nhatmobile1/color-palette-skill",
+        "repository_id": 1130559247,
+        "commit": "f38a366931415e8bfcfb253f063fc71431ace566",
+        "tree": "a78b6370d55bf9615648bbed5d7e78f0fbaf34bc",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "partcad/partcad",
+        "repository_id": 679553008,
+        "commit": "431cea12347376f0e90d80128c81933c181b00ba",
+        "tree": "803b7404ef2dff0229422a8e467f9c823c7d12d5",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "prudrapatna/openclaw-dynamic-skill-injection",
+        "repository_id": 1193986976,
+        "commit": "9e3de31bf09d7a0363d5f8aafb1b6e229e62ba3d",
+        "tree": "3841c73674730cb0b579bdd8657c1c3d17bf491a",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "swaylq/master-skill",
+        "repository_id": 1242180484,
+        "commit": "3dd8a77bcf2d6c415a30e8d2093d3b09823ea136",
+        "tree": "60e9f2c466d3f7bd3c6b9c52382422089564d121",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "thenavidm/facebook-mcp-cli",
+        "repository_id": 1353660369,
+        "commit": "4d8bfc2ea40ab57479561b23b47edd34f414afa0",
+        "tree": "844f354d7c335d3b7090f29180866be031da6d9e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "victory-c/analyze-cycling-hr-thresholds",
+        "repository_id": 1353458577,
+        "commit": "5a8607b24160bdacc742535462edb8a49528f2b8",
+        "tree": "88023e6c47c11091883c27baa95fb9f8561b5012",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "AgriciDaniel/gogh",
+        "repository_id": 1292803076,
+        "commit": "9fde39a15bdd50100e3895ce1865046ad5f37691",
+        "tree": "df7df81f499718bcef5812c423ab559036ecd1e6",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "HunterXing/laya-agent-skill",
+        "repository_id": 1381354061,
+        "commit": "d9ac43765557af110650ac07d26fe8e78e947cdc",
+        "tree": "d70c8362edbc8edf56405f3f0d5837a129dfa1f7",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "LZF1111/nullflux",
+        "repository_id": 1235686254,
+        "commit": "55dbe6998843da437bd6b48f983979ef18f1a1ad",
+        "tree": "18d9ae3fa38f965fc9c14d9f93daaa90cf603e23",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "aws-samples/amazon-bedrock-agents-healthcare-lifesciences",
+        "repository_id": 855370819,
+        "commit": "2042af8b458b2c385905d6df5afcc4aad98bd4e7",
+        "tree": "c757be2cc4fdea05081d753f3bb3bef1bce30e3b",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "blueif16/PiFlow",
+        "repository_id": 1263436794,
+        "commit": "791c2ecd7d8724cf619cf3afde9e0e3891ca73ca",
+        "tree": "62027e4e365b29fe8a1b89098203a38115104076",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "drdaviddelorenzo/nutrigenomics",
+        "repository_id": 1169930142,
+        "commit": "43f526b2c88eebe544b5d573103eac841ddd5a5b",
+        "tree": "cc3887523cfd02ea3ab665e065acbae00bd1ba11",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "mmer547/open-cae-skills",
+        "repository_id": 1505556402,
+        "commit": "633b1e7858be5e3e3920bdca623c5caa58044d7b",
+        "tree": "3861861917fb7bdd998916e6fd27ad29a2993dfb",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "techdou-cli/edu-image-prompt",
+        "repository_id": 1286888154,
+        "commit": "fd582ff8213d68d845125c897ed0fd5a5fa385c1",
+        "tree": "27aba7ccb194aa40572f2c57a4334306cda72a4e",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "IKarosUnic/sv-people-NemotronSv",
+        "repository_id": 1452977861,
+        "commit": "773f49c83b372d6a8fea567485167262c95b550d",
+        "tree": "435672da10b7c565cb08f6cc4b4dd5cd755e8d03",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Jessy-Huang/ros2-expert-skill",
+        "repository_id": 1198469854,
+        "commit": "268b4fa9722660facb3003acd88c7e0e1ca74de1",
+        "tree": "0622657024f78d606c71f0bf7a4e08a9486b6962",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "Pranav-Pardeshii/Karpo",
+        "repository_id": 1425370342,
+        "commit": "22849f03060b382da5c307de872ea93f66018880",
+        "tree": "fac71849b6b1b4935b399c6ed09ad8560ed25ac4",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "l3gi0nXXXX/Metis-agent",
+        "repository_id": 1217588885,
+        "commit": "5da43cf3036acb6d6feb0ad568094073f03161cd",
+        "tree": "045f28a58c075f1163119a8dc847ebd82d3ffaad",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      },
+      {
+        "full_name": "victorzhang016-code/victor-design",
+        "repository_id": 1329730975,
+        "commit": "300fda1ef073c35a37701073b5ca1c9743919653",
+        "tree": "83f3d33cba25b3fed58025f5a98ec4c6d837bde2",
+        "decision": "accepted",
+        "reason": "README, representative skill, license and fixed object matched"
+      }
+    ],
+    "objections": [],
+    "corrections": []
+  },
+  "integration_application": []
+}
