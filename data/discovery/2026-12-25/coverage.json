@@ -1,0 +1,1075 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "baseline_rows": 7502,
+  "accepted_new_repository_ids": 102,
+  "final_catalog_rows": 7604,
+  "streams": {
+    "combined": {
+      "selected_count": 175,
+      "accounted_count": 175,
+      "missing_ids": [],
+      "input_identities": [
+        {
+          "full_name": "rdhgstwn/agent-skills",
+          "repository_id": 1496647401,
+          "source": "\"SKILL.md\" GIS geospatial"
+        },
+        {
+          "full_name": "dacrypt/xiao",
+          "repository_id": 1195327344,
+          "source": "\"SKILL.md\" robotics robot vacuum"
+        },
+        {
+          "full_name": "picxels/robotika-skills",
+          "repository_id": 1501228823,
+          "source": "\"SKILL.md\" robotics agent"
+        },
+        {
+          "full_name": "abchiaravalle/cad-studio-renders",
+          "repository_id": 1445053240,
+          "source": "\"SKILL.md\" CAD render"
+        },
+        {
+          "full_name": "Squaremetry/squaremetry-skills",
+          "repository_id": 1501336230,
+          "source": "\"SKILL.md\" CAD floorplan"
+        },
+        {
+          "full_name": "supercalculator-org/hatchery-tank-ammonia-calc",
+          "repository_id": 1506465454,
+          "source": "\"SKILL.md\" agriculture agent"
+        },
+        {
+          "full_name": "CCcolab/AI4OrgChem-data-processing",
+          "repository_id": 1425245346,
+          "source": "\"SKILL.md\" scientific research chemistry"
+        },
+        {
+          "full_name": "ahmed-a-allam/ai-skills",
+          "repository_id": 1486365105,
+          "source": "\"SKILL.md\" scientific research bioinformatics"
+        },
+        {
+          "full_name": "nickzsche/Any-Agent-Skills",
+          "repository_id": 1509815954,
+          "source": "\"SKILL.md\" CAD 3D printing"
+        },
+        {
+          "full_name": "IRennie74/exam-study-guide-generator",
+          "repository_id": 1434714907,
+          "source": "\"SKILL.md\" education study guide"
+        },
+        {
+          "full_name": "supercalculator-org/pipetting-system-verification-0-calc",
+          "repository_id": 1509501008,
+          "source": "\"SKILL.md\" scientific chemistry calculator"
+        },
+        {
+          "full_name": "cascamou/redpen-exam-tutor",
+          "repository_id": 1498020748,
+          "source": "\"SKILL.md\" education science tutor"
+        },
+        {
+          "full_name": "amplitude/mcp-marketplace",
+          "repository_id": 1144641765,
+          "source": "\"SKILL.md\" MCP registry"
+        },
+        {
+          "full_name": "tmforum-oda/oda-agent-skills-marketplace",
+          "repository_id": 1341548738,
+          "source": "\"SKILL.md\" product SDK"
+        },
+        {
+          "full_name": "Keeper-Security/keeper-agent-kit",
+          "repository_id": 1192087221,
+          "source": "\"SKILL.md\" product SDK CLI"
+        },
+        {
+          "full_name": "atlassian/twg-cli",
+          "repository_id": 1246104866,
+          "source": "\"agent skills\" official product integration"
+        },
+        {
+          "full_name": "pasqal-io/agent-marketplace",
+          "repository_id": 1324046460,
+          "source": "\"SKILL.md\" product SDK"
+        },
+        {
+          "full_name": "donmangudata-ops/apify-agent-skills",
+          "repository_id": 1394927673,
+          "source": "\"SKILL.md\" product SDK CLI"
+        },
+        {
+          "full_name": "makenotion/notion-skills-github-sync",
+          "repository_id": 1268732799,
+          "source": "\"agent skills\" plugin marketplace"
+        },
+        {
+          "full_name": "framerslab/agentos-skills-registry",
+          "repository_id": 1152516365,
+          "source": "\"get_skill\" \"search_skills\" registry"
+        },
+        {
+          "full_name": "geckse/n8n-dev-skills",
+          "repository_id": 1158152967,
+          "source": "\"SKILL.md\" SDK"
+        },
+        {
+          "full_name": "loonghao/skill-native-sdk",
+          "repository_id": 1209435012,
+          "source": "\"SKILL.md\" SDK"
+        },
+        {
+          "full_name": "NEXPACE-Limited/msu-skills",
+          "repository_id": 1260021930,
+          "source": "\"SKILL.md\" product integration"
+        },
+        {
+          "full_name": "mariusfanu/xcode-skills",
+          "repository_id": 1263826844,
+          "source": "\"agent skills\" official product integration"
+        },
+        {
+          "full_name": "marcocaggioni/openfoam-skill",
+          "repository_id": 1460818609,
+          "source": "skills/openfoam-simulation/SKILL.md"
+        },
+        {
+          "full_name": "alvin528/CAD2BIM",
+          "repository_id": 1313646112,
+          "source": ".agents/skills/cad2bim/SKILL.md"
+        },
+        {
+          "full_name": "hashgraph-online/registry-broker-skills",
+          "repository_id": 1147477063,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "sumit007-ui/Antigravity-Engineering-Kit-AEK-",
+          "repository_id": 1448158363,
+          "source": "skills/robotics-ros2-engineer/SKILL.md"
+        },
+        {
+          "full_name": "Reihantt6/sns-myagent",
+          "repository_id": 1278168509,
+          "source": "agent/skills/freecad-scripts/SKILL.md"
+        },
+        {
+          "full_name": "V0v1kkk/freecad-engineering",
+          "repository_id": 1331475659,
+          "source": "skills/cad/SKILL.md"
+        },
+        {
+          "full_name": "avivgerz-hue/unslop",
+          "repository_id": 1449669303,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "bhaktofmahakal/text-to-cad",
+          "repository_id": 1361499067,
+          "source": "skills/cad/SKILL.md"
+        },
+        {
+          "full_name": "justfinethanku/cc_chrome_devtools_mcp_skill",
+          "repository_id": 1082867874,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "raktim-mondol/hermes-plugin-researchcraft",
+          "repository_id": 1358733419,
+          "source": "skills/precision-agriculture-specialist/SKILL.md"
+        },
+        {
+          "full_name": "4citeB4U/LeeWay-Agent-Skills",
+          "repository_id": 1182717756,
+          "source": "skills/3d/terrain-geospatial/SKILL.md"
+        },
+        {
+          "full_name": "Muhammad-Tariq/webgis-claude-skills",
+          "repository_id": 1383148823,
+          "source": "skills/3d-geospatial/SKILL.md"
+        },
+        {
+          "full_name": "giltotherescue/submit-skill-directories",
+          "repository_id": 1345615082,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "jsl1995/Copilot-Studio-Agent-AI-Legislation-Checker",
+          "repository_id": 1296478281,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "railwise-cn/railwise-agent-pack",
+          "repository_id": 1264381088,
+          "source": "assets/skill/cad-bim-review/SKILL.md"
+        },
+        {
+          "full_name": "walterkken/doc-driven-engineering-software-skills",
+          "repository_id": 1244911607,
+          "source": "openfoam-agent/SKILL.md"
+        },
+        {
+          "full_name": "yakovlev-i-a/dsh-openfoam-workbench",
+          "repository_id": 1468517093,
+          "source": "skills/openfoam-paper-reproduction/SKILL.md"
+        },
+        {
+          "full_name": "Eriemon/agents-md-generator",
+          "repository_id": 1235563757,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "adityasugandhi/skillsync-mcp",
+          "repository_id": 1163371799,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "elliewlh2094/codex-robotics-skills",
+          "repository_id": 1227758369,
+          "source": ".agents/skills/ros2/SKILL.md"
+        },
+        {
+          "full_name": "meteostat/cli",
+          "repository_id": 276103587,
+          "source": ".claude/skills/meteo/SKILL.md"
+        },
+        {
+          "full_name": "nrlartt/signalbound-skill",
+          "repository_id": 1410188246,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "railwise-cn/RAILWISE-CLI",
+          "repository_id": 1164770597,
+          "source": ".railwise/skill/cad-bim-review/SKILL.md"
+        },
+        {
+          "full_name": "travisjneuman/.claude",
+          "repository_id": 1118438465,
+          "source": "skills/travel-planner/SKILL.md"
+        },
+        {
+          "full_name": "ArcInstitute/SRAgent",
+          "repository_id": 890528820,
+          "source": "claude-skill/SKILL.md"
+        },
+        {
+          "full_name": "CodeAndCanvasLabs/Daemora",
+          "repository_id": 1171367949,
+          "source": "skills/weather/SKILL.md"
+        },
+        {
+          "full_name": "Dicklesworthstone/cass_memory_system",
+          "repository_id": 1111896892,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "GuYu-001/ccg-ros2-workflow",
+          "repository_id": 1136199315,
+          "source": "templates/skills/domains/ros2-hardware/SKILL.md"
+        },
+        {
+          "full_name": "ImChong/Robotics_Notebooks",
+          "repository_id": 1142100486,
+          "source": "wiki/entities/hnuvv-openfoam-cfd-codexskill.md"
+        },
+        {
+          "full_name": "JHamidun/claude-code-config-pack",
+          "repository_id": 1231789142,
+          "source": ".claude/skills/autocad-com/SKILL.md"
+        },
+        {
+          "full_name": "Jonnycatx/apple-full-stack-genius-skill",
+          "repository_id": 1178058348,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "LucioLiu/relic",
+          "repository_id": 1212129992,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Microck/ordinary-claude-skills",
+          "repository_id": 1107911566,
+          "source": "skills_all/geo-database/SKILL.md"
+        },
+        {
+          "full_name": "alexbruf/reddit-api-skill",
+          "repository_id": 1217292901,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "arjitj2/swiftui-design-principles",
+          "repository_id": 1165331040,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "buildwithdesi/skills",
+          "repository_id": 1325665529,
+          "source": "skill-map/SKILL.md"
+        },
+        {
+          "full_name": "bzwh321/data-analysis-report-agent",
+          "repository_id": 1241336268,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "carmahhawwari/ui-design-brain",
+          "repository_id": 1169105919,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "clawic/skills",
+          "repository_id": 1153619886,
+          "source": "skills/miami/SKILL.md"
+        },
+        {
+          "full_name": "darellchua2/civiltekk-skills",
+          "repository_id": 1135044604,
+          "source": "skills/cad-generation-skill/SKILL.md"
+        },
+        {
+          "full_name": "jnyross/point-cloud-reverse-engineering",
+          "repository_id": 1345119527,
+          "source": "skills/cad/SKILL.md"
+        },
+        {
+          "full_name": "ly2601620664/chinese-skill-descriptions",
+          "repository_id": 1326730593,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "lyxjack/toolBox",
+          "repository_id": 1176700858,
+          "source": "Tool/text-to-cad/plugins/cad/skills/cad/SKILL.md"
+        },
+        {
+          "full_name": "mlcyclops/lucidagentide",
+          "repository_id": 1273697184,
+          "source": ".agents/skills/creator-studio/SKILL.md"
+        },
+        {
+          "full_name": "momo2young/humanize-academic-writing",
+          "repository_id": 1141712251,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "onecer/AIOffice",
+          "repository_id": 1266845010,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "salmandev/arabic-skills-library",
+          "repository_id": 1221892894,
+          "source": "skills/robotics/arabic-ros2/SKILL.md"
+        },
+        {
+          "full_name": "tashobi02/Gale-Surface-Ops",
+          "repository_id": 1438066078,
+          "source": ".claude/skills/mars-geospatial/SKILL.md"
+        },
+        {
+          "full_name": "tech-sumit/batondeck-skill",
+          "repository_id": 1262898630,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "yusufkaran/swiftui-autotest-skill",
+          "repository_id": 1196525984,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "ziguishian/premium-ui-builder-skill",
+          "repository_id": 1231588676,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Amrkadry/moraa-ai-offsec-agent",
+          "repository_id": 1443310764,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "CoderAndyLee/skills-manager",
+          "repository_id": 1371777699,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Emperiusm/skill_library",
+          "repository_id": 1391197927,
+          "source": "skills/simulation-vfx/openfoam-mach6-reentry-blender-emission/SKILL.md"
+        },
+        {
+          "full_name": "Eskapeum/native-ios-app-skill",
+          "repository_id": 1152952744,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "EtherealMingo/university-teacher-skills",
+          "repository_id": 1363581416,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Evol-ai/SkillCompass",
+          "repository_id": 1186304875,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Gitmaxd/context-repo-mcp",
+          "repository_id": 1105561635,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Gyrus-Dev/frosty",
+          "repository_id": 1181337847,
+          "source": "skills/snowflake-create-stream/SKILL.md"
+        },
+        {
+          "full_name": "Harzva/build-your-meta-repo-skill",
+          "repository_id": 1238612993,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "InternScience/scp",
+          "repository_id": 1024351267,
+          "source": "skills/virus_genomics/SKILL.md"
+        },
+        {
+          "full_name": "LigphiDonk/Oh-my--paper",
+          "repository_id": 1177546504,
+          "source": "skills/biorxiv-database/SKILL.md"
+        },
+        {
+          "full_name": "MAX-786/claude-3d-harness",
+          "repository_id": 1376068457,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "McXiao1/task-planning",
+          "repository_id": 1303642305,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Mytai20100/opencode-browser",
+          "repository_id": 1240520837,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "OmerWafaey/manara",
+          "repository_id": 1281502081,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "OptimaiNetwork/optimai-search-skill",
+          "repository_id": 1232143672,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "PINNeAPPle-Labs/PINNeAPPle",
+          "repository_id": 1140757433,
+          "source": ".agents/skills/pinneapple-lpm-openfoam-generation/SKILL.md"
+        },
+        {
+          "full_name": "Sandeeprdy1729/skill_galaxy",
+          "repository_id": 1185528001,
+          "source": "skills/ai-ml/ml-genomics-ml/SKILL.md"
+        },
+        {
+          "full_name": "Solarrr007/dan-koe-skill",
+          "repository_id": 1206436143,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "SpillwaveSolutions/running-marketing-campaigns-agent-skill",
+          "repository_id": 1124352758,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "TYH-labs/unsloth-buddy",
+          "repository_id": 1182045509,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Vladick-Pick/business-ontology",
+          "repository_id": 1264805839,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "YouMingYeh/ntu",
+          "repository_id": 1180955021,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Zachariah9420/lit-review-skill",
+          "repository_id": 1315995847,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "algoryn-nl/cad-suite",
+          "repository_id": 1230602604,
+          "source": "skills/cad/SKILL.md"
+        },
+        {
+          "full_name": "alper-dev/build-for-good-ux-skill",
+          "repository_id": 1262984601,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "amirhamzakhan2001/fehm",
+          "repository_id": 1376903390,
+          "source": "skills/domain/gis/bim-specialist/SKILL.md"
+        },
+        {
+          "full_name": "asukaneko/university-final-review-skill",
+          "repository_id": 1265757686,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "avrabe/mcp-loxone",
+          "repository_id": 998225561,
+          "source": "skills/loxone/SKILL.md"
+        },
+        {
+          "full_name": "browser-use/rl-env-use",
+          "repository_id": 1427877411,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "creatornader/agent-bridge",
+          "repository_id": 1159700187,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "d3mocide/Sovereign_Watch",
+          "repository_id": 1148609615,
+          "source": ".agent/skills/geo-fundamentals/SKILL.md"
+        },
+        {
+          "full_name": "ecorismap/ecorismap",
+          "repository_id": 453900100,
+          "source": ".claude/skills/geospatial-data/SKILL.md"
+        },
+        {
+          "full_name": "exasim-project/NeoN",
+          "repository_id": 703921209,
+          "source": ".agents/skills/review/SKILL.md"
+        },
+        {
+          "full_name": "gusbavia/pbi-theme",
+          "repository_id": 1266105204,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "hao-cyber/skill-evolution",
+          "repository_id": 1166214991,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "huiali/rust-skills",
+          "repository_id": 1139550417,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "imoonkey/openweb",
+          "repository_id": 1200587971,
+          "source": "src/sites/cnn/SKILL.md"
+        },
+        {
+          "full_name": "ipavelm/ultimate-product-discovery-skill",
+          "repository_id": 1218369796,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "iurysza/android-use",
+          "repository_id": 1147211676,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "jdubois/dr-jskill",
+          "repository_id": 1157075149,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "jduncan-rva/skill-porter",
+          "repository_id": 1093859134,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "jovd83/skill-dispatcher",
+          "repository_id": 1202060375,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "kaivyy/kabot",
+          "repository_id": 1155569586,
+          "source": "kabot/skills/weather/SKILL.md"
+        },
+        {
+          "full_name": "kajisho5/thumbnail-skill",
+          "repository_id": 1357287520,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "khimaros/mimic",
+          "repository_id": 1276069878,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "kody-w/RAR",
+          "repository_id": 1200565697,
+          "source": "skill.md"
+        },
+        {
+          "full_name": "kpab/claude-fable-5-skills",
+          "repository_id": 1265908792,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "laserbeamfoam/LaserbeamFoam",
+          "repository_id": 452777018,
+          "source": ".agents/skills/laserbeamfoam/SKILL.md"
+        },
+        {
+          "full_name": "leejpsd/typescript-react-nextjs-patterns",
+          "repository_id": 1203626613,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "lexielin99-code/skill-curator",
+          "repository_id": 1221186197,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "liaojingwu20041031/electric-power-inspection-robot",
+          "repository_id": 1274419292,
+          "source": "skills/ros2-practice-first/SKILL.md"
+        },
+        {
+          "full_name": "marvinrez/ux-wise-agent",
+          "repository_id": 1169486046,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "max-ng/datamoat",
+          "repository_id": 1222259580,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
+          "repository_id": 1123977883,
+          "source": "biokernel/output/claude/SKILL.md"
+        },
+        {
+          "full_name": "melandlabs/openloomi",
+          "repository_id": 1207008530,
+          "source": "skills/weather/SKILL.md"
+        },
+        {
+          "full_name": "openFuelCell2/openFuelCell2",
+          "repository_id": 657022891,
+          "source": "skills/openfuelcell-maintenance/SKILL.md"
+        },
+        {
+          "full_name": "pengchenghaoche51/turnitin0_skill",
+          "repository_id": 1324132451,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "quantskills/skill-b6-limitup-pool",
+          "repository_id": 1275722338,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "robpalmer99/claude-code-copywriting-skills",
+          "repository_id": 1230405663,
+          "source": "ad-copy/SKILL.md"
+        },
+        {
+          "full_name": "rushindrasinha/skill-audit-router",
+          "repository_id": 1317099784,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "sameerreddy789/Text2Cad",
+          "repository_id": 1363629667,
+          "source": "skills/cad/SKILL.md"
+        },
+        {
+          "full_name": "scottholdren/skill-audit",
+          "repository_id": 1220262950,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "silverstein/claude-scientific-skills-desktop",
+          "repository_id": 1112004848,
+          "source": "corpus/tooluniverse/SKILL.md"
+        },
+        {
+          "full_name": "siril9/presentation-skill",
+          "repository_id": 1209846624,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "smixs/osint-skill",
+          "repository_id": 1177508127,
+          "source": "osint/SKILL.md"
+        },
+        {
+          "full_name": "sor999/rokin",
+          "repository_id": 1172720166,
+          "source": ".agents/skills/ros2/SKILL.md"
+        },
+        {
+          "full_name": "sulfierry/mcp",
+          "repository_id": 1201638200,
+          "source": "skills/landscape-genomics/SKILL.md"
+        },
+        {
+          "full_name": "tzengyuxio/skills",
+          "repository_id": 1194948505,
+          "source": "hanjify/SKILL.md"
+        },
+        {
+          "full_name": "uihilab/hydroclaw",
+          "repository_id": 1316294785,
+          "source": "skills/hydro-geospatial/SKILL.md"
+        },
+        {
+          "full_name": "velonone/MASTER-Trading-Skills",
+          "repository_id": 1229283399,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "w1ndys/html-ppt-academic-skill",
+          "repository_id": 1239696769,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "xu-xiang/oneskill",
+          "repository_id": 1146748925,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "yhy0/ghsa-skill-builder",
+          "repository_id": 1173623083,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "yicLionel/Easy-Job-Tutor",
+          "repository_id": 1295261699,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "zanwei/human-interface-guidelines-skill",
+          "repository_id": 1163216453,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "zhwenchao/jungian-soul-agent-skills",
+          "repository_id": 1221674216,
+          "source": "skill.md"
+        },
+        {
+          "full_name": "zph/beancount-skill",
+          "repository_id": 1132008050,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "199-biotechnologies/motion-dev-animations-skill",
+          "repository_id": 1092041350,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "199-biotechnologies/probe-person",
+          "repository_id": 1135040363,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "AEC-AB/tools-extensions-public",
+          "repository_id": 1118024111,
+          "source": "skills/platform-assistant/SKILL.md"
+        },
+        {
+          "full_name": "ActiveInferenceInstitute/GEO_INFER",
+          "repository_id": 982865943,
+          "source": "GEO-INFER-IOT/SKILL.md"
+        },
+        {
+          "full_name": "Agente-Ito/vaultia",
+          "repository_id": 1183579891,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "AliceLJY/recallnest",
+          "repository_id": 1171293918,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Arnie936/cool-website",
+          "repository_id": 1378144931,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "BWB03/amazon-catalog-auditor-skill",
+          "repository_id": 1165196471,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "BanmaXM/operate-ui-by-screenshot",
+          "repository_id": 1276312996,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "BitterSecurity/Decepticon",
+          "repository_id": 997390194,
+          "source": "packages/decepticon/decepticon/skills/standard/iot/lorawan-otaa/SKILL.md"
+        },
+        {
+          "full_name": "Brajesh31/claude-agirails-agent-payments-skill",
+          "repository_id": 1450135838,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "Cedriccmh/claude-code-skill-scrapling",
+          "repository_id": 1178495230,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "ConcentricCirclesMRTT/NeuBE-Structural-Rebuild",
+          "repository_id": 1333022107,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "CostaCloudSA/GeminiPostCutoff",
+          "repository_id": 1387753754,
+          "source": "skills/gcp-geospatial/SKILL.md"
+        },
+        {
+          "full_name": "Drjacky/claude-android-ninja",
+          "repository_id": 1136758879,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "EverClaw/buddybots.org",
+          "repository_id": 1209015296,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "KaimingWan/oh-my-kiro",
+          "repository_id": 1151634637,
+          "source": "skills/omk-research/SKILL.md"
+        },
+        {
+          "full_name": "LiquidBuiltIt/Supersurf",
+          "repository_id": 1177212989,
+          "source": "docs/skill.md"
+        },
+        {
+          "full_name": "MockirDev/antirea",
+          "repository_id": 1428717997,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "NimaChu/xhs-imagen",
+          "repository_id": 1195366523,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "SDLLL/claude-for-safari",
+          "repository_id": 1169293138,
+          "source": "SKILL.md"
+        },
+        {
+          "full_name": "ShawnDelaineBellazanLoop/orchestrator-agent",
+          "repository_id": 1273599893,
+          "source": "SKILL.md"
+        }
+      ]
+    }
+  },
+  "accepted_ids": [
+    1496647401,
+    1501336230,
+    1509815954,
+    1192087221,
+    1268732799,
+    1358733419,
+    1264381088,
+    1244911607,
+    1164770597,
+    890528820,
+    1136199315,
+    1212129992,
+    1196525984,
+    1152952744,
+    1363581416,
+    1376068457,
+    1303642305,
+    1159700187,
+    1147211676,
+    1155569586,
+    657022891,
+    1324132451,
+    1230405663,
+    1177508127,
+    1194948505,
+    1229283399,
+    1173623083,
+    1183579891,
+    1165196471,
+    997390194,
+    1177212989,
+    1273599893,
+    1195327344,
+    1506465454,
+    1486365105,
+    1509501008,
+    1498020748,
+    1144641765,
+    1341548738,
+    1246104866,
+    1324046460,
+    1394927673,
+    1152516365,
+    1313646112,
+    1147477063,
+    1361499067,
+    1082867874,
+    1383148823,
+    1345615082,
+    1296478281,
+    1163371799,
+    276103587,
+    1118438465,
+    1171367949,
+    1107911566,
+    1165331040,
+    1169105919,
+    1345119527,
+    1326730593,
+    1176700858,
+    1438066078,
+    1262898630,
+    1443310764,
+    1371777699,
+    1186304875,
+    1240520837,
+    1232143672,
+    1182045509,
+    1180955021,
+    1315995847,
+    998225561,
+    1148609615,
+    453900100,
+    1266105204,
+    1166214991,
+    1139550417,
+    1200587971,
+    1218369796,
+    1157075149,
+    1357287520,
+    1276069878,
+    1265908792,
+    452777018,
+    1203626613,
+    1274419292,
+    1222259580,
+    1207008530,
+    1275722338,
+    1317099784,
+    1220262950,
+    1209846624,
+    1146748925,
+    1295261699,
+    1163216453,
+    1221674216,
+    1132008050,
+    1135040363,
+    982865943,
+    1378144931,
+    1178495230,
+    1333022107,
+    1428717997
+  ],
+  "held_ids": [
+    1501228823,
+    1445053240,
+    1425245346,
+    1434714907,
+    1158152967,
+    1209435012,
+    1260021930,
+    1263826844,
+    1460818609,
+    1448158363,
+    1278168509,
+    1331475659,
+    1449669303,
+    1182717756,
+    1468517093,
+    1235563757,
+    1227758369,
+    1410188246,
+    1111896892,
+    1142100486,
+    1231789142,
+    1178058348,
+    1217292901,
+    1325665529,
+    1241336268,
+    1153619886,
+    1135044604,
+    1273697184,
+    1141712251,
+    1266845010,
+    1221892894,
+    1231588676,
+    1391197927,
+    1105561635,
+    1181337847,
+    1238612993,
+    1024351267,
+    1177546504,
+    1281502081,
+    1140757433,
+    1185528001,
+    1206436143,
+    1124352758,
+    1264805839,
+    1230602604,
+    1262984601,
+    1376903390,
+    1265757686,
+    1427877411,
+    703921209,
+    1093859134,
+    1202060375,
+    1200565697,
+    1221186197,
+    1169486046,
+    1123977883,
+    1363629667,
+    1112004848,
+    1172720166,
+    1201638200,
+    1316294785,
+    1239696769,
+    1092041350,
+    1118024111,
+    1171293918,
+    1276312996,
+    1450135838,
+    1387753754,
+    1136758879,
+    1209015296,
+    1151634637,
+    1195366523,
+    1169293138
+  ],
+  "duplicate_count": 0,
+  "reviewed_count": 102,
+  "unreviewed_reserve_count": 73,
+  "scope": "science/robotics/GIS/CAD/manufacturing/education/product SDK/CLI/skill infrastructure; static review only."
+}
