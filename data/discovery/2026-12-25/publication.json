@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "status": "prepared",
+  "part": 147,
+  "accepted_new_repository_ids": 102,
+  "baseline_rows": 7502,
+  "final_catalog_rows": 7604,
+  "source_shard": "data/skill-repos.part147.jsonl",
+  "source_shard_sha256": "f10d88a972c8372cceb8a9986600100b38f16631a9b3b401824979bfd52038b0",
+  "main_commit": null,
+  "zh_commit": null,
+  "main_pr": null,
+  "zh_pr": null,
+  "ci": {
+    "main": "pending",
+    "zh": "pending"
+  },
+  "branch_cleanup": "pending",
+  "limitations": [
+    "本地生成与检查完成前不计为已发布。"
+  ]
+}
