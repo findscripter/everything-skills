@@ -1,23 +1,25 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "status": "prepared",
+  "status": "published",
   "part": 147,
   "accepted_new_repository_ids": 102,
   "baseline_rows": 7502,
   "final_catalog_rows": 7604,
   "source_shard": "data/skill-repos.part147.jsonl",
   "source_shard_sha256": "f10d88a972c8372cceb8a9986600100b38f16631a9b3b401824979bfd52038b0",
-  "main_commit": null,
-  "zh_commit": null,
-  "main_pr": null,
-  "zh_pr": null,
+  "main_commit": "8ae830e5a1f59ee56a8ca2ae32bd0d3d9f5aa295",
+  "zh_commit": "37afd2fc21fbe8b8258c697c42531df052258b79",
+  "main_pr": "https://github.com/findscripter/everything-skills/pull/246",
+  "zh_pr": "https://github.com/findscripter/everything-skills/pull/247",
   "ci": {
-    "main": "pending",
-    "zh": "pending"
+    "main": "success",
+    "zh": "success"
   },
-  "branch_cleanup": "pending",
+  "branch_cleanup": "remote task branches deleted and verified absent from ls-remote",
   "limitations": [
-    "本地生成与检查完成前不计为已发布。"
-  ]
+    "静态元数据审查，没有安装或执行候选仓库代码。",
+    "本机 Node 16 不满足项目 >=22 要求，使用工作树可用的 Node 24 完成资源、分发、目录加载和生成检查；站点测试中依赖 npm-cli.js 的 6 项未在本机完成。"
+  ],
+  "published_at": "2026-12-25T09:36:39+08:00"
 }
