@@ -1,23 +1,25 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "status": "prepared",
+  "status": "published",
   "part": 148,
   "accepted_new_repository_ids": 80,
   "baseline_rows": 7604,
   "final_catalog_rows": 7684,
   "source_shard": "data/skill-repos.part148.jsonl",
   "source_shard_sha256": "f05f7e0e61a89e9fe72333c8a284f09f595db151232a1f584825ab7a81df91ef",
-  "main_commit": null,
-  "zh_commit": null,
-  "main_pr": null,
-  "zh_pr": null,
+  "main_commit": "99eea9c4f17c40fe1073701f06f30ab2777d0460",
+  "zh_commit": "5ce352c1160e8597e40c5196df73d23e128c1255",
+  "main_pr": "https://github.com/findscripter/everything-skills/pull/250",
+  "zh_pr": "https://github.com/findscripter/everything-skills/pull/251",
   "ci": {
-    "main": "pending",
-    "zh": "pending"
+    "main": "success",
+    "zh": "success"
   },
-  "branch_cleanup": "pending",
+  "branch_cleanup": "remote task branches deleted and verified absent from ls-remote",
   "limitations": [
-    "静态元数据审查，不安装或执行候选代码。"
-  ]
+    "静态元数据审查，没有安装或执行候选仓库代码。",
+    "本机 Node 运行时缺少 npm-cli.js，6 项依赖站点 npm 打包的本地测试未完成，已由 CI build/verify 覆盖发布验收。"
+  ],
+  "published_at": "2026-12-26T09:22:08+08:00"
 }
