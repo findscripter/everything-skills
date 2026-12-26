@@ -156,3 +156,7 @@ part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、
 part145（2026-12-24）追加产品/技能基础设施、科研和机器人方向的固定对象准入；按 repository_id 去重并保留独立证据。
 
 part146（2026-12-24）迁移 Health Vietnam PR #212 的固定对象目录记录；按当前分片、许可范围和医疗内容的元数据索引边界处理。
+
+part147（2026-12-25）新增 102 个独立仓库身份；覆盖科学/GIS、机器人、CAD/制造、教育、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入，不设收录上限。
+
+part148（2026-12-26）新增 80 个独立仓库身份；覆盖数字人文、无障碍、绿色软件、教育、农业、CAD/GIS/机器人、科研工作流与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。

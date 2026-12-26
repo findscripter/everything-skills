@@ -6,9 +6,9 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- 最新扩充 · 2026-12-24 (Asia/Shanghai) · [part146](../data/skill-repos.part146.audit.md) · [审核记录](../data/discovery/2026-12-24/)
+- 最新扩充 · 2026-12-26 (Asia/Shanghai) · [part148](../data/skill-repos.part148.audit.md) · [审核记录](../data/discovery/2026-12-26/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7604 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7684 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -158,6 +158,10 @@ part144（2026-12-24）扩展 GIS/气候、机器人与 CAE、科研、农业、
 part145（2026-12-24）追加产品/技能基础设施、科研和机器人方向的固定对象准入；按 repository_id 去重并保留独立证据。
 
 part146（2026-12-24）迁移 Health Vietnam PR #212 的固定对象目录记录；按当前分片、许可范围和医疗内容的元数据索引边界处理。
+
+part147（2026-12-25）新增 102 个独立仓库身份；覆盖科学/GIS、机器人、CAD/制造、教育、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入，不设收录上限。
+
+part148（2026-12-26）新增 80 个独立仓库身份；覆盖数字人文、无障碍、绿色软件、教育、农业、CAD/GIS/机器人、科研工作流与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
 
 ## 1. 官方与权威
 
@@ -2258,6 +2262,12 @@ part146（2026-12-24）迁移 Health Vietnam PR #212 的固定对象目录记录
 | [Evol-ai/SkillCompass](https://github.com/Evol-ai/SkillCompass) | 211 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [kpab/claude-fable-5-skills](https://github.com/kpab/claude-fable-5-skills) | 19 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [zhwenchao/jungian-soul-agent-skills](https://github.com/zhwenchao/jungian-soul-agent-skills) | 16 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skill.md`；仅索引上游元数据，不复制正文。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [marvinrez/ux-wise-agent](https://github.com/marvinrez/ux-wise-agent) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [VimCommando/datastar-skills](https://github.com/VimCommando/datastar-skills) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `datastar/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [jgsystemsconsulting/jgs-se-knowledge-packs](https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `packs/gao-cost/SKILL.md`；仅索引上游元数据，不复制正文。 | GPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [ishandutta2007/Awesome-Claude-Skills](https://github.com/ishandutta2007/Awesome-Claude-Skills) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/tdd/skill.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [hunkim/TCDD](https://github.com/hunkim/TCDD) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ziri22/agency-roster](https://github.com/ziri22/agency-roster) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/business/agent-agri-tech-v3/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 3. 垂直领域技能包
 
@@ -6147,6 +6157,31 @@ part146（2026-12-24）迁移 Health Vietnam PR #212 的固定对象目录记录
 | [199-biotechnologies/probe-person](https://github.com/199-biotechnologies/probe-person) | 2 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [ActiveInferenceInstitute/GEO_INFER](https://github.com/ActiveInferenceInstitute/GEO_INFER) | 20 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `GEO-INFER-IOT/SKILL.md`；仅索引上游元数据，不复制正文。 | AGPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
 | [ConcentricCirclesMRTT/NeuBE-Structural-Rebuild](https://github.com/ConcentricCirclesMRTT/NeuBE-Structural-Rebuild) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [anon-research-tools/academic-literature-route](https://github.com/anon-research-tools/academic-literature-route) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [alexanderop/app-screenshots](https://github.com/alexanderop/app-screenshots) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skill.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [SDLLL/claude-for-safari](https://github.com/SDLLL/claude-for-safari) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [AkyRayy/Frontend-Design-SKILLS-for-AI](https://github.com/AkyRayy/Frontend-Design-SKILLS-for-AI) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [bjgreenberg/senior-engineering-partner](https://github.com/bjgreenberg/senior-engineering-partner) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [szilu/ux-designer-skill](https://github.com/szilu/ux-designer-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [trafalmejo/OSCAR](https://github.com/trafalmejo/OSCAR) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/oscar/SKILL.md`；仅索引上游元数据，不复制正文。 | BSD | at least 1 | 仅索引 · 上游可访问 |
+| [brolag/neural-claude-code](https://github.com/brolag/neural-claude-code) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/craft/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [rizqinrr/viserys-agent](https://github.com/rizqinrr/viserys-agent) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/get-tasks/SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [vezril/claude-toolkit](https://github.com/vezril/claude-toolkit) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/git/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Unknown404-bot/crypto-education](https://github.com/Unknown404-bot/crypto-education) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [egplnt/-student-study-framework](https://github.com/egplnt/-student-study-framework) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [AkbarDevop/ai-job-agent](https://github.com/AkbarDevop/ai-job-agent) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/job-cv/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [zubair-trabzada/ai-finance-claude](https://github.com/zubair-trabzada/ai-finance-claude) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `finance/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Spirizeon/superminimalism](https://github.com/Spirizeon/superminimalism) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skill.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [SimonsTang/feifei-companion](https://github.com/SimonsTang/feifei-companion) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Raymon-boy-pal/JobHuntBot](https://github.com/Raymon-boy-pal/JobHuntBot) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [thesun4sky/jobstack](https://github.com/thesun4sky/jobstack) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `strategy/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [crazymsn/academic-scholar-skills](https://github.com/crazymsn/academic-scholar-skills) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `academic-paper/SKILL.md`；仅索引上游元数据，不复制正文。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [soyenriquerocha/maia-skill](https://github.com/soyenriquerocha/maia-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [KevinYoung-Kw/vibe-resume-skill](https://github.com/KevinYoung-Kw/vibe-resume-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [Tashima-Tarsh/Disha6.6](https://github.com/Tashima-Tarsh/Disha6.6) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `.agents/skills/agent-precision-agriculture-specialist/SKILL.md`；仅索引上游元数据，不复制正文。 | GPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `agent/src/skills/geopolitical-risk/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [boltzmannlabs/agent-scientist](https://github.com/boltzmannlabs/agent-scientist) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `science/skills/agriculture/plant-reference-annotation-review/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [caid-technologies/Open-CAD](https://github.com/caid-technologies/Open-CAD) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/create-cad-files/SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
 
 ## 4. 安装器 / 注册表 / 基础设施
 
@@ -7536,6 +7571,15 @@ part146（2026-12-24）迁移 Health Vietnam PR #212 的固定对象目录记录
 | [rushindrasinha/skill-audit-router](https://github.com/rushindrasinha/skill-audit-router) | 6 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [scottholdren/skill-audit](https://github.com/scottholdren/skill-audit) | 1 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [yicLionel/Easy-Job-Tutor](https://github.com/yicLionel/Easy-Job-Tutor) | 65 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Stupidoodle/swissdevjobs-cli](https://github.com/Stupidoodle/swissdevjobs-cli) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skill/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ugarchance/record-and-replay-skill](https://github.com/ugarchance/record-and-replay-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [AEON-7/aeon-magick-ai-computer-control](https://github.com/AEON-7/aeon-magick-ai-computer-control) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [wevm/uphill](https://github.com/wevm/uphill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [FrancyJGLisboa/agent-skills-platform](https://github.com/FrancyJGLisboa/agent-skills-platform) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [xenitV1/claude-code-maestro](https://github.com/xenitV1/claude-code-maestro) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [iridite/slidev-templates](https://github.com/iridite/slidev-templates) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `neko-style/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [lucasygu/redbook](https://github.com/lucasygu/redbook) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [subalesh38/CropGids](https://github.com/subalesh38/CropGids) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `docs/Agents_skills/monitoring_agent_skill.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
 
 ## 5. 其他值得索引的技能库
 
@@ -7588,6 +7632,46 @@ part146（2026-12-24）迁移 Health Vietnam PR #212 的固定对象目录记录
 | [Arnie936/cool-website](https://github.com/Arnie936/cool-website) | 32 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [Cedriccmh/claude-code-skill-scrapling](https://github.com/Cedriccmh/claude-code-skill-scrapling) | 514 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [MockirDev/antirea](https://github.com/MockirDev/antirea) | 48 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SkillHub/skills/alterlab-digital-humanities/SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [gabrielmoreira/agent-skills-mirror](https://github.com/gabrielmoreira/agent-skills-mirror) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `mirrors/repos/wentorai@research-plugins/skills/domains/humanities/digital-humanities-guide/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [s0heyl/hermes-loop-master](https://github.com/s0heyl/hermes-loop-master) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [piti/tripkit](https://github.com/piti/tripkit) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `agent/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [grp06/goalcraft](https://github.com/grp06/goalcraft) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [rahmanef63/si-coder-agent](https://github.com/rahmanef63/si-coder-agent) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Westlake-AGI-Lab/AppAgent-Claw](https://github.com/Westlake-AGI-Lab/AppAgent-Claw) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [Kappaemme-git/codex-bug-reproducer](https://github.com/Kappaemme-git/codex-bug-reproducer) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `bug-reproducer/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [robonuggets/be-ambitious](https://github.com/robonuggets/be-ambitious) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [plurigrid/asi](https://github.com/plurigrid/asi) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/cat/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [uiverify/factory](https://github.com/uiverify/factory) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/factory/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Done-0/value-realization](https://github.com/Done-0/value-realization) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [pt1987/claude-code-psadt-skill](https://github.com/pt1987/claude-code-psadt-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [alexanderop/lfg-skill](https://github.com/alexanderop/lfg-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/lfg/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [austintgriffith/picowallet](https://github.com/austintgriffith/picowallet) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `emu/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [hikorido/exam_review_skill](https://github.com/hikorido/exam_review_skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [EdgarNaranjo/pi-agile-coach](https://github.com/EdgarNaranjo/pi-agile-coach) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | LGPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [phanijapps/constitution](https://github.com/phanijapps/constitution) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skill/SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [JoshUEL2/SignalRGB-Plugin-Skill](https://github.com/JoshUEL2/SignalRGB-Plugin-Skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [clawic/skills](https://github.com/clawic/skills) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/devops/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [vlad-ko/claude-wizard](https://github.com/vlad-ko/claude-wizard) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skill/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [erudeon/composer](https://github.com/erudeon/composer) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/audit/SKILL.md`；仅索引上游元数据，不复制正文。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [PSthelyBlog/software-crafting](https://github.com/PSthelyBlog/software-crafting) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ericporres/llm-coding-workflow-skill](https://github.com/ericporres/llm-coding-workflow-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [veniceai/builtinvenice](https://github.com/veniceai/builtinvenice) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `public/agent-skill.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ankitjha67/product-architect](https://github.com/ankitjha67/product-architect) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [Liuxiangjian-ai/cet-skill](https://github.com/Liuxiangjian-ai/cet-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [ww-w-ai/bkit-claude-code](https://github.com/ww-w-ai/bkit-claude-code) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/sprint/SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [inbrainfun/inbrain](https://github.com/inbrainfun/inbrain) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/enrich/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [arpingblue/vibepm](https://github.com/arpingblue/vibepm) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [QualityUnit/rendervid](https://github.com/QualityUnit/rendervid) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [itsmeeaizat1/Rara-AI-Multi-Device](https://github.com/itsmeeaizat1/Rara-AI-Multi-Device) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/agents/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [iacker/cvforge](https://github.com/iacker/cvforge) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `agent/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [NimaChu/xhs-imagen](https://github.com/NimaChu/xhs-imagen) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [apoorvjain25/frontier](https://github.com/apoorvjain25/frontier) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `frontier/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [kungfu-systems/neihe](https://github.com/kungfu-systems/neihe) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据，不复制正文。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
+| [lavapapa/society0](https://github.com/lavapapa/society0) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skill/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/anysearch/SKILL.md`；仅索引上游元数据，不复制正文。 | GPL-3.0 | at least 1 | 仅索引 · 上游可访问 |
+| [trmv2007-bot/hermus-agent-free](https://github.com/trmv2007-bot/hermus-agent-free) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/04_sql_query_agent/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [FindAgent/agent-creators](https://github.com/FindAgent/agent-creators) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/code-agent-contract/SKILL.md`；仅索引上游元数据，不复制正文。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 
 ## 6. 名称不含 skill / agent 的技能库（本轮追加）
 
