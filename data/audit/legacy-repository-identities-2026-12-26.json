@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "scope": "legacy repository identity backfill",
+  "updated": [
+    {
+      "full_name": "KieranGao/general-readme-skill",
+      "repository_id": 1255215630,
+      "basis": "GitHub repository endpoint returned current repository ID"
+    },
+    {
+      "full_name": "levi-qiao/longgraph-skill",
+      "repository_id": 1305361794,
+      "basis": "GitHub repository endpoint returned current repository ID"
+    },
+    {
+      "full_name": "naderelewa/Product-to-Prod",
+      "repository_id": 1349471322,
+      "basis": "GitHub repository endpoint returned current repository ID"
+    }
+  ],
+  "unresolved": [
+    "AaravKashyap12/safe-project-approach",
+    "Jamie-BitFlight/claude_skills",
+    "shajith003/awesome-claude-skills",
+    "1102tools-dev/federal-contracting-skills",
+    "Tygb99/claude-code-session-skills",
+    "lingbol088-spec/auto-skill-installer",
+    "Mann1988/awesome-claude-skills",
+    "PureTokens/andrej-karpathy-skills-codex",
+    "vasilyu1983/AI-Agents-public",
+    "harebeats/cannonball",
+    "h4vzz/awesome-ai-agent-skills",
+    "axelfreeman/marketing-mindset",
+    "Faizalimam990/Startup_builder_pro",
+    "minosdevs/cinematic-film",
+    "seoo-tools/seoo-skills"
+  ],
+  "limitation": "Current endpoint returned 404 for unresolved names. No replacement ID was inferred."
+}
