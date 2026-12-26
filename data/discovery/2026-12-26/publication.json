@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "status": "prepared",
+  "part": 148,
+  "accepted_new_repository_ids": 80,
+  "baseline_rows": 7604,
+  "final_catalog_rows": 7684,
+  "source_shard": "data/skill-repos.part148.jsonl",
+  "source_shard_sha256": "f05f7e0e61a89e9fe72333c8a284f09f595db151232a1f584825ab7a81df91ef",
+  "main_commit": null,
+  "zh_commit": null,
+  "main_pr": null,
+  "zh_pr": null,
+  "ci": {
+    "main": "pending",
+    "zh": "pending"
+  },
+  "branch_cleanup": "pending",
+  "limitations": [
+    "静态元数据审查，不安装或执行候选代码。"
+  ]
+}
