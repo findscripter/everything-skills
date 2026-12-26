@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "channels": [
+    "GitHub code search filename:SKILL.md"
+  ],
+  "query_types": [
+    "digital humanities",
+    "accessibility agent",
+    "green software",
+    "education agent",
+    "agriculture agent",
+    "CAD manufacturing",
+    "GIS climate",
+    "robotics embedded",
+    "scientific workflow"
+  ],
+  "candidate_count": 140,
+  "accepted_count": 80,
+  "held_count": 61,
+  "api_limitations": "GitHub code search returned 452 candidates before deduplication; selected fixed raw blobs and GitHub commit objects.",
+  "no_execution": true
+}
