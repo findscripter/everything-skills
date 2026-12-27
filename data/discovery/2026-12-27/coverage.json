@@ -1,0 +1,1955 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "baseline_rows": 7684,
+  "accepted_new_repository_ids": 50,
+  "final_catalog_rows": 7734,
+  "streams": {
+    "github_code_search": {
+      "selected_count": 360,
+      "accounted_count": 360,
+      "missing_ids": [],
+      "input_identities": [
+        {
+          "full_name": "mrtsels/skills",
+          "repository_id": 1324632187,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "SeaXen/agentskills",
+          "repository_id": 1435578187,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "caixinyu2017-star/xixi",
+          "repository_id": 1284214087,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Minions-Land/Science-Discovery",
+          "repository_id": 1235202722,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "angkon101/Sport-Action-Detection",
+          "repository_id": 1448471961,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "gaoxingkele/mylib",
+          "repository_id": 1326923288,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "FooFieYoon/scholar-forge",
+          "repository_id": 1253890915,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "qhjqhj00/research-skills-pool",
+          "repository_id": 1235276232,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "miciatefara58/academic-paper-skills",
+          "repository_id": 1430745909,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "samhvw8/dotfiles",
+          "repository_id": 379778727,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ur-grue/autopunk-media-skills",
+          "repository_id": 1183197530,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "docxology/docxology",
+          "repository_id": 952180437,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "galyarderlabs/galyarder-design",
+          "repository_id": 1249260030,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "santanu-p/academic-research-assistant",
+          "repository_id": 1433289245,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "DHBern/unibe-openhands",
+          "repository_id": 1491115910,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "hideshi/scholarly-agent-skills",
+          "repository_id": 1334691117,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Lixxx1/AffectLens",
+          "repository_id": 1318955255,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "zeravrix/All-What-You-Need",
+          "repository_id": 1490453246,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Minimin1212/msahn1204",
+          "repository_id": 786431470,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tools-only/X-Skills",
+          "repository_id": 1146810158,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "nuroctane/nur-cli",
+          "repository_id": 1298413564,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jrocha-io/ignorantia",
+          "repository_id": 1228798237,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "zzhisyyds2/teacher-analysis",
+          "repository_id": 1255907845,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "YemenJPT/YemenJPT-AI-Skills",
+          "repository_id": 1444994631,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ATR-Lab/atr-lab-design-skill",
+          "repository_id": 1394352752,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Canhada-Labs/ceo-orchestration",
+          "repository_id": 1284535076,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "sophieW-AA/scope-drift-model",
+          "repository_id": 1250175217,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "AbdelaliSaadali/Handwritten_Sketchnote_Infographic_Designer",
+          "repository_id": 1424474699,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "abdou-da0wew/zcode-skills",
+          "repository_id": 1438312466,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mantavyam/TH-wordsmith",
+          "repository_id": 1355587363,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "wieslawsoltes/development-plugin-for-avalonia",
+          "repository_id": 1158404312,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tonone-ai/tonone",
+          "repository_id": 1182787940,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "malinskibeniamin/skills",
+          "repository_id": 1189525900,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "aryaniyaps/lamina",
+          "repository_id": 1287380651,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TheRedDeveloper/ply-engine",
+          "repository_id": 1158115109,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Prisma-Labs-Dev/apple-skills",
+          "repository_id": 1161518802,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Endava/BEEQ",
+          "repository_id": 605068868,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tomatoparkdao/registered-architect",
+          "repository_id": 1424500093,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Layer-Fi/layer-react",
+          "repository_id": 708652810,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Stijnman/grok-custom-skills",
+          "repository_id": 1242985056,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "HazAT/pi-config",
+          "repository_id": 1146880583,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Baelfyre/Kaos",
+          "repository_id": 1274942644,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Neha/rn-developer-skills",
+          "repository_id": 1284382976,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "RNA4219/anything-frontend-art-direction",
+          "repository_id": 1467532674,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "thisisAhsanIqbal/nextjs-seo-audit",
+          "repository_id": 1161492840,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "charlenopires/PhiaUI",
+          "repository_id": 1170766520,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "siemens/ix-docs",
+          "repository_id": 538633376,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Autoloops/upskill",
+          "repository_id": 1227780447,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "zubair-trabzada/ai-agency-claude",
+          "repository_id": 1202466391,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "lightspeedwp/.github",
+          "repository_id": 243170989,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "flyingwebie/skills",
+          "repository_id": 1174383182,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "UnpaidAttention/claude-code-ultimate-sdlc-framework",
+          "repository_id": 1201680825,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TheSoftwareHouse/agentic-collections",
+          "repository_id": 1331765588,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "maylogger/roc-aesthetic",
+          "repository_id": 1239274325,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tqtuan1201/TTBaseUIKit",
+          "repository_id": 179668912,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ASMN-96/ai-agents-skills-toolkit",
+          "repository_id": 1227459664,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dcramer/peated",
+          "repository_id": 622660043,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "SudoCode76/winui3-skills",
+          "repository_id": 1167768329,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TingxiYu/academic-figure-skill",
+          "repository_id": 1291994110,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "0xAstroAlpha/office-design-toolkit",
+          "repository_id": 1169670653,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "no-session/pstack",
+          "repository_id": 1194908289,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ersinkoc/project-bootstrap",
+          "repository_id": 1176687553,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Elysee2078/UI-design-skill",
+          "repository_id": 1349712514,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "AI-Unleashed/Claude-Skills",
+          "repository_id": 1131390481,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dusdong/avalonia-codex-plugin",
+          "repository_id": 1240478461,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "XY-Showing/pageclaw",
+          "repository_id": 1182374305,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Haruki9767/lime-skills",
+          "repository_id": 1385918151,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TheGreatGildo/nerv-ui",
+          "repository_id": 1175660583,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "MrNewDelhi/qa-agent-skill",
+          "repository_id": 1243860456,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "majiayu000/claude-skill-registry-data",
+          "repository_id": 1149879200,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Venthe/llm-toolkit",
+          "repository_id": 1424883344,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "baphuongna/pi-crew",
+          "repository_id": 1221748791,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ImChong/Robotics_Notebooks",
+          "repository_id": 1142100486,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "robzilla1738/supergoal",
+          "repository_id": 1237050405,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "happycapy-ai/Happycapy-skills",
+          "repository_id": 1149514647,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "lizliz404/agent-skills",
+          "repository_id": 1326094816,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "brenoacker/agent-skills",
+          "repository_id": 1423737035,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kucherenko/gangsta",
+          "repository_id": 1209315532,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "nebius/nebius-physical-ai",
+          "repository_id": 1204021920,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "AKCodez/higgsfield-claude-skills",
+          "repository_id": 1209744211,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "capitalone/context-specs",
+          "repository_id": 1196361524,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "MikeFishbeinAtherial/infinite-headcount",
+          "repository_id": 1197563357,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "az9713/addyosmani-agent-skills",
+          "repository_id": 1205542580,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "v92388375-gif/pixel-style-poster-skill",
+          "repository_id": 1311973089,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "changoo89/claude-pilot",
+          "repository_id": 1133154821,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "nelsonPires5/herdr-board",
+          "repository_id": 1300982703,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "alphaonex86/CatchChallenger",
+          "repository_id": 4076509,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "zarazhangrui/codebase-to-course",
+          "repository_id": 1188997672,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "qf-studio/navigator",
+          "repository_id": 1073657969,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ShortVideo-AI/short-video-script-skill",
+          "repository_id": 1289479753,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "haoyu-haoyu/stata-ai-fusion",
+          "repository_id": 1161618145,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "frank-luongt/faos-skills-marketplace",
+          "repository_id": 1181463632,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "DaviddTech/ai-trading-agent",
+          "repository_id": 1234915060,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "bcefghj/skills-collection",
+          "repository_id": 1198841094,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "franklee16/academic-research-skills",
+          "repository_id": 1215021026,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "amanattar/resume-tailoring-skill",
+          "repository_id": 1184824042,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "lj22503/investor-education-workflow",
+          "repository_id": 1222056531,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Benioh/ppt-from-anything",
+          "repository_id": 1217880151,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "keemanxp/slr-prisma",
+          "repository_id": 1187676319,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "fattly/god-skill",
+          "repository_id": 1218046491,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "konopkja/ethux-design",
+          "repository_id": 1171790194,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "1carusalwayswa/apply",
+          "repository_id": 1254622371,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dmccreary/ibook-skills",
+          "repository_id": 1087738380,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "coleschaffer/copywritingskills-rmbc",
+          "repository_id": 1184653380,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "awesome-genmedia/skills",
+          "repository_id": 1188381523,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ww-w-ai/bkit-gemini",
+          "repository_id": 1146824518,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "deciqAI/knowledge-skills",
+          "repository_id": 1269910331,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "trunghaiy/appshot",
+          "repository_id": 1243370935,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "SlavaSexton/ComfyUI-Agent-Kit",
+          "repository_id": 1274963086,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "unitarylab/quantum-practices",
+          "repository_id": 1333823235,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "akillness/jeo-skills",
+          "repository_id": 1127752417,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "samuelrsales/inteligencia-educacional-proteus",
+          "repository_id": 1288742192,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jananthan30/Resume-Builder",
+          "repository_id": 1170136341,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "rose-for-future/hit-lab",
+          "repository_id": 1265255565,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "peterbamuhigire/proposal-skills",
+          "repository_id": 1178699873,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Anil-matcha/awesome-muse-connectors",
+          "repository_id": 1452153118,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "nextlevelbuilder/goclaw",
+          "repository_id": 1163814566,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Jack-mi/agriculture_app",
+          "repository_id": 1397573693,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "lza6/Armor-piercing-system-prompts",
+          "repository_id": 1409509747,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "AbdelrahmanMostafa-Eng/pharaohs",
+          "repository_id": 1477375984,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Fujigo-Software/f5-framework-claude",
+          "repository_id": 1149408433,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "wzyn20051216/solidworks-automation-skill",
+          "repository_id": 1184045765,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "amagine-ai/Amagine3D",
+          "repository_id": 1339742577,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Cai-aa/CAD-Agent-Hub",
+          "repository_id": 1315011203,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TurkisiEngineering/turkisi-cad-agent",
+          "repository_id": 1488048827,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "RueClaw/public-data",
+          "repository_id": 1154156054,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "sapientinc/PRAXIST",
+          "repository_id": 1348577064,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "cyberchitta/cad-khana",
+          "repository_id": 1215044156,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "thevibeworks/claude-code-docs",
+          "repository_id": 1007472134,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "NVlabs/SoL-Pi",
+          "repository_id": 1354887280,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "YUI-TIEN/img2cad",
+          "repository_id": 1418285050,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "telagod/code-abyss",
+          "repository_id": 1147729941,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Milkdomeda/ai-mechanical-3dcad-design-agent",
+          "repository_id": 1342965476,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mathbreder/agent-skills",
+          "repository_id": 1474993385,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Sovichea/kicad-scene",
+          "repository_id": 1478929144,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "bg-szy/TOP-SKILLS",
+          "repository_id": 1245848132,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "leemiracle/work4ai",
+          "repository_id": 1318208350,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "MkGut/fusion-master-skill",
+          "repository_id": 1353029732,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "P47Phoenix/Claude-Plugins",
+          "repository_id": 1097216597,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "EthanSK/magic-wand",
+          "repository_id": 1422101733,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "w0rxbend/frameworx",
+          "repository_id": 1502572272,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "autodesk-platform-services/skills",
+          "repository_id": 1204867785,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "smartworldarafath/Google_Antigravity_Plugins",
+          "repository_id": 1422607489,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "meta/muse-gadget-sdk",
+          "repository_id": 1402193143,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "sundial-org/awesome-openclaw-skills",
+          "repository_id": 1147061312,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "NVIDIA/cosmos",
+          "repository_id": 910176789,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Linmoqian/lin-workflow",
+          "repository_id": 1323966879,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mahatosumit/optinx_skills",
+          "repository_id": 1223714484,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "camaty/copilot-agent-template",
+          "repository_id": 1257254546,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "canquedehuiyi-cpu/xiongbao-nenglishichang",
+          "repository_id": 1460926970,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "brandononchain/agentpedia",
+          "repository_id": 1453194800,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "purvanshbhatt/everything-antigravity",
+          "repository_id": 1460610822,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "yixuantt/BenchSage",
+          "repository_id": 1508680620,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "brucesongs/kali-claw",
+          "repository_id": 1222128242,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "huggingface/paperswithcode",
+          "repository_id": 1055810335,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Gaku52/software-engineering-universe",
+          "repository_id": 1122298126,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "study8677/architecture-copilot",
+          "repository_id": 1247966640,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "leeex1/Quillan-Ronin",
+          "repository_id": 1023840541,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "wzyn20051216/matlab-agent-skills",
+          "repository_id": 1289382533,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Aly-Joseph/J.A.R.V.I.S",
+          "repository_id": 1119687790,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ZhangHanDong/cowork-skills",
+          "repository_id": 1137205513,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "copper-project/copper-rs-skills",
+          "repository_id": 1270380984,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "diegosouzapw/awesome-omni-skill",
+          "repository_id": 1167575227,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Tibsfox/gsd-skill-creator",
+          "repository_id": 1145983260,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "fatihguner/foreman",
+          "repository_id": 1192649843,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "JAICHANGPARK/gait-robotics-skills",
+          "repository_id": 1512215678,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "pinecone-io/pinecone-claude-code-plugin",
+          "repository_id": 1118379982,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "autonomous-ai/autonomous-vibe",
+          "repository_id": 1255932242,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Perea094/CareerVault-DS-SWE",
+          "repository_id": 1402407920,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "KennyMcSimpson/AreaChair",
+          "repository_id": 1509775397,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "MarceloClaro/OpenCode_Ecosystem",
+          "repository_id": 1241037350,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "anteloc/iskillz",
+          "repository_id": 1465990485,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "HuangR0ngHa0/openclaw-next-level",
+          "repository_id": 1196918244,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "shaxntanu/roleForge",
+          "repository_id": 1399060028,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "qualcomm-linux/qcom-linux-skills",
+          "repository_id": 1287690694,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "yixin-zh/my-agent-skills",
+          "repository_id": 1210048328,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "anteloc/ldraw-mujoco",
+          "repository_id": 1455858692,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "selvarajmurugesan90/ops-engineering-skills",
+          "repository_id": 1314898286,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Thomas520TOM/packwise-skills",
+          "repository_id": 1289322006,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Mingdao007/UR10e-ubuntu2204",
+          "repository_id": 1242725249,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Tyuts/xiaobai-skills",
+          "repository_id": 1246803083,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "peixl/ifq-design-skills",
+          "repository_id": 1217635695,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "aloth/PowerSkills",
+          "repository_id": 1174652190,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "joeseesun/qiaomu-skill-publisher",
+          "repository_id": 1174208489,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "OneMoh/html-explainer",
+          "repository_id": 1379093818,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "24601/surreal-skills",
+          "repository_id": 1162250369,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "aws-samples/sample-agent-skill-eval",
+          "repository_id": 1182171065,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Asif2BD/xCloud-Docker-Deploy-Skill",
+          "repository_id": 1171501236,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "NomiciAI/mbb-page-maker",
+          "repository_id": 1254151054,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "oguzhantopgul/skill-security-reviewer",
+          "repository_id": 1146206366,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "m4maker/BooktoSkill",
+          "repository_id": 1254588738,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jiemianduan/image-to-prompt",
+          "repository_id": 1326779390,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "butterbase-ai/butterbase",
+          "repository_id": 1244071529,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "gaia-research/skill-fuse",
+          "repository_id": 1292689508,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "pieper/slicer-skill",
+          "repository_id": 1161875133,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "platxa/platxa-skill-generator",
+          "repository_id": 1130320643,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "geekjourneyx/go-cli-ship",
+          "repository_id": 1172642991,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "yuwei-x/yuwei-skill-creator",
+          "repository_id": 1197416702,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "KeWang0622/nobodybuilt",
+          "repository_id": 1193062919,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "IrisGoLab/PCClaw",
+          "repository_id": 1147946192,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "owasp-dep-scan/blint",
+          "repository_id": 591702216,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kishormorol/ineedsilence",
+          "repository_id": 1452654920,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kk-r/skillify-skill",
+          "repository_id": 1197346020,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "asiriPiyajanaka/mobile-development-skills",
+          "repository_id": 1337066648,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Renol1/skill-creator-pro",
+          "repository_id": 1205398775,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "klawsh/klaw.sh",
+          "repository_id": 1158269547,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dataease/SQLBot-skills",
+          "repository_id": 1191346302,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ssl-tian/medical-record-manager",
+          "repository_id": 1270135895,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "aliepratama/taiga-cli",
+          "repository_id": 1387539924,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Z-V-I/wechat4-db-export",
+          "repository_id": 1398929508,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "vivernet/skill-engineer",
+          "repository_id": 1448877903,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Synchestria/merit-agent-access",
+          "repository_id": 1235355353,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ssdeanx/Crypto-Radar",
+          "repository_id": 1305987380,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "RaulAraujoSilva/acessibilidade-total",
+          "repository_id": 1346567662,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "arnoldwender/angelical-harness",
+          "repository_id": 1330521025,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "arnoldwender/umuntu-harness",
+          "repository_id": 1330613140,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "SeanMWX/skill_creator",
+          "repository_id": 1195458977,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Ales375/openclaw-cdp-wallet-skill",
+          "repository_id": 1221830821,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "themominpro/universal-skill-creator",
+          "repository_id": 1444874351,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mikekelly/managing-skills",
+          "repository_id": 1124789111,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "celloagentclub/skill-forge",
+          "repository_id": 1303713030,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "acresking/omniskill",
+          "repository_id": 1459216518,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tigrohvost/agent-trust",
+          "repository_id": 1254048554,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "FanBB2333/S2S",
+          "repository_id": 1143872467,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tpmmthomas/domain-skill-builder",
+          "repository_id": 1313999429,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "rogerchappel/skilldeck",
+          "repository_id": 1227004129,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kokiainet/anti-distill",
+          "repository_id": 1199437437,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tenfoldmarc/llm-council-skill",
+          "repository_id": 1214556362,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "op7418/Document-illustrator-skill",
+          "repository_id": 1138885549,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "liangdabiao/ecom-details-image",
+          "repository_id": 1231403659,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "shadcnspace/shadcnspace",
+          "repository_id": 1136875744,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "browser-use/browser-harness-js",
+          "repository_id": 1214564285,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "this-rs/project-orchestrator",
+          "repository_id": 1149281843,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Scottcjn/iota-agent-mcp",
+          "repository_id": 1170281920,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "gugug168/cute-claude-hooks",
+          "repository_id": 1194180829,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "caoshiyi/EAT",
+          "repository_id": 1409597812,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "devrev/enterprise-bench",
+          "repository_id": 1303654689,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ajogalekar/claude-codex-loop",
+          "repository_id": 1423928207,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "OrangeViolin/skill-evolve",
+          "repository_id": 1189808872,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "CSlawyer1985/china-lawyer-analyst",
+          "repository_id": 1134977240,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "rangerchaz/turkey-build",
+          "repository_id": 1136438507,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mingli30119/stock-analysis",
+          "repository_id": 1228093729,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "noahnan-max/chanlun-trading-system",
+          "repository_id": 1276521542,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "yoloshii/gigaxity-deep-research",
+          "repository_id": 1228934089,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TammyTan516/relationship-training-skill",
+          "repository_id": 1200441366,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "morganhub/fluidplan",
+          "repository_id": 1387598614,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "abhigyan6/tri-agent-orchestrator",
+          "repository_id": 1452522556,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "wbelk/claude-qmd-sessions",
+          "repository_id": 1171761408,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "zxc123aa/cc-proxy-detector",
+          "repository_id": 1154555361,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "cth9191/cloneify",
+          "repository_id": 1288677794,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "wjgoarxiv/autoresearch-skill",
+          "repository_id": 1182476846,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Schimasuperbra/distill-my-mentor",
+          "repository_id": 1208853607,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kunal12203/swafra",
+          "repository_id": 1312428500,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Free-The-Ai/free-ai",
+          "repository_id": 1217441281,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jiujiastudy/jiujiastudy",
+          "repository_id": 1372847555,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "lz59970062/long-task-wakeup",
+          "repository_id": 1224392175,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TheAhmadOsman/parallel-agent-worktree-skill",
+          "repository_id": 1208723203,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "WeirdSky924/agent-handoff-skill",
+          "repository_id": 1230123793,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "KimYx0207/claude-memory-3layer",
+          "repository_id": 1169015092,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "xiangyupaiso/FAMAS-Skill",
+          "repository_id": 1275752001,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "app-incubator-xyz/skill-vetter",
+          "repository_id": 1170272490,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "8lampard8/claude-science-cn",
+          "repository_id": 1290181158,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jianshuo/jianshuo-wechat-mp-publish",
+          "repository_id": 1233860222,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "hellowind777/hello-auditkit",
+          "repository_id": 1121681981,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "cbl980712-coder/xsm-bf",
+          "repository_id": 1247477036,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "longyunfeigu/paoding-skill",
+          "repository_id": 1266079353,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "padmilkhandelwal/convert-claude-to-codex-skill",
+          "repository_id": 1187599483,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tripleyak/SkillForge",
+          "repository_id": 1124990304,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jtrackingai/analytics-tracking-automation",
+          "repository_id": 1199167796,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "luojiyin1987/typos-skill",
+          "repository_id": 1137945635,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "vibeforge1111/keep-codex-fast",
+          "repository_id": 1227136277,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "oxygen914/skill-developer",
+          "repository_id": 1283925834,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "JuneYaooo/teacher-to-skills",
+          "repository_id": 1256225183,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "xiaomi-research/Xiaomi-OCR-0",
+          "repository_id": 1392566629,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "iocay647/JIXU_WanZha",
+          "repository_id": 1329417758,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Harzva/build-your-meta-repo-skill",
+          "repository_id": 1238612993,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "vanya890/deepseek-web-search",
+          "repository_id": 1444594834,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ntz857/poker-hand-skill",
+          "repository_id": 1336781659,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jasmin0828/codex-skill-guide",
+          "repository_id": 1253550854,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Panxijie/dy-faves-puller",
+          "repository_id": 1291126252,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "virusimmortal00/tidyup-codex",
+          "repository_id": 1384117825,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "paraschopra/make-pages-interactive",
+          "repository_id": 1249876603,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "codexstar69/bug-hunter",
+          "repository_id": 1175484255,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mypapit/academic-article-schema",
+          "repository_id": 1333975451,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kaneliu120/autoloop",
+          "repository_id": 1192734659,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Fyxod/nintendo-switch-linux-toolkit",
+          "repository_id": 1453577318,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Codebrew-company/CodebrewRouter",
+          "repository_id": 1211520950,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "hurrypeter02-cmd/weread-psychoanalysis",
+          "repository_id": 1246671175,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dianfangsihuo/codex-session-visibility-repair",
+          "repository_id": 1282058205,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Linorman/local-deep-research-codex",
+          "repository_id": 1248272849,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "llbll/audit-skill-security",
+          "repository_id": 1246440090,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "tbuildlab/adaptive-skills-hub",
+          "repository_id": 1341770180,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "spyroot/ci-skills",
+          "repository_id": 1400051889,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kangedy/prd-king",
+          "repository_id": 1279730152,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ErHaWeb/skill-optimization-skill",
+          "repository_id": 1176614651,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "AElfProject/aelf-skills",
+          "repository_id": 1169358957,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "imlewc/video-to-subtitle-summary-skill",
+          "repository_id": 1161447287,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dominikmartn/hue",
+          "repository_id": 1208451003,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "cneuralnetwork/skill-builder",
+          "repository_id": 1357932788,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ahang008/ah-douyin-clean-downloader",
+          "repository_id": 1379021919,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "fuuuuuuma/premiere-skills",
+          "repository_id": 1222361253,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Jane-xiaoer/paper-collage-ad-codex",
+          "repository_id": 1296102301,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "wieslawsoltes/development-plugin-for-avalonia",
+          "repository_id": 1158404312,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "michaelpersonal/goal-forge",
+          "repository_id": 1226874555,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "soy-rafa/claude-mcp-sentinel",
+          "repository_id": 1208500828,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "carosiafrancisco-svg/optimus-prime-carosIA",
+          "repository_id": 1260810120,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "rgehrkedk/figma-swiftui-ios26",
+          "repository_id": 1196596030,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "THIAGONOMA/geo-seo-skills",
+          "repository_id": 1194147388,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "LayGao/weather",
+          "repository_id": 1208751899,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "autoclaw-cc/xiaohongshu-skills",
+          "repository_id": 1171809521,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "LeeorNahum/skill-forge-skill",
+          "repository_id": 1191229209,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "alfateam/orange-orm",
+          "repository_id": 10321083,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "CyberStrategyInstitute/ai-safe2-framework",
+          "repository_id": 1115410101,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Viniciuscarvalho/maestro",
+          "repository_id": 1167979561,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Xiangyu-CAS/codex-canvas",
+          "repository_id": 1285867459,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Pluviobyte/claude-ban-clean",
+          "repository_id": 1438431133,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "vibeforge1111/dexscreener-cli-mcp-tool",
+          "repository_id": 1171648578,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mathruffian-dot/codex-lazy-packs",
+          "repository_id": 1221035417,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "anombyte93/prd-taskmaster",
+          "repository_id": 1080617301,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Kianzzz/book-sales-video",
+          "repository_id": 1329758650,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "kengerlwl/phoneMcp",
+          "repository_id": 1155229029,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "XiaoYiWeio/deepsafe-scan",
+          "repository_id": 1173118446,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "jjchen17/wps-cli",
+          "repository_id": 1252028911,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "happycastle114/oh-my-openclaw",
+          "repository_id": 1163230224,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "AIPMAndy/dna-memory",
+          "repository_id": 1169754635,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "marcjimz/databricks-cyber-unified",
+          "repository_id": 1278441718,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Korkyzer/multica-mcp",
+          "repository_id": 1215391309,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "uzairansaruzi/robinhood-agent-skill",
+          "repository_id": 1220491177,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Sunwood-ai-labs/draw-io-skill",
+          "repository_id": 1181409065,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dqhieu/gsc-seo-autopilot",
+          "repository_id": 1173532211,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "oratelecom/tokenwar",
+          "repository_id": 1242415656,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "airoasting/dart",
+          "repository_id": 1234442386,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "numbergroup/AgentGuard",
+          "repository_id": 1174500793,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "PKU-IDEA/PANDA",
+          "repository_id": 1196298374,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Inchoo/magento-bricklayer",
+          "repository_id": 1272199139,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "SuperJayLiu/AI-for-Economics-and-Finance-Research",
+          "repository_id": 1248264334,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "charlie947/ai-second-brain",
+          "repository_id": 1213412750,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "qingzhoupro/CMOLua",
+          "repository_id": 1215141531,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "hqhq1025/hermes-setup-skill",
+          "repository_id": 1208005088,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "nickommen/skillify",
+          "repository_id": 1239960519,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "SamCuipogobongo/scrollback",
+          "repository_id": 1373202402,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "dagoSte/squadra",
+          "repository_id": 1391814933,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "VV1NN/skill-guide",
+          "repository_id": 1212084830,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "Trkzi-Omar/prune-skills",
+          "repository_id": 1260778644,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "paolodalprato/claude-config-audit",
+          "repository_id": 1209369877,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "fredericcerdan/skill-audit",
+          "repository_id": 1264093436,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "emiuthousands/codex-deepseek-router-maintained",
+          "repository_id": 1466328194,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "TriglavK51/EQinOX-NERVE_CENTER",
+          "repository_id": 1344753889,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ToxicityRadius/skill-stocktake",
+          "repository_id": 1289599834,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "2533598727/theoretical-basis.skill",
+          "repository_id": 1316705167,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "mmmmmmmm5455/what-skills-to-use",
+          "repository_id": 1225893694,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "leonj1/skill-mapping-skill",
+          "repository_id": 1287892584,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "andrewneilson/plugin-maker",
+          "repository_id": 1144773533,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "gallifreyCar/skill-sync",
+          "repository_id": 1196787074,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "xwtro0tk1t-cloud/harness",
+          "repository_id": 1201657197,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "sidneyswift/skills",
+          "repository_id": 1234148532,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "ahern-pro/claude-code-harness",
+          "repository_id": 1201296892,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "cathrynlavery/openclaw-ops",
+          "repository_id": 1199915455,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "win4r/OpenClaw-Skill",
+          "repository_id": 1168566479,
+          "source": "github_code_search"
+        },
+        {
+          "full_name": "op7418/ai-desk-card",
+          "repository_id": 1245797515,
+          "source": "github_code_search"
+        }
+      ]
+    }
+  },
+  "accepted_ids": [
+    1249260030,
+    1334691117,
+    1490453246,
+    1228798237,
+    1444994631,
+    1284535076,
+    1242985056,
+    1274942644,
+    1284382976,
+    1170766520,
+    538633376,
+    1227780447,
+    1202466391,
+    1201680825,
+    1175660583,
+    1424883344,
+    1205542580,
+    1133154821,
+    1146824518,
+    1452153118,
+    1339742577,
+    1488048827,
+    1348577064,
+    1418285050,
+    1422101733,
+    1502572272,
+    1422607489,
+    1453194800,
+    1460610822,
+    1222128242,
+    1137205513,
+    1241037350,
+    1246803083,
+    1346567662,
+    1313999429,
+    1138885549,
+    1170281920,
+    1423928207,
+    1452522556,
+    1182476846,
+    1253550854,
+    1080617301,
+    1252028911,
+    1220491177,
+    1196298374,
+    1212084830,
+    1466328194,
+    1344753889,
+    1199915455,
+    1292689508
+  ],
+  "held_ids": [
+    1324632187,
+    1435578187,
+    1284214087,
+    1235202722,
+    1448471961,
+    1326923288,
+    1253890915,
+    1235276232,
+    1430745909,
+    379778727,
+    1183197530,
+    952180437,
+    1433289245,
+    1491115910,
+    1318955255,
+    786431470,
+    1146810158,
+    1298413564,
+    1255907845,
+    1394352752,
+    1250175217,
+    1424474699,
+    1438312466,
+    1355587363,
+    1158404312,
+    1182787940,
+    1189525900,
+    1287380651,
+    1158115109,
+    1161518802,
+    605068868,
+    1424500093,
+    708652810,
+    1146880583,
+    1467532674,
+    1161492840,
+    243170989,
+    1174383182,
+    1331765588,
+    1239274325,
+    179668912,
+    1227459664,
+    622660043,
+    1167768329,
+    1291994110,
+    1169670653,
+    1194908289,
+    1176687553,
+    1349712514,
+    1131390481,
+    1240478461,
+    1182374305,
+    1385918151,
+    1243860456,
+    1149879200,
+    1221748791,
+    1142100486,
+    1237050405,
+    1149514647,
+    1326094816,
+    1423737035,
+    1209315532,
+    1204021920,
+    1209744211,
+    1196361524,
+    1197563357,
+    1311973089,
+    1300982703,
+    4076509,
+    1188997672,
+    1073657969,
+    1289479753,
+    1161618145,
+    1181463632,
+    1234915060,
+    1198841094,
+    1215021026,
+    1184824042,
+    1222056531,
+    1217880151
+  ],
+  "duplicate_count": 0,
+  "reviewed_count": 50,
+  "unreviewed_reserve_count": 80,
+  "scope": "science/GIS/robotics/CAD/digital humanities/education/agriculture/green software/product SDK/CLI/skill infrastructure; static review only."
+}
