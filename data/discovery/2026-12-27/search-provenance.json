@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "channels": [
+    "GitHub code search filename:SKILL.md"
+  ],
+  "candidate_count": 360,
+  "accepted_count": 50,
+  "held_count": 80,
+  "no_execution": true
+}
