@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "status": "prepared",
+  "status": "published",
   "part": 150,
   "accepted_new_repository_ids": 50,
   "baseline_rows": 7734,
   "final_catalog_rows": 7784,
   "source_shard": "data/skill-repos.part150.jsonl",
   "source_shard_sha256": "39f90f87ee953fd82cae503faf5c146197afcbbe0c78f3ddd2f7b1c9056d1f44",
-  "main_commit": null,
-  "zh_commit": null,
-  "main_pr": null,
-  "zh_pr": null,
+  "main_commit": "4415f6aa3477138bdd4d1c78a2de2519a2d5e56b",
+  "zh_commit": "12ccf3e71bd17ab9c268f18de5831cb9c167c757",
+  "main_pr": "https://github.com/findscripter/everything-skills/pull/263",
+  "zh_pr": "https://github.com/findscripter/everything-skills/pull/264",
   "ci": {
-    "main": "pending",
-    "zh": "pending"
+    "main": "success",
+    "zh": "success"
   },
-  "branch_cleanup": "pending",
+  "branch_cleanup": "remote task branches deleted and verified absent from ls-remote",
   "limitations": [
     "静态元数据审查，不安装或执行候选代码。"
-  ]
+  ],
+  "published_at": "2026-12-28T15:38:28+08:00"
 }
