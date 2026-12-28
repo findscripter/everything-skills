@@ -6,9 +6,9 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- Latest batch · 2026-12-27 (Asia/Shanghai) · [part149](../data/skill-repos.part149.audit.md) · [Review records](../data/discovery/2026-12-27/)
+- Latest batch · 2026-12-28 (Asia/Shanghai) · [part150](../data/skill-repos.part150.audit.md) · [Review records](../data/discovery/2026-12-28/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7734 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7784 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -164,6 +164,8 @@ part147（2026-12-25）新增 102 个独立仓库身份；覆盖科学/GIS、机
 part148（2026-12-26）新增 80 个独立仓库身份；覆盖数字人文、无障碍、绿色软件、教育、农业、CAD/GIS/机器人、科研工作流与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
 
 part149（2026-12-27）新增 50 个独立仓库身份；覆盖科研/GIS/机器人/CAD、数字人文、教育、农业、绿色软件、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
+
+part150（2026-12-28）新增 50 个独立仓库身份；覆盖科研/GIS/机器人/CAD、数字人文、教育、农业、绿色软件、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
 
 ## 1. Official
 
@@ -2293,6 +2295,30 @@ part149（2026-12-27）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [ZhangHanDong/cowork-skills](https://github.com/ZhangHanDong/cowork-skills) | 0 | Skills for Cowork | MIT | at least 1 | indexed-only · upstream accessible |
 | [MarceloClaro/OpenCode_Ecosystem](https://github.com/MarceloClaro/OpenCode_Ecosystem) | 0 | O OpenCode Ecosystem é um sistema operacional cognitivo de código aberto — uma plataforma orquestrada de engenharia de software com 128 agentes de inteligência artificial que integra mais de 600 componentes em uma arquitetura unificada e auto-evolutiva. | MIT | at least 1 | indexed-only · upstream accessible |
 | [Tyuts/xiaobai-skills](https://github.com/Tyuts/xiaobai-skills) | 0 | Beginner-friendly Codex skills starter pack and library curator | MIT | at least 1 | indexed-only · upstream accessible |
+| [SeaXen/agentskills](https://github.com/SeaXen/agentskills) | 0 | The ultimate modular AI agent skills vault (594 skills, 20 agents, 17 workflows) for Antigravity, Claude Code, Cursor, and Windsurf. | MIT | at least 1 | indexed-only · upstream accessible |
+| [tonone-ai/tonone](https://github.com/tonone-ai/tonone) | 0 | 140 Claude Code specialist agents. Tell the lead what you're building, it proposes S/M/L scope with cost before running. MIT. | MIT | at least 1 | indexed-only · upstream accessible |
+| [malinskibeniamin/skills](https://github.com/malinskibeniamin/skills) | 0 | downloading programs directly into LLM's brain | MIT | at least 1 | indexed-only · upstream accessible |
+| [aryaniyaps/lamina](https://github.com/aryaniyaps/lamina) | 0 | Headless product design for AI coding agents, backed by a transactional product graph \| Design how it works, verify what you ship. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [Prisma-Labs-Dev/apple-skills](https://github.com/Prisma-Labs-Dev/apple-skills) | 0 | Apple development skills for Claude Code and Codex — latest iOS 26+ APIs, SwiftUI, Liquid Glass, and more | MIT | at least 1 | indexed-only · upstream accessible |
+| [HazAT/pi-config](https://github.com/HazAT/pi-config) | 0 | My personal pi coding agent configuration - skills and extensions | MIT | at least 1 | indexed-only · upstream accessible |
+| [thisisAhsanIqbal/nextjs-seo-audit](https://github.com/thisisAhsanIqbal/nextjs-seo-audit) | 0 | AI Agent Skills for SEO auditing , 11 SKILL.md files that teach Cursor, Claude Code, Copilot & more to perform comprehensive SEO audits. Zero dependencies. | MIT | at least 1 | indexed-only · upstream accessible |
+| [lightspeedwp/.github](https://github.com/lightspeedwp/.github) | 0 | LightSpeed Default Community Health Files | GPL-3.0 | at least 1 | indexed-only · upstream accessible |
+| [dcramer/peated](https://github.com/dcramer/peated) | 0 | 公开 Agent 技能入口，固定版本已核验。 | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [Haruki9767/lime-skills](https://github.com/Haruki9767/lime-skills) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [robzilla1738/supergoal](https://github.com/robzilla1738/supergoal) | 0 | Plan and autonomously build a software task end-to-end. One ready-to-paste /goal, adaptive phase count, memory preload + writeback, 3-strike self-healing recovery. | MIT | at least 1 | indexed-only · upstream accessible |
+| [lizliz404/agent-skills](https://github.com/lizliz404/agent-skills) | 0 | Downloadable agent skills for AI coding assistants — landing page replication, WebGL Three.js backgrounds, Doubao TTS & podcasts, video scripts, GEO job hunting, DESIGN.md visual systems. Unzip and use. MIT. | MIT | at least 1 | indexed-only · upstream accessible |
+| [brenoacker/agent-skills](https://github.com/brenoacker/agent-skills) | 0 | Personal and open source curated skills | MIT | at least 1 | indexed-only · upstream accessible |
+| [nebius/nebius-physical-ai](https://github.com/nebius/nebius-physical-ai) | 0 | Agent control plane for Physical AI on Nebius: infrastructure setup and management, simulation, robot policy training, synthetic data, and evaluation. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [qf-studio/navigator](https://github.com/qf-studio/navigator) | 0 | Finish What You Start — Context engineering for Claude Code.         Sessions last 20+ exchanges instead of crashing at 7. | MIT | at least 1 | indexed-only · upstream accessible |
+| [amanattar/resume-tailoring-skill](https://github.com/amanattar/resume-tailoring-skill) | 0 | Claude skill for tailoring resumes to job descriptions using your existing markdown resume library. Researches the role and company, surfaces relevant real experience, scores fit, and generates truthful resumes for single jobs or small job batches. | MIT | at least 1 | indexed-only · upstream accessible |
+| [konopkja/ethux-design](https://github.com/konopkja/ethux-design) | 0 | Community-sourced map of Ethereum UX pain points, solutions, and adoption tracking. 38+ issues from 32,000+ real user reports. | MIT | at least 1 | indexed-only · upstream accessible |
+| [coleschaffer/copywritingskills-rmbc](https://github.com/coleschaffer/copywritingskills-rmbc) | 0 | Stefan Georgi's RMBC direct-response copywriting methodology packaged as 42 Agent Skills for Claude Code, OpenAI, Cursor & Windsurf (83% blind A/B preference) | MIT | at least 1 | indexed-only · upstream accessible |
+| [awesome-genmedia/skills](https://github.com/awesome-genmedia/skills) | 0 | Awesome skills for AI image generation, video generation, song generation and more! | MIT | at least 1 | indexed-only · upstream accessible |
+| [deciqAI/knowledge-skills](https://github.com/deciqAI/knowledge-skills) | 0 | Open-source thinking-framework skills that make rigorous reasoning executable for AI agents — first-principles, inversion, second-order thinking, Occam's razor, Bayesian reasoning. Built by deciqAI. | MIT | at least 1 | indexed-only · upstream accessible |
+| [trunghaiy/appshot](https://github.com/trunghaiy/appshot) | 0 | Generate App Store & Google Play preview videos and screenshots from a simple TypeScript config. Built on Remotion + React + Tailwind. Ships with AI agent skills for Claude Code — scan your app, direct the creative, render to MP4. | MIT | at least 1 | indexed-only · upstream accessible |
+| [akillness/jeo-skills](https://github.com/akillness/jeo-skills) | 0 | skills.md for codex, code, antigravity (model by gemini) | MIT | at least 1 | indexed-only · upstream accessible |
+| [peterbamuhigire/proposal-skills](https://github.com/peterbamuhigire/proposal-skills) | 0 | Skills for Generation of Consulting and Project Proposals and Expressions of Interest | MIT | at least 1 | indexed-only · upstream accessible |
+| [AbdelrahmanMostafa-Eng/pharaohs](https://github.com/AbdelrahmanMostafa-Eng/pharaohs) | 0 | Pharaohs puts a risk check between your AI coding agent and your repo. It classifies each task, picks the right skill, stops to ask before anything irreversible, and records tamper-evident proof of what happened. Zero-dependency Python. | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 3. Vertical
 
@@ -6218,6 +6244,17 @@ part149（2026-12-27）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [TriglavK51/EQinOX-NERVE_CENTER](https://github.com/TriglavK51/EQinOX-NERVE_CENTER) | 0 | EQinOX Nerve-Center v1.3: local-first AI skill routing with offline SEO, GEO, security, CycloneDX SBOM and EU CRA evidence-pack adapters. | MIT | at least 1 | indexed-only · upstream accessible |
 | [cathrynlavery/openclaw-ops](https://github.com/cathrynlavery/openclaw-ops) | 0 | OpenClaw operations skill with health checks, repair scripts, watchdogs, update triage, and security scans. | MIT | at least 1 | indexed-only · upstream accessible |
 | [gaia-research/skill-fuse](https://github.com/gaia-research/skill-fuse) | 0 | AI agent command consolidator for Claude Code, Cursor, Windsurf. Merge overlapping /commands into one unified SKILL.md — reduce slash command clutter, combine Cursor rules, dedupe Windsurf cascades. One-line install. | MIT | at least 1 | indexed-only · upstream accessible |
+| [docxology/docxology](https://github.com/docxology/docxology) | 0 | Public research and software index for Daniel Ari Friedman, with publications, code, videos, teaching resources, and citation metadata across active inference, entomology, cognitive security, and art. | NOASSERTION | at least 1 | indexed-only · upstream accessible |
+| [zzhisyyds2/teacher-analysis](https://github.com/zzhisyyds2/teacher-analysis) | 0 | Academic advisor investigation methodology skill | MIT | at least 1 | indexed-only · upstream accessible |
+| [TheRedDeveloper/ply-engine](https://github.com/TheRedDeveloper/ply-engine) | 0 | Beautiful UIs in Rust. Cross-platform. Dead simple. | NOASSERTION | at least 1 | indexed-only · upstream accessible |
+| [tomatoparkdao/registered-architect](https://github.com/tomatoparkdao/registered-architect) | 0 | OmniAiLab Registered Architect｜全球注册建筑师专业 Skill，也是会引导你做判断的规范决策系统：先定项目所在地与适用法规（中/美/英/德/日/新/澳/印/阿联酋/沙特），再走方案、技术设计、消防、无障碍、节能与施工图，输出可追溯的设计判断与条文核验清单。A code-driven architecture Skill for licensed architects — jurisdiction first, then traceable design judgment. | MIT | at least 1 | indexed-only · upstream accessible |
+| [tqtuan1201/TTBaseUIKit](https://github.com/tqtuan1201/TTBaseUIKit) | 0 | TTBaseUIKit is a framework that helps you build iOS applications in the fastest and most efficient way, by providing base views written in both UIKit Programmatically and SwiftUI. | MIT | at least 1 | indexed-only · upstream accessible |
+| [TingxiYu/academic-figure-skill](https://github.com/TingxiYu/academic-figure-skill) | 0 | A skill for academic research figure generation that autonomously handles the full workflow — data understanding, chart type recommendation, and format-compliant generation. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [no-session/pstack](https://github.com/no-session/pstack) | 0 | The solo founder's AI engineering stack. Fork of gstack, rebuilt for bootstrappers, indie hackers, and people who want to quit their day job. Pieter Levels energy. Ship fast, charge money, skip the pitch deck. | MIT | at least 1 | indexed-only · upstream accessible |
+| [Elysee2078/UI-design-skill](https://github.com/Elysee2078/UI-design-skill) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [ImChong/Robotics_Notebooks](https://github.com/ImChong/Robotics_Notebooks) | 0 | 机器人技术栈知识库，配有学习路线和交互式知识图谱。 / A robotics engineering wiki with learning paths and an interactive knowledge graph. | MIT | at least 1 | indexed-only · upstream accessible |
+| [lj22503/investor-education-workflow](https://github.com/lj22503/investor-education-workflow) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [unitarylab/quantum-practices](https://github.com/unitarylab/quantum-practices) | 0 | 量子计算最佳实践 Quantum Algorithms Best Practices | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 4. Infra
 
@@ -7629,6 +7666,16 @@ part149（2026-12-27）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [uzairansaruzi/robinhood-agent-skill](https://github.com/uzairansaruzi/robinhood-agent-skill) | 0 | Robinhood portfolio advisor skill for Hermes Agent, OpenClaw, Claude Code, Codex, and other MCP-compatible AI agents | MIT | at least 1 | indexed-only · upstream accessible |
 | [VV1NN/skill-guide](https://github.com/VV1NN/skill-guide) | 0 | The missing manual for Claude Code skills \| 你的 Claude Code 技能說明書 — 裝了就會用，不再盲目 clone | MIT | at least 1 | indexed-only · upstream accessible |
 | [emiuthousands/codex-deepseek-router-maintained](https://github.com/emiuthousands/codex-deepseek-router-maintained) | 0 | Codex DeepSeek Router Maintained: community-maintained derivative preserving upstream history, attribution, and license. | MIT | at least 1 | indexed-only · upstream accessible |
+| [Lixxx1/AffectLens](https://github.com/Lixxx1/AffectLens) | 0 | An evidence-grounded artwork emotion recognition pipeline combining art-style knowledge, multi-feature fusion, few-shot retrieval, and vision-language reasoning. | MIT | at least 1 | indexed-only · upstream accessible |
+| [nuroctane/nur-cli](https://github.com/nuroctane/nur-cli) | 0 | NurCLI: Fully-loaded, SOTA cost-efficient coding agent command-line interface. | GPL-3.0 | at least 1 | indexed-only · upstream accessible |
+| [wieslawsoltes/development-plugin-for-avalonia](https://github.com/wieslawsoltes/development-plugin-for-avalonia) | 0 | Development Plugin for Avalonia | MIT | at least 1 | indexed-only · upstream accessible |
+| [dusdong/avalonia-codex-plugin](https://github.com/dusdong/avalonia-codex-plugin) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [haoyu-haoyu/stata-ai-fusion](https://github.com/haoyu-haoyu/stata-ai-fusion) | 0 | MCP Server + Skill + VS Code Extension for Stata: AI-powered statistical analysis | MIT | at least 1 | indexed-only · upstream accessible |
+| [frank-luongt/faos-skills-marketplace](https://github.com/frank-luongt/faos-skills-marketplace) | 0 | 930+ AI-powered skills and 31 agent plugins for Claude Code, OpenAI Codex, Gemini CLI, GitHub Copilot, and Perplexity Computer. The largest open-source AI skills library. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [DaviddTech/ai-trading-agent](https://github.com/DaviddTech/ai-trading-agent) | 0 | Build your own AI hedge fund with Claude, Codex, Cursor & OpenClaw. The agent-native skills directory for Trader Dev MCP — write Pine Script, backtest crypto strategies, optimize parameters. | MIT | at least 1 | indexed-only · upstream accessible |
+| [jananthan30/Resume-Builder](https://github.com/jananthan30/Resume-Builder) | 0 | AI-powered resume & cover letter generator with dual ATS + HR scoring. Works for any profession. Claude Code plugin. | MIT | at least 1 | indexed-only · upstream accessible |
+| [rose-for-future/hit-lab](https://github.com/rose-for-future/hit-lab) | 0 | 爆款实验室 Hit Lab — 把内容创作变成可校准的预测循环：打分 → 盲预测 → 发布 → 复盘 → 进化 rubric（fork of XBuilderLAB/cheat-on-content, MIT） | MIT | at least 1 | indexed-only · upstream accessible |
+| [Fujigo-Software/f5-framework-claude](https://github.com/Fujigo-Software/f5-framework-claude) | 0 | AI-Powered Development Framework for Claude Code — 70+ commands, 25 agents, 381 skills, quality gates | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 5. Other
 
@@ -7724,6 +7771,11 @@ part149（2026-12-27）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [jrocha-io/ignorantia](https://github.com/jrocha-io/ignorantia) | 0 | 公开 Agent 技能入口，固定版本已核验。 | NOASSERTION | at least 1 | indexed-only · upstream accessible |
 | [ajogalekar/claude-codex-loop](https://github.com/ajogalekar/claude-codex-loop) | 0 | Autonomous Claude Code execution with hourly Codex review, reconciliation, and bounded follow-up prompts. | MIT | at least 1 | indexed-only · upstream accessible |
 | [anombyte93/prd-taskmaster](https://github.com/anombyte93/prd-taskmaster) | 0 | Zero-config goal-to-tasks engine for Claude Code (the Atlas engine). Graded PRD validation, dependency-ordered task graph, evidence-gated execution. | MIT | at least 1 | indexed-only · upstream accessible |
+| [Layer-Fi/layer-react](https://github.com/Layer-Fi/layer-react) | 0 | Official Layer React components. | NOASSERTION | at least 1 | indexed-only · upstream accessible |
+| [RNA4219/anything-frontend-art-direction](https://github.com/RNA4219/anything-frontend-art-direction) | 0 | 配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル。247作品の調査データと単体HTMLの映画祭作例を収録。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [maylogger/roc-aesthetic](https://github.com/maylogger/roc-aesthetic) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [v92388375-gif/pixel-style-poster-skill](https://github.com/v92388375-gif/pixel-style-poster-skill) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [1carusalwayswa/apply](https://github.com/1carusalwayswa/apply) | 0 | Claude Code skill: ATS-optimized resume & cover letter generator from a job description | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 6. Unnamed (repo name lacks skill / agent)
 
