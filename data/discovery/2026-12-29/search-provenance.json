@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "channels": [
+    "GitHub held-reserve recheck"
+  ],
+  "candidate_count": 166,
+  "accepted_count": 50,
+  "held_count": 100,
+  "no_execution": true
+}

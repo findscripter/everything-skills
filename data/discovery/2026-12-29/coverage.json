@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "baseline_rows": 7784,
+  "accepted_new_repository_ids": 50,
+  "final_catalog_rows": 7834,
+  "streams": {
+    "reserve_recheck": {
+      "selected_count": 166,
+      "accounted_count": 166,
+      "missing_ids": [],
+      "input_identities": [
+        {
+          "full_name": "mrtsels/skills",
+          "repository_id": 1324632187,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "caixinyu2017-star/xixi",
+          "repository_id": 1284214087,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Minions-Land/Science-Discovery",
+          "repository_id": 1235202722,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "angkon101/Sport-Action-Detection",
+          "repository_id": 1448471961,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "gaoxingkele/mylib",
+          "repository_id": 1326923288,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "FooFieYoon/scholar-forge",
+          "repository_id": 1253890915,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "qhjqhj00/research-skills-pool",
+          "repository_id": 1235276232,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "miciatefara58/academic-paper-skills",
+          "repository_id": 1430745909,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "samhvw8/dotfiles",
+          "repository_id": 379778727,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ur-grue/autopunk-media-skills",
+          "repository_id": 1183197530,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "santanu-p/academic-research-assistant",
+          "repository_id": 1433289245,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "DHBern/unibe-openhands",
+          "repository_id": 1491115910,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Minimin1212/msahn1204",
+          "repository_id": 786431470,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "tools-only/X-Skills",
+          "repository_id": 1146810158,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ATR-Lab/atr-lab-design-skill",
+          "repository_id": 1394352752,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "sophieW-AA/scope-drift-model",
+          "repository_id": 1250175217,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "AbdelaliSaadali/Handwritten_Sketchnote_Infographic_Designer",
+          "repository_id": 1424474699,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "abdou-da0wew/zcode-skills",
+          "repository_id": 1438312466,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "mantavyam/TH-wordsmith",
+          "repository_id": 1355587363,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Endava/BEEQ",
+          "repository_id": 605068868,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "flyingwebie/skills",
+          "repository_id": 1174383182,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "TheSoftwareHouse/agentic-collections",
+          "repository_id": 1331765588,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ASMN-96/ai-agents-skills-toolkit",
+          "repository_id": 1227459664,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "SudoCode76/winui3-skills",
+          "repository_id": 1167768329,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "0xAstroAlpha/office-design-toolkit",
+          "repository_id": 1169670653,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ersinkoc/project-bootstrap",
+          "repository_id": 1176687553,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "AI-Unleashed/Claude-Skills",
+          "repository_id": 1131390481,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "XY-Showing/pageclaw",
+          "repository_id": 1182374305,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "MrNewDelhi/qa-agent-skill",
+          "repository_id": 1243860456,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "majiayu000/claude-skill-registry-data",
+          "repository_id": 1149879200,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "baphuongna/pi-crew",
+          "repository_id": 1221748791,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "happycapy-ai/Happycapy-skills",
+          "repository_id": 1149514647,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "kucherenko/gangsta",
+          "repository_id": 1209315532,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "AKCodez/higgsfield-claude-skills",
+          "repository_id": 1209744211,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "capitalone/context-specs",
+          "repository_id": 1196361524,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "MikeFishbeinAtherial/infinite-headcount",
+          "repository_id": 1197563357,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "nelsonPires5/herdr-board",
+          "repository_id": 1300982703,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "alphaonex86/CatchChallenger",
+          "repository_id": 4076509,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "zarazhangrui/codebase-to-course",
+          "repository_id": 1188997672,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ShortVideo-AI/short-video-script-skill",
+          "repository_id": 1289479753,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "bcefghj/skills-collection",
+          "repository_id": 1198841094,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "franklee16/academic-research-skills",
+          "repository_id": 1215021026,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Benioh/ppt-from-anything",
+          "repository_id": 1217880151,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "keemanxp/slr-prisma",
+          "repository_id": 1187676319,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "fattly/god-skill",
+          "repository_id": 1218046491,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "dmccreary/ibook-skills",
+          "repository_id": 1087738380,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "SlavaSexton/ComfyUI-Agent-Kit",
+          "repository_id": 1274963086,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "samuelrsales/inteligencia-educacional-proteus",
+          "repository_id": 1288742192,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "nextlevelbuilder/goclaw",
+          "repository_id": 1163814566,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Jack-mi/agriculture_app",
+          "repository_id": 1397573693,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "lza6/Armor-piercing-system-prompts",
+          "repository_id": 1409509747,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "RueClaw/public-data",
+          "repository_id": 1154156054,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "NVlabs/SoL-Pi",
+          "repository_id": 1354887280,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "bg-szy/TOP-SKILLS",
+          "repository_id": 1245848132,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "leemiracle/work4ai",
+          "repository_id": 1318208350,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "MkGut/fusion-master-skill",
+          "repository_id": 1353029732,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "meta/muse-gadget-sdk",
+          "repository_id": 1402193143,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "sundial-org/awesome-openclaw-skills",
+          "repository_id": 1147061312,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Linmoqian/lin-workflow",
+          "repository_id": 1323966879,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "camaty/copilot-agent-template",
+          "repository_id": 1257254546,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "canquedehuiyi-cpu/xiongbao-nenglishichang",
+          "repository_id": 1460926970,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "leeex1/Quillan-Ronin",
+          "repository_id": 1023840541,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "wzyn20051216/matlab-agent-skills",
+          "repository_id": 1289382533,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Aly-Joseph/J.A.R.V.I.S",
+          "repository_id": 1119687790,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "diegosouzapw/awesome-omni-skill",
+          "repository_id": 1167575227,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Tibsfox/gsd-skill-creator",
+          "repository_id": 1145983260,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "fatihguner/foreman",
+          "repository_id": 1192649843,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "pinecone-io/pinecone-claude-code-plugin",
+          "repository_id": 1118379982,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Perea094/CareerVault-DS-SWE",
+          "repository_id": 1402407920,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "KennyMcSimpson/AreaChair",
+          "repository_id": 1509775397,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "HuangR0ngHa0/openclaw-next-level",
+          "repository_id": 1196918244,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "shaxntanu/roleForge",
+          "repository_id": 1399060028,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "qualcomm-linux/qcom-linux-skills",
+          "repository_id": 1287690694,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "yixin-zh/my-agent-skills",
+          "repository_id": 1210048328,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Thomas520TOM/packwise-skills",
+          "repository_id": 1289322006,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Mingdao007/UR10e-ubuntu2204",
+          "repository_id": 1242725249,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "aws-samples/sample-agent-skill-eval",
+          "repository_id": 1182171065,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Asif2BD/xCloud-Docker-Deploy-Skill",
+          "repository_id": 1171501236,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "NomiciAI/mbb-page-maker",
+          "repository_id": 1254151054,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "platxa/platxa-skill-generator",
+          "repository_id": 1130320643,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "yuwei-x/yuwei-skill-creator",
+          "repository_id": 1197416702,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "IrisGoLab/PCClaw",
+          "repository_id": 1147946192,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "asiriPiyajanaka/mobile-development-skills",
+          "repository_id": 1337066648,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Renol1/skill-creator-pro",
+          "repository_id": 1205398775,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "klawsh/klaw.sh",
+          "repository_id": 1158269547,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "dataease/SQLBot-skills",
+          "repository_id": 1191346302,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ssl-tian/medical-record-manager",
+          "repository_id": 1270135895,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "arnoldwender/angelical-harness",
+          "repository_id": 1330521025,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "SeanMWX/skill_creator",
+          "repository_id": 1195458977,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "mikekelly/managing-skills",
+          "repository_id": 1124789111,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "celloagentclub/skill-forge",
+          "repository_id": 1303713030,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "FanBB2333/S2S",
+          "repository_id": 1143872467,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "rogerchappel/skilldeck",
+          "repository_id": 1227004129,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "kokiainet/anti-distill",
+          "repository_id": 1199437437,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "tenfoldmarc/llm-council-skill",
+          "repository_id": 1214556362,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "liangdabiao/ecom-details-image",
+          "repository_id": 1231403659,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "gugug168/cute-claude-hooks",
+          "repository_id": 1194180829,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "devrev/enterprise-bench",
+          "repository_id": 1303654689,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "OrangeViolin/skill-evolve",
+          "repository_id": 1189808872,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "CSlawyer1985/china-lawyer-analyst",
+          "repository_id": 1134977240,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "mingli30119/stock-analysis",
+          "repository_id": 1228093729,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "noahnan-max/chanlun-trading-system",
+          "repository_id": 1276521542,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "TammyTan516/relationship-training-skill",
+          "repository_id": 1200441366,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "wbelk/claude-qmd-sessions",
+          "repository_id": 1171761408,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "cth9191/cloneify",
+          "repository_id": 1288677794,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "lz59970062/long-task-wakeup",
+          "repository_id": 1224392175,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "TheAhmadOsman/parallel-agent-worktree-skill",
+          "repository_id": 1208723203,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "WeirdSky924/agent-handoff-skill",
+          "repository_id": 1230123793,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "xiangyupaiso/FAMAS-Skill",
+          "repository_id": 1275752001,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "app-incubator-xyz/skill-vetter",
+          "repository_id": 1170272490,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "jianshuo/jianshuo-wechat-mp-publish",
+          "repository_id": 1233860222,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "cbl980712-coder/xsm-bf",
+          "repository_id": 1247477036,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "tripleyak/SkillForge",
+          "repository_id": 1124990304,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "jtrackingai/analytics-tracking-automation",
+          "repository_id": 1199167796,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "oxygen914/skill-developer",
+          "repository_id": 1283925834,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "JuneYaooo/teacher-to-skills",
+          "repository_id": 1256225183,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "xiaomi-research/Xiaomi-OCR-0",
+          "repository_id": 1392566629,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "iocay647/JIXU_WanZha",
+          "repository_id": 1329417758,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Harzva/build-your-meta-repo-skill",
+          "repository_id": 1238612993,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Panxijie/dy-faves-puller",
+          "repository_id": 1291126252,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "codexstar69/bug-hunter",
+          "repository_id": 1175484255,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "mypapit/academic-article-schema",
+          "repository_id": 1333975451,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "kaneliu120/autoloop",
+          "repository_id": 1192734659,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Codebrew-company/CodebrewRouter",
+          "repository_id": 1211520950,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "hurrypeter02-cmd/weread-psychoanalysis",
+          "repository_id": 1246671175,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "dianfangsihuo/codex-session-visibility-repair",
+          "repository_id": 1282058205,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Linorman/local-deep-research-codex",
+          "repository_id": 1248272849,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "llbll/audit-skill-security",
+          "repository_id": 1246440090,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "tbuildlab/adaptive-skills-hub",
+          "repository_id": 1341770180,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "spyroot/ci-skills",
+          "repository_id": 1400051889,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "kangedy/prd-king",
+          "repository_id": 1279730152,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ErHaWeb/skill-optimization-skill",
+          "repository_id": 1176614651,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "AElfProject/aelf-skills",
+          "repository_id": 1169358957,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "imlewc/video-to-subtitle-summary-skill",
+          "repository_id": 1161447287,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "dominikmartn/hue",
+          "repository_id": 1208451003,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "cneuralnetwork/skill-builder",
+          "repository_id": 1357932788,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "fuuuuuuma/premiere-skills",
+          "repository_id": 1222361253,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "michaelpersonal/goal-forge",
+          "repository_id": 1226874555,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "LayGao/weather",
+          "repository_id": 1208751899,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "autoclaw-cc/xiaohongshu-skills",
+          "repository_id": 1171809521,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "LeeorNahum/skill-forge-skill",
+          "repository_id": 1191229209,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Viniciuscarvalho/maestro",
+          "repository_id": 1167979561,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Pluviobyte/claude-ban-clean",
+          "repository_id": 1438431133,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "vibeforge1111/dexscreener-cli-mcp-tool",
+          "repository_id": 1171648578,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "kengerlwl/phoneMcp",
+          "repository_id": 1155229029,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "XiaoYiWeio/deepsafe-scan",
+          "repository_id": 1173118446,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "marcjimz/databricks-cyber-unified",
+          "repository_id": 1278441718,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "Korkyzer/multica-mcp",
+          "repository_id": 1215391309,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "dqhieu/gsc-seo-autopilot",
+          "repository_id": 1173532211,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "oratelecom/tokenwar",
+          "repository_id": 1242415656,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "airoasting/dart",
+          "repository_id": 1234442386,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "numbergroup/AgentGuard",
+          "repository_id": 1174500793,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "charlie947/ai-second-brain",
+          "repository_id": 1213412750,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "nickommen/skillify",
+          "repository_id": 1239960519,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "SamCuipogobongo/scrollback",
+          "repository_id": 1373202402,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "paolodalprato/claude-config-audit",
+          "repository_id": 1209369877,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "fredericcerdan/skill-audit",
+          "repository_id": 1264093436,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ToxicityRadius/skill-stocktake",
+          "repository_id": 1289599834,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "leonj1/skill-mapping-skill",
+          "repository_id": 1287892584,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "andrewneilson/plugin-maker",
+          "repository_id": 1144773533,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "gallifreyCar/skill-sync",
+          "repository_id": 1196787074,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "xwtro0tk1t-cloud/harness",
+          "repository_id": 1201657197,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "sidneyswift/skills",
+          "repository_id": 1234148532,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "ahern-pro/claude-code-harness",
+          "repository_id": 1201296892,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "win4r/OpenClaw-Skill",
+          "repository_id": 1168566479,
+          "source": "reserve_recheck"
+        },
+        {
+          "full_name": "op7418/ai-desk-card",
+          "repository_id": 1245797515,
+          "source": "reserve_recheck"
+        }
+      ]
+    }
+  },
+  "accepted_ids": [
+    1183197530,
+    1433289245,
+    1491115910,
+    605068868,
+    1331765588,
+    1227459664,
+    1167768329,
+    1176687553,
+    1221748791,
+    1149514647,
+    1196361524,
+    1197563357,
+    1187676319,
+    1274963086,
+    1354887280,
+    1245848132,
+    1353029732,
+    1402193143,
+    1289382533,
+    1145983260,
+    1192649843,
+    1118379982,
+    1402407920,
+    1509775397,
+    1289322006,
+    1182171065,
+    1171501236,
+    1254151054,
+    1130320643,
+    1197416702,
+    1337066648,
+    1158269547,
+    1330521025,
+    1143872467,
+    1227004129,
+    1194180829,
+    1303654689,
+    1189808872,
+    1228093729,
+    1276521542,
+    1288677794,
+    1224392175,
+    1208723203,
+    1230123793,
+    1275752001,
+    1124990304,
+    1199167796,
+    1238612993,
+    1291126252,
+    1175484255
+  ],
+  "held_ids": [
+    1324632187,
+    1284214087,
+    1235202722,
+    1448471961,
+    1326923288,
+    1253890915,
+    1235276232,
+    1430745909,
+    379778727,
+    786431470,
+    1146810158,
+    1394352752,
+    1250175217,
+    1424474699,
+    1438312466,
+    1355587363,
+    1174383182,
+    1169670653,
+    1131390481,
+    1182374305,
+    1243860456,
+    1149879200,
+    1209315532,
+    1209744211,
+    1300982703,
+    4076509,
+    1188997672,
+    1289479753,
+    1198841094,
+    1215021026,
+    1217880151,
+    1218046491,
+    1087738380,
+    1288742192,
+    1163814566,
+    1397573693,
+    1409509747,
+    1154156054,
+    1318208350,
+    1147061312,
+    1323966879,
+    1257254546,
+    1460926970,
+    1023840541,
+    1119687790,
+    1167575227,
+    1196918244,
+    1399060028,
+    1287690694,
+    1210048328,
+    1242725249,
+    1147946192,
+    1205398775,
+    1191346302,
+    1270135895,
+    1195458977,
+    1124789111,
+    1303713030,
+    1199437437,
+    1214556362,
+    1231403659,
+    1134977240,
+    1200441366,
+    1171761408,
+    1170272490,
+    1233860222,
+    1247477036,
+    1283925834,
+    1256225183,
+    1392566629,
+    1329417758,
+    1211520950,
+    1246671175,
+    1282058205,
+    1248272849,
+    1246440090,
+    1341770180,
+    1400051889,
+    1176614651,
+    1169358957,
+    1208451003,
+    1357932788,
+    1222361253,
+    1191229209,
+    1167979561,
+    1438431133,
+    1171648578,
+    1155229029,
+    1173118446,
+    1278441718,
+    1174500793,
+    1373202402,
+    1287892584,
+    1144773533,
+    1196787074,
+    1201657197,
+    1234148532,
+    1201296892,
+    1168566479,
+    1245797515
+  ],
+  "duplicate_count": 0,
+  "reviewed_count": 50,
+  "unreviewed_reserve_count": 100,
+  "scope": "science/GIS/robotics/CAD/digital humanities/education/agriculture/green software/product SDK/CLI; static review only."
+}
