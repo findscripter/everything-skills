@@ -6,9 +6,9 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- Latest batch · 2026-12-28 (Asia/Shanghai) · [part150](../data/skill-repos.part150.audit.md) · [Review records](../data/discovery/2026-12-28/)
+- Latest batch · 2026-12-29 (Asia/Shanghai) · [part151](../data/skill-repos.part151.audit.md) · [Review records](../data/discovery/2026-12-29/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7784 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7834 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -166,6 +166,8 @@ part148（2026-12-26）新增 80 个独立仓库身份；覆盖数字人文、�
 part149（2026-12-27）新增 50 个独立仓库身份；覆盖科研/GIS/机器人/CAD、数字人文、教育、农业、绿色软件、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
 
 part150（2026-12-28）新增 50 个独立仓库身份；覆盖科研/GIS/机器人/CAD、数字人文、教育、农业、绿色软件、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
+
+part151（2026-12-29）新增 50 个独立仓库身份；覆盖科研/GIS/机器人/CAD、数字人文、教育、农业、绿色软件、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
 
 ## 1. Official
 
@@ -2319,6 +2321,26 @@ part150（2026-12-28）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [akillness/jeo-skills](https://github.com/akillness/jeo-skills) | 0 | skills.md for codex, code, antigravity (model by gemini) | MIT | at least 1 | indexed-only · upstream accessible |
 | [peterbamuhigire/proposal-skills](https://github.com/peterbamuhigire/proposal-skills) | 0 | Skills for Generation of Consulting and Project Proposals and Expressions of Interest | MIT | at least 1 | indexed-only · upstream accessible |
 | [AbdelrahmanMostafa-Eng/pharaohs](https://github.com/AbdelrahmanMostafa-Eng/pharaohs) | 0 | Pharaohs puts a risk check between your AI coding agent and your repo. It classifies each task, picks the right skill, stops to ask before anything irreversible, and records tamper-evident proof of what happened. Zero-dependency Python. | MIT | at least 1 | indexed-only · upstream accessible |
+| [DHBern/unibe-openhands](https://github.com/DHBern/unibe-openhands) | 0 | OpenHands als Mac-App für die Universität Bern: Releases, Skills und Erweiterungen | MIT | at least 1 | indexed-only · upstream accessible |
+| [Endava/BEEQ](https://github.com/Endava/BEEQ) | 0 | BEEQ Design System, a web component library ruled by Endavan developers :) | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [TheSoftwareHouse/agentic-collections](https://github.com/TheSoftwareHouse/agentic-collections) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [ASMN-96/ai-agents-skills-toolkit](https://github.com/ASMN-96/ai-agents-skills-toolkit) | 0 | AI vibe-coding governance toolkit for AI coding agents, source provenance, activation boundaries, validation honesty, and release evidence across Codex, Claude Code, and project-owned workflows. | MIT | at least 1 | indexed-only · upstream accessible |
+| [SudoCode76/winui3-skills](https://github.com/SudoCode76/winui3-skills) | 0 | WinUI 3 development skills for AI coding agents. Includes XAML/C# snippets, MVVM patterns, and Fluent Design best practices. | MIT | at least 1 | indexed-only · upstream accessible |
+| [baphuongna/pi-crew](https://github.com/baphuongna/pi-crew) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [happycapy-ai/Happycapy-skills](https://github.com/happycapy-ai/Happycapy-skills) | 0 | A curated collection of high-quality Claude Code skills to enhance your development workflow | MIT | at least 1 | indexed-only · upstream accessible |
+| [capitalone/context-specs](https://github.com/capitalone/context-specs) | 0 | 公开 Agent 技能入口，固定版本已核验。 | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [MikeFishbeinAtherial/infinite-headcount](https://github.com/MikeFishbeinAtherial/infinite-headcount) | 0 | Marketing Skills, plus Mike's Personal Software Factory. More coming soon. | MIT | at least 1 | indexed-only · upstream accessible |
+| [NVlabs/SoL-Pi](https://github.com/NVlabs/SoL-Pi) | 0 | SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses | MIT | at least 1 | indexed-only · upstream accessible |
+| [bg-szy/TOP-SKILLS](https://github.com/bg-szy/TOP-SKILLS) | 0 | 全球最大的 Claude Code 技能聚合库 · 收录 9,000+ 来自 13 个精选来源的技能，每日自动更新，提供在线搜索与趋势看板 / The largest Claude Code skills hub — 9,000+ skills from 13 curated sources, auto-updated daily, with search and trend dashboard | MIT | at least 1 | indexed-only · upstream accessible |
+| [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | 0 | Open source SDK to build Muse gadgets | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [Tibsfox/gsd-skill-creator](https://github.com/Tibsfox/gsd-skill-creator) | 0 | Introduces a comprehensive agent-based framework for guided software development (GSD) | GPL-3.0 | at least 1 | indexed-only · upstream accessible |
+| [Perea094/CareerVault-DS-SWE](https://github.com/Perea094/CareerVault-DS-SWE) | 0 | An open-source, agentic personal career operating system built on top of Obsidian, Python, LaTeX, and Autonomous Agent Skills. Designed for Data Science and Software Engineering candidates to autonomously scout opportunities and evaluate eligibility against live constraints. | MIT | at least 1 | indexed-only · upstream accessible |
+| [KennyMcSimpson/AreaChair](https://github.com/KennyMcSimpson/AreaChair) | 0 | CS CORE A/A* peer-review simulator, governed mini-roundtable with 0-LLM Anti-Fluff Kill Cam, un-overridable Area Chair math gate, and empirical pre-2023 De-AI coach. 52 venues, 0 dependencies. | MIT | at least 1 | indexed-only · upstream accessible |
+| [Thomas520TOM/packwise-skills](https://github.com/Thomas520TOM/packwise-skills) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [asiriPiyajanaka/mobile-development-skills](https://github.com/asiriPiyajanaka/mobile-development-skills) | 0 | Token/context-aware development workflow skill for Flutter and React Native coding agents. | MIT | at least 1 | indexed-only · upstream accessible |
+| [OrangeViolin/skill-evolve](https://github.com/OrangeViolin/skill-evolve) | 0 | 演进式 Skill 改进 — A Claude Code Skill that improves other skills through observation, pattern extraction, and iterative refinement. Based on OTF + JIT + Bootstrap methodology. | MIT | at least 1 | indexed-only · upstream accessible |
+| [tripleyak/SkillForge](https://github.com/tripleyak/SkillForge) | 0 | A skill creator that proves its skills work. Evidence-driven skill creation for Claude Code and Codex: baseline-tested generation, per-skill regression evals, ecosystem doctor, cross-runtime compile, and an opt-in proactive advisor. | MIT | at least 1 | indexed-only · upstream accessible |
+| [Harzva/build-your-meta-repo-skill](https://github.com/Harzva/build-your-meta-repo-skill) | 0 | Codex skill for building auto-updating GitHub MetaRepos: artifact atlas, release hub, Pages hub, and skills hub. | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 3. Vertical
 
@@ -6255,6 +6277,9 @@ part150（2026-12-28）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [ImChong/Robotics_Notebooks](https://github.com/ImChong/Robotics_Notebooks) | 0 | 机器人技术栈知识库，配有学习路线和交互式知识图谱。 / A robotics engineering wiki with learning paths and an interactive knowledge graph. | MIT | at least 1 | indexed-only · upstream accessible |
 | [lj22503/investor-education-workflow](https://github.com/lj22503/investor-education-workflow) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
 | [unitarylab/quantum-practices](https://github.com/unitarylab/quantum-practices) | 0 | 量子计算最佳实践 Quantum Algorithms Best Practices | MIT | at least 1 | indexed-only · upstream accessible |
+| [noahnan-max/chanlun-trading-system](https://github.com/noahnan-max/chanlun-trading-system) | 0 | 可执行、可复核的缠论(缠中说禅) AI Agent Skill —— 先定级别·先认结构·先写失效点。研究/学习用途,不荐股。An operational 缠论 (Chan Theory) Skill for AI agents; research only. | MIT | at least 1 | indexed-only · upstream accessible |
+| [cth9191/cloneify](https://github.com/cth9191/cloneify) | 0 | Claude Code skill: turn 'I want to clone X' into a paste-ready build prompt via a gated scope→research→grilled+Codex-reviewed-plan→handoff pipeline. | MIT | at least 1 | indexed-only · upstream accessible |
+| [WeirdSky924/agent-handoff-skill](https://github.com/WeirdSky924/agent-handoff-skill) | 0 | Use this cross-platform skill in Codex or Claude Code to establish repository-local continuity memory so a future agent can recover objective, status, decisions, validation, risks, and next actions without relying on previous chat history. | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 4. Infra
 
@@ -7676,6 +7701,15 @@ part150（2026-12-28）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [jananthan30/Resume-Builder](https://github.com/jananthan30/Resume-Builder) | 0 | AI-powered resume & cover letter generator with dual ATS + HR scoring. Works for any profession. Claude Code plugin. | MIT | at least 1 | indexed-only · upstream accessible |
 | [rose-for-future/hit-lab](https://github.com/rose-for-future/hit-lab) | 0 | 爆款实验室 Hit Lab — 把内容创作变成可校准的预测循环：打分 → 盲预测 → 发布 → 复盘 → 进化 rubric（fork of XBuilderLAB/cheat-on-content, MIT） | MIT | at least 1 | indexed-only · upstream accessible |
 | [Fujigo-Software/f5-framework-claude](https://github.com/Fujigo-Software/f5-framework-claude) | 0 | AI-Powered Development Framework for Claude Code — 70+ commands, 25 agents, 381 skills, quality gates | MIT | at least 1 | indexed-only · upstream accessible |
+| [ur-grue/autopunk-media-skills](https://github.com/ur-grue/autopunk-media-skills) | 0 | 400+ free AI skills and 9 agents for media professionals — journalists, producers, podcasters, YouTubers. Quality-tested. Works with Claude, ChatGPT, Cursor, any MCP client, and more. | MIT | at least 1 | indexed-only · upstream accessible |
+| [santanu-p/academic-research-assistant](https://github.com/santanu-p/academic-research-assistant) | 0 | Portable academic research toolkit: 118 source skills (116 methods), a local MCP server, research utilities, and Codex/Claude/Antigravity exports. | MIT | at least 1 | indexed-only · upstream accessible |
+| [SlavaSexton/ComfyUI-Agent-Kit](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) | 0 | One ComfyUI skill for every AI coding agent (Claude Code, Codex, Gemini CLI, Qwen Code): drives a local ComfyUI end to end. 75 model prompt recipes, 581 templates, plus standalone Seedance, Krea and MiniMax H3 skills. Hardware-aware selection, workflow building, multi-shot video, ControlNet, HDR. By Chronicle of Brothers. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [MkGut/fusion-master-skill](https://github.com/MkGut/fusion-master-skill) | 0 | Field-tested Autodesk Fusion MCP skill for Codex and Claude Code. | MIT | at least 1 | indexed-only · upstream accessible |
+| [wzyn20051216/matlab-agent-skills](https://github.com/wzyn20051216/matlab-agent-skills) | 0 | Agent-ready MATLAB and Simulink skill suite for Codex: batch execution, validation, codegen, simulation, and reproducible research workflows. | MIT | at least 1 | indexed-only · upstream accessible |
+| [fatihguner/foreman](https://github.com/fatihguner/foreman) | 0 | AI-powered strategic advisor for entrepreneurs. 158 skills, 24 diagnostics, 21 playbooks, 9   industry packs. Claude Code + Codex + OpenClaw. | MIT | at least 1 | indexed-only · upstream accessible |
+| [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) | 0 | The official Pinecone marketplace for Claude Code Plugins | MIT | at least 1 | indexed-only · upstream accessible |
+| [TheAhmadOsman/parallel-agent-worktree-skill](https://github.com/TheAhmadOsman/parallel-agent-worktree-skill) | 0 | Portable Agent Skill to plan, spawn, review, and merge parallel CLI agents in isolated git worktrees, with deterministic Python/Bash runners for condition-gated, backup-safe, log-heavy workflows. Includes a Kimi CLI example; easily adapted to Codex CLI, Claude Code, OpenCode, Droid Factory, Pi, or any CLI harness. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) | 0 | Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CLI, Opencode, Pi Coding Agent, and more. Multi-agent pipeline finds security vulnerabilities, logic errors, and runtime bugs — then fixes them autonomously on a safe branch. | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 5. Other
 
@@ -7776,6 +7810,24 @@ part150（2026-12-28）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [maylogger/roc-aesthetic](https://github.com/maylogger/roc-aesthetic) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
 | [v92388375-gif/pixel-style-poster-skill](https://github.com/v92388375-gif/pixel-style-poster-skill) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
 | [1carusalwayswa/apply](https://github.com/1carusalwayswa/apply) | 0 | Claude Code skill: ATS-optimized resume & cover letter generator from a job description | MIT | at least 1 | indexed-only · upstream accessible |
+| [ersinkoc/project-bootstrap](https://github.com/ersinkoc/project-bootstrap) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [keemanxp/slr-prisma](https://github.com/keemanxp/slr-prisma) | 0 | A Claude skill that walks you through writing a systematic literature review following the PRISMA 2020 framework. | MIT | at least 1 | indexed-only · upstream accessible |
+| [aws-samples/sample-agent-skill-eval](https://github.com/aws-samples/sample-agent-skill-eval) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [Asif2BD/xCloud-Docker-Deploy-Skill](https://github.com/Asif2BD/xCloud-Docker-Deploy-Skill) | 0 | xCloud Docker Deployment Skill | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [NomiciAI/mbb-page-maker](https://github.com/NomiciAI/mbb-page-maker) | 0 | AgentSkill for creating consulting-style HTML presentation decks with static HTML/CSS/JS. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [platxa/platxa-skill-generator](https://github.com/platxa/platxa-skill-generator) | 0 | Platxa Skill Generator | MIT | at least 1 | indexed-only · upstream accessible |
+| [yuwei-x/yuwei-skill-creator](https://github.com/yuwei-x/yuwei-skill-creator) | 0 | 公开 Agent 技能入口，固定版本已核验。 | NOASSERTION | at least 1 | indexed-only · upstream accessible |
+| [klawsh/klaw.sh](https://github.com/klawsh/klaw.sh) | 0 | kubectl for AI Agents | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [arnoldwender/angelical-harness](https://github.com/arnoldwender/angelical-harness) | 0 | A conduct codex for AI coding agents: four disciplines, each rule with a falsifier. Named for the angels that guard the work. | MIT | at least 1 | indexed-only · upstream accessible |
+| [FanBB2333/S2S](https://github.com/FanBB2333/S2S) | 0 | S2S: From Conversation to Capability. | MIT | at least 1 | indexed-only · upstream accessible |
+| [rogerchappel/skilldeck](https://github.com/rogerchappel/skilldeck) | 0 | Local-first skill pack manager and verifier for agent instructions. | MIT | at least 1 | indexed-only · upstream accessible |
+| [gugug168/cute-claude-hooks](https://github.com/gugug168/cute-claude-hooks) | 0 | 🌸 Claude Code 界面汉化工具 + 实用 Hooks 集合 | MIT | at least 1 | indexed-only · upstream accessible |
+| [devrev/enterprise-bench](https://github.com/devrev/enterprise-bench) | 0 | Open benchmark for enterprise AI agents. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [mingli30119/stock-analysis](https://github.com/mingli30119/stock-analysis) | 0 | 一句话搞定个股分析 | MIT | at least 1 | indexed-only · upstream accessible |
+| [lz59970062/long-task-wakeup](https://github.com/lz59970062/long-task-wakeup) | 0 | 公开 Agent 技能入口，固定版本已核验。 | MIT | at least 1 | indexed-only · upstream accessible |
+| [xiangyupaiso/FAMAS-Skill](https://github.com/xiangyupaiso/FAMAS-Skill) | 0 | Fund Analysis Multi-Agent System (FAMAS) - 基于多Agent协作的基金深度分析、筛选与持续监控决策支持系统 | MIT | at least 1 | indexed-only · upstream accessible |
+| [jtrackingai/analytics-tracking-automation](https://github.com/jtrackingai/analytics-tracking-automation) | 0 | AI-powered GA4 + GTM event tracking — automates site analysis, event schema, GTM sync, preview verification, and publishing. Works with Cursor, Codex, and any AI agent. | Apache-2.0 | at least 1 | indexed-only · upstream accessible |
+| [Panxijie/dy-faves-puller](https://github.com/Panxijie/dy-faves-puller) | 0 | Automatically fetches a logged-in Douyin user’s favorite videos, downloads and transcribes them, then turns them into organized local Markdown notes for Obsidian. | MIT | at least 1 | indexed-only · upstream accessible |
 
 ## 6. Unnamed (repo name lacks skill / agent)
 
