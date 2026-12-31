@@ -1,100 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "baseline_count": 7834,
+  "baseline_count": 7884,
   "added_count": 50,
-  "final_count": 7884,
+  "final_count": 7934,
   "accepted": [
-    {
-      "full_name": "shadcnspace/shadcnspace",
-      "repository_id": 1136875744,
-      "html_url": "https://github.com/shadcnspace/shadcnspace",
-      "stars": 0,
-      "summary": "Open-source shadcn/ui blocks, components, Templates and layouts built with React, Tailwind, Radix UI and Base UI.",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "collections",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "eb86801daa3d6ae1c7955115e47d451145ed93fd",
-      "source_tree_sha": "3a2a22155101cfdd1d5cbd26f988273290db72d6",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "9ef7f21b3e599e6ba36f8b185c3db08185e9ada0",
-        "sha256": "98b9f831f1d912181fb8840a2617fb73af7c8e4f3829fbc16a1688fc19d0144b",
-        "bytes": 9103,
-        "url": "https://raw.githubusercontent.com/shadcnspace/shadcnspace/eb86801daa3d6ae1c7955115e47d451145ed93fd/README.md"
-      },
-      "readme_sha256": "98b9f831f1d912181fb8840a2617fb73af7c8e4f3829fbc16a1688fc19d0144b",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "a57959dd017d738f742ecdb7f7bbd311a19c2427",
-        "sha256": "1400a8e744760dffb91871a3b55133abbdc6fa8a7d437ac3dbda9e50f5d5c5fe",
-        "bytes": 20733,
-        "url": "https://raw.githubusercontent.com/shadcnspace/shadcnspace/eb86801daa3d6ae1c7955115e47d451145ed93fd/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "22ad3a2f40d761513dd54efa29e61039a0468e95",
-          "sha256": "5642c9362fb1863feedf930a3d3a87b395763ebbdc62b7fc87bdfeb1d68250e7",
-          "bytes": 1069,
-          "url": "https://raw.githubusercontent.com/shadcnspace/shadcnspace/eb86801daa3d6ae1c7955115e47d451145ed93fd/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "9ef7f21b3e599e6ba36f8b185c3db08185e9ada0",
-          "sha256": "98b9f831f1d912181fb8840a2617fb73af7c8e4f3829fbc16a1688fc19d0144b",
-          "bytes": 9103,
-          "url": "https://raw.githubusercontent.com/shadcnspace/shadcnspace/eb86801daa3d6ae1c7955115e47d451145ed93fd/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "22ad3a2f40d761513dd54efa29e61039a0468e95",
-          "sha256": "5642c9362fb1863feedf930a3d3a87b395763ebbdc62b7fc87bdfeb1d68250e7",
-          "bytes": 1069,
-          "url": "https://raw.githubusercontent.com/shadcnspace/shadcnspace/eb86801daa3d6ae1c7955115e47d451145ed93fd/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "a57959dd017d738f742ecdb7f7bbd311a19c2427",
-          "sha256": "1400a8e744760dffb91871a3b55133abbdc6fa8a7d437ac3dbda9e50f5d5c5fe",
-          "bytes": 20733,
-          "url": "https://raw.githubusercontent.com/shadcnspace/shadcnspace/eb86801daa3d6ae1c7955115e47d451145ed93fd/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "shadcnspace/shadcnspace",
-        "repository_id": 1136875744,
-        "default_branch": "main",
-        "default_commit_sha": "eb86801daa3d6ae1c7955115e47d451145ed93fd",
-        "tree_sha": "3a2a22155101cfdd1d5cbd26f988273290db72d6",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
     {
       "full_name": "tbdavid2019/ai-hedge-fund-API",
       "repository_id": 952280922,
@@ -182,96 +92,6 @@
       "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
       "public_skill_paths": [
         "skill.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
-      "full_name": "peixl/ifq-design-skills",
-      "repository_id": 1217635695,
-      "html_url": "https://github.com/peixl/ifq-design-skills",
-      "stars": 0,
-      "summary": "Agent-native design skill: ordinary prompts -> verified HTML-first prototypes, decks, dashboards, motion demos, and export-ready visuals.",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "infra",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "10e418862a67a5d2055b4ba8d334a5b445a8df7a",
-      "source_tree_sha": "19ec3bc82eda01f919daff8d4d6be00b029a3379",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "23042791592bc938a87e528b1bdb4c21d823b790",
-        "sha256": "8288b7eac96c91a63c40d391faf7b720d13654f8e9c314e75a922c46ffacacee",
-        "bytes": 22791,
-        "url": "https://raw.githubusercontent.com/peixl/ifq-design-skills/10e418862a67a5d2055b4ba8d334a5b445a8df7a/README.md"
-      },
-      "readme_sha256": "8288b7eac96c91a63c40d391faf7b720d13654f8e9c314e75a922c46ffacacee",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "1b1e4b3986ca031abc185204163730aa36d4e1be",
-        "sha256": "0e05fcfa2f8921fe0cd18cf46c514c8145f288992892ef356bb0bbcdc9f1bd26",
-        "bytes": 15743,
-        "url": "https://raw.githubusercontent.com/peixl/ifq-design-skills/10e418862a67a5d2055b4ba8d334a5b445a8df7a/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "70299a06b1709acf2d761b9ce237f433c52fae8a",
-          "sha256": "62dd4bc3cad93f60c389692b172cb5e7d3c11b28392e4ce6d1170025bca64851",
-          "bytes": 12136,
-          "url": "https://raw.githubusercontent.com/peixl/ifq-design-skills/10e418862a67a5d2055b4ba8d334a5b445a8df7a/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "23042791592bc938a87e528b1bdb4c21d823b790",
-          "sha256": "8288b7eac96c91a63c40d391faf7b720d13654f8e9c314e75a922c46ffacacee",
-          "bytes": 22791,
-          "url": "https://raw.githubusercontent.com/peixl/ifq-design-skills/10e418862a67a5d2055b4ba8d334a5b445a8df7a/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "70299a06b1709acf2d761b9ce237f433c52fae8a",
-          "sha256": "62dd4bc3cad93f60c389692b172cb5e7d3c11b28392e4ce6d1170025bca64851",
-          "bytes": 12136,
-          "url": "https://raw.githubusercontent.com/peixl/ifq-design-skills/10e418862a67a5d2055b4ba8d334a5b445a8df7a/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "1b1e4b3986ca031abc185204163730aa36d4e1be",
-          "sha256": "0e05fcfa2f8921fe0cd18cf46c514c8145f288992892ef356bb0bbcdc9f1bd26",
-          "bytes": 15743,
-          "url": "https://raw.githubusercontent.com/peixl/ifq-design-skills/10e418862a67a5d2055b4ba8d334a5b445a8df7a/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "peixl/ifq-design-skills",
-        "repository_id": 1217635695,
-        "default_branch": "main",
-        "default_commit_sha": "10e418862a67a5d2055b4ba8d334a5b445a8df7a",
-        "tree_sha": "19ec3bc82eda01f919daff8d4d6be00b029a3379",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
       ],
       "source_query": "GitHub search rotating terms"
     },
@@ -3426,366 +3246,6 @@
       "source_query": "GitHub search rotating terms"
     },
     {
-      "full_name": "zxkmm/kicad-harness",
-      "repository_id": 1246600993,
-      "html_url": "https://github.com/zxkmm/kicad-harness",
-      "stars": 0,
-      "summary": "Gives an AI coding agent eyes and hands on a KiCad project — and a way to teach itself.",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "infra",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "4f3b87eab76b1462c2d8a78a1afc22ce27fc235a",
-      "source_tree_sha": "a60d6166bae0cefbadef9c0dbeeeaaff7f39ef87",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "e5d7041aafa2999c9ab961da665bb2c6037d35f2",
-        "sha256": "8272d87001be224cbb7cba850d7d878916ceedce6b564713359d520b456754b1",
-        "bytes": 13237,
-        "url": "https://raw.githubusercontent.com/zxkmm/kicad-harness/4f3b87eab76b1462c2d8a78a1afc22ce27fc235a/README.md"
-      },
-      "readme_sha256": "8272d87001be224cbb7cba850d7d878916ceedce6b564713359d520b456754b1",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "be9e7294c7e6689d77d3f5fbb1f09c47a9d5a621",
-        "sha256": "968d34936c257df8cca73e565dea9d31105a6b89fee5a940a6baf917f50cce61",
-        "bytes": 15804,
-        "url": "https://raw.githubusercontent.com/zxkmm/kicad-harness/4f3b87eab76b1462c2d8a78a1afc22ce27fc235a/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
-          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
-          "bytes": 34523,
-          "url": "https://raw.githubusercontent.com/zxkmm/kicad-harness/4f3b87eab76b1462c2d8a78a1afc22ce27fc235a/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "e5d7041aafa2999c9ab961da665bb2c6037d35f2",
-          "sha256": "8272d87001be224cbb7cba850d7d878916ceedce6b564713359d520b456754b1",
-          "bytes": 13237,
-          "url": "https://raw.githubusercontent.com/zxkmm/kicad-harness/4f3b87eab76b1462c2d8a78a1afc22ce27fc235a/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
-          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
-          "bytes": 34523,
-          "url": "https://raw.githubusercontent.com/zxkmm/kicad-harness/4f3b87eab76b1462c2d8a78a1afc22ce27fc235a/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "be9e7294c7e6689d77d3f5fbb1f09c47a9d5a621",
-          "sha256": "968d34936c257df8cca73e565dea9d31105a6b89fee5a940a6baf917f50cce61",
-          "bytes": 15804,
-          "url": "https://raw.githubusercontent.com/zxkmm/kicad-harness/4f3b87eab76b1462c2d8a78a1afc22ce27fc235a/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "zxkmm/kicad-harness",
-        "repository_id": 1246600993,
-        "default_branch": "main",
-        "default_commit_sha": "4f3b87eab76b1462c2d8a78a1afc22ce27fc235a",
-        "tree_sha": "a60d6166bae0cefbadef9c0dbeeeaaff7f39ef87",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
-      "full_name": "karaage0703/cad-coworker",
-      "repository_id": 1289792701,
-      "html_url": "https://github.com/karaage0703/cad-coworker",
-      "stars": 0,
-      "summary": "Browser-based parametric CAD coworker for CadQuery scripts",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "collections",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "3c48185da45d566e356942b125ad0cd99fdf20d3",
-      "source_tree_sha": "560c723d8a6584cc88bca83b6160a11798d95d88",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "9ac6cbae1c463cc8299a29cb52d8e9c274514bc5",
-        "sha256": "2ed60e86bec268c0318f4341ff57e738ece15b531ddb460440ff0b4685d1b5c3",
-        "bytes": 5839,
-        "url": "https://raw.githubusercontent.com/karaage0703/cad-coworker/3c48185da45d566e356942b125ad0cd99fdf20d3/README.md"
-      },
-      "readme_sha256": "2ed60e86bec268c0318f4341ff57e738ece15b531ddb460440ff0b4685d1b5c3",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "3675ac977cf864f207fad9e2c035f6996ef4ce15",
-        "sha256": "e596b84aeab9fa75cb6bc493aaa5c10523be8af661046b50133513907fc20a58",
-        "bytes": 9723,
-        "url": "https://raw.githubusercontent.com/karaage0703/cad-coworker/3c48185da45d566e356942b125ad0cd99fdf20d3/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "8243bf7ace98eab7907d374075880a169b0cf382",
-          "sha256": "ab74d796037b8a77d934b6430a425a5c3df13e83245cd4e24b0b07532eb22c6e",
-          "bytes": 1068,
-          "url": "https://raw.githubusercontent.com/karaage0703/cad-coworker/3c48185da45d566e356942b125ad0cd99fdf20d3/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "9ac6cbae1c463cc8299a29cb52d8e9c274514bc5",
-          "sha256": "2ed60e86bec268c0318f4341ff57e738ece15b531ddb460440ff0b4685d1b5c3",
-          "bytes": 5839,
-          "url": "https://raw.githubusercontent.com/karaage0703/cad-coworker/3c48185da45d566e356942b125ad0cd99fdf20d3/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "8243bf7ace98eab7907d374075880a169b0cf382",
-          "sha256": "ab74d796037b8a77d934b6430a425a5c3df13e83245cd4e24b0b07532eb22c6e",
-          "bytes": 1068,
-          "url": "https://raw.githubusercontent.com/karaage0703/cad-coworker/3c48185da45d566e356942b125ad0cd99fdf20d3/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "3675ac977cf864f207fad9e2c035f6996ef4ce15",
-          "sha256": "e596b84aeab9fa75cb6bc493aaa5c10523be8af661046b50133513907fc20a58",
-          "bytes": 9723,
-          "url": "https://raw.githubusercontent.com/karaage0703/cad-coworker/3c48185da45d566e356942b125ad0cd99fdf20d3/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "karaage0703/cad-coworker",
-        "repository_id": 1289792701,
-        "default_branch": "main",
-        "default_commit_sha": "3c48185da45d566e356942b125ad0cd99fdf20d3",
-        "tree_sha": "560c723d8a6584cc88bca83b6160a11798d95d88",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
-      "full_name": "makermate/claw3d-skill",
-      "repository_id": 1178208333,
-      "html_url": "https://github.com/makermate/claw3d-skill",
-      "stars": 0,
-      "summary": "公开 Agent 技能入口，固定版本已核验。",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "collections",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "0f182b81a0fc89ac3e3e02cb589590b5f63895be",
-      "source_tree_sha": "db8061eab296f3e828ef63bf9baf49999fc4b839",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "a1c0a009a6238c8fd5bcde3f117754f48a675abe",
-        "sha256": "9c25622a374e373026c57d29ddea3059f661e142d928091072eaba11ac081129",
-        "bytes": 3676,
-        "url": "https://raw.githubusercontent.com/makermate/claw3d-skill/0f182b81a0fc89ac3e3e02cb589590b5f63895be/README.md"
-      },
-      "readme_sha256": "9c25622a374e373026c57d29ddea3059f661e142d928091072eaba11ac081129",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "a87f79513433dae4ea5359c7cdbdf11d24ec10f6",
-        "sha256": "bc55ac14e2e83983cbdb884520b12c5349c3b2d906016f693b1a1ed8b3d2bc8b",
-        "bytes": 62810,
-        "url": "https://raw.githubusercontent.com/makermate/claw3d-skill/0f182b81a0fc89ac3e3e02cb589590b5f63895be/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "15a47ef072f810ebbf9e4e2e2fa7fe73a19486a4",
-          "sha256": "29bf367f4fbf106a4eaf185a2f8c73d80cb30cc0ff1e48031c6f7ad5fa52eba6",
-          "bytes": 1066,
-          "url": "https://raw.githubusercontent.com/makermate/claw3d-skill/0f182b81a0fc89ac3e3e02cb589590b5f63895be/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "a1c0a009a6238c8fd5bcde3f117754f48a675abe",
-          "sha256": "9c25622a374e373026c57d29ddea3059f661e142d928091072eaba11ac081129",
-          "bytes": 3676,
-          "url": "https://raw.githubusercontent.com/makermate/claw3d-skill/0f182b81a0fc89ac3e3e02cb589590b5f63895be/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "15a47ef072f810ebbf9e4e2e2fa7fe73a19486a4",
-          "sha256": "29bf367f4fbf106a4eaf185a2f8c73d80cb30cc0ff1e48031c6f7ad5fa52eba6",
-          "bytes": 1066,
-          "url": "https://raw.githubusercontent.com/makermate/claw3d-skill/0f182b81a0fc89ac3e3e02cb589590b5f63895be/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "a87f79513433dae4ea5359c7cdbdf11d24ec10f6",
-          "sha256": "bc55ac14e2e83983cbdb884520b12c5349c3b2d906016f693b1a1ed8b3d2bc8b",
-          "bytes": 62810,
-          "url": "https://raw.githubusercontent.com/makermate/claw3d-skill/0f182b81a0fc89ac3e3e02cb589590b5f63895be/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "makermate/claw3d-skill",
-        "repository_id": 1178208333,
-        "default_branch": "main",
-        "default_commit_sha": "0f182b81a0fc89ac3e3e02cb589590b5f63895be",
-        "tree_sha": "db8061eab296f3e828ef63bf9baf49999fc4b839",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
-      "full_name": "jayden-lg/costing-master",
-      "repository_id": 1249740810,
-      "html_url": "https://github.com/jayden-lg/costing-master",
-      "stars": 0,
-      "summary": "造价大师 — 中国建设工程造价管理全流程AI助手。遵循GB/T 50500-2024，覆盖投资估算到竣工决算，兼容各省定额与广联达。",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "collections",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "9f922f7886043d2d9f7224e3e0586bd8ddfccb4f",
-      "source_tree_sha": "d852e6a7ecadcbab4169d5fe49304d9df2bfb174",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "12208847ee8d2348be18da0c076b40218a685010",
-        "sha256": "f460e0129463b2e1d1bb648d7ddf968bd843f032cac43ad74a831982b7ec60eb",
-        "bytes": 7470,
-        "url": "https://raw.githubusercontent.com/jayden-lg/costing-master/9f922f7886043d2d9f7224e3e0586bd8ddfccb4f/README.md"
-      },
-      "readme_sha256": "f460e0129463b2e1d1bb648d7ddf968bd843f032cac43ad74a831982b7ec60eb",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "6c6dd03d70868f3486cacbc066e3449566ec573e",
-        "sha256": "c3e173268df35b3d598bd4fdf9a42c4d1fa1f9929d0dba163a81adb9679e3446",
-        "bytes": 11715,
-        "url": "https://raw.githubusercontent.com/jayden-lg/costing-master/9f922f7886043d2d9f7224e3e0586bd8ddfccb4f/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "14fac913ccf80234b1848540089a3bbcb6e5283d",
-          "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
-          "bytes": 1056,
-          "url": "https://raw.githubusercontent.com/jayden-lg/costing-master/9f922f7886043d2d9f7224e3e0586bd8ddfccb4f/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "12208847ee8d2348be18da0c076b40218a685010",
-          "sha256": "f460e0129463b2e1d1bb648d7ddf968bd843f032cac43ad74a831982b7ec60eb",
-          "bytes": 7470,
-          "url": "https://raw.githubusercontent.com/jayden-lg/costing-master/9f922f7886043d2d9f7224e3e0586bd8ddfccb4f/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "14fac913ccf80234b1848540089a3bbcb6e5283d",
-          "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
-          "bytes": 1056,
-          "url": "https://raw.githubusercontent.com/jayden-lg/costing-master/9f922f7886043d2d9f7224e3e0586bd8ddfccb4f/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "6c6dd03d70868f3486cacbc066e3449566ec573e",
-          "sha256": "c3e173268df35b3d598bd4fdf9a42c4d1fa1f9929d0dba163a81adb9679e3446",
-          "bytes": 11715,
-          "url": "https://raw.githubusercontent.com/jayden-lg/costing-master/9f922f7886043d2d9f7224e3e0586bd8ddfccb4f/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "jayden-lg/costing-master",
-        "repository_id": 1249740810,
-        "default_branch": "main",
-        "default_commit_sha": "9f922f7886043d2d9f7224e3e0586bd8ddfccb4f",
-        "tree_sha": "d852e6a7ecadcbab4169d5fe49304d9df2bfb174",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
       "full_name": "janne-alatalo/image-to-cad-skill",
       "repository_id": 1390180940,
       "html_url": "https://github.com/janne-alatalo/image-to-cad-skill",
@@ -3952,96 +3412,6 @@
         "default_branch": "main",
         "default_commit_sha": "9e3a2b461003c25ee6099c6f2d63c147716035ed",
         "tree_sha": "29dba0af5a46ff1248ecc71218147d4fac655b78",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
-      "full_name": "dakhlallah/arch-render",
-      "repository_id": 1298638159,
-      "html_url": "https://github.com/dakhlallah/arch-render",
-      "stars": 0,
-      "summary": "Preservation-first architectural intelligence for Codex: rendering, plan-to-3D, materials, reviews, documentation, and portfolios.",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "collections",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "2bad28f747c9410cd0cfaa2c8d7090e4b72d2271",
-      "source_tree_sha": "f37d47042ac67636a5d4218387510f4e6258e3ef",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "24a36a0d603125dda47e5e82863276204f61fa30",
-        "sha256": "28003f0207aed6cdfd678af331d3a0a03d2261801691d605f5cd8b3b70e3d96e",
-        "bytes": 14054,
-        "url": "https://raw.githubusercontent.com/dakhlallah/arch-render/2bad28f747c9410cd0cfaa2c8d7090e4b72d2271/README.md"
-      },
-      "readme_sha256": "28003f0207aed6cdfd678af331d3a0a03d2261801691d605f5cd8b3b70e3d96e",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "e336da3ab45e8ec993eaff7a3755266526d703e5",
-        "sha256": "adb7e7962066eb3c334beb4274e05e3688563987d193682cd89d1dcbea2b9931",
-        "bytes": 24464,
-        "url": "https://raw.githubusercontent.com/dakhlallah/arch-render/2bad28f747c9410cd0cfaa2c8d7090e4b72d2271/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "1b564a54db3b9ef09b6fa1b78bae71f5aea4a867",
-          "sha256": "5e9877c457530130fd9b0405ffd3749e4a1df68c03fb15035369f0f28459b780",
-          "bytes": 1075,
-          "url": "https://raw.githubusercontent.com/dakhlallah/arch-render/2bad28f747c9410cd0cfaa2c8d7090e4b72d2271/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "24a36a0d603125dda47e5e82863276204f61fa30",
-          "sha256": "28003f0207aed6cdfd678af331d3a0a03d2261801691d605f5cd8b3b70e3d96e",
-          "bytes": 14054,
-          "url": "https://raw.githubusercontent.com/dakhlallah/arch-render/2bad28f747c9410cd0cfaa2c8d7090e4b72d2271/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "1b564a54db3b9ef09b6fa1b78bae71f5aea4a867",
-          "sha256": "5e9877c457530130fd9b0405ffd3749e4a1df68c03fb15035369f0f28459b780",
-          "bytes": 1075,
-          "url": "https://raw.githubusercontent.com/dakhlallah/arch-render/2bad28f747c9410cd0cfaa2c8d7090e4b72d2271/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "e336da3ab45e8ec993eaff7a3755266526d703e5",
-          "sha256": "adb7e7962066eb3c334beb4274e05e3688563987d193682cd89d1dcbea2b9931",
-          "bytes": 24464,
-          "url": "https://raw.githubusercontent.com/dakhlallah/arch-render/2bad28f747c9410cd0cfaa2c8d7090e4b72d2271/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "dakhlallah/arch-render",
-        "repository_id": 1298638159,
-        "default_branch": "main",
-        "default_commit_sha": "2bad28f747c9410cd0cfaa2c8d7090e4b72d2271",
-        "tree_sha": "f37d47042ac67636a5d4218387510f4e6258e3ef",
         "stars": 0,
         "fixed_object_verified": true
       },
@@ -4236,186 +3606,6 @@
       "source_query": "GitHub search rotating terms"
     },
     {
-      "full_name": "jiaqiwang969/OntologyEngineering",
-      "repository_id": 1335909932,
-      "html_url": "https://github.com/jiaqiwang969/OntologyEngineering",
-      "stars": 0,
-      "summary": "公开 Agent 技能入口，固定版本已核验。",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "collections",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "af9023e86e5c79f735490faddbce9191d52bb9b2",
-      "source_tree_sha": "f603e63c6a36b8aad2ee86994e1f42655d6d011b",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "0aeb02d09d5f0bf04cbb5ed618d44a39c36d01a3",
-        "sha256": "234f40be0683af8acc1c8711145b91676826177bf4e30213a647ea3427671211",
-        "bytes": 15396,
-        "url": "https://raw.githubusercontent.com/jiaqiwang969/OntologyEngineering/af9023e86e5c79f735490faddbce9191d52bb9b2/README.md"
-      },
-      "readme_sha256": "234f40be0683af8acc1c8711145b91676826177bf4e30213a647ea3427671211",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "3fe747e3ca32693717cd70aa625628e11b83652b",
-        "sha256": "0e6a2323ffdca8dafa59cc65e3ab2203826e809810a8b3d70470e65ee72a1f45",
-        "bytes": 23243,
-        "url": "https://raw.githubusercontent.com/jiaqiwang969/OntologyEngineering/af9023e86e5c79f735490faddbce9191d52bb9b2/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "c117a66000bdffe7a1e288744aa7e0be644d5400",
-          "sha256": "95c8518862d5d6bbf14d6189c3cb348d9afb011eba56a3d19df9e8ba530d8d2a",
-          "bytes": 1082,
-          "url": "https://raw.githubusercontent.com/jiaqiwang969/OntologyEngineering/af9023e86e5c79f735490faddbce9191d52bb9b2/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "0aeb02d09d5f0bf04cbb5ed618d44a39c36d01a3",
-          "sha256": "234f40be0683af8acc1c8711145b91676826177bf4e30213a647ea3427671211",
-          "bytes": 15396,
-          "url": "https://raw.githubusercontent.com/jiaqiwang969/OntologyEngineering/af9023e86e5c79f735490faddbce9191d52bb9b2/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "c117a66000bdffe7a1e288744aa7e0be644d5400",
-          "sha256": "95c8518862d5d6bbf14d6189c3cb348d9afb011eba56a3d19df9e8ba530d8d2a",
-          "bytes": 1082,
-          "url": "https://raw.githubusercontent.com/jiaqiwang969/OntologyEngineering/af9023e86e5c79f735490faddbce9191d52bb9b2/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "3fe747e3ca32693717cd70aa625628e11b83652b",
-          "sha256": "0e6a2323ffdca8dafa59cc65e3ab2203826e809810a8b3d70470e65ee72a1f45",
-          "bytes": 23243,
-          "url": "https://raw.githubusercontent.com/jiaqiwang969/OntologyEngineering/af9023e86e5c79f735490faddbce9191d52bb9b2/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "jiaqiwang969/OntologyEngineering",
-        "repository_id": 1335909932,
-        "default_branch": "main",
-        "default_commit_sha": "af9023e86e5c79f735490faddbce9191d52bb9b2",
-        "tree_sha": "f603e63c6a36b8aad2ee86994e1f42655d6d011b",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
-      "full_name": "pedroschz/dxf-civil",
-      "repository_id": 1236239398,
-      "html_url": "https://github.com/pedroschz/dxf-civil",
-      "stars": 0,
-      "summary": "公开 Agent 技能入口，固定版本已核验。",
-      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
-      "license": "NOASSERTION",
-      "skill_count": "at least 1",
-      "status": "仅索引",
-      "section": "collections",
-      "last_reviewed": "2026-12-31",
-      "identity_checked_at": "2026-12-31",
-      "default_branch": "main",
-      "source_commit_sha": "1603445bf055c60b18a14a0cb10f60e7a92d8326",
-      "source_tree_sha": "73aec5a77a7a8c16bc7bcff70b43de76d08e9a3b",
-      "readme": {
-        "path": "README.md",
-        "blob_sha": "6dfdd1313a0b1279ed85bd708adb0868fbe94ea3",
-        "sha256": "2aecc51c655d4357a86aba37766e7fdea76d7eea1d564842f1b3ec23c0eea3fe",
-        "bytes": 6171,
-        "url": "https://raw.githubusercontent.com/pedroschz/dxf-civil/1603445bf055c60b18a14a0cb10f60e7a92d8326/README.md"
-      },
-      "readme_sha256": "2aecc51c655d4357a86aba37766e7fdea76d7eea1d564842f1b3ec23c0eea3fe",
-      "representative_skill": {
-        "path": "SKILL.md",
-        "blob_sha": "5b83f0671e1bf9ff1d4455852310644799e0eb10",
-        "sha256": "27899afd4d9fa3c7635d500380416c1b9533d9085989d13713722df40db14ede",
-        "bytes": 8360,
-        "url": "https://raw.githubusercontent.com/pedroschz/dxf-civil/1603445bf055c60b18a14a0cb10f60e7a92d8326/SKILL.md"
-      },
-      "license_evidence": [
-        {
-          "path": "LICENSE",
-          "blob_sha": "73507bb01a65aeb22228b85da44e9351ca56a4a2",
-          "sha256": "36e96ca8964178b2ded3850809adf321d0332d6a9d84c58eaa313f615d45b96a",
-          "bytes": 1075,
-          "url": "https://raw.githubusercontent.com/pedroschz/dxf-civil/1603445bf055c60b18a14a0cb10f60e7a92d8326/LICENSE"
-        }
-      ],
-      "file_evidence": [
-        {
-          "path": "README.md",
-          "blob_sha": "6dfdd1313a0b1279ed85bd708adb0868fbe94ea3",
-          "sha256": "2aecc51c655d4357a86aba37766e7fdea76d7eea1d564842f1b3ec23c0eea3fe",
-          "bytes": 6171,
-          "url": "https://raw.githubusercontent.com/pedroschz/dxf-civil/1603445bf055c60b18a14a0cb10f60e7a92d8326/README.md"
-        },
-        {
-          "path": "LICENSE",
-          "blob_sha": "73507bb01a65aeb22228b85da44e9351ca56a4a2",
-          "sha256": "36e96ca8964178b2ded3850809adf321d0332d6a9d84c58eaa313f615d45b96a",
-          "bytes": 1075,
-          "url": "https://raw.githubusercontent.com/pedroschz/dxf-civil/1603445bf055c60b18a14a0cb10f60e7a92d8326/LICENSE"
-        },
-        {
-          "path": "SKILL.md",
-          "blob_sha": "5b83f0671e1bf9ff1d4455852310644799e0eb10",
-          "sha256": "27899afd4d9fa3c7635d500380416c1b9533d9085989d13713722df40db14ede",
-          "bytes": 8360,
-          "url": "https://raw.githubusercontent.com/pedroschz/dxf-civil/1603445bf055c60b18a14a0cb10f60e7a92d8326/SKILL.md"
-        }
-      ],
-      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
-      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
-      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
-      "discovery_family": "skill-infrastructure",
-      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
-      "upstream_snapshot": {
-        "checked_at": "2026-12-31",
-        "state": "active",
-        "metadata_source": "GitHub code search and fixed raw blobs",
-        "canonical_name": "pedroschz/dxf-civil",
-        "repository_id": 1236239398,
-        "default_branch": "main",
-        "default_commit_sha": "1603445bf055c60b18a14a0cb10f60e7a92d8326",
-        "tree_sha": "73aec5a77a7a8c16bc7bcff70b43de76d08e9a3b",
-        "stars": 0,
-        "fixed_object_verified": true
-      },
-      "review_limitations": [
-        "静态审查，不代表运行时安全或正确性。"
-      ],
-      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
-      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
-      "public_skill_paths": [
-        "SKILL.md"
-      ],
-      "source_query": "GitHub search rotating terms"
-    },
-    {
       "full_name": "nazimboudeffa/openclaw-yahoo-finance-forex",
       "repository_id": 1148388538,
       "html_url": "https://github.com/nazimboudeffa/openclaw-yahoo-finance-forex",
@@ -4504,13 +3694,823 @@
         "SKILL.md"
       ],
       "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "julianubico/cadquery-3d-printing",
+      "repository_id": 1366489624,
+      "html_url": "https://github.com/julianubico/cadquery-3d-printing",
+      "stars": 0,
+      "summary": "A Codex skill for creating, previewing, and validating parametric 3D-printable CadQuery models",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "47981488f44ae0d7c13944bd91d26eb8484dfed0",
+      "source_tree_sha": "80879cca5e79198277698d10f82d95b85573cafd",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "744e5fb27e3639bec715bae27bbc278dc14dcb2f",
+        "sha256": "bab27dda481edfb562c5ebbe896b1a75928542c2e8f58683b89aa286dc1981f8",
+        "bytes": 1375,
+        "url": "https://raw.githubusercontent.com/julianubico/cadquery-3d-printing/47981488f44ae0d7c13944bd91d26eb8484dfed0/README.md"
+      },
+      "readme_sha256": "bab27dda481edfb562c5ebbe896b1a75928542c2e8f58683b89aa286dc1981f8",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "bcde0e82fba2d703679de01a94e7bcf7dabd53d3",
+        "sha256": "6e291ee94ddbc5d172f22f1cbec6bd12dc13550caf1f7436ea3479f64c0b5c29",
+        "bytes": 9047,
+        "url": "https://raw.githubusercontent.com/julianubico/cadquery-3d-printing/47981488f44ae0d7c13944bd91d26eb8484dfed0/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "985602aafb5db989e0f90f2c3acfd415b9936a9c",
+          "sha256": "08f4ec86d70a7497ce20337cfa1a5387446a3478a802a082418469fac1349021",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/julianubico/cadquery-3d-printing/47981488f44ae0d7c13944bd91d26eb8484dfed0/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "744e5fb27e3639bec715bae27bbc278dc14dcb2f",
+          "sha256": "bab27dda481edfb562c5ebbe896b1a75928542c2e8f58683b89aa286dc1981f8",
+          "bytes": 1375,
+          "url": "https://raw.githubusercontent.com/julianubico/cadquery-3d-printing/47981488f44ae0d7c13944bd91d26eb8484dfed0/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "985602aafb5db989e0f90f2c3acfd415b9936a9c",
+          "sha256": "08f4ec86d70a7497ce20337cfa1a5387446a3478a802a082418469fac1349021",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/julianubico/cadquery-3d-printing/47981488f44ae0d7c13944bd91d26eb8484dfed0/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "bcde0e82fba2d703679de01a94e7bcf7dabd53d3",
+          "sha256": "6e291ee94ddbc5d172f22f1cbec6bd12dc13550caf1f7436ea3479f64c0b5c29",
+          "bytes": 9047,
+          "url": "https://raw.githubusercontent.com/julianubico/cadquery-3d-printing/47981488f44ae0d7c13944bd91d26eb8484dfed0/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "julianubico/cadquery-3d-printing",
+        "repository_id": 1366489624,
+        "default_branch": "main",
+        "default_commit_sha": "47981488f44ae0d7c13944bd91d26eb8484dfed0",
+        "tree_sha": "80879cca5e79198277698d10f82d95b85573cafd",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "fxp/printability-skill",
+      "repository_id": 1436586699,
+      "html_url": "https://github.com/fxp/printability-skill",
+      "stars": 0,
+      "summary": "A Codex skill for evidence-based 3D model printability review",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "2bd781f1e8bee8d17f5e795fbfb0913ce79e5676",
+      "source_tree_sha": "3abf32b77c5458f2a0b5c1cde41a32c74fa57aaa",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "665f2a7ae73e7a5cee5d1844ef2f1a0fbac25bfc",
+        "sha256": "fa32cdbda04f9a2ab0f096a696e1f673259f4e10f01b60e226b3cdf19cfd399a",
+        "bytes": 3049,
+        "url": "https://raw.githubusercontent.com/fxp/printability-skill/2bd781f1e8bee8d17f5e795fbfb0913ce79e5676/README.md"
+      },
+      "readme_sha256": "fa32cdbda04f9a2ab0f096a696e1f673259f4e10f01b60e226b3cdf19cfd399a",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "94f7336df1c81c196fd3e40688e63c7979b17570",
+        "sha256": "6aa51563a5b1d2196fc249c1618f14308750ec4917fd3b87291e4f856d564b42",
+        "bytes": 5633,
+        "url": "https://raw.githubusercontent.com/fxp/printability-skill/2bd781f1e8bee8d17f5e795fbfb0913ce79e5676/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "c414f4dcc318b97ac5d3eda29ea406a9097ca0db",
+          "sha256": "ffdb2e4abbe80ad9e5ee3df1dcdc4cc7a8ae12d15ecb5fa2e2ce6bee68695083",
+          "bytes": 1060,
+          "url": "https://raw.githubusercontent.com/fxp/printability-skill/2bd781f1e8bee8d17f5e795fbfb0913ce79e5676/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "665f2a7ae73e7a5cee5d1844ef2f1a0fbac25bfc",
+          "sha256": "fa32cdbda04f9a2ab0f096a696e1f673259f4e10f01b60e226b3cdf19cfd399a",
+          "bytes": 3049,
+          "url": "https://raw.githubusercontent.com/fxp/printability-skill/2bd781f1e8bee8d17f5e795fbfb0913ce79e5676/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "c414f4dcc318b97ac5d3eda29ea406a9097ca0db",
+          "sha256": "ffdb2e4abbe80ad9e5ee3df1dcdc4cc7a8ae12d15ecb5fa2e2ce6bee68695083",
+          "bytes": 1060,
+          "url": "https://raw.githubusercontent.com/fxp/printability-skill/2bd781f1e8bee8d17f5e795fbfb0913ce79e5676/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "94f7336df1c81c196fd3e40688e63c7979b17570",
+          "sha256": "6aa51563a5b1d2196fc249c1618f14308750ec4917fd3b87291e4f856d564b42",
+          "bytes": 5633,
+          "url": "https://raw.githubusercontent.com/fxp/printability-skill/2bd781f1e8bee8d17f5e795fbfb0913ce79e5676/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "fxp/printability-skill",
+        "repository_id": 1436586699,
+        "default_branch": "main",
+        "default_commit_sha": "2bd781f1e8bee8d17f5e795fbfb0913ce79e5676",
+        "tree_sha": "3abf32b77c5458f2a0b5c1cde41a32c74fa57aaa",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "jingjianjie/optical-manufacturing-drawings",
+      "repository_id": 1447959854,
+      "html_url": "https://github.com/jingjianjie/optical-manufacturing-drawings",
+      "stars": 0,
+      "summary": "公开 Agent 技能入口，固定版本已核验。",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "6f5cc150d78776ea50d701804f8ab6d197c5d5a8",
+      "source_tree_sha": "4be263fed06e91f14c778404dde841ee51633f1f",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "dd8053f93771fd1b9f14704b750e724d86b01044",
+        "sha256": "0d860dcf6f0be83f98cb8f517ed243a83bc4eab57540c50506ab16ef039db1eb",
+        "bytes": 14162,
+        "url": "https://raw.githubusercontent.com/jingjianjie/optical-manufacturing-drawings/6f5cc150d78776ea50d701804f8ab6d197c5d5a8/README.md"
+      },
+      "readme_sha256": "0d860dcf6f0be83f98cb8f517ed243a83bc4eab57540c50506ab16ef039db1eb",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "fde0d577261f548a4cac368d42c6df5f6b557f6a",
+        "sha256": "1383ee4f621075b103e84cfe3ebb85604596bcb2fc70cae8e6b56a3ea2ff550f",
+        "bytes": 10808,
+        "url": "https://raw.githubusercontent.com/jingjianjie/optical-manufacturing-drawings/6f5cc150d78776ea50d701804f8ab6d197c5d5a8/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "05e0e8b8e296d43ec50473397d2ccb850739c9a9",
+          "sha256": "b20aff160a31da4a405f96f1aeba43f21d661b1d221e705eafc646c8af31da04",
+          "bytes": 1121,
+          "url": "https://raw.githubusercontent.com/jingjianjie/optical-manufacturing-drawings/6f5cc150d78776ea50d701804f8ab6d197c5d5a8/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "dd8053f93771fd1b9f14704b750e724d86b01044",
+          "sha256": "0d860dcf6f0be83f98cb8f517ed243a83bc4eab57540c50506ab16ef039db1eb",
+          "bytes": 14162,
+          "url": "https://raw.githubusercontent.com/jingjianjie/optical-manufacturing-drawings/6f5cc150d78776ea50d701804f8ab6d197c5d5a8/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "05e0e8b8e296d43ec50473397d2ccb850739c9a9",
+          "sha256": "b20aff160a31da4a405f96f1aeba43f21d661b1d221e705eafc646c8af31da04",
+          "bytes": 1121,
+          "url": "https://raw.githubusercontent.com/jingjianjie/optical-manufacturing-drawings/6f5cc150d78776ea50d701804f8ab6d197c5d5a8/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "fde0d577261f548a4cac368d42c6df5f6b557f6a",
+          "sha256": "1383ee4f621075b103e84cfe3ebb85604596bcb2fc70cae8e6b56a3ea2ff550f",
+          "bytes": 10808,
+          "url": "https://raw.githubusercontent.com/jingjianjie/optical-manufacturing-drawings/6f5cc150d78776ea50d701804f8ab6d197c5d5a8/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "jingjianjie/optical-manufacturing-drawings",
+        "repository_id": 1447959854,
+        "default_branch": "main",
+        "default_commit_sha": "6f5cc150d78776ea50d701804f8ab6d197c5d5a8",
+        "tree_sha": "4be263fed06e91f14c778404dde841ee51633f1f",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "rubatotree/miracle-aug-skill",
+      "repository_id": 1362305699,
+      "html_url": "https://github.com/rubatotree/miracle-aug-skill",
+      "stars": 0,
+      "summary": "GPT-6 Astra -> Robot Augmentation Data Generation",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "62dcb202b6b03754cba105f1f0a585c025174ed1",
+      "source_tree_sha": "d3637cfbb7f8360f7bbe67a4a93e116b1966fbc0",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "c8be68633970e1d8e15d9a4c1d730d42b9cbc88b",
+        "sha256": "4b46c73a18503d8c81b2772bd7226104babcbef8eac7a39a0730b1bb71e72f8b",
+        "bytes": 7601,
+        "url": "https://raw.githubusercontent.com/rubatotree/miracle-aug-skill/62dcb202b6b03754cba105f1f0a585c025174ed1/README.md"
+      },
+      "readme_sha256": "4b46c73a18503d8c81b2772bd7226104babcbef8eac7a39a0730b1bb71e72f8b",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "4d882e213744417c80e095da42d737df17b5c398",
+        "sha256": "0f44f1dac6579479c493711dd6bc9e5942c81edd383f3891dea6ba8951226042",
+        "bytes": 10795,
+        "url": "https://raw.githubusercontent.com/rubatotree/miracle-aug-skill/62dcb202b6b03754cba105f1f0a585c025174ed1/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "810dc76d589e50b96d355a4415b636980f174010",
+          "sha256": "5ce58a71a9aff3516e5a1ad5d816429380485a14840b1b4b069021e84e1ef815",
+          "bytes": 1080,
+          "url": "https://raw.githubusercontent.com/rubatotree/miracle-aug-skill/62dcb202b6b03754cba105f1f0a585c025174ed1/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "c8be68633970e1d8e15d9a4c1d730d42b9cbc88b",
+          "sha256": "4b46c73a18503d8c81b2772bd7226104babcbef8eac7a39a0730b1bb71e72f8b",
+          "bytes": 7601,
+          "url": "https://raw.githubusercontent.com/rubatotree/miracle-aug-skill/62dcb202b6b03754cba105f1f0a585c025174ed1/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "810dc76d589e50b96d355a4415b636980f174010",
+          "sha256": "5ce58a71a9aff3516e5a1ad5d816429380485a14840b1b4b069021e84e1ef815",
+          "bytes": 1080,
+          "url": "https://raw.githubusercontent.com/rubatotree/miracle-aug-skill/62dcb202b6b03754cba105f1f0a585c025174ed1/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "4d882e213744417c80e095da42d737df17b5c398",
+          "sha256": "0f44f1dac6579479c493711dd6bc9e5942c81edd383f3891dea6ba8951226042",
+          "bytes": 10795,
+          "url": "https://raw.githubusercontent.com/rubatotree/miracle-aug-skill/62dcb202b6b03754cba105f1f0a585c025174ed1/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "rubatotree/miracle-aug-skill",
+        "repository_id": 1362305699,
+        "default_branch": "main",
+        "default_commit_sha": "62dcb202b6b03754cba105f1f0a585c025174ed1",
+        "tree_sha": "d3637cfbb7f8360f7bbe67a4a93e116b1966fbc0",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "EPIRjewelry/Blender_assist",
+      "repository_id": 1235333367,
+      "html_url": "https://github.com/EPIRjewelry/Blender_assist",
+      "stars": 0,
+      "summary": "dodatek do Blender 5.1",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "59bb8b53f394a7817dc9dedae51eb8f602d1075e",
+      "source_tree_sha": "830e22175a16537fce421688da40666a61a60220",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "977d63da87727ae042b245c1c7b4ff5338c17e74",
+        "sha256": "1a33090f48d56c1509e913c53a3713b788f24108c4bc94fe87fd9b16d1d49df4",
+        "bytes": 19824,
+        "url": "https://raw.githubusercontent.com/EPIRjewelry/Blender_assist/59bb8b53f394a7817dc9dedae51eb8f602d1075e/README.md"
+      },
+      "readme_sha256": "1a33090f48d56c1509e913c53a3713b788f24108c4bc94fe87fd9b16d1d49df4",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "bccdfae0ec494d8e6b1b4cd4f8c16b86f306c010",
+        "sha256": "a9d35c6beb356ed61b187b5e09ddbc4dffcecd3aa59f2a95b33a14d5f910a665",
+        "bytes": 2207,
+        "url": "https://raw.githubusercontent.com/EPIRjewelry/Blender_assist/59bb8b53f394a7817dc9dedae51eb8f602d1075e/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "8a21a7e9dc97299121fd74652971e51418722efb",
+          "sha256": "b2a4b7a567d3ff7a074af357e2a02778956fe2f8c879d3825e7e2e07164a6b9a",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/EPIRjewelry/Blender_assist/59bb8b53f394a7817dc9dedae51eb8f602d1075e/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "977d63da87727ae042b245c1c7b4ff5338c17e74",
+          "sha256": "1a33090f48d56c1509e913c53a3713b788f24108c4bc94fe87fd9b16d1d49df4",
+          "bytes": 19824,
+          "url": "https://raw.githubusercontent.com/EPIRjewelry/Blender_assist/59bb8b53f394a7817dc9dedae51eb8f602d1075e/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "8a21a7e9dc97299121fd74652971e51418722efb",
+          "sha256": "b2a4b7a567d3ff7a074af357e2a02778956fe2f8c879d3825e7e2e07164a6b9a",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/EPIRjewelry/Blender_assist/59bb8b53f394a7817dc9dedae51eb8f602d1075e/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "bccdfae0ec494d8e6b1b4cd4f8c16b86f306c010",
+          "sha256": "a9d35c6beb356ed61b187b5e09ddbc4dffcecd3aa59f2a95b33a14d5f910a665",
+          "bytes": 2207,
+          "url": "https://raw.githubusercontent.com/EPIRjewelry/Blender_assist/59bb8b53f394a7817dc9dedae51eb8f602d1075e/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "EPIRjewelry/Blender_assist",
+        "repository_id": 1235333367,
+        "default_branch": "main",
+        "default_commit_sha": "59bb8b53f394a7817dc9dedae51eb8f602d1075e",
+        "tree_sha": "830e22175a16537fce421688da40666a61a60220",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "tejaskhare99/claude-skill---buffet-analyst",
+      "repository_id": 1176434720,
+      "html_url": "https://github.com/tejaskhare99/claude-skill---buffet-analyst",
+      "stars": 0,
+      "summary": "AI Investing",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "9179a8e907693ddf08dd260b589f07e07e743ef5",
+      "source_tree_sha": "bfbd18bdacd698a1dc4e8a69b3c2e95132d7e488",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "e40f21900c161672ccbbd010ea711075f7a9dec4",
+        "sha256": "caa3b236848ed4bf225206f5e306a3cb6596cc707afe9f76e93a9f1ef6313ef2",
+        "bytes": 3261,
+        "url": "https://raw.githubusercontent.com/tejaskhare99/claude-skill---buffet-analyst/9179a8e907693ddf08dd260b589f07e07e743ef5/README.md"
+      },
+      "readme_sha256": "caa3b236848ed4bf225206f5e306a3cb6596cc707afe9f76e93a9f1ef6313ef2",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "a31d2ab32641dc2648f2d462203c108ff1243a38",
+        "sha256": "e0573bcb3375eece2e79ae542c86fe2c24114359b8c8bf597e92b5918f364d60",
+        "bytes": 17229,
+        "url": "https://raw.githubusercontent.com/tejaskhare99/claude-skill---buffet-analyst/9179a8e907693ddf08dd260b589f07e07e743ef5/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE.md",
+          "blob_sha": "d1375cc2096960de372d5cc617ee6820d8727b6f",
+          "sha256": "1c00bcd55998a955c6e527eb410f01e24b12eeeb34677bb57013df54aba69e27",
+          "bytes": 992,
+          "url": "https://raw.githubusercontent.com/tejaskhare99/claude-skill---buffet-analyst/9179a8e907693ddf08dd260b589f07e07e743ef5/LICENSE.md"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "e40f21900c161672ccbbd010ea711075f7a9dec4",
+          "sha256": "caa3b236848ed4bf225206f5e306a3cb6596cc707afe9f76e93a9f1ef6313ef2",
+          "bytes": 3261,
+          "url": "https://raw.githubusercontent.com/tejaskhare99/claude-skill---buffet-analyst/9179a8e907693ddf08dd260b589f07e07e743ef5/README.md"
+        },
+        {
+          "path": "LICENSE.md",
+          "blob_sha": "d1375cc2096960de372d5cc617ee6820d8727b6f",
+          "sha256": "1c00bcd55998a955c6e527eb410f01e24b12eeeb34677bb57013df54aba69e27",
+          "bytes": 992,
+          "url": "https://raw.githubusercontent.com/tejaskhare99/claude-skill---buffet-analyst/9179a8e907693ddf08dd260b589f07e07e743ef5/LICENSE.md"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "a31d2ab32641dc2648f2d462203c108ff1243a38",
+          "sha256": "e0573bcb3375eece2e79ae542c86fe2c24114359b8c8bf597e92b5918f364d60",
+          "bytes": 17229,
+          "url": "https://raw.githubusercontent.com/tejaskhare99/claude-skill---buffet-analyst/9179a8e907693ddf08dd260b589f07e07e743ef5/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "tejaskhare99/claude-skill---buffet-analyst",
+        "repository_id": 1176434720,
+        "default_branch": "main",
+        "default_commit_sha": "9179a8e907693ddf08dd260b589f07e07e743ef5",
+        "tree_sha": "bfbd18bdacd698a1dc4e8a69b3c2e95132d7e488",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "tusosos/3d-print-model-generator",
+      "repository_id": 1164952535,
+      "html_url": "https://github.com/tusosos/3d-print-model-generator",
+      "stars": 0,
+      "summary": "Manus Agent Skill: Generate 3D printable STL models from parametric descriptions. Supports primitives, gears, pipes, brackets, custom scripts, and PNG previews.",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "infra",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c",
+      "source_tree_sha": "97843ed35f06a6c8e519167b385d31b35d570489",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "394a4d67b6567839630d421f79caa7f532a07acf",
+        "sha256": "e4a92b6fff91992da9679b2302c5f9cc22bd2593a09061ef4bb92938ea0c5b5f",
+        "bytes": 3926,
+        "url": "https://raw.githubusercontent.com/tusosos/3d-print-model-generator/a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c/README.md"
+      },
+      "readme_sha256": "e4a92b6fff91992da9679b2302c5f9cc22bd2593a09061ef4bb92938ea0c5b5f",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "d12e35cc275e38021dcf1d53480f1884799e0f4b",
+        "sha256": "37ff8e957169360f41664611a4cde236f56fa79fe7c592b9e571345f47ea0c75",
+        "bytes": 2488,
+        "url": "https://raw.githubusercontent.com/tusosos/3d-print-model-generator/a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+          "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+          "bytes": 1056,
+          "url": "https://raw.githubusercontent.com/tusosos/3d-print-model-generator/a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "394a4d67b6567839630d421f79caa7f532a07acf",
+          "sha256": "e4a92b6fff91992da9679b2302c5f9cc22bd2593a09061ef4bb92938ea0c5b5f",
+          "bytes": 3926,
+          "url": "https://raw.githubusercontent.com/tusosos/3d-print-model-generator/a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+          "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+          "bytes": 1056,
+          "url": "https://raw.githubusercontent.com/tusosos/3d-print-model-generator/a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "d12e35cc275e38021dcf1d53480f1884799e0f4b",
+          "sha256": "37ff8e957169360f41664611a4cde236f56fa79fe7c592b9e571345f47ea0c75",
+          "bytes": 2488,
+          "url": "https://raw.githubusercontent.com/tusosos/3d-print-model-generator/a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "tusosos/3d-print-model-generator",
+        "repository_id": 1164952535,
+        "default_branch": "main",
+        "default_commit_sha": "a8d3fff089c1b35336e2a3a6c14ad15bd2fb773c",
+        "tree_sha": "97843ed35f06a6c8e519167b385d31b35d570489",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "ErisonBarros/Auditoria_limites_territoriais",
+      "repository_id": 1373866518,
+      "html_url": "https://github.com/ErisonBarros/Auditoria_limites_territoriais",
+      "stars": 0,
+      "summary": "Analisa memoriais, plantas DXF/DWG e GeoPackage, gerando roteiros perimétricos e comparando vértices, coordenadas, azimutes, distâncias, áreas, perímetros e confrontantes. Integra TopoGeo e GeoRural e aplica critérios técnicos da NBR 13133, INCRA e SIGEF.",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "942a6864ef4ad9b537a4aaaceb60641363ab826f",
+      "source_tree_sha": "a11c8221f7a8026d574f8fd861e8f5d2e6416c4d",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "2a3ac3e771db11dd789b4b38d2b27f6adf69fad0",
+        "sha256": "943dc0b8f2a218a5687cb707e282e5f9155e072aa5c77a04e8ddc2bac5f45e89",
+        "bytes": 24683,
+        "url": "https://raw.githubusercontent.com/ErisonBarros/Auditoria_limites_territoriais/942a6864ef4ad9b537a4aaaceb60641363ab826f/README.md"
+      },
+      "readme_sha256": "943dc0b8f2a218a5687cb707e282e5f9155e072aa5c77a04e8ddc2bac5f45e89",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "c00f735e82d5e6767a4ed4ab6bdcdd2f2786dedd",
+        "sha256": "305bc33eef2a02d1c4954037ac0a56ad8851b28dc66143c47e33a2d68507b252",
+        "bytes": 26717,
+        "url": "https://raw.githubusercontent.com/ErisonBarros/Auditoria_limites_territoriais/942a6864ef4ad9b537a4aaaceb60641363ab826f/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "url": "https://raw.githubusercontent.com/ErisonBarros/Auditoria_limites_territoriais/942a6864ef4ad9b537a4aaaceb60641363ab826f/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "2a3ac3e771db11dd789b4b38d2b27f6adf69fad0",
+          "sha256": "943dc0b8f2a218a5687cb707e282e5f9155e072aa5c77a04e8ddc2bac5f45e89",
+          "bytes": 24683,
+          "url": "https://raw.githubusercontent.com/ErisonBarros/Auditoria_limites_territoriais/942a6864ef4ad9b537a4aaaceb60641363ab826f/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "url": "https://raw.githubusercontent.com/ErisonBarros/Auditoria_limites_territoriais/942a6864ef4ad9b537a4aaaceb60641363ab826f/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "c00f735e82d5e6767a4ed4ab6bdcdd2f2786dedd",
+          "sha256": "305bc33eef2a02d1c4954037ac0a56ad8851b28dc66143c47e33a2d68507b252",
+          "bytes": 26717,
+          "url": "https://raw.githubusercontent.com/ErisonBarros/Auditoria_limites_territoriais/942a6864ef4ad9b537a4aaaceb60641363ab826f/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "ErisonBarros/Auditoria_limites_territoriais",
+        "repository_id": 1373866518,
+        "default_branch": "main",
+        "default_commit_sha": "942a6864ef4ad9b537a4aaaceb60641363ab826f",
+        "tree_sha": "a11c8221f7a8026d574f8fd861e8f5d2e6416c4d",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
+    },
+    {
+      "full_name": "alicanrowe/design-taste",
+      "repository_id": 1466087009,
+      "html_url": "https://github.com/alicanrowe/design-taste",
+      "stars": 0,
+      "summary": "Claude skill that holds one designer's taste across jewelry, furniture, leather, machines, pages and renders: principles, banned moves, a scoring rubric and a verbatim critique log that grows with every review.",
+      "summary_zh": "固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。",
+      "license": "NOASSERTION",
+      "skill_count": "at least 1",
+      "status": "仅索引",
+      "section": "collections",
+      "last_reviewed": "2026-12-31",
+      "identity_checked_at": "2026-12-31",
+      "default_branch": "main",
+      "source_commit_sha": "ad817730a01c1095868ad25cb40e0a82f88d3d9a",
+      "source_tree_sha": "341ea8eaa2c8e6b5b5b86e9ea33257f4757ee4e3",
+      "readme": {
+        "path": "README.md",
+        "blob_sha": "0a2deff81e2473a4e7b631f56aa9d63fcc2907da",
+        "sha256": "1c6afe84972ae03526a4a5d9191953a70fe61aadb002e8309b1e37199a0775e2",
+        "bytes": 1240,
+        "url": "https://raw.githubusercontent.com/alicanrowe/design-taste/ad817730a01c1095868ad25cb40e0a82f88d3d9a/README.md"
+      },
+      "readme_sha256": "1c6afe84972ae03526a4a5d9191953a70fe61aadb002e8309b1e37199a0775e2",
+      "representative_skill": {
+        "path": "SKILL.md",
+        "blob_sha": "53091772284a9041722f78861845dfa5441fff3b",
+        "sha256": "0c7b6c5cf214794aa7c929d836960dcaebf391179f797c7792142e007a79e4bf",
+        "bytes": 8706,
+        "url": "https://raw.githubusercontent.com/alicanrowe/design-taste/ad817730a01c1095868ad25cb40e0a82f88d3d9a/SKILL.md"
+      },
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "484544251bd6134e479abf82ec9fd7a8a1d5cdd7",
+          "sha256": "36e329d87b14e6fc9cc7662116fab8dd20d20eabb82dcc35a35c5f48ad4bd05d",
+          "bytes": 1068,
+          "url": "https://raw.githubusercontent.com/alicanrowe/design-taste/ad817730a01c1095868ad25cb40e0a82f88d3d9a/LICENSE"
+        }
+      ],
+      "file_evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "0a2deff81e2473a4e7b631f56aa9d63fcc2907da",
+          "sha256": "1c6afe84972ae03526a4a5d9191953a70fe61aadb002e8309b1e37199a0775e2",
+          "bytes": 1240,
+          "url": "https://raw.githubusercontent.com/alicanrowe/design-taste/ad817730a01c1095868ad25cb40e0a82f88d3d9a/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "484544251bd6134e479abf82ec9fd7a8a1d5cdd7",
+          "sha256": "36e329d87b14e6fc9cc7662116fab8dd20d20eabb82dcc35a35c5f48ad4bd05d",
+          "bytes": 1068,
+          "url": "https://raw.githubusercontent.com/alicanrowe/design-taste/ad817730a01c1095868ad25cb40e0a82f88d3d9a/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "53091772284a9041722f78861845dfa5441fff3b",
+          "sha256": "0c7b6c5cf214794aa7c929d836960dcaebf391179f797c7792142e007a79e4bf",
+          "bytes": 8706,
+          "url": "https://raw.githubusercontent.com/alicanrowe/design-taste/ad817730a01c1095868ad25cb40e0a82f88d3d9a/SKILL.md"
+        }
+      ],
+      "distribution_evidence": "固定 README、代表性 SKILL.md 与许可证对象已核验，未执行候选代码。",
+      "skill_count_basis": "核验代表入口 SKILL.md，未穷举同仓技能。",
+      "license_scope": "固定许可证文本已读取，第三方依赖和服务保留各自条款。",
+      "discovery_family": "skill-infrastructure",
+      "review_scope": "静态 README/SKILL/license/commit/tree/blob/SHA-256 审查。",
+      "upstream_snapshot": {
+        "checked_at": "2026-12-31",
+        "state": "active",
+        "metadata_source": "GitHub code search and fixed raw blobs",
+        "canonical_name": "alicanrowe/design-taste",
+        "repository_id": 1466087009,
+        "default_branch": "main",
+        "default_commit_sha": "ad817730a01c1095868ad25cb40e0a82f88d3d9a",
+        "tree_sha": "341ea8eaa2c8e6b5b5b86e9ea33257f4757ee4e3",
+        "stars": 0,
+        "fixed_object_verified": true
+      },
+      "review_limitations": [
+        "静态审查，不代表运行时安全或正确性。"
+      ],
+      "admission_rationale": "固定技能、README、许可证与稳定 ID 可复核。",
+      "representative_review_scope": "读取固定 README、代表 SKILL.md 和许可证。",
+      "public_skill_paths": [
+        "SKILL.md"
+      ],
+      "source_query": "GitHub search rotating terms"
     }
   ],
   "held": [],
   "rejected": [],
   "unreviewed_reserve": [],
   "overlap": 0,
-  "data_shard_sha256": "501542b72c79903b7056c2e9717556c2ba8f929bf697d820a1034cf365007527",
+  "data_shard_sha256": "652d06b9befdbcc6dda39701f1b4897b65603bae71fb02011831da5dc223cac8",
   "coverage_receipt": "discovery/2026-12-31/coverage.json",
   "review_scope": "按 repository_id 固定 README/SKILL/license/commit/tree/blob/SHA-256，静态审查。"
 }

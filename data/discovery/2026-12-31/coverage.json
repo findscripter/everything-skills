@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "timezone": "Asia/Shanghai",
-  "baseline_rows": 7834,
+  "baseline_rows": 7884,
   "accepted_new_repository_ids": 50,
-  "final_catalog_rows": 7884,
+  "final_catalog_rows": 7934,
   "streams": {
     "github_search": {
       "selected_count": 50,
@@ -12,18 +12,8 @@
       "missing_ids": [],
       "input_identities": [
         {
-          "full_name": "shadcnspace/shadcnspace",
-          "repository_id": 1136875744,
-          "source": "github_search"
-        },
-        {
           "full_name": "tbdavid2019/ai-hedge-fund-API",
           "repository_id": 952280922,
-          "source": "github_search"
-        },
-        {
-          "full_name": "peixl/ifq-design-skills",
-          "repository_id": 1217635695,
           "source": "github_search"
         },
         {
@@ -202,26 +192,6 @@
           "source": "github_search"
         },
         {
-          "full_name": "zxkmm/kicad-harness",
-          "repository_id": 1246600993,
-          "source": "github_search"
-        },
-        {
-          "full_name": "karaage0703/cad-coworker",
-          "repository_id": 1289792701,
-          "source": "github_search"
-        },
-        {
-          "full_name": "makermate/claw3d-skill",
-          "repository_id": 1178208333,
-          "source": "github_search"
-        },
-        {
-          "full_name": "jayden-lg/costing-master",
-          "repository_id": 1249740810,
-          "source": "github_search"
-        },
-        {
           "full_name": "janne-alatalo/image-to-cad-skill",
           "repository_id": 1390180940,
           "source": "github_search"
@@ -229,11 +199,6 @@
         {
           "full_name": "lsy041015/Obsidian-Design",
           "repository_id": 1379030161,
-          "source": "github_search"
-        },
-        {
-          "full_name": "dakhlallah/arch-render",
-          "repository_id": 1298638159,
           "source": "github_search"
         },
         {
@@ -247,27 +212,60 @@
           "source": "github_search"
         },
         {
-          "full_name": "jiaqiwang969/OntologyEngineering",
-          "repository_id": 1335909932,
-          "source": "github_search"
-        },
-        {
-          "full_name": "pedroschz/dxf-civil",
-          "repository_id": 1236239398,
-          "source": "github_search"
-        },
-        {
           "full_name": "nazimboudeffa/openclaw-yahoo-finance-forex",
           "repository_id": 1148388538,
+          "source": "github_search"
+        },
+        {
+          "full_name": "julianubico/cadquery-3d-printing",
+          "repository_id": 1366489624,
+          "source": "github_search"
+        },
+        {
+          "full_name": "fxp/printability-skill",
+          "repository_id": 1436586699,
+          "source": "github_search"
+        },
+        {
+          "full_name": "jingjianjie/optical-manufacturing-drawings",
+          "repository_id": 1447959854,
+          "source": "github_search"
+        },
+        {
+          "full_name": "rubatotree/miracle-aug-skill",
+          "repository_id": 1362305699,
+          "source": "github_search"
+        },
+        {
+          "full_name": "EPIRjewelry/Blender_assist",
+          "repository_id": 1235333367,
+          "source": "github_search"
+        },
+        {
+          "full_name": "tejaskhare99/claude-skill---buffet-analyst",
+          "repository_id": 1176434720,
+          "source": "github_search"
+        },
+        {
+          "full_name": "tusosos/3d-print-model-generator",
+          "repository_id": 1164952535,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ErisonBarros/Auditoria_limites_territoriais",
+          "repository_id": 1373866518,
+          "source": "github_search"
+        },
+        {
+          "full_name": "alicanrowe/design-taste",
+          "repository_id": 1466087009,
           "source": "github_search"
         }
       ]
     }
   },
   "accepted_ids": [
-    1136875744,
     952280922,
-    1217635695,
     1174652190,
     1174208489,
     1379093818,
@@ -303,18 +301,20 @@
     1267273138,
     1452879904,
     1254048554,
-    1246600993,
-    1289792701,
-    1178208333,
-    1249740810,
     1390180940,
     1379030161,
-    1298638159,
     1204315488,
     1420395562,
-    1335909932,
-    1236239398,
-    1148388538
+    1148388538,
+    1366489624,
+    1436586699,
+    1447959854,
+    1362305699,
+    1235333367,
+    1176434720,
+    1164952535,
+    1373866518,
+    1466087009
   ],
   "held_ids": [],
   "duplicate_count": 0,
