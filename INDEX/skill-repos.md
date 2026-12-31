@@ -6,9 +6,9 @@
 
 标注哪些已被 [findscripter/everything-skills](https://github.com/findscripter/everything-skills) 采编进技能正文（见 INDEX/sources.md）。
 
-- 最新扩充 · 2026-12-29 (Asia/Shanghai) · [part151](../data/skill-repos.part151.audit.md) · [审核记录](../data/discovery/2026-12-29/)
+- 最新扩充 · 2026-12-31 (Asia/Shanghai) · [part153](../data/skill-repos.part153.audit.md) · [审核记录](../data/discovery/2026-12-31/)
 - Stars：GitHub API / 仓库公开页面采集快照，非估算；各批次采集日期不同
-- 收录条数：7834 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
+- 收录条数：7884 条目录记录（按已核实的仓库 ID 去重；不可访问条目保留历史）
 - 读取方式：GitHub API / 原始文件读取 README；part75 补充公开页面元数据及固定提交归档的内存读取，未 clone 任何第三方仓库
 
 历史扩充记录（截至 2026-10-25，part90）见 [2026-10-25 审核记录](../data/discovery/2026-10-25/audit.md)、[逐项审核台账](../data/discovery/2026-10-25/audit.json)、[当日新增清单](../data/discovery/2026-10-25/additions.json)、[当日回执](../data/discovery/2026-10-25/publication.json)、[part90 审核记录](../data/skill-repos.part90.audit.md)、[part90 检索来源](../data/skill-repos.part90.search-provenance.json)、[2026-10-24 审核记录](../data/discovery/2026-10-24/audit.md)、[逐项审核台账](../data/discovery/2026-10-24/audit.json)、[当日新增清单](../data/discovery/2026-10-24/additions.json)、[当日回执](../data/discovery/2026-10-24/publication.json)、[part89 审核记录](../data/skill-repos.part89.audit.md)、[part89 检索来源](../data/skill-repos.part89.search-provenance.json)、[part88 审核记录](../data/skill-repos.part88.audit.md)、[2026-10-23 当日回执](../data/discovery/2026-10-23/publication.json)、[part87 审核记录](../data/skill-repos.part87.audit.md)、[2026-10-22 当日回执](../data/discovery/2026-10-22/publication.json)、[part86 审核记录](../data/skill-repos.part86.audit.md)、[2026-10-21 当日回执](../data/discovery/2026-10-21/publication.json)、[part85 审核记录](../data/skill-repos.part85.audit.md)、[2026-10-20 当日回执](../data/discovery/2026-10-20/publication.json)、[part84 审核记录](../data/skill-repos.part84.audit.md)、[part83 审核记录](../data/skill-repos.part83.audit.md)、[当日新增清单](../data/discovery/2026-10-18/additions.json)、[追加收录回执](../data/discovery/2026-10-18/follow-up.json)、[part82 审核记录](../data/skill-repos.part82.audit.md)、[part81 审核记录](../data/skill-repos.part81.audit.md)、[part80 审核记录](../data/skill-repos.part80.audit.md)、[part79 审核记录](../data/skill-repos.part79.audit.md)、[part78 审核记录](../data/skill-repos.part78.audit.md)、[part77 审核记录](../data/skill-repos.part77.audit.md)、[part76 审核记录](../data/skill-repos.part76.audit.md)、[part75 审核记录](../data/skill-repos.part75.audit.md)及[后续检索范围](../data/skill-repos.discovery-scope.json)；此前增量核验见 [part66 审核记录](../data/skill-repos.part66.audit.md)，分支历史增量整合见 [整合记录](../data/branch-integration-2026-10-08.audit.json)。Stars 保留各批次原始采集快照；合入历史索引不等于重新核验其全部许可。
@@ -168,6 +168,8 @@ part149（2026-12-27）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 part150（2026-12-28）新增 50 个独立仓库身份；覆盖科研/GIS/机器人/CAD、数字人文、教育、农业、绿色软件、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
 
 part151（2026-12-29）新增 50 个独立仓库身份；覆盖科研/GIS/机器人/CAD、数字人文、教育、农业、绿色软件、产品 SDK/CLI 与技能基础设施，按固定 repository_id、commit/tree/blob、README、代表 SKILL.md 与许可证证据准入。
+
+part153（2026-12-31）新增 50 个独立仓库身份。
 
 ## 1. 官方与权威
 
@@ -2341,6 +2343,28 @@ part151（2026-12-29）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [OrangeViolin/skill-evolve](https://github.com/OrangeViolin/skill-evolve) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [tripleyak/SkillForge](https://github.com/tripleyak/SkillForge) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [Harzva/build-your-meta-repo-skill](https://github.com/Harzva/build-your-meta-repo-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [shadcnspace/shadcnspace](https://github.com/shadcnspace/shadcnspace) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [tbdavid2019/ai-hedge-fund-API](https://github.com/tbdavid2019/ai-hedge-fund-API) | 0 | 固定版本公开 Agent 技能入口 `skill.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [OneMoh/html-explainer](https://github.com/OneMoh/html-explainer) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [AIPMAndy/Andy-Writing-Skill](https://github.com/AIPMAndy/Andy-Writing-Skill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [zinan92/daily-newsletter](https://github.com/zinan92/daily-newsletter) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [burdiuz/react-native-codeditor](https://github.com/burdiuz/react-native-codeditor) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [isLinXu/eval-skills](https://github.com/isLinXu/eval-skills) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [owasp-dep-scan/blint](https://github.com/owasp-dep-scan/blint) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [kk-r/skillify-skill](https://github.com/kk-r/skillify-skill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [kurosaki-sol/Handoff](https://github.com/kurosaki-sol/Handoff) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [CuervoDoesIt/Kajiba](https://github.com/CuervoDoesIt/Kajiba) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [bikashshah15/repo-risk-simulator](https://github.com/bikashshah15/repo-risk-simulator) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [sencesco/ConcreteVision-AI-Based-Concrete-Crack-Inspection-System](https://github.com/sencesco/ConcreteVision-AI-Based-Concrete-Crack-Inspection-System) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [karaage0703/cad-coworker](https://github.com/karaage0703/cad-coworker) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [makermate/claw3d-skill](https://github.com/makermate/claw3d-skill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [jayden-lg/costing-master](https://github.com/jayden-lg/costing-master) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [janne-alatalo/image-to-cad-skill](https://github.com/janne-alatalo/image-to-cad-skill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [lsy041015/Obsidian-Design](https://github.com/lsy041015/Obsidian-Design) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [dakhlallah/arch-render](https://github.com/dakhlallah/arch-render) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [jiaqiwang969/OntologyEngineering](https://github.com/jiaqiwang969/OntologyEngineering) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [pedroschz/dxf-civil](https://github.com/pedroschz/dxf-civil) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [nazimboudeffa/openclaw-yahoo-finance-forex](https://github.com/nazimboudeffa/openclaw-yahoo-finance-forex) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
 
 ## 3. 垂直领域技能包
 
@@ -7710,6 +7734,34 @@ part151（2026-12-29）新增 50 个独立仓库身份；覆盖科研/GIS/机器
 | [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `skills/full-text-search/SKILL.md`；仅索引上游元数据。 | MIT | at least 1 | 仅索引 · 上游可访问 |
 | [TheAhmadOsman/parallel-agent-worktree-skill](https://github.com/TheAhmadOsman/parallel-agent-worktree-skill) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据。 | Apache-2.0 | at least 1 | 仅索引 · 上游可访问 |
 | [codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) | 0 | 固定版本公开 Agent 技能或技能基础设施，代表入口为 `SKILL.md`；仅索引上游元数据。 | MIT | at least 1 | 仅索引 · 上游可访问 |
+| [peixl/ifq-design-skills](https://github.com/peixl/ifq-design-skills) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [aloth/PowerSkills](https://github.com/aloth/PowerSkills) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [joeseesun/qiaomu-skill-publisher](https://github.com/joeseesun/qiaomu-skill-publisher) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [24601/surreal-skills](https://github.com/24601/surreal-skills) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [vinceglakas/receipt-pattern](https://github.com/vinceglakas/receipt-pattern) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [xiaoshiyilangzhao1996-droid/Skill-Schema-V2](https://github.com/xiaoshiyilangzhao1996-droid/Skill-Schema-V2) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [oguzhantopgul/skill-security-reviewer](https://github.com/oguzhantopgul/skill-security-reviewer) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [adinvadim/2captcha-cli](https://github.com/adinvadim/2captcha-cli) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [Z-V-I/wechat4-db-export](https://github.com/Z-V-I/wechat4-db-export) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [aliepratama/taiga-cli](https://github.com/aliepratama/taiga-cli) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [chenmingtang830/ax-eval](https://github.com/chenmingtang830/ax-eval) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [ljack/fennoa-agentic](https://github.com/ljack/fennoa-agentic) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [esgindy/spreadsheet-realign-clean-verify](https://github.com/esgindy/spreadsheet-realign-clean-verify) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [xformulaai/10devrules](https://github.com/xformulaai/10devrules) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [Zelray/hermes-model-router](https://github.com/Zelray/hermes-model-router) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [gavdalf/total-recall](https://github.com/gavdalf/total-recall) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [A-I-M-S/skill-browser-use](https://github.com/A-I-M-S/skill-browser-use) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [Synchestria/merit-agent-access](https://github.com/Synchestria/merit-agent-access) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [Shan2L/torchtrace-skill](https://github.com/Shan2L/torchtrace-skill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [LpcPaul/reddit-research-agent-skill](https://github.com/LpcPaul/reddit-research-agent-skill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [celloagentclub/skill-forge](https://github.com/celloagentclub/skill-forge) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [acresking/omniskill](https://github.com/acresking/omniskill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [roman-ryzenadvanced/context-compressor-skill](https://github.com/roman-ryzenadvanced/context-compressor-skill) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [rudysanchez-mfb/council-mcp](https://github.com/rudysanchez-mfb/council-mcp) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [tigrohvost/agent-trust](https://github.com/tigrohvost/agent-trust) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [zxkmm/kicad-harness](https://github.com/zxkmm/kicad-harness) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [srinivasmd/windchill-plm](https://github.com/srinivasmd/windchill-plm) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
+| [YImingZHANG615/floorplan-to-vector](https://github.com/YImingZHANG615/floorplan-to-vector) | 0 | 固定版本公开 Agent 技能入口 `SKILL.md`，仅索引元数据。 | NOASSERTION | at least 1 | 仅索引 · 上游可访问 |
 
 ## 5. 其他值得索引的技能库
 
