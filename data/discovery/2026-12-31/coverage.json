@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "baseline_rows": 7884,
+  "accepted_new_repository_ids": 50,
+  "final_catalog_rows": 7934,
+  "streams": {
+    "github_search": {
+      "selected_count": 50,
+      "accounted_count": 50,
+      "missing_ids": [],
+      "input_identities": [
+        {
+          "full_name": "tbdavid2019/ai-hedge-fund-API",
+          "repository_id": 952280922,
+          "source": "github_search"
+        },
+        {
+          "full_name": "aloth/PowerSkills",
+          "repository_id": 1174652190,
+          "source": "github_search"
+        },
+        {
+          "full_name": "joeseesun/qiaomu-skill-publisher",
+          "repository_id": 1174208489,
+          "source": "github_search"
+        },
+        {
+          "full_name": "OneMoh/html-explainer",
+          "repository_id": 1379093818,
+          "source": "github_search"
+        },
+        {
+          "full_name": "24601/surreal-skills",
+          "repository_id": 1162250369,
+          "source": "github_search"
+        },
+        {
+          "full_name": "vinceglakas/receipt-pattern",
+          "repository_id": 1173714445,
+          "source": "github_search"
+        },
+        {
+          "full_name": "xiaoshiyilangzhao1996-droid/Skill-Schema-V2",
+          "repository_id": 1239414002,
+          "source": "github_search"
+        },
+        {
+          "full_name": "AIPMAndy/Andy-Writing-Skill",
+          "repository_id": 1440787937,
+          "source": "github_search"
+        },
+        {
+          "full_name": "zinan92/daily-newsletter",
+          "repository_id": 1254021599,
+          "source": "github_search"
+        },
+        {
+          "full_name": "oguzhantopgul/skill-security-reviewer",
+          "repository_id": 1146206366,
+          "source": "github_search"
+        },
+        {
+          "full_name": "burdiuz/react-native-codeditor",
+          "repository_id": 105823058,
+          "source": "github_search"
+        },
+        {
+          "full_name": "adinvadim/2captcha-cli",
+          "repository_id": 1147332236,
+          "source": "github_search"
+        },
+        {
+          "full_name": "isLinXu/eval-skills",
+          "repository_id": 1169334026,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Z-V-I/wechat4-db-export",
+          "repository_id": 1398929508,
+          "source": "github_search"
+        },
+        {
+          "full_name": "aliepratama/taiga-cli",
+          "repository_id": 1387539924,
+          "source": "github_search"
+        },
+        {
+          "full_name": "owasp-dep-scan/blint",
+          "repository_id": 591702216,
+          "source": "github_search"
+        },
+        {
+          "full_name": "chenmingtang830/ax-eval",
+          "repository_id": 1254070015,
+          "source": "github_search"
+        },
+        {
+          "full_name": "kk-r/skillify-skill",
+          "repository_id": 1197346020,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ljack/fennoa-agentic",
+          "repository_id": 1184689895,
+          "source": "github_search"
+        },
+        {
+          "full_name": "esgindy/spreadsheet-realign-clean-verify",
+          "repository_id": 1457867350,
+          "source": "github_search"
+        },
+        {
+          "full_name": "xformulaai/10devrules",
+          "repository_id": 1182767809,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Zelray/hermes-model-router",
+          "repository_id": 1249891139,
+          "source": "github_search"
+        },
+        {
+          "full_name": "gavdalf/total-recall",
+          "repository_id": 1155330814,
+          "source": "github_search"
+        },
+        {
+          "full_name": "A-I-M-S/skill-browser-use",
+          "repository_id": 1250356021,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Synchestria/merit-agent-access",
+          "repository_id": 1235355353,
+          "source": "github_search"
+        },
+        {
+          "full_name": "kurosaki-sol/Handoff",
+          "repository_id": 1216986664,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Shan2L/torchtrace-skill",
+          "repository_id": 1302435814,
+          "source": "github_search"
+        },
+        {
+          "full_name": "LpcPaul/reddit-research-agent-skill",
+          "repository_id": 1254236715,
+          "source": "github_search"
+        },
+        {
+          "full_name": "CuervoDoesIt/Kajiba",
+          "repository_id": 1195784115,
+          "source": "github_search"
+        },
+        {
+          "full_name": "celloagentclub/skill-forge",
+          "repository_id": 1303713030,
+          "source": "github_search"
+        },
+        {
+          "full_name": "bikashshah15/repo-risk-simulator",
+          "repository_id": 1407673794,
+          "source": "github_search"
+        },
+        {
+          "full_name": "acresking/omniskill",
+          "repository_id": 1459216518,
+          "source": "github_search"
+        },
+        {
+          "full_name": "roman-ryzenadvanced/context-compressor-skill",
+          "repository_id": 1272671133,
+          "source": "github_search"
+        },
+        {
+          "full_name": "sencesco/ConcreteVision-AI-Based-Concrete-Crack-Inspection-System",
+          "repository_id": 1267273138,
+          "source": "github_search"
+        },
+        {
+          "full_name": "rudysanchez-mfb/council-mcp",
+          "repository_id": 1452879904,
+          "source": "github_search"
+        },
+        {
+          "full_name": "tigrohvost/agent-trust",
+          "repository_id": 1254048554,
+          "source": "github_search"
+        },
+        {
+          "full_name": "janne-alatalo/image-to-cad-skill",
+          "repository_id": 1390180940,
+          "source": "github_search"
+        },
+        {
+          "full_name": "lsy041015/Obsidian-Design",
+          "repository_id": 1379030161,
+          "source": "github_search"
+        },
+        {
+          "full_name": "srinivasmd/windchill-plm",
+          "repository_id": 1204315488,
+          "source": "github_search"
+        },
+        {
+          "full_name": "YImingZHANG615/floorplan-to-vector",
+          "repository_id": 1420395562,
+          "source": "github_search"
+        },
+        {
+          "full_name": "nazimboudeffa/openclaw-yahoo-finance-forex",
+          "repository_id": 1148388538,
+          "source": "github_search"
+        },
+        {
+          "full_name": "julianubico/cadquery-3d-printing",
+          "repository_id": 1366489624,
+          "source": "github_search"
+        },
+        {
+          "full_name": "fxp/printability-skill",
+          "repository_id": 1436586699,
+          "source": "github_search"
+        },
+        {
+          "full_name": "jingjianjie/optical-manufacturing-drawings",
+          "repository_id": 1447959854,
+          "source": "github_search"
+        },
+        {
+          "full_name": "rubatotree/miracle-aug-skill",
+          "repository_id": 1362305699,
+          "source": "github_search"
+        },
+        {
+          "full_name": "EPIRjewelry/Blender_assist",
+          "repository_id": 1235333367,
+          "source": "github_search"
+        },
+        {
+          "full_name": "tejaskhare99/claude-skill---buffet-analyst",
+          "repository_id": 1176434720,
+          "source": "github_search"
+        },
+        {
+          "full_name": "tusosos/3d-print-model-generator",
+          "repository_id": 1164952535,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ErisonBarros/Auditoria_limites_territoriais",
+          "repository_id": 1373866518,
+          "source": "github_search"
+        },
+        {
+          "full_name": "alicanrowe/design-taste",
+          "repository_id": 1466087009,
+          "source": "github_search"
+        }
+      ]
+    }
+  },
+  "accepted_ids": [
+    952280922,
+    1174652190,
+    1174208489,
+    1379093818,
+    1162250369,
+    1173714445,
+    1239414002,
+    1440787937,
+    1254021599,
+    1146206366,
+    105823058,
+    1147332236,
+    1169334026,
+    1398929508,
+    1387539924,
+    591702216,
+    1254070015,
+    1197346020,
+    1184689895,
+    1457867350,
+    1182767809,
+    1249891139,
+    1155330814,
+    1250356021,
+    1235355353,
+    1216986664,
+    1302435814,
+    1254236715,
+    1195784115,
+    1303713030,
+    1407673794,
+    1459216518,
+    1272671133,
+    1267273138,
+    1452879904,
+    1254048554,
+    1390180940,
+    1379030161,
+    1204315488,
+    1420395562,
+    1148388538,
+    1366489624,
+    1436586699,
+    1447959854,
+    1362305699,
+    1235333367,
+    1176434720,
+    1164952535,
+    1373866518,
+    1466087009
+  ],
+  "held_ids": [],
+  "duplicate_count": 0,
+  "reviewed_count": 50,
+  "unreviewed_reserve_count": 0
+}
