@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "baseline_rows": 7934,
+  "accepted_new_repository_ids": 50,
+  "final_catalog_rows": 7984,
+  "streams": {
+    "github_search": {
+      "selected_count": 50,
+      "accounted_count": 50,
+      "missing_ids": [],
+      "input_identities": [
+        {
+          "full_name": "autoclaw-cc/xiaohongshu-skills",
+          "repository_id": 1171809521,
+          "source": "github_search"
+        },
+        {
+          "full_name": "shengjidaguai-china/goutoujunshi-chat",
+          "repository_id": 1383161277,
+          "source": "github_search"
+        },
+        {
+          "full_name": "alchaincyf/huashu-excel",
+          "repository_id": 1343411249,
+          "source": "github_search"
+        },
+        {
+          "full_name": "zhouwei713/luobo-ppt",
+          "repository_id": 1410241465,
+          "source": "github_search"
+        },
+        {
+          "full_name": "xiaohuailabs/xiaohu-ip-studio",
+          "repository_id": 1280809609,
+          "source": "github_search"
+        },
+        {
+          "full_name": "haloshin/ip-diagram-creator",
+          "repository_id": 1276517176,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Akxan/ppt-agent-skill",
+          "repository_id": 1187538031,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Virus-Axel/godot-solana-sdk",
+          "repository_id": 618749129,
+          "source": "github_search"
+        },
+        {
+          "full_name": "kiri603/To-Sheet-Music-Skill",
+          "repository_id": 1360946696,
+          "source": "github_search"
+        },
+        {
+          "full_name": "nutllwhy/code-brand-film",
+          "repository_id": 1415285428,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Rimagination/dy-note",
+          "repository_id": 1280586246,
+          "source": "github_search"
+        },
+        {
+          "full_name": "zy-zmc/tianming-skill",
+          "repository_id": 1247149707,
+          "source": "github_search"
+        },
+        {
+          "full_name": "HY-hue113/ppt-effects",
+          "repository_id": 1449269603,
+          "source": "github_search"
+        },
+        {
+          "full_name": "IanShaw027/wemp-operator",
+          "repository_id": 1148208261,
+          "source": "github_search"
+        },
+        {
+          "full_name": "star23/content-os",
+          "repository_id": 1334923843,
+          "source": "github_search"
+        },
+        {
+          "full_name": "iAmCorey/wifi-optimizer",
+          "repository_id": 1321216024,
+          "source": "github_search"
+        },
+        {
+          "full_name": "cangtianhuang/humanizer-academic-zh",
+          "repository_id": 1177971106,
+          "source": "github_search"
+        },
+        {
+          "full_name": "mitkox/megacode",
+          "repository_id": 1152938428,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Sunwood-ai-labs/SourceSage",
+          "repository_id": 779084995,
+          "source": "github_search"
+        },
+        {
+          "full_name": "bangbuilds/code-poem-film",
+          "repository_id": 1403057681,
+          "source": "github_search"
+        },
+        {
+          "full_name": "LuZhong-Li/vibe-knowledge-video-skill",
+          "repository_id": 1409986684,
+          "source": "github_search"
+        },
+        {
+          "full_name": "fuwenhao12/academic-ref-inserter",
+          "repository_id": 1252059018,
+          "source": "github_search"
+        },
+        {
+          "full_name": "eddmann/strava-cli",
+          "repository_id": 1116753145,
+          "source": "github_search"
+        },
+        {
+          "full_name": "rafsilva85/credit-optimizer-v5",
+          "repository_id": 1178280372,
+          "source": "github_search"
+        },
+        {
+          "full_name": "iwasa-kosui/tanteki",
+          "repository_id": 1358235976,
+          "source": "github_search"
+        },
+        {
+          "full_name": "koinu32/y2k-pop-poster",
+          "repository_id": 1350406153,
+          "source": "github_search"
+        },
+        {
+          "full_name": "KingJing1/podcast-transcript-txt-skill",
+          "repository_id": 1163414454,
+          "source": "github_search"
+        },
+        {
+          "full_name": "SharePoint/sharepoint-html",
+          "repository_id": 1308213972,
+          "source": "github_search"
+        },
+        {
+          "full_name": "kasfulk/effectcraft-motion-skills",
+          "repository_id": 1452085255,
+          "source": "github_search"
+        },
+        {
+          "full_name": "wangzan101/html-to-ppt-pdf",
+          "repository_id": 1254116142,
+          "source": "github_search"
+        },
+        {
+          "full_name": "zjinhu/SwiftMesh",
+          "repository_id": 230215301,
+          "source": "github_search"
+        },
+        {
+          "full_name": "sstklen/infinite-gratitude",
+          "repository_id": 1143365458,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ostikwhy-blip/claude-code-handoff-skill",
+          "repository_id": 1290095888,
+          "source": "github_search"
+        },
+        {
+          "full_name": "timoncool/civitai-mcp-ultimate",
+          "repository_id": 1190082760,
+          "source": "github_search"
+        },
+        {
+          "full_name": "tovimx/maestro-mobile-testing-skill",
+          "repository_id": 1152525829,
+          "source": "github_search"
+        },
+        {
+          "full_name": "navyabijoy/crumbs",
+          "repository_id": 1452634209,
+          "source": "github_search"
+        },
+        {
+          "full_name": "mankidev/3dixel",
+          "repository_id": 1442948962,
+          "source": "github_search"
+        },
+        {
+          "full_name": "tengj/article-poster-generator",
+          "repository_id": 1211668332,
+          "source": "github_search"
+        },
+        {
+          "full_name": "wsbm393/Fable-Skill",
+          "repository_id": 1291490447,
+          "source": "github_search"
+        },
+        {
+          "full_name": "V413havai/vaibhav-video-editor",
+          "repository_id": 1445281928,
+          "source": "github_search"
+        },
+        {
+          "full_name": "shaowen-ye/manuscript-review-skill",
+          "repository_id": 1169912157,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Ai-trainee/awesome-jev",
+          "repository_id": 1379717948,
+          "source": "github_search"
+        },
+        {
+          "full_name": "MIKUZ12/ExamPass-Assistant",
+          "repository_id": 1257135276,
+          "source": "github_search"
+        },
+        {
+          "full_name": "cruisediary/apple-app-review-skills",
+          "repository_id": 1195335359,
+          "source": "github_search"
+        },
+        {
+          "full_name": "MegaTroll222/OMNI-UGC-AD-FACTORY",
+          "repository_id": 1304160686,
+          "source": "github_search"
+        },
+        {
+          "full_name": "joshferrara/ghostwriter",
+          "repository_id": 1252795971,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Maciejdziuba/local-ai-model-matcher",
+          "repository_id": 1279049964,
+          "source": "github_search"
+        },
+        {
+          "full_name": "yunit00/seo-geo-agent",
+          "repository_id": 1470864778,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Keize-Tang/Scholarrelay-writing-law-paper-with-agent-skill",
+          "repository_id": 1375479669,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Jill0099/causal-inference-mixtape",
+          "repository_id": 1186208932,
+          "source": "github_search"
+        }
+      ]
+    }
+  },
+  "accepted_ids": [
+    1171809521,
+    1383161277,
+    1343411249,
+    1410241465,
+    1280809609,
+    1276517176,
+    1187538031,
+    618749129,
+    1360946696,
+    1415285428,
+    1280586246,
+    1247149707,
+    1449269603,
+    1148208261,
+    1334923843,
+    1321216024,
+    1177971106,
+    1152938428,
+    779084995,
+    1403057681,
+    1409986684,
+    1252059018,
+    1116753145,
+    1178280372,
+    1358235976,
+    1350406153,
+    1163414454,
+    1308213972,
+    1452085255,
+    1254116142,
+    230215301,
+    1143365458,
+    1290095888,
+    1190082760,
+    1152525829,
+    1452634209,
+    1442948962,
+    1211668332,
+    1291490447,
+    1445281928,
+    1169912157,
+    1379717948,
+    1257135276,
+    1195335359,
+    1304160686,
+    1252795971,
+    1279049964,
+    1470864778,
+    1375479669,
+    1186208932
+  ],
+  "held_ids": [],
+  "duplicate_count": 0,
+  "reviewed_count": 50,
+  "unreviewed_reserve_count": 0
+}
