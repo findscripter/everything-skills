@@ -1,20 +1,32 @@
 {
   "schema_version": 1,
   "date": "2027-01-01",
-  "status": "prepared",
+  "status": "published",
   "part": 154,
   "accepted_new_repository_ids": 50,
   "baseline_rows": 7934,
   "final_catalog_rows": 7984,
   "source_shard": "data/skill-repos.part154.jsonl",
   "source_shard_sha256": "706d2d79066c8696526b7556cecbde1bf48bf4008ccf9b709ed9a612d325f",
-  "main_commit": null,
-  "zh_commit": null,
-  "main_pr": null,
-  "zh_pr": null,
+  "main_commit": "ce4d3511af964fbc4ff11e3414606cf897783080",
+  "zh_commit": "4f801d0f4770dce570fe3ea4fad576233048fcf6",
+  "main_pr": 283,
+  "zh_pr": 284,
   "ci": {
-    "main": "pending",
-    "zh": "pending"
+    "main": {
+      "build": "success",
+      "verify": "success"
+    },
+    "zh": {
+      "build": "success",
+      "verify": "success"
+    }
   },
-  "branch_cleanup": "pending"
+  "branch_cleanup": {
+    "main_branch": "findscripter/discovery-20270101",
+    "zh_branch": "findscripter/discovery-20270101-zh",
+    "status": "deleted",
+    "verified_at": "2027-01-01"
+  },
+  "published_at": "2027-01-01T09:14:09+08:00"
 }
