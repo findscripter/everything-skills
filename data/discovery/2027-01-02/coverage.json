@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "baseline_rows": 7984,
+  "accepted_new_repository_ids": 50,
+  "final_catalog_rows": 8034,
+  "streams": {
+    "github_search": {
+      "selected_count": 50,
+      "accounted_count": 50,
+      "missing_ids": [],
+      "input_identities": [
+        {
+          "full_name": "Geosophon/SuperGIS-Skills",
+          "repository_id": 1430743247,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Geovoyant/geospatial-skills",
+          "repository_id": 1515702878,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-geocoding-skill",
+          "repository_id": 1311097274,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-change-detection",
+          "repository_id": 1311096194,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-open-elevation",
+          "repository_id": 1311095329,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-worldpop-population",
+          "repository_id": 1311095458,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-netcdf-toolkit",
+          "repository_id": 1311095744,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-image-composite",
+          "repository_id": 1311095893,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-solar-energy-potential",
+          "repository_id": 1311096645,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-osm-data-download",
+          "repository_id": 1311096491,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-air-quality-download",
+          "repository_id": 1311097124,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-china-weather-data",
+          "repository_id": 1311095602,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-water-body-extraction",
+          "repository_id": 1311096046,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ruiduobao/geoskill-global-surface-water",
+          "repository_id": 1311095195,
+          "source": "github_search"
+        },
+        {
+          "full_name": "dungnotnull/desert-greenhouse-hydroponics-optimization-agent-skill",
+          "repository_id": 1315914846,
+          "source": "github_search"
+        },
+        {
+          "full_name": "robindierckx/open-climate-skills",
+          "repository_id": 1505378751,
+          "source": "github_search"
+        },
+        {
+          "full_name": "aaronspring/sports-events-climate-skill",
+          "repository_id": 1292795410,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ofuhrer/ch2025-skills",
+          "repository_id": 1443126996,
+          "source": "github_search"
+        },
+        {
+          "full_name": "DaoMingyuan/QGIS-kanyu-mcp-DeepSeek-harness",
+          "repository_id": 1511172515,
+          "source": "github_search"
+        },
+        {
+          "full_name": "dungnotnull/ocean-plastic-satellite-detection-agent-skill",
+          "repository_id": 1307343151,
+          "source": "github_search"
+        },
+        {
+          "full_name": "syu-tan/sar-advisor-skills",
+          "repository_id": 1514685981,
+          "source": "github_search"
+        },
+        {
+          "full_name": "dungnotnull/ai-coastal-erosion-monitoring-agent-skill",
+          "repository_id": 1316922508,
+          "source": "github_search"
+        },
+        {
+          "full_name": "unitreerobotics/unitree_robotskills",
+          "repository_id": 1436790685,
+          "source": "github_search"
+        },
+        {
+          "full_name": "jjmartres/reachy-mini-sdk-skill",
+          "repository_id": 1127615416,
+          "source": "github_search"
+        },
+        {
+          "full_name": "MADAO-00/engineering-cybernetics-skill",
+          "repository_id": 1346866917,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ianhequn/agent-home-robot-hub",
+          "repository_id": 1461361209,
+          "source": "github_search"
+        },
+        {
+          "full_name": "fujitatomoya/ros2-agent-kit",
+          "repository_id": 1468205598,
+          "source": "github_search"
+        },
+        {
+          "full_name": "BaraaLazkani/ros2-sim-skill",
+          "repository_id": 1289158541,
+          "source": "github_search"
+        },
+        {
+          "full_name": "doer0312/ros2-workspace-skill",
+          "repository_id": 1298005241,
+          "source": "github_search"
+        },
+        {
+          "full_name": "chihungtzeng/ros2-jazzy-skills",
+          "repository_id": 1509826011,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Chandan-kumar-R/ros2-field-skills",
+          "repository_id": 1506909044,
+          "source": "github_search"
+        },
+        {
+          "full_name": "lzhshq/ros2-humble-docker-project-skill",
+          "repository_id": 1251263471,
+          "source": "github_search"
+        },
+        {
+          "full_name": "a1574727816-max/unitree-wsl2-ros2-skill",
+          "repository_id": 1480770488,
+          "source": "github_search"
+        },
+        {
+          "full_name": "wzyn20051216/solidworks-automation-skill",
+          "repository_id": 1184045765,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Haruhi764/SaturnCAD-Skill",
+          "repository_id": 1464213796,
+          "source": "github_search"
+        },
+        {
+          "full_name": "delancy827/cad-skills",
+          "repository_id": 1254442158,
+          "source": "github_search"
+        },
+        {
+          "full_name": "beiming183-cloud/AutoCAD-skills",
+          "repository_id": 1302297951,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Mhrnqaruni/ai-agent-skill-architectural-concept-design",
+          "repository_id": 1449692967,
+          "source": "github_search"
+        },
+        {
+          "full_name": "almightyshui/Mechanical-AI-Skill",
+          "repository_id": 1266858928,
+          "source": "github_search"
+        },
+        {
+          "full_name": "Anson2251/cad-drawing-to-model-skill",
+          "repository_id": 1353771446,
+          "source": "github_search"
+        },
+        {
+          "full_name": "xy425yi/claude-cad-skill",
+          "repository_id": 1385811168,
+          "source": "github_search"
+        },
+        {
+          "full_name": "djlex83/solidworks-automation-skill",
+          "repository_id": 1139231701,
+          "source": "github_search"
+        },
+        {
+          "full_name": "salahkhafaga1/AutoCAD-Skill",
+          "repository_id": 1409961724,
+          "source": "github_search"
+        },
+        {
+          "full_name": "craftlab-ai/forma-skill",
+          "repository_id": 1485529139,
+          "source": "github_search"
+        },
+        {
+          "full_name": "ratnarahmawati/qoder-cad-skills",
+          "repository_id": 1480220095,
+          "source": "github_search"
+        },
+        {
+          "full_name": "raman-kumar-kheti/KiCad_Pcb_Skill",
+          "repository_id": 1491490824,
+          "source": "github_search"
+        },
+        {
+          "full_name": "CavanJB/openclaw-pdf-to-cad-agent-skill",
+          "repository_id": 1225608619,
+          "source": "github_search"
+        },
+        {
+          "full_name": "gAmUssA/cadquery-skills",
+          "repository_id": 1329152455,
+          "source": "github_search"
+        },
+        {
+          "full_name": "haohao-0725/PCB_Layout_with_AGENT_in_KiCAD",
+          "repository_id": 1416531202,
+          "source": "github_search"
+        },
+        {
+          "full_name": "147c258/TZAucad-skill",
+          "repository_id": 1465552847,
+          "source": "github_search"
+        }
+      ]
+    }
+  },
+  "accepted_ids": [
+    1430743247,
+    1515702878,
+    1311097274,
+    1311096194,
+    1311095329,
+    1311095458,
+    1311095744,
+    1311095893,
+    1311096645,
+    1311096491,
+    1311097124,
+    1311095602,
+    1311096046,
+    1311095195,
+    1315914846,
+    1505378751,
+    1292795410,
+    1443126996,
+    1511172515,
+    1307343151,
+    1514685981,
+    1316922508,
+    1436790685,
+    1127615416,
+    1346866917,
+    1461361209,
+    1468205598,
+    1289158541,
+    1298005241,
+    1509826011,
+    1506909044,
+    1251263471,
+    1480770488,
+    1184045765,
+    1464213796,
+    1254442158,
+    1302297951,
+    1449692967,
+    1266858928,
+    1353771446,
+    1385811168,
+    1139231701,
+    1409961724,
+    1485529139,
+    1480220095,
+    1491490824,
+    1225608619,
+    1329152455,
+    1416531202,
+    1465552847
+  ],
+  "held_ids": [],
+  "duplicate_count": 0,
+  "reviewed_count": 50,
+  "unreviewed_reserve_count": 0
+}
