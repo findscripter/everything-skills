@@ -1,0 +1,1970 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "verified_count": 50,
+  "failed_count": 0,
+  "objects": [
+    {
+      "full_name": "Geosophon/SuperGIS-Skills",
+      "repository_id": 1430743247,
+      "commit": "336cef3a6d9254ac2d59ef9db83189c103c82d8d",
+      "tree": "9a03bf5ccaf9429e59ea5426d69cd6f0417f2060",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "79ed5b24008a278b31cdb53f74be5187153c5881",
+          "sha256": "0ec1e7421b4132574d4bd0e64cb363f54150e6de18049c2a37c5bf7628849730",
+          "bytes": 4011,
+          "url": "https://raw.githubusercontent.com/Geosophon/SuperGIS-Skills/336cef3a6d9254ac2d59ef9db83189c103c82d8d/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "9b495e71c98159f42ceb2e673d01b779d034b3b3",
+          "sha256": "8f2a811da380d198db4ae5f27ca0083d19b6004ae8d9c98a4187d7125f0412dd",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/Geosophon/SuperGIS-Skills/336cef3a6d9254ac2d59ef9db83189c103c82d8d/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "294d3537ff64da768a0758fdf6e5f4ef6e1e696f",
+          "sha256": "0067f7e89172cb9e5a685e17fd1098735ed85e4a8111fd4cd85c6cc3666fc5af",
+          "bytes": 2401,
+          "url": "https://raw.githubusercontent.com/Geosophon/SuperGIS-Skills/336cef3a6d9254ac2d59ef9db83189c103c82d8d/SKILL.md"
+        },
+        {
+          "path": "modules/mapbox/examples/third-party.md",
+          "blob_sha": "ff515694228ad576f075ee7fbe84ad4ff0fef759",
+          "sha256": "2ed8834b74a30244364b4efea874552a9cfdb985b1fdeb708718e1e0fdf50daf",
+          "bytes": 4823,
+          "url": "https://raw.githubusercontent.com/Geosophon/SuperGIS-Skills/336cef3a6d9254ac2d59ef9db83189c103c82d8d/modules/mapbox/examples/third-party.md"
+        }
+      ]
+    },
+    {
+      "full_name": "Geovoyant/geospatial-skills",
+      "repository_id": 1515702878,
+      "commit": "f4e9b463f0b566666ec29c02723b5380f4817655",
+      "tree": "63fc8201f860e897f58e6f691d6ebe7447ae049d",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "287da19c2b6eace56cbd3d36442207954f0dd20c",
+          "sha256": "f48fac142a871d796125cbaf348a1cef612621d71fca93cfc462248bc86d4e89",
+          "bytes": 5366,
+          "url": "https://raw.githubusercontent.com/Geovoyant/geospatial-skills/f4e9b463f0b566666ec29c02723b5380f4817655/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "7d9b0a46b652fa06cde08f34a80c6c76e8861413",
+          "sha256": "56a6ee8cee9b17d324cd96cff29ff17e6b071aa827aedc9576aabceb294d56d3",
+          "bytes": 1071,
+          "url": "https://raw.githubusercontent.com/Geovoyant/geospatial-skills/f4e9b463f0b566666ec29c02723b5380f4817655/LICENSE"
+        },
+        {
+          "path": "skills/flood-risk/SKILL.md",
+          "blob_sha": "5e7030d298c4b6e1b4b7c3b3a7bd72fcd2b8a4eb",
+          "sha256": "22d86b3a8d64133c03fde37ad2d037930f2f06de6def03e2e5e6e54e77560ef6",
+          "bytes": 5960,
+          "url": "https://raw.githubusercontent.com/Geovoyant/geospatial-skills/f4e9b463f0b566666ec29c02723b5380f4817655/skills/flood-risk/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-geocoding-skill",
+      "repository_id": 1311097274,
+      "commit": "9f3268a78f2e92a25c49bd557106119dbc4f10c8",
+      "tree": "e2e67556acd8a6c626bf8a9737eb11299a33b8b4",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "5c244d241d37bd5ee1ba6e402a0b0fed3e7f9b4c",
+          "sha256": "9e65ff00e9828fd3a045f1a8d93f9c9466eeb1a611985b35eaa991d27b4d2b62",
+          "bytes": 1499,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-geocoding-skill/9f3268a78f2e92a25c49bd557106119dbc4f10c8/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-geocoding-skill/9f3268a78f2e92a25c49bd557106119dbc4f10c8/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "e9d6eef43220c6dc302bf2a592e9ca3a609d2ba3",
+          "sha256": "1925bac8c3e5fbc0dfa5429eacd1801f37575a20501292c53beb2b0cc822eabc",
+          "bytes": 13229,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-geocoding-skill/9f3268a78f2e92a25c49bd557106119dbc4f10c8/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "3d451dce6d940fd06b69f8ac1f9edbd7482ed77f",
+          "sha256": "9b4d5a4e0010ac46064b59393fb3232daad01f8dac373af144f0c171f2f5436f",
+          "bytes": 169,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-geocoding-skill/9f3268a78f2e92a25c49bd557106119dbc4f10c8/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-change-detection",
+      "repository_id": 1311096194,
+      "commit": "1a3f35fc1cbd23bf1518a2b43b883da0629b7ccc",
+      "tree": "09d57143de8554c38bda9d39bd7f635b29ec884d",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "90c45c8d728547289f6f96a184a54ec486d6ce8b",
+          "sha256": "d411c8faeee9cd543f7a4bbf9b22e64420af99d1327c295a1fb82699373700a5",
+          "bytes": 2507,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-change-detection/1a3f35fc1cbd23bf1518a2b43b883da0629b7ccc/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-change-detection/1a3f35fc1cbd23bf1518a2b43b883da0629b7ccc/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "0d36649ff8361af863cdaa42805099998b2aa3dd",
+          "sha256": "4ebd2967085e898efacd208a961fd938c2f374c4939aa03b7f653d681d2a071f",
+          "bytes": 13099,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-change-detection/1a3f35fc1cbd23bf1518a2b43b883da0629b7ccc/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "030f32b15617ad3017bc33c257220718a2be61d5",
+          "sha256": "80742d94469e17e2d4584e6c196ec5f0a66b509a41f98dcd654e7bff293bbd70",
+          "bytes": 172,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-change-detection/1a3f35fc1cbd23bf1518a2b43b883da0629b7ccc/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-open-elevation",
+      "repository_id": 1311095329,
+      "commit": "adfcee0f654b82e56094717c1a31497617aebad7",
+      "tree": "3212aa5edf12c8c3f21d10072f9893aba238295f",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "136e9902ff5e1cd314b1019a3b5030a9ee94e984",
+          "sha256": "4f9955d4ea224b2bc8c0cbe9ea4aaa73cc5f484f60f8c9a269930e95a39ca7b5",
+          "bytes": 1582,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-open-elevation/adfcee0f654b82e56094717c1a31497617aebad7/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-open-elevation/adfcee0f654b82e56094717c1a31497617aebad7/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "325abe6a16919ea96cf63677e97fa3259aefda04",
+          "sha256": "7ff3fd5af6b8dce1dca594e9f5ac743e7821aeaf42013f02eaabd74a5eecd3e6",
+          "bytes": 8157,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-open-elevation/adfcee0f654b82e56094717c1a31497617aebad7/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "7850ce31fcc03ba7f646edc0f06c42a4404ac4e0",
+          "sha256": "6081655a7a1f763eba0857572777ce8a29860b1db7b944631d1c1801413b6067",
+          "bytes": 166,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-open-elevation/adfcee0f654b82e56094717c1a31497617aebad7/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-worldpop-population",
+      "repository_id": 1311095458,
+      "commit": "907152e5a1b2d341e92f1d9d80e2eaed29a1f149",
+      "tree": "c386f5bbdf468a540ba672472af8f754fced6dde",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "748d5ad94a2755292711d0249a719c5757401f67",
+          "sha256": "80634ffa50ac8909fcb343264ac99270b6bdd26f0f3b50922cc275d7f1c0b286",
+          "bytes": 1873,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-worldpop-population/907152e5a1b2d341e92f1d9d80e2eaed29a1f149/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-worldpop-population/907152e5a1b2d341e92f1d9d80e2eaed29a1f149/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "483339f94ba5099b2a48371e226dd9b41086442f",
+          "sha256": "c6159f84b2012d772b50ac22e30d29bc61111eca33cc20cdd9c241869e941e5b",
+          "bytes": 9460,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-worldpop-population/907152e5a1b2d341e92f1d9d80e2eaed29a1f149/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "03c0d1b2814792d46cf33d07c9cc49d0c375754e",
+          "sha256": "13eb4cf92629cd9ea8810fdb157c7ad6f258f6e267979a081289b4dc7019d48e",
+          "bytes": 181,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-worldpop-population/907152e5a1b2d341e92f1d9d80e2eaed29a1f149/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-netcdf-toolkit",
+      "repository_id": 1311095744,
+      "commit": "60d93817c01e82d09ecee714a086f763088cd98c",
+      "tree": "4a56abc035eabd50e1dcaff8f258948883f51dc9",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "111e64f085ff7e4486cd7475689f006acd29ae95",
+          "sha256": "7896e87ff09ba0147fa5090029ace9d022acf2f74751b8d77e6b3fc5cb08a6e0",
+          "bytes": 1782,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-netcdf-toolkit/60d93817c01e82d09ecee714a086f763088cd98c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-netcdf-toolkit/60d93817c01e82d09ecee714a086f763088cd98c/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "575802acfe57397a9fbb1502f9d7b4c6beb8328a",
+          "sha256": "7b74abd3420024e64693df2bec07a0df7923407d47903e1ba1a25717d9dc015a",
+          "bytes": 10892,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-netcdf-toolkit/60d93817c01e82d09ecee714a086f763088cd98c/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "6f64b3fb7f23c73e8c15758f617cfd83524171d8",
+          "sha256": "3861b64d5c8b6f84ce9e90c51dbf5fde95ef056b117571905f775024b83ce378",
+          "bytes": 166,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-netcdf-toolkit/60d93817c01e82d09ecee714a086f763088cd98c/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-image-composite",
+      "repository_id": 1311095893,
+      "commit": "761d249892cf72ccc5805c9b929b3cae50528073",
+      "tree": "f3991a01d872006e1ef0d8b1e702fcd81fc2687e",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "67e8523b38a3111de5b86e1530e0e187147594c5",
+          "sha256": "511512ee830eaf3f2f19e9a2ed6e07614c7ab8266b104e0388942bb7262bc4e7",
+          "bytes": 1736,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-image-composite/761d249892cf72ccc5805c9b929b3cae50528073/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-image-composite/761d249892cf72ccc5805c9b929b3cae50528073/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "351f255295343530dc863f03b670246274f446c3",
+          "sha256": "7ad3c2c474c7f11b763ee55a028e541ccc44f5038515e715b5f4820b291b64db",
+          "bytes": 12164,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-image-composite/761d249892cf72ccc5805c9b929b3cae50528073/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "1da20cf2e9afd1b80d25f533868d79cc881522a0",
+          "sha256": "14de143bf330ce6488d601ce5edc2e46a80d0c53f2967b432c995ef23ae0c619",
+          "bytes": 169,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-image-composite/761d249892cf72ccc5805c9b929b3cae50528073/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-solar-energy-potential",
+      "repository_id": 1311096645,
+      "commit": "88639dbab4f2a318e660fc9236d67d42a5409e1c",
+      "tree": "d41bdcea95c2fd385c2b5cc2d6a7b97cc4109563",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "054c67f35b844e027aad18ed417f852df324a8ca",
+          "sha256": "7736eebc6ed1d1689afd22dfcd10001fef430e29382688cc631220b39f2c4e29",
+          "bytes": 2140,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-solar-energy-potential/88639dbab4f2a318e660fc9236d67d42a5409e1c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-solar-energy-potential/88639dbab4f2a318e660fc9236d67d42a5409e1c/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "642649c16db1e52fd07bafe1fa2506deced8b1a7",
+          "sha256": "8390dc64dcf83ec9b1591126851c1cee003fba0d40bf1d5ef12a68f4baec4a74",
+          "bytes": 9977,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-solar-energy-potential/88639dbab4f2a318e660fc9236d67d42a5409e1c/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "98967cbfaaabfe4411a8f6dbc0ac277fdf1b589d",
+          "sha256": "e2148dc1ac2f9d003b01181f1615162756819bf1d619f70ccd4348e1a2547f27",
+          "bytes": 190,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-solar-energy-potential/88639dbab4f2a318e660fc9236d67d42a5409e1c/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-osm-data-download",
+      "repository_id": 1311096491,
+      "commit": "77457572c829dd4fc09a38042b3cd20d1801dc6a",
+      "tree": "1e9badd32fb0f6b7e8746e328ab2c2e2958251e7",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "b0d3c8a35eda807b44757f241785a4c201f174a5",
+          "sha256": "6bcc830379c4cbcae8374bbe4b28be43b03a7a8240fabb02c056fc6b0b77e0d7",
+          "bytes": 2194,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-osm-data-download/77457572c829dd4fc09a38042b3cd20d1801dc6a/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-osm-data-download/77457572c829dd4fc09a38042b3cd20d1801dc6a/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "7181837b2fd62d9eb85e76c3afdd02623b375b80",
+          "sha256": "b523713bf29517837e2e2cd12aedb8b668f3bd6b95deff253faec4b654869840",
+          "bytes": 13536,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-osm-data-download/77457572c829dd4fc09a38042b3cd20d1801dc6a/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "0e9388e371ef663de546c812654a2f89c6c978cb",
+          "sha256": "080fef4de80caf95d23a30f6b46296221924f9faed74a292fc7174f416418155",
+          "bytes": 175,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-osm-data-download/77457572c829dd4fc09a38042b3cd20d1801dc6a/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-air-quality-download",
+      "repository_id": 1311097124,
+      "commit": "4548111bdc744d343503bc5923dcccaf0e2a2c42",
+      "tree": "c565c720fbd9fe9f320dcefc7cfa30955f6d4ee4",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "e2dc2b36e6b11558b4de793b4da66895f9a16980",
+          "sha256": "52bc0ead225d7191db34a103bac87efed9ee7c6e429446d7fdb74c325cb25d86",
+          "bytes": 1558,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-air-quality-download/4548111bdc744d343503bc5923dcccaf0e2a2c42/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-air-quality-download/4548111bdc744d343503bc5923dcccaf0e2a2c42/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "ffabca63fd6a979ac22368ef88537a1a9dd3fa5d",
+          "sha256": "352abc18a0e14a42ad6ff3c6637356f0cdeb061767338c6c2a9371fc492787d7",
+          "bytes": 12636,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-air-quality-download/4548111bdc744d343503bc5923dcccaf0e2a2c42/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "44bf4bfaaa94820438dbff051c8b614747795394",
+          "sha256": "b316a5dd2c65ba0881f3a1e3eef4cc659f6d6727f9c056b7f7c79d3cb3135db7",
+          "bytes": 184,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-air-quality-download/4548111bdc744d343503bc5923dcccaf0e2a2c42/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-china-weather-data",
+      "repository_id": 1311095602,
+      "commit": "5763911a11b0eab56e076e57a3da7ff8595ab698",
+      "tree": "0942f92a7039fdc02f5972e7133157ee77cc0c45",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "d8b7abf6b149c8c5a22b7ee90eaaca0c43d29d4c",
+          "sha256": "7fd91b726b79d532c62831f98eb301670c491bb4ff3c5b857ed8300b5967aa1b",
+          "bytes": 2024,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-china-weather-data/5763911a11b0eab56e076e57a3da7ff8595ab698/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-china-weather-data/5763911a11b0eab56e076e57a3da7ff8595ab698/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "eede3f0add7a0c8b368cec117c7f4e143b13477f",
+          "sha256": "151e73098adeef5a3c7a9dca044732e32d46769b4e4ae9891ad1f0cc95fb0f3c",
+          "bytes": 11829,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-china-weather-data/5763911a11b0eab56e076e57a3da7ff8595ab698/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "a005001017059c5f8520c97d82f329723b41f343",
+          "sha256": "6e216aff9a4e091ee156175af3e0953fb94d630dd4fff24009e3c960023547f5",
+          "bytes": 178,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-china-weather-data/5763911a11b0eab56e076e57a3da7ff8595ab698/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-water-body-extraction",
+      "repository_id": 1311096046,
+      "commit": "c152fff59206cd5c9278c3f675e774ce7d6e001c",
+      "tree": "1d431489b9bd50882b4cb78cfc5163c5d75f3431",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "695b89c4fb92836f808b3d30aeb5df8fa2370270",
+          "sha256": "4d7619159f6b9e5451a7e40857ae476f166a35e1e99e4e011f9c7a3cf92f6fc8",
+          "bytes": 2285,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-water-body-extraction/c152fff59206cd5c9278c3f675e774ce7d6e001c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-water-body-extraction/c152fff59206cd5c9278c3f675e774ce7d6e001c/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "73080ca1573ec297b8dc2950569f2a01441896bd",
+          "sha256": "cb05df8701a172877657468b14a83affefacd0abff01e4211a4356b8f10f6755",
+          "bytes": 13035,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-water-body-extraction/c152fff59206cd5c9278c3f675e774ce7d6e001c/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "79d4c3cd280fd45a7fd1ceaa0c0fa93023f17245",
+          "sha256": "0272a772427539b5769da90ebf5664eeab54049c9106ec05763251067aa3e0bf",
+          "bytes": 187,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-water-body-extraction/c152fff59206cd5c9278c3f675e774ce7d6e001c/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ruiduobao/geoskill-global-surface-water",
+      "repository_id": 1311095195,
+      "commit": "955ca1775f37bc9a7c3e295ec9b0ba6839063edf",
+      "tree": "e4003edfcd1e04ef2c503a07dda57f3d7432c36b",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "bc2d67f49682611928830fe825d375c3bee6a7d1",
+          "sha256": "43f881b392fe73140d8952478cc58a76d0018e801c84af0fb883d74cf48fcb52",
+          "bytes": 2173,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-global-surface-water/955ca1775f37bc9a7c3e295ec9b0ba6839063edf/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0af30ffeee6d1aa8cb333e719b79eae00ea8b1c7",
+          "sha256": "f0ab52430bef9c47e313c97664d70837712106070a3b3d0ca4b36bd805126cad",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-global-surface-water/955ca1775f37bc9a7c3e295ec9b0ba6839063edf/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "62e114eeddb6a3de557e7249b7f22bc8e51ec488",
+          "sha256": "b716c8275920cbc719120e1f62b9ee4f0011b0a027196f59697545c8bb4b45a1",
+          "bytes": 10842,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-global-surface-water/955ca1775f37bc9a7c3e295ec9b0ba6839063edf/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "bb0d711937230df9573940db507110651b2e0822",
+          "sha256": "ccafa0ebb80e65fd13c6f841fad1196e4f1306919684da86ee587775c1fb99b3",
+          "bytes": 184,
+          "url": "https://raw.githubusercontent.com/ruiduobao/geoskill-global-surface-water/955ca1775f37bc9a7c3e295ec9b0ba6839063edf/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "dungnotnull/desert-greenhouse-hydroponics-optimization-agent-skill",
+      "repository_id": 1315914846,
+      "commit": "77f3ee313ddd96c27fc56332f00c3edf2b117bac",
+      "tree": "3f4e2eb399f68865cb5b62c0bb5846498b2e8074",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "5d737adbb7be35cd0a07c95e7fb363128b8747cf",
+          "sha256": "8263e9de61dbf84643e3ce953ceb8d4a886cc5047f67982fed1fea1f14148f8c",
+          "bytes": 5204,
+          "url": "https://raw.githubusercontent.com/dungnotnull/desert-greenhouse-hydroponics-optimization-agent-skill/77f3ee313ddd96c27fc56332f00c3edf2b117bac/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b0282debff6bf5e384c7c49b013468d7434b25b1",
+          "sha256": "f30d626ec6f07885130b5fa715bf60a81a606b208c5c8b350564682e2c6dba5c",
+          "bytes": 1111,
+          "url": "https://raw.githubusercontent.com/dungnotnull/desert-greenhouse-hydroponics-optimization-agent-skill/77f3ee313ddd96c27fc56332f00c3edf2b117bac/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "aba55ad53731db2e5b738ac8d26166140e3ead6e",
+          "sha256": "9cb3a8a380d3a6e9ceb7a737499afc441a7f75fac8e2b0e4cf6319b28c31baec",
+          "bytes": 1635,
+          "url": "https://raw.githubusercontent.com/dungnotnull/desert-greenhouse-hydroponics-optimization-agent-skill/77f3ee313ddd96c27fc56332f00c3edf2b117bac/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "robindierckx/open-climate-skills",
+      "repository_id": 1505378751,
+      "commit": "bd1306031c50ba558ee89d8fda9205824d005bb5",
+      "tree": "8158d3f6b70b7f26b31af2e0b7b1ada081079ab2",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "c225680093280cd892e2328fb095cbad28dca5fc",
+          "sha256": "88cf33560f109e06b2b90aa583e703112a31498047e26ebcca454ad985a85020",
+          "bytes": 1494,
+          "url": "https://raw.githubusercontent.com/robindierckx/open-climate-skills/bd1306031c50ba558ee89d8fda9205824d005bb5/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "4478d2d2f0dbefbdd5a58020dbdbe12520b23988",
+          "sha256": "ef5aa347f255d133eac9c4e4b30a59564879460a60d4c71bf6db2661f28f7816",
+          "bytes": 1089,
+          "url": "https://raw.githubusercontent.com/robindierckx/open-climate-skills/bd1306031c50ba558ee89d8fda9205824d005bb5/LICENSE"
+        },
+        {
+          "path": "plugins/open-climate-skills/skills/ghg-standards/SKILL.md",
+          "blob_sha": "e16faf9368481eaa5ae19a65628b3e5d34edf6c9",
+          "sha256": "22f5150a87a36b3571b610f0d2dfca1a6308023958e512cce6c072153e7acf47",
+          "bytes": 1454,
+          "url": "https://raw.githubusercontent.com/robindierckx/open-climate-skills/bd1306031c50ba558ee89d8fda9205824d005bb5/plugins/open-climate-skills/skills/ghg-standards/SKILL.md"
+        },
+        {
+          "path": "plugins/open-climate-skills/LICENSE",
+          "blob_sha": "4478d2d2f0dbefbdd5a58020dbdbe12520b23988",
+          "sha256": "ef5aa347f255d133eac9c4e4b30a59564879460a60d4c71bf6db2661f28f7816",
+          "bytes": 1089,
+          "url": "https://raw.githubusercontent.com/robindierckx/open-climate-skills/bd1306031c50ba558ee89d8fda9205824d005bb5/plugins/open-climate-skills/LICENSE"
+        },
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "blob_sha": "c45950b7bc18958a8c196283dede32d5aaf7c3e3",
+          "sha256": "6adfabb2f7f3f0bd3a536e5ffe96d51443c90f039e2db99c4bd569774fce4559",
+          "bytes": 395,
+          "url": "https://raw.githubusercontent.com/robindierckx/open-climate-skills/bd1306031c50ba558ee89d8fda9205824d005bb5/.agents/plugins/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "0b7f45b930301dea4c9f5065d4f28a78f3f7e216",
+          "sha256": "166dbe1ddd991f7aa55d34d1b9d2fa7f453ea59dd551add74bc7455829197ea8",
+          "bytes": 363,
+          "url": "https://raw.githubusercontent.com/robindierckx/open-climate-skills/bd1306031c50ba558ee89d8fda9205824d005bb5/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": "plugins/open-climate-skills/.claude-plugin/plugin.json",
+          "blob_sha": "b9a5a853056162b89687b342d157cf9c9e4479b8",
+          "sha256": "8b1d1ce08b94f8902931330d48a79751355dfab92c3c942fb663ec8a852d62ef",
+          "bytes": 899,
+          "url": "https://raw.githubusercontent.com/robindierckx/open-climate-skills/bd1306031c50ba558ee89d8fda9205824d005bb5/plugins/open-climate-skills/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "aaronspring/sports-events-climate-skill",
+      "repository_id": 1292795410,
+      "commit": "fd6ce801f45b8b6a5c7d497d753e32dbda13dcea",
+      "tree": "c14d34b44b04e86ba614291764e909f3d5e597d5",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "c7eee9d5f40dce299b660abad2ef0d75d8fd42c6",
+          "sha256": "00d13553a710ec1ccc53251025642214a5805af9f2ac861d62c9dc93bc2a9b0c",
+          "bytes": 3379,
+          "url": "https://raw.githubusercontent.com/aaronspring/sports-events-climate-skill/fd6ce801f45b8b6a5c7d497d753e32dbda13dcea/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0311670f4775f8edcd3c894acd409d0746b05f98",
+          "sha256": "14afdb56ab30c979cf83641f0e099250dd136c457d45500c92571d74005f3e21",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/aaronspring/sports-events-climate-skill/fd6ce801f45b8b6a5c7d497d753e32dbda13dcea/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "e04ce956fcad4d4a0ac604f8d2c838b26816cd15",
+          "sha256": "43af40dc2d7586052c95165bf6c84a99e96da6658f9a66f14796da069320a294",
+          "bytes": 8109,
+          "url": "https://raw.githubusercontent.com/aaronspring/sports-events-climate-skill/fd6ce801f45b8b6a5c7d497d753e32dbda13dcea/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "ofuhrer/ch2025-skills",
+      "repository_id": 1443126996,
+      "commit": "6e9f70d4fd31220d4fb3a502d3d75f5e11bd1d76",
+      "tree": "84a315c2d81c39c18e6455f5a08e0003c9903344",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "31f4544cbf994144d3ab05a08cbd9bbf89cc7b8f",
+          "sha256": "b6184506dede2e8c93d037b81fc7f06c893ed87969a3a9def3f0495e255aaf9d",
+          "bytes": 6277,
+          "url": "https://raw.githubusercontent.com/ofuhrer/ch2025-skills/6e9f70d4fd31220d4fb3a502d3d75f5e11bd1d76/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "49452aa0c3688702af6d1143dfc79f172bf3d234",
+          "sha256": "7742939cc1bb7a6aa228c847c28d0512738515f948383df2f2ecae4279386cf1",
+          "bytes": 652,
+          "url": "https://raw.githubusercontent.com/ofuhrer/ch2025-skills/6e9f70d4fd31220d4fb3a502d3d75f5e11bd1d76/LICENSE"
+        },
+        {
+          "path": "skills/ch2025/SKILL.md",
+          "blob_sha": "e0fbf27cd2bc620f6f934d7dc32408ceaac18df2",
+          "sha256": "e66c674dff17710ed8ae62f670d30df45e52e46b3fee45505a372e1c42083cb6",
+          "bytes": 5155,
+          "url": "https://raw.githubusercontent.com/ofuhrer/ch2025-skills/6e9f70d4fd31220d4fb3a502d3d75f5e11bd1d76/skills/ch2025/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "c6edcab505d2ada44592a6ded5697c646e46e9b8",
+          "sha256": "f5d3346e17bd7eb6ac0ac750fc2e1f3255d019d635b653f5b6a0b47139d7db05",
+          "bytes": 254,
+          "url": "https://raw.githubusercontent.com/ofuhrer/ch2025-skills/6e9f70d4fd31220d4fb3a502d3d75f5e11bd1d76/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "5cd37b9d66f18b06f111ea2f84953919add1a3d9",
+          "sha256": "e9c989d186462eb2ffa3fadd12fd72e0bbe7ad30197c2935cd397ca3ae6dd640",
+          "bytes": 328,
+          "url": "https://raw.githubusercontent.com/ofuhrer/ch2025-skills/6e9f70d4fd31220d4fb3a502d3d75f5e11bd1d76/.claude-plugin/plugin.json"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "blob_sha": "c625cb9137b4d66234608dbe296fba6ab25baef5",
+          "sha256": "57aaf25b3f49b347fdb4a82b4d9e1999d3ccf1aecc3ab233d603b2cf1f4f5f48",
+          "bytes": 629,
+          "url": "https://raw.githubusercontent.com/ofuhrer/ch2025-skills/6e9f70d4fd31220d4fb3a502d3d75f5e11bd1d76/.codex-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "DaoMingyuan/QGIS-kanyu-mcp-DeepSeek-harness",
+      "repository_id": 1511172515,
+      "commit": "f673920a13bc8a14176c18c069d3ca6110ceb1e8",
+      "tree": "ea33deb1e67f8a86e25fbfc056831f4a7bbfa718",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "359f44ec2df669db6987851d480e3b1dcad177df",
+          "sha256": "90cc18e8a74c5f50a554dd38dfb28337c2c0dc9b59e1e811a0d1b428535cc815",
+          "bytes": 2173,
+          "url": "https://raw.githubusercontent.com/DaoMingyuan/QGIS-kanyu-mcp-DeepSeek-harness/f673920a13bc8a14176c18c069d3ca6110ceb1e8/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "4a56493df96ffbfcd470b1ea017e9703cdb683a3",
+          "sha256": "f56d299757d23a59299015539e6cd91314c2cc5d1f51cf39cee37373ea12aa30",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/DaoMingyuan/QGIS-kanyu-mcp-DeepSeek-harness/f673920a13bc8a14176c18c069d3ca6110ceb1e8/LICENSE"
+        },
+        {
+          "path": "skills/qgis-plugin-builder/SKILL.md",
+          "blob_sha": "543f1e5112f99a5c792d55cd64275f822dbad741",
+          "sha256": "f635c0f5dc488520de20dd69161821407ca5c4633a7224e52c50068fca386c4f",
+          "bytes": 3770,
+          "url": "https://raw.githubusercontent.com/DaoMingyuan/QGIS-kanyu-mcp-DeepSeek-harness/f673920a13bc8a14176c18c069d3ca6110ceb1e8/skills/qgis-plugin-builder/SKILL.md"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob_sha": "d6823d618f6312f943d8a55ce6432a65c27261c6",
+          "sha256": "c53487750c295cfe73bf10d0603c1475a801e7b72d423a06c827becebbbf7c2e",
+          "bytes": 1214,
+          "url": "https://raw.githubusercontent.com/DaoMingyuan/QGIS-kanyu-mcp-DeepSeek-harness/f673920a13bc8a14176c18c069d3ca6110ceb1e8/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    },
+    {
+      "full_name": "dungnotnull/ocean-plastic-satellite-detection-agent-skill",
+      "repository_id": 1307343151,
+      "commit": "b4686ab622cb247dc377439e4eb640d0d5ca34ca",
+      "tree": "13f78862f5d31982aaf950e337d5d61e93db39ca",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "6e0fc059b5e6a62fdb75779f7f455c184641bdd9",
+          "sha256": "bd310fb7692d6deb15fe590894b5491cd7e14cb066a5176121d6fb4b9ff67a57",
+          "bytes": 3162,
+          "url": "https://raw.githubusercontent.com/dungnotnull/ocean-plastic-satellite-detection-agent-skill/b4686ab622cb247dc377439e4eb640d0d5ca34ca/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "282f49773c220fdf99b69c5029b51ee61ff759f7",
+          "sha256": "b8bb12aa9b90f04bd71995aa06eb49a6bd8c23510fd31b78c0c73ad968ca1873",
+          "bytes": 1077,
+          "url": "https://raw.githubusercontent.com/dungnotnull/ocean-plastic-satellite-detection-agent-skill/b4686ab622cb247dc377439e4eb640d0d5ca34ca/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "fc16f20381f2f67ae0989d9564bfd6220bb192e5",
+          "sha256": "2c2772337e665a7ff7b927085c9c1cca4f480a7840fe43f5b204feef830ecac6",
+          "bytes": 16078,
+          "url": "https://raw.githubusercontent.com/dungnotnull/ocean-plastic-satellite-detection-agent-skill/b4686ab622cb247dc377439e4eb640d0d5ca34ca/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "syu-tan/sar-advisor-skills",
+      "repository_id": 1514685981,
+      "commit": "19e85b5bf807f7e78ad62fbc9b18e3e350a46de6",
+      "tree": "291ee51836b5c7adb70da8d6769e3a50df476c45",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "f3ea21c29e3d6073e51b29be3f81702c3fed76e1",
+          "sha256": "242e85ed0a57a20d14fc98d56c93820f7f42ef7b435db06d9d4136c948e94a6a",
+          "bytes": 13631,
+          "url": "https://raw.githubusercontent.com/syu-tan/sar-advisor-skills/19e85b5bf807f7e78ad62fbc9b18e3e350a46de6/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "url": "https://raw.githubusercontent.com/syu-tan/sar-advisor-skills/19e85b5bf807f7e78ad62fbc9b18e3e350a46de6/LICENSE"
+        },
+        {
+          "path": "sar-implementation-advisor/SKILL.md",
+          "blob_sha": "54d9c3abf5f356ce41e0b4c8efb130c24601fa72",
+          "sha256": "0eede7f2c0521be7da316d622f9eb7b7035844bc06db29be0fd736e72ad6e25f",
+          "bytes": 20413,
+          "url": "https://raw.githubusercontent.com/syu-tan/sar-advisor-skills/19e85b5bf807f7e78ad62fbc9b18e3e350a46de6/sar-implementation-advisor/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "dungnotnull/ai-coastal-erosion-monitoring-agent-skill",
+      "repository_id": 1316922508,
+      "commit": "321b548299b361f3f6fb5481ede6385c1e4cd595",
+      "tree": "5aebc5750d84b3929c6b06c52cb7399c1cd4879e",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "5a4e5080ee4da35a0ec039673897c59eb27f7920",
+          "sha256": "237c30ab71265f440bc96e1cf3c62580fdc95e68fde05b669fdbae4ae2f26833",
+          "bytes": 3235,
+          "url": "https://raw.githubusercontent.com/dungnotnull/ai-coastal-erosion-monitoring-agent-skill/321b548299b361f3f6fb5481ede6385c1e4cd595/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a4e01746189f73306af9e32318f74ee367ad9ef8",
+          "sha256": "b8e95f3eb81237e4d5f076b48095bbe2f8e9b534c03729b60156986d9dc1bcc7",
+          "bytes": 1099,
+          "url": "https://raw.githubusercontent.com/dungnotnull/ai-coastal-erosion-monitoring-agent-skill/321b548299b361f3f6fb5481ede6385c1e4cd595/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "6a4db6bec172d68e4011a7cd3f14b66ef25691fc",
+          "sha256": "725b3d87e170e1c59d186e7eafea98ba216830aff7e156dff94c25784c39bb4d",
+          "bytes": 15298,
+          "url": "https://raw.githubusercontent.com/dungnotnull/ai-coastal-erosion-monitoring-agent-skill/321b548299b361f3f6fb5481ede6385c1e4cd595/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "unitreerobotics/unitree_robotskills",
+      "repository_id": 1436790685,
+      "commit": "30087851a2ef1548a9488719763083a18cd6e7c0",
+      "tree": "d89149743064017419cfe68ea2e3929ac9476ea5",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "4afa4c0631e3b02372a132c5f7ed916f48ad6c86",
+          "sha256": "865eec7a8f93ada3d1c2ac5a5a10cc85645ae88a40881ee41a49930923033d61",
+          "bytes": 15004,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/LICENSE"
+        },
+        {
+          "path": "skills/g1d-draw/SKILL.md",
+          "blob_sha": "d9e3358b0dee3f1ea14c9488071b06899e445932",
+          "sha256": "2d8cba8a160c6560a918f74907dfbf936818e8a4c8e92e2621e8def369361a9f",
+          "bytes": 11272,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/g1d-draw/SKILL.md"
+        },
+        {
+          "path": "skills/g1d-gomoku/models/g1/licenses/LICENSE-APACHE-2.0",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/g1d-gomoku/models/g1/licenses/LICENSE-APACHE-2.0"
+        },
+        {
+          "path": "skills/g1d-gomoku/models/g1/licenses/LICENSE-UNITREE-ROS",
+          "blob_sha": "6dfdadaa90baa4f7bea7400d3c4e8b9c784ae37f",
+          "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+          "bytes": 1558,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/g1d-gomoku/models/g1/licenses/LICENSE-UNITREE-ROS"
+        },
+        {
+          "path": "skills/g1d-gomoku/models/g1/licenses/NOTICE-XR-TELEOPERATE",
+          "blob_sha": "1c019997a30fb6f5c8330d6017dccf49f5e44017",
+          "sha256": "63762ccebdb836cf2bae6b1ae0de526e7499dbf45e554c790ebc45942cce3e36",
+          "bytes": 1151,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/g1d-gomoku/models/g1/licenses/NOTICE-XR-TELEOPERATE"
+        },
+        {
+          "path": "skills/g1d-gomoku/src/unitree_sdk2py/LICENSE",
+          "blob_sha": "42d2e648c8881ea075a3bc386c91669290b2e386",
+          "sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25",
+          "bytes": 1559,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/g1d-gomoku/src/unitree_sdk2py/LICENSE"
+        },
+        {
+          "path": "skills/r1d-chess/setup/arm-calibration/r1_d/provenance/LICENSE.upstream",
+          "blob_sha": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe",
+          "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+          "bytes": 10173,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/r1d-chess/setup/arm-calibration/r1_d/provenance/LICENSE.upstream"
+        },
+        {
+          "path": "skills/r1d-chess/setup/arm-calibration/r1_d/third_party/unitree_sdk2_python/LICENSE.unitree_sdk2_python",
+          "blob_sha": "42d2e648c8881ea075a3bc386c91669290b2e386",
+          "sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25",
+          "bytes": 1559,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/r1d-chess/setup/arm-calibration/r1_d/third_party/unitree_sdk2_python/LICENSE.unitree_sdk2_python"
+        },
+        {
+          "path": "skills/r1d-chess/third_party/robot_runtime/LICENSE",
+          "blob_sha": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe",
+          "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+          "bytes": 10173,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/r1d-chess/third_party/robot_runtime/LICENSE"
+        },
+        {
+          "path": "skills/r1d-meeting-room-tidy/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "f930221cab21ec7efa57a5ec7f6e4a5d746f4227",
+          "sha256": "ccc502ea25b888d0ca079ec104c1dc17514094f30d80b31d3225feff26aca59b",
+          "bytes": 3265,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/r1d-meeting-room-tidy/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "skills/r1d-meeting-room-tidy/THIRD_PARTY_NOTICES.zh.md",
+          "blob_sha": "bb04f0ea70cfdf78413e7fd859e66daa79efdeb1",
+          "sha256": "c4a65db161a9b9841e85e550c8150c1f6bc7f11aea6f058545928d40f9d1431a",
+          "bytes": 2370,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/r1d-meeting-room-tidy/THIRD_PARTY_NOTICES.zh.md"
+        },
+        {
+          "path": "skills/r1d-plates-to-counter/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "fedf8238a3ad877576722b01dd3a3029ba76f654",
+          "sha256": "42e84729685df689c90dc83a7b9c611b3e8d26d4387e4bdd3d090c84fe1a6736",
+          "bytes": 3335,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/r1d-plates-to-counter/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "skills/r1d-plates-to-counter/THIRD_PARTY_NOTICES.zh.md",
+          "blob_sha": "1528d392433a0697f9be19c417077f7f606d448f",
+          "sha256": "d9e645c0520e0dac5f3a5f0872306500c2cf6f78cae4e5ac85fdb5343c6dc1da",
+          "bytes": 2438,
+          "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/30087851a2ef1548a9488719763083a18cd6e7c0/skills/r1d-plates-to-counter/THIRD_PARTY_NOTICES.zh.md"
+        }
+      ]
+    },
+    {
+      "full_name": "jjmartres/reachy-mini-sdk-skill",
+      "repository_id": 1127615416,
+      "commit": "7a94b040df4d0506096b04d1754bd610bc4b30c6",
+      "tree": "ae8a234206c968e090d88c6aa7b89bd7fa2a5e65",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "52326f32df3aaa2d7a81f912b324e608ca469bb3",
+          "sha256": "ff85743e40dccfa8a81b289cfbe33395c1747e40e8debce1c8dafcc0566b53e7",
+          "bytes": 7565,
+          "url": "https://raw.githubusercontent.com/jjmartres/reachy-mini-sdk-skill/7a94b040df4d0506096b04d1754bd610bc4b30c6/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a3cc809b9247bb4258fb477c9ebd9cc59a91efc9",
+          "sha256": "b3c7c4a57f08ed47838e9d49949d9809d10b5d36265ee11cf2135ca009cd7d72",
+          "bytes": 1078,
+          "url": "https://raw.githubusercontent.com/jjmartres/reachy-mini-sdk-skill/7a94b040df4d0506096b04d1754bd610bc4b30c6/LICENSE"
+        },
+        {
+          "path": "skill/SKILL.md",
+          "blob_sha": "0bfd0833117634f3219dcf452b71781c05680f8c",
+          "sha256": "e38737d611ba38103c04451fe8f250c2326ce5d8cd89930383eac70d9cf2fe1f",
+          "bytes": 6981,
+          "url": "https://raw.githubusercontent.com/jjmartres/reachy-mini-sdk-skill/7a94b040df4d0506096b04d1754bd610bc4b30c6/skill/SKILL.md"
+        },
+        {
+          "path": "skill/LICENSE.txt",
+          "blob_sha": "a3cc809b9247bb4258fb477c9ebd9cc59a91efc9",
+          "sha256": "b3c7c4a57f08ed47838e9d49949d9809d10b5d36265ee11cf2135ca009cd7d72",
+          "bytes": 1078,
+          "url": "https://raw.githubusercontent.com/jjmartres/reachy-mini-sdk-skill/7a94b040df4d0506096b04d1754bd610bc4b30c6/skill/LICENSE.txt"
+        }
+      ]
+    },
+    {
+      "full_name": "MADAO-00/engineering-cybernetics-skill",
+      "repository_id": 1346866917,
+      "commit": "2b4c846a073217f697628be5bcbec3670fc96424",
+      "tree": "4d863a17a0e08a4a54b24e16bfe7e22de249fc0d",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "07409604b1ac98ef1ccde80a8506f93989b6d211",
+          "sha256": "6ad52de5c46147a0a73db5cc0ff5715dba466cfa8854c730c8460584145b2e1e",
+          "bytes": 19883,
+          "url": "https://raw.githubusercontent.com/MADAO-00/engineering-cybernetics-skill/2b4c846a073217f697628be5bcbec3670fc96424/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "538a8792b61e45dd575ff6caa918b70a3a63a1da",
+          "sha256": "72476bef7edcaac8df8ed532ac8c449ccf68b1d326898baf07b9d05461303481",
+          "bytes": 1102,
+          "url": "https://raw.githubusercontent.com/MADAO-00/engineering-cybernetics-skill/2b4c846a073217f697628be5bcbec3670fc96424/LICENSE"
+        },
+        {
+          "path": "plugins/engineering-cybernetics-robotics/skills/engineering-cybernetics-robotics/SKILL.md",
+          "blob_sha": "9a4de10e2da693672afb30ce32c1e09ac2e7bbee",
+          "sha256": "34863e98c904f3e24880c833846e7f2cfa3ad5615dab62b502f564b68b3f6bdf",
+          "bytes": 10654,
+          "url": "https://raw.githubusercontent.com/MADAO-00/engineering-cybernetics-skill/2b4c846a073217f697628be5bcbec3670fc96424/plugins/engineering-cybernetics-robotics/skills/engineering-cybernetics-robotics/SKILL.md"
+        },
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "blob_sha": "e30c8211ecf6e234b545b11fa017f0bbe25897e3",
+          "sha256": "6bff0283db89f2ff2280e978f5ed5c44dfd89ff7a5b255b13d86bb5894f296db",
+          "bytes": 450,
+          "url": "https://raw.githubusercontent.com/MADAO-00/engineering-cybernetics-skill/2b4c846a073217f697628be5bcbec3670fc96424/.agents/plugins/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "10da5bcbb954f80061c288a49677f3cc4af4cbd3",
+          "sha256": "40c3db42a89c8dc052c4d3dfeac1eac8b49e9e53900af0bc5eb50e50012e917d",
+          "bytes": 667,
+          "url": "https://raw.githubusercontent.com/MADAO-00/engineering-cybernetics-skill/2b4c846a073217f697628be5bcbec3670fc96424/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": "plugins/engineering-cybernetics-robotics/.claude-plugin/plugin.json",
+          "blob_sha": "6eca877d7fafe87da0d1ca9d01801545860988d6",
+          "sha256": "4cd62003c5a6717d60fc7f02cfc1450421a2eaa4468c31b45caaf4690e3603ad",
+          "bytes": 526,
+          "url": "https://raw.githubusercontent.com/MADAO-00/engineering-cybernetics-skill/2b4c846a073217f697628be5bcbec3670fc96424/plugins/engineering-cybernetics-robotics/.claude-plugin/plugin.json"
+        },
+        {
+          "path": "plugins/engineering-cybernetics-robotics/.codex-plugin/plugin.json",
+          "blob_sha": "cc94f30ae13befbaaadee0b57573a17e6452284f",
+          "sha256": "534e0ddc8e7325a427006689189db6a62c5ea5bbf995411c6aaefca3b73b93b3",
+          "bytes": 1345,
+          "url": "https://raw.githubusercontent.com/MADAO-00/engineering-cybernetics-skill/2b4c846a073217f697628be5bcbec3670fc96424/plugins/engineering-cybernetics-robotics/.codex-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "ianhequn/agent-home-robot-hub",
+      "repository_id": 1461361209,
+      "commit": "317ba1f4df54d88b0ba0bc96931352c52a0c4afe",
+      "tree": "51187f8adb39ef4dec29444c917bd950e9571dae",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "166307d1502ba8f3790ab36a615e760c7a919c04",
+          "sha256": "b8a12a211bce358a528771755ef59b190fc5a9d1ab1c7662c4cabc9186c7656d",
+          "bytes": 9571,
+          "url": "https://raw.githubusercontent.com/ianhequn/agent-home-robot-hub/317ba1f4df54d88b0ba0bc96931352c52a0c4afe/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b4e5182564c7de7985f65f5627aa6a70a5b38ecc",
+          "sha256": "82f4d54ac640d509e5cfd957d0db0d79ec288f8a25e58ce5524908b5380320f0",
+          "bytes": 1065,
+          "url": "https://raw.githubusercontent.com/ianhequn/agent-home-robot-hub/317ba1f4df54d88b0ba0bc96931352c52a0c4afe/LICENSE"
+        },
+        {
+          "path": "skills/sensor-onboarding/SKILL.md",
+          "blob_sha": "9a944ade22f9a2166967717f8b9024775152162a",
+          "sha256": "10db203453268ba3c98f25078faeb41c29a20c6e91b6d791ba3ab2c6c0a5cff9",
+          "bytes": 2558,
+          "url": "https://raw.githubusercontent.com/ianhequn/agent-home-robot-hub/317ba1f4df54d88b0ba0bc96931352c52a0c4afe/skills/sensor-onboarding/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "fujitatomoya/ros2-agent-kit",
+      "repository_id": 1468205598,
+      "commit": "9e219a26494578ede337d7acb3080047d703ea4e",
+      "tree": "b5cec917c64b8607fede990d5382551e549f76f0",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "8ce9f31f8c60570e9e62ebbf08ef32e9df400534",
+          "sha256": "d4259ea7c97d97a265e81c1cf8db67afbc95ebe3efb654494245250debda07b6",
+          "bytes": 37418,
+          "url": "https://raw.githubusercontent.com/fujitatomoya/ros2-agent-kit/9e219a26494578ede337d7acb3080047d703ea4e/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "url": "https://raw.githubusercontent.com/fujitatomoya/ros2-agent-kit/9e219a26494578ede337d7acb3080047d703ea4e/LICENSE"
+        },
+        {
+          "path": "skills/commit/SKILL.md",
+          "blob_sha": "db73f1b22077b9a2ad2c096324f46bac232d2be5",
+          "sha256": "e8af42a21b904fd08b0e9018d80b2c14d4fad6310a341d2fadf5044fc49bbbf2",
+          "bytes": 3340,
+          "url": "https://raw.githubusercontent.com/fujitatomoya/ros2-agent-kit/9e219a26494578ede337d7acb3080047d703ea4e/skills/commit/SKILL.md"
+        },
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "blob_sha": "69d5f37d346cffb09a927c9c8dbb89538cf4a32f",
+          "sha256": "3a0481aff693eb4e1aeee9ad53dc4e505ff6069fefab7c3fce5fa928f3ecc598",
+          "bytes": 304,
+          "url": "https://raw.githubusercontent.com/fujitatomoya/ros2-agent-kit/9e219a26494578ede337d7acb3080047d703ea4e/.agents/plugins/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "304bc05651fb6dc849224f51ecfd9c696b1f97b1",
+          "sha256": "1cc4fba0f1ae4cc2a41ec0fd47d4b0c6eb1707976bac5903a7d83c2943012dc7",
+          "bytes": 529,
+          "url": "https://raw.githubusercontent.com/fujitatomoya/ros2-agent-kit/9e219a26494578ede337d7acb3080047d703ea4e/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "5ec1ca6cfafa0f5dbd4cc432224ca51d810025c7",
+          "sha256": "881b4e3eb3fd7f5090015e3b4f471a9ce2676b7ffe35645901a22aa21ee999a2",
+          "bytes": 730,
+          "url": "https://raw.githubusercontent.com/fujitatomoya/ros2-agent-kit/9e219a26494578ede337d7acb3080047d703ea4e/.claude-plugin/plugin.json"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "blob_sha": "3bb55f93d00293d9bbf0d013ee7d90b8884990b3",
+          "sha256": "e92423b26f072c81f98e40162d8bf7c8a634624d15382189c963c62ddf6eda2f",
+          "bytes": 613,
+          "url": "https://raw.githubusercontent.com/fujitatomoya/ros2-agent-kit/9e219a26494578ede337d7acb3080047d703ea4e/.codex-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "BaraaLazkani/ros2-sim-skill",
+      "repository_id": 1289158541,
+      "commit": "97cd3cec17b89b28c577a001285bcace35ec2374",
+      "tree": "66503c0a30d506362db10a27210c42b3954bfa4a",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "c9b3a559ab919ed48d9dd7b49c3a3cf32200025a",
+          "sha256": "8910e7594048ba4247e69120c38d5672dafbf5d8a7656b0230484918a16d0b5b",
+          "bytes": 8380,
+          "url": "https://raw.githubusercontent.com/BaraaLazkani/ros2-sim-skill/97cd3cec17b89b28c577a001285bcace35ec2374/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "be652f4ee445e14e4eff645d4d989200a1a5e96c",
+          "sha256": "e66e083cf05940cea95e9241ff25224b3637fb3c266684cc825e13daaeaf87c7",
+          "bytes": 1070,
+          "url": "https://raw.githubusercontent.com/BaraaLazkani/ros2-sim-skill/97cd3cec17b89b28c577a001285bcace35ec2374/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "4b87c65f2d2f21aa904f70d4bab75155f93973e0",
+          "sha256": "95fae6198bb409e32a1756806aa89600239754a56e7341183221132046e326c7",
+          "bytes": 19412,
+          "url": "https://raw.githubusercontent.com/BaraaLazkani/ros2-sim-skill/97cd3cec17b89b28c577a001285bcace35ec2374/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "d23d88e2bc47b314c5448a18e3a28f11bfd2441a",
+          "sha256": "4837eb35bafbe04f292a50cd42cdadfb9e88011b925cf99bd6a3966487200350",
+          "bytes": 544,
+          "url": "https://raw.githubusercontent.com/BaraaLazkani/ros2-sim-skill/97cd3cec17b89b28c577a001285bcace35ec2374/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "8da1538c5c99098fa3fe34d359a8594290460242",
+          "sha256": "3475d0374ba5a5a74cfd9b7843b2f4eb700ced437a690a095540d7c9674738f4",
+          "bytes": 820,
+          "url": "https://raw.githubusercontent.com/BaraaLazkani/ros2-sim-skill/97cd3cec17b89b28c577a001285bcace35ec2374/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "doer0312/ros2-workspace-skill",
+      "repository_id": 1298005241,
+      "commit": "35d5bf32a4cdf279fb2a86a9d8562da417858b2b",
+      "tree": "ce5fc31ee3f9458def002be1fb43aae79853c8c4",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "34c446b917a82167a70c700883bc8040d9334594",
+          "sha256": "815cfaaaee347e0634735b73ff40541ddb5e4a1fc0176dd3cdddb8e144e1b712",
+          "bytes": 2390,
+          "url": "https://raw.githubusercontent.com/doer0312/ros2-workspace-skill/35d5bf32a4cdf279fb2a86a9d8562da417858b2b/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "7fd4f83ca59e2d0616c5c41bcbd3d00b3ccb5985",
+          "sha256": "6ab80ff706204352d605a826c6e8c070d62eaa52e01494c6a05dde85f91ccedf",
+          "bytes": 10259,
+          "url": "https://raw.githubusercontent.com/doer0312/ros2-workspace-skill/35d5bf32a4cdf279fb2a86a9d8562da417858b2b/LICENSE"
+        },
+        {
+          "path": "skills/ros2-workspace-analysis/SKILL.md",
+          "blob_sha": "016d8f88ed11d0edd528e79a9f1c84b960c62055",
+          "sha256": "c80ef403bf5d025da10f4e2b14bce22d6b37ac823617f4b016627687a51b9fba",
+          "bytes": 4940,
+          "url": "https://raw.githubusercontent.com/doer0312/ros2-workspace-skill/35d5bf32a4cdf279fb2a86a9d8562da417858b2b/skills/ros2-workspace-analysis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "chihungtzeng/ros2-jazzy-skills",
+      "repository_id": 1509826011,
+      "commit": "fced42e7293aec02b9ef4d3d6965a68b77a27d9c",
+      "tree": "edef54ad554b0e39f97a35d2a3283dd5e3d976ab",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "d5570604355645bce77b964063310d161ad9f623",
+          "sha256": "c4d7b927212192219b45d4c848fb3b6a644f9535ed2162786cd4f9caf6daa531",
+          "bytes": 5676,
+          "url": "https://raw.githubusercontent.com/chihungtzeng/ros2-jazzy-skills/fced42e7293aec02b9ef4d3d6965a68b77a27d9c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "url": "https://raw.githubusercontent.com/chihungtzeng/ros2-jazzy-skills/fced42e7293aec02b9ef4d3d6965a68b77a27d9c/LICENSE"
+        },
+        {
+          "path": "ros2-jazzy-skills/SKILL.md",
+          "blob_sha": "b24251dcdb70b35a9e7661522a7e98777e986321",
+          "sha256": "147d3f749b85fe4e2c5a34a85bd4b80fc597fd27b99436b7a316e756f5bbc513",
+          "bytes": 5813,
+          "url": "https://raw.githubusercontent.com/chihungtzeng/ros2-jazzy-skills/fced42e7293aec02b9ef4d3d6965a68b77a27d9c/ros2-jazzy-skills/SKILL.md"
+        },
+        {
+          "path": "ros2-jazzy-skills/assets/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "url": "https://raw.githubusercontent.com/chihungtzeng/ros2-jazzy-skills/fced42e7293aec02b9ef4d3d6965a68b77a27d9c/ros2-jazzy-skills/assets/LICENSE"
+        }
+      ]
+    },
+    {
+      "full_name": "Chandan-kumar-R/ros2-field-skills",
+      "repository_id": 1506909044,
+      "commit": "d47ab9a12deaec495703ff3175d53a3d998c0cbb",
+      "tree": "bef9b41c8c3ad33ff35150e05bb69a27ae81d06d",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "37d0dd5465ced3dfc52928ef04c4e8281392b231",
+          "sha256": "692681fcb8a75222662f214140ded7f3f8ee43959f0636d384216c6698306dc7",
+          "bytes": 17357,
+          "url": "https://raw.githubusercontent.com/Chandan-kumar-R/ros2-field-skills/d47ab9a12deaec495703ff3175d53a3d998c0cbb/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "url": "https://raw.githubusercontent.com/Chandan-kumar-R/ros2-field-skills/d47ab9a12deaec495703ff3175d53a3d998c0cbb/LICENSE"
+        },
+        {
+          "path": "skills/good-monday/SKILL.md",
+          "blob_sha": "9ba0a933bce3ab6cfba134eda46fa6c4087f50e7",
+          "sha256": "8bda8ccff44db548c6b39dcafd771ce04dd8681b880e9c4344ed667252f93662",
+          "bytes": 4536,
+          "url": "https://raw.githubusercontent.com/Chandan-kumar-R/ros2-field-skills/d47ab9a12deaec495703ff3175d53a3d998c0cbb/skills/good-monday/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "d3183d6b0a492f90b4b50fe8eaa6c2ee25a60eba",
+          "sha256": "8eab4386800c42c7a98db9a9a97ca1c23ea81e0a231debfeaa99ad08842e6407",
+          "bytes": 567,
+          "url": "https://raw.githubusercontent.com/Chandan-kumar-R/ros2-field-skills/d47ab9a12deaec495703ff3175d53a3d998c0cbb/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "fd23883c6e076214c644b56919f09e19446bace7",
+          "sha256": "fb70c1a3f6bfbacbd5d74df11f1933903e8f57cb853e56f02770314c2ec0c1c5",
+          "bytes": 703,
+          "url": "https://raw.githubusercontent.com/Chandan-kumar-R/ros2-field-skills/d47ab9a12deaec495703ff3175d53a3d998c0cbb/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "lzhshq/ros2-humble-docker-project-skill",
+      "repository_id": 1251263471,
+      "commit": "e3266dbec4ddc69835187feb3dffde61491855a4",
+      "tree": "782913d2f62e7a1480528d83cf5f155159f58278",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "c79589681e4c75733a32da3d5165822484fed07a",
+          "sha256": "37b42d87f9e937e47676860b6684733469e38f2c26b4d5a738a24ee78a07b438",
+          "bytes": 6789,
+          "url": "https://raw.githubusercontent.com/lzhshq/ros2-humble-docker-project-skill/e3266dbec4ddc69835187feb3dffde61491855a4/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0f4221adcc64a24f1b6529816978ba5ff2dc1d50",
+          "sha256": "c627c3323699b2fe3d051650d2422139bcb1a230752a680a1fe5d6695895f02f",
+          "bytes": 1063,
+          "url": "https://raw.githubusercontent.com/lzhshq/ros2-humble-docker-project-skill/e3266dbec4ddc69835187feb3dffde61491855a4/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "429e8ea9f7902d7f3e1480025120789e277e6ba2",
+          "sha256": "0a555b4fd718640f9e1e308bacab2ef6ab2a74c418e524a03e14281126a6531f",
+          "bytes": 5540,
+          "url": "https://raw.githubusercontent.com/lzhshq/ros2-humble-docker-project-skill/e3266dbec4ddc69835187feb3dffde61491855a4/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "a1574727816-max/unitree-wsl2-ros2-skill",
+      "repository_id": 1480770488,
+      "commit": "6decfcac37ee6daaa86a7683d9d6380cd721833a",
+      "tree": "18d53e3027c7b7ddc7ac1dbbac18f38149be5378",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "5f2f3642f5ee08b60bc94b828021d980ffab3022",
+          "sha256": "566ad6e7f846548847cd66755518f2cf06a5da5add25f61762eadb4a49026ffa",
+          "bytes": 3842,
+          "url": "https://raw.githubusercontent.com/a1574727816-max/unitree-wsl2-ros2-skill/6decfcac37ee6daaa86a7683d9d6380cd721833a/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "14ef32b7714962fc8971b2aaf9218c1c69c8b187",
+          "sha256": "f12cf93fa9971984924276f629b478ef659ee736ee7df66f99620dd21329de44",
+          "bytes": 1061,
+          "url": "https://raw.githubusercontent.com/a1574727816-max/unitree-wsl2-ros2-skill/6decfcac37ee6daaa86a7683d9d6380cd721833a/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "19ca87f9f2a44afc3b26d763ca91c642bb7e7b47",
+          "sha256": "55951d1067e87c497f3a563a4d1def45217a4d17e49fe202562a95c9db5f0e57",
+          "bytes": 8118,
+          "url": "https://raw.githubusercontent.com/a1574727816-max/unitree-wsl2-ros2-skill/6decfcac37ee6daaa86a7683d9d6380cd721833a/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "wzyn20051216/solidworks-automation-skill",
+      "repository_id": 1184045765,
+      "commit": "097a56c35784748add5ebfe0fa9613115b84604e",
+      "tree": "04036793f8b077f2b80dd733e514381180b6b2cf",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "6aee468cb8419d2fac458efd4611d6406e11938e",
+          "sha256": "ae00c032627e93ec19a7d4bb3fffcf878b4693c550c10ed2fe81e5c6ef40be2a",
+          "bytes": 20204,
+          "url": "https://raw.githubusercontent.com/wzyn20051216/solidworks-automation-skill/097a56c35784748add5ebfe0fa9613115b84604e/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "29dd517b47fa0c9faf9ab651c44ed2f45e42088b",
+          "sha256": "c4fdf46b5ebb48917864deffb876ef098af2d7ac7392616c9015e1a4cf6af862",
+          "bytes": 1097,
+          "url": "https://raw.githubusercontent.com/wzyn20051216/solidworks-automation-skill/097a56c35784748add5ebfe0fa9613115b84604e/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "827e5bd78dee5baf809795f79f3f655cac551a37",
+          "sha256": "9d8d9621639ebdb2e4716e94c3168fdce01625b9c61df01823ed36b5365cd9e1",
+          "bytes": 36995,
+          "url": "https://raw.githubusercontent.com/wzyn20051216/solidworks-automation-skill/097a56c35784748add5ebfe0fa9613115b84604e/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "Haruhi764/SaturnCAD-Skill",
+      "repository_id": 1464213796,
+      "commit": "1686317c684808d55fb4a6e3dabe8ddca0edf5d6",
+      "tree": "1898e09ddc43c47a66e6b69155af21caa9ed4e82",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "0d558b9ad19b5e9ada08d6b5816de019e3200c80",
+          "sha256": "13dccce0e53a93c62442f5e037cfa4cdeec0fca8c74e43752a8b566ff632192d",
+          "bytes": 18157,
+          "url": "https://raw.githubusercontent.com/Haruhi764/SaturnCAD-Skill/1686317c684808d55fb4a6e3dabe8ddca0edf5d6/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "163435a474f106200b17a76c44fe402edb75eecc",
+          "sha256": "8841847f8132e634e340946fb808a6a48c68a4b728961197c33bdb5cd6c49d8f",
+          "bytes": 1083,
+          "url": "https://raw.githubusercontent.com/Haruhi764/SaturnCAD-Skill/1686317c684808d55fb4a6e3dabe8ddca0edf5d6/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "d208b892b7bc6c82b503040132c32dbfaf416239",
+          "sha256": "cfac0d1b138eb6547f4865e13aee1d2ec0b97f4eee4b4c8da520407c820555dd",
+          "bytes": 3062,
+          "url": "https://raw.githubusercontent.com/Haruhi764/SaturnCAD-Skill/1686317c684808d55fb4a6e3dabe8ddca0edf5d6/SKILL.md"
+        },
+        {
+          "path": "references/third-party-research.md",
+          "blob_sha": "3ba845561e349fea383d5f1c76752ef214c41b10",
+          "sha256": "1451018fdfa89576f60d790f0448e19376dade1a34dec58e77ad6d82bed8b75c",
+          "bytes": 7754,
+          "url": "https://raw.githubusercontent.com/Haruhi764/SaturnCAD-Skill/1686317c684808d55fb4a6e3dabe8ddca0edf5d6/references/third-party-research.md"
+        }
+      ]
+    },
+    {
+      "full_name": "delancy827/cad-skills",
+      "repository_id": 1254442158,
+      "commit": "6051169eb3cd39a6539d823261b8519f718828ed",
+      "tree": "d250da68e10d522a0d985375e6f9366fde90d5f6",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "a40814422729554c08123f5972b0fb078e3bf7a7",
+          "sha256": "c7e56b61d05ef6952069b88fcd5396163bf28bac35fc669f2f67cd41c7e2aede",
+          "bytes": 7107,
+          "url": "https://raw.githubusercontent.com/delancy827/cad-skills/6051169eb3cd39a6539d823261b8519f718828ed/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "5133475bba31919c0def175b1a5bad24532c8e4a",
+          "sha256": "413c537284795a6b7ceaa5f47454c5726fa8c9d5fd9ff50cbbf141c6827cb4cd",
+          "bytes": 1064,
+          "url": "https://raw.githubusercontent.com/delancy827/cad-skills/6051169eb3cd39a6539d823261b8519f718828ed/LICENSE"
+        },
+        {
+          "path": "cad-designer/SKILL.md",
+          "blob_sha": "045d352908612081300a0f71650a6246d8222d4c",
+          "sha256": "e6c9b821cddf854992493559ad1e628ea855a0a80904b499188debf415b4626c",
+          "bytes": 22401,
+          "url": "https://raw.githubusercontent.com/delancy827/cad-skills/6051169eb3cd39a6539d823261b8519f718828ed/cad-designer/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "beiming183-cloud/AutoCAD-skills",
+      "repository_id": 1302297951,
+      "commit": "da9204d1e25d12dbb92a667bcf3e95c29a4a132c",
+      "tree": "b49b4fb7e01436b6da41605a2639a5bfe1f93221",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "c9c8813c7080ae33a45678c19d189d55d8f1ae37",
+          "sha256": "17f60c14762102353f7e878fd7a1213c722af9d6fd12305964b03058f5aa9ae2",
+          "bytes": 9151,
+          "url": "https://raw.githubusercontent.com/beiming183-cloud/AutoCAD-skills/da9204d1e25d12dbb92a667bcf3e95c29a4a132c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d50e0cfb604154086c5d6ebab13d6f9a24a63f3f",
+          "sha256": "f358ad18cc0219f262e5e99e56adfb515863b765c0c0750350d44217518aa6d3",
+          "bytes": 1073,
+          "url": "https://raw.githubusercontent.com/beiming183-cloud/AutoCAD-skills/da9204d1e25d12dbb92a667bcf3e95c29a4a132c/LICENSE"
+        },
+        {
+          "path": "skills/mechanical-drafting-gbt/SKILL.md",
+          "blob_sha": "ec7046e7635e167ddabac3a69083a46134f32851",
+          "sha256": "32281b09e2501f2b44bada573443c572689053db12a5d4c20a2952efa73e5db3",
+          "bytes": 23498,
+          "url": "https://raw.githubusercontent.com/beiming183-cloud/AutoCAD-skills/da9204d1e25d12dbb92a667bcf3e95c29a4a132c/skills/mechanical-drafting-gbt/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "Mhrnqaruni/ai-agent-skill-architectural-concept-design",
+      "repository_id": 1449692967,
+      "commit": "93c3d79e296c1674136edfdf85ca67751c08e797",
+      "tree": "70b4f37b0465c6731f36fdafa84dd717d68b860d",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "1aa38de3ccf853fa679eea557258a03fc7580428",
+          "sha256": "fe0cddd7cf2673d4226bbed1a8e08b99008c74db664206699e4dd5117a5e5262",
+          "bytes": 15996,
+          "url": "https://raw.githubusercontent.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design/93c3d79e296c1674136edfdf85ca67751c08e797/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "58ea8b18d4469c0caefdee52c4cf3599e61a70b7",
+          "sha256": "0b4a7b70b7c7cc99a41902ae7eaf80c6a050e5c77062d2043572c80e377bbb80",
+          "bytes": 1072,
+          "url": "https://raw.githubusercontent.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design/93c3d79e296c1674136edfdf85ca67751c08e797/LICENSE"
+        },
+        {
+          "path": "skills/architectural-concept-design/SKILL.md",
+          "blob_sha": "783ef75634a7c4acff780f75c681b544d9b53ec1",
+          "sha256": "6f0a4c3b975b2d06f8d6c11a0685e829c2563cd1415b62640311f3effee1ed5b",
+          "bytes": 8630,
+          "url": "https://raw.githubusercontent.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design/93c3d79e296c1674136edfdf85ca67751c08e797/skills/architectural-concept-design/SKILL.md"
+        },
+        {
+          "path": "skills/architectural-concept-design/LICENSE.txt",
+          "blob_sha": "ca0f6bb06e30b941b2bc9fdb53b91b2d27c23069",
+          "sha256": "9ba67534712af8d1cabc633f7583d064862625a316d2a7c89a542b06d911eae9",
+          "bytes": 1217,
+          "url": "https://raw.githubusercontent.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design/93c3d79e296c1674136edfdf85ca67751c08e797/skills/architectural-concept-design/LICENSE.txt"
+        },
+        {
+          "path": "skills/architectural-concept-design/assets/viewer/three-r147/LICENSE",
+          "blob_sha": "b90fa96a3200d2452bf058f1f70f115b790994dd",
+          "sha256": "fbf3943930dacbf56aabb8dc5d816440bd16aa6f4cc78ddbdf12106ee1807832",
+          "bytes": 1081,
+          "url": "https://raw.githubusercontent.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design/93c3d79e296c1674136edfdf85ca67751c08e797/skills/architectural-concept-design/assets/viewer/three-r147/LICENSE"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "b4914ac7869c54d5ec95dd454945017873fa706d",
+          "sha256": "3309c0b2ce792f10ca00679e38db6441c007b0163467ccbec0fe61ac1ba3628e",
+          "bytes": 1368,
+          "url": "https://raw.githubusercontent.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design/93c3d79e296c1674136edfdf85ca67751c08e797/.claude-plugin/marketplace.json"
+        }
+      ]
+    },
+    {
+      "full_name": "almightyshui/Mechanical-AI-Skill",
+      "repository_id": 1266858928,
+      "commit": "f15480dc5a50f3c583cb43965dc99ad944ee6f2c",
+      "tree": "676d59005e2f9725745377ea5e657861e5a58d56",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "8d3d2f8cb69a10c0142c63ab384564493b1ba2a9",
+          "sha256": "7f19748131c4ddba9e76df123e2b59fb15cc0fe5b80244c99396afdf61757ca0",
+          "bytes": 16896,
+          "url": "https://raw.githubusercontent.com/almightyshui/Mechanical-AI-Skill/f15480dc5a50f3c583cb43965dc99ad944ee6f2c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "1e5937bfd8552f8efd64c375d72a6f2913a4e84b",
+          "sha256": "0c3379e4e61466ef681f8b874b5b64f2e06efedbab1524798647d47519b340d8",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/almightyshui/Mechanical-AI-Skill/f15480dc5a50f3c583cb43965dc99ad944ee6f2c/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "36386c96a97e92173ae67083aa389e8774f45320",
+          "sha256": "fe96b49ee9525b51dff23ac856fc2eb783eedf738e6c9474565cafd241506631",
+          "bytes": 11156,
+          "url": "https://raw.githubusercontent.com/almightyshui/Mechanical-AI-Skill/f15480dc5a50f3c583cb43965dc99ad944ee6f2c/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "2307d8749ec17c5248579e1734fc23412980389c",
+          "sha256": "a08014255cb2c992bf538dbc86a4db77aeaee5bfcf9c547fcb634afd3d92c7dc",
+          "bytes": 719,
+          "url": "https://raw.githubusercontent.com/almightyshui/Mechanical-AI-Skill/f15480dc5a50f3c583cb43965dc99ad944ee6f2c/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "4b49f168b00f3ede1acda83c951a6997fe20636d",
+          "sha256": "be902b636424b2df70ba3d99642951be456316e851e5fd04483f9b7558a4aaf8",
+          "bytes": 545,
+          "url": "https://raw.githubusercontent.com/almightyshui/Mechanical-AI-Skill/f15480dc5a50f3c583cb43965dc99ad944ee6f2c/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "Anson2251/cad-drawing-to-model-skill",
+      "repository_id": 1353771446,
+      "commit": "7470b5c9f2b7e092a0a799f3b56d1fd4628e686e",
+      "tree": "608c2b83a6814142e058dc9f50da6ff66b84ce47",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "bc1fe3b176492cc33fa7aa1bede997bb1c270f90",
+          "sha256": "4061db30fe1a74868021915b5355757e4cf73f9d4b30f0e0a0e499233533188f",
+          "bytes": 6714,
+          "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/7470b5c9f2b7e092a0a799f3b56d1fd4628e686e/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "3b9ae6830272d1a96a2874b52d3518363ef76667",
+          "sha256": "b66f5e983c66a8f0d849f7f2f2d56232cd701fe7795b07340df8813757858e81",
+          "bytes": 1066,
+          "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/7470b5c9f2b7e092a0a799f3b56d1fd4628e686e/LICENSE"
+        },
+        {
+          "path": "skills/cad-drawing-to-model/SKILL.md",
+          "blob_sha": "5a5cf6a31f25ac1ce0deef1edb37fcc5d306b318",
+          "sha256": "9e3d0b705ef127b8f922cb196ca7d387d4190de46f1f3b50548c6d20d0272d21",
+          "bytes": 21711,
+          "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/7470b5c9f2b7e092a0a799f3b56d1fd4628e686e/skills/cad-drawing-to-model/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "xy425yi/claude-cad-skill",
+      "repository_id": 1385811168,
+      "commit": "50e16dde4815c65ea5856eeae854c1cdf76070e4",
+      "tree": "931d2f234464d74ad4e6c3ea14a54965a7d76da8",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "67b3d22daa9dd93726c9545c9c33ad3e6d947c20",
+          "sha256": "62b509b2d50b01ea646fae68b3e3c8f34a36cb01836301f97023f34f43fa9931",
+          "bytes": 9318,
+          "url": "https://raw.githubusercontent.com/xy425yi/claude-cad-skill/50e16dde4815c65ea5856eeae854c1cdf76070e4/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "354869081e44b9fbee67c6a9055f87401bb4086f",
+          "sha256": "2f0e4f00063f48e02fd3be461ff894ce1cbc609471e144e554312a74ea5b1f5d",
+          "bytes": 1064,
+          "url": "https://raw.githubusercontent.com/xy425yi/claude-cad-skill/50e16dde4815c65ea5856eeae854c1cdf76070e4/LICENSE"
+        },
+        {
+          "path": "skills/cad-edit/SKILL.md",
+          "blob_sha": "1609c79d5a2af125b5789941854e68d6ba4bccc8",
+          "sha256": "935b910a777d333faeb040154ffd042f5cb97571cb37fce95573218a586a1214",
+          "bytes": 29135,
+          "url": "https://raw.githubusercontent.com/xy425yi/claude-cad-skill/50e16dde4815c65ea5856eeae854c1cdf76070e4/skills/cad-edit/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "df499a81746a58c5839c76f2072aab0f3c709e9c",
+          "sha256": "fa5e5a98cd9e58c1f8e72fa886928b09ad3977a676ac34697cbb77d005e7d271",
+          "bytes": 702,
+          "url": "https://raw.githubusercontent.com/xy425yi/claude-cad-skill/50e16dde4815c65ea5856eeae854c1cdf76070e4/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "a1510e9ed3449207fd44b5300d59350c7218c54d",
+          "sha256": "5a94790cfa3b756540926d6b44a997fc6a81a1c7c8091a729e889f65e7e1cef4",
+          "bytes": 627,
+          "url": "https://raw.githubusercontent.com/xy425yi/claude-cad-skill/50e16dde4815c65ea5856eeae854c1cdf76070e4/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "djlex83/solidworks-automation-skill",
+      "repository_id": 1139231701,
+      "commit": "522b0d1d340c426e187f0357f45780eac3fd2abd",
+      "tree": "4c15e6047cab5b580e44e42002b25d894ce6aa94",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "82584c334f5c352dddd4a56c4952b241712ec5fe",
+          "sha256": "9021d242253b5290382a954cc018ffd3108b43cef97d657636f10519dce06302",
+          "bytes": 5020,
+          "url": "https://raw.githubusercontent.com/djlex83/solidworks-automation-skill/522b0d1d340c426e187f0357f45780eac3fd2abd/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
+          "sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+          "bytes": 1056,
+          "url": "https://raw.githubusercontent.com/djlex83/solidworks-automation-skill/522b0d1d340c426e187f0357f45780eac3fd2abd/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "081aa8aa0e632ff54e73d17142221e3953200c58",
+          "sha256": "decb4a3cd15736d048a818c64520cf24c2ab88490c844add7168777e03c1f4cb",
+          "bytes": 6864,
+          "url": "https://raw.githubusercontent.com/djlex83/solidworks-automation-skill/522b0d1d340c426e187f0357f45780eac3fd2abd/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "salahkhafaga1/AutoCAD-Skill",
+      "repository_id": 1409961724,
+      "commit": "99a7ef90903033b1da09f2a7286364c5eb723450",
+      "tree": "3cedf363386445d3732c6def83d399c009f59c91",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "2cd969bb452d6024c07988b845d87e55803e2a69",
+          "sha256": "d73be33cae6f2951b0445593b05fa709d2f33e349305795e869062a7677e69f5",
+          "bytes": 16588,
+          "url": "https://raw.githubusercontent.com/salahkhafaga1/AutoCAD-Skill/99a7ef90903033b1da09f2a7286364c5eb723450/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "dd09afe39f2e14a8adfe92a55aaaf5ce5fa447ca",
+          "sha256": "ea80815e9492cb6ec7813f6913552ce9c6313db2e684487da06cb236bfa4799f",
+          "bytes": 1070,
+          "url": "https://raw.githubusercontent.com/salahkhafaga1/AutoCAD-Skill/99a7ef90903033b1da09f2a7286364c5eb723450/LICENSE"
+        },
+        {
+          "path": "skill/engineering_agent/SKILL.md",
+          "blob_sha": "1bca22e2bf4b8728972c8b74b31dc2d8fd5ec238",
+          "sha256": "e7a1b85d26343b561c9d3b08509450c24f6642df52eee49965035e7f020ad5df",
+          "bytes": 13120,
+          "url": "https://raw.githubusercontent.com/salahkhafaga1/AutoCAD-Skill/99a7ef90903033b1da09f2a7286364c5eb723450/skill/engineering_agent/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "craftlab-ai/forma-skill",
+      "repository_id": 1485529139,
+      "commit": "ce6123febd74537e065f3f1f6a99f68d0191c016",
+      "tree": "d330fb0f973e8ee6c836fa681f2cb61fd7cffd58",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "4b3f8bd9a82cc22c320f22100954b99e46bab103",
+          "sha256": "b43b435f0521bca9c6a2d5dd3e52e73f444f4c975d99038ecbff3f63a980beed",
+          "bytes": 4506,
+          "url": "https://raw.githubusercontent.com/craftlab-ai/forma-skill/ce6123febd74537e065f3f1f6a99f68d0191c016/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "2a7e5b367228f9d683104a7d3d45ed43c558813e",
+          "sha256": "6ca05b8928765b8543996b20e3584d619245d742b3ea3ee5d063d3628d92fcf3",
+          "bytes": 1072,
+          "url": "https://raw.githubusercontent.com/craftlab-ai/forma-skill/ce6123febd74537e065f3f1f6a99f68d0191c016/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "335c8d491268349c54d53193545388fa3e73a464",
+          "sha256": "a4dd7f5548e67383b559b1995cd4427629a07fa7ed291a8ba0247889b487f1e2",
+          "bytes": 2683,
+          "url": "https://raw.githubusercontent.com/craftlab-ai/forma-skill/ce6123febd74537e065f3f1f6a99f68d0191c016/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "ratnarahmawati/qoder-cad-skills",
+      "repository_id": 1480220095,
+      "commit": "f57920bb51269ff71461088c8282cad1abcca894",
+      "tree": "fd5e07642c38d2cf55374540b192f20ef13cdcfb",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "56e0b2dbc1b8fcfd8fb95e199fd096e0ca6beea0",
+          "sha256": "1b5fc46a6b48b5412488f965adcf4798150cf66e76d5ad5ed61f9e800c7f600f",
+          "bytes": 2206,
+          "url": "https://raw.githubusercontent.com/ratnarahmawati/qoder-cad-skills/f57920bb51269ff71461088c8282cad1abcca894/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "bd420a834a6f824562bf29c759d8e7d0bee751ef",
+          "sha256": "3d55a9b862d60e20ca2b51c147bb538c10a623a1487a56a3fc8d71de537fd14c",
+          "bytes": 1086,
+          "url": "https://raw.githubusercontent.com/ratnarahmawati/qoder-cad-skills/f57920bb51269ff71461088c8282cad1abcca894/LICENSE"
+        },
+        {
+          "path": "skills/cad-deliverable-check/SKILL.md",
+          "blob_sha": "f7a2bba35e62b8162e52c9b5299008a1ba1261f8",
+          "sha256": "da64a8ec68e529dda55e4cbcf580b3e7b97c0637a7827a3cccb4e926cd9ce208",
+          "bytes": 2902,
+          "url": "https://raw.githubusercontent.com/ratnarahmawati/qoder-cad-skills/f57920bb51269ff71461088c8282cad1abcca894/skills/cad-deliverable-check/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "raman-kumar-kheti/KiCad_Pcb_Skill",
+      "repository_id": 1491490824,
+      "commit": "5abab30620781c4640ab24b7a21e68422d5a6b50",
+      "tree": "643a025e55461d39e7adcc39d44acbe4ac55d757",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "32f6af44b3f7fb8129dd7259343b6592b81b5be1",
+          "sha256": "502e7f65ffe5f089435357b70f7a76d261747ea32eb08cab06f666272c92693c",
+          "bytes": 4123,
+          "url": "https://raw.githubusercontent.com/raman-kumar-kheti/KiCad_Pcb_Skill/5abab30620781c4640ab24b7a21e68422d5a6b50/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0950bbada6479c5dc41063f58947b8b37f31dbcb",
+          "sha256": "e1e2d4e4aaf5ffc47cfc77b1af7c41beff9a250a25e1cc0f15af534ec2efb323",
+          "bytes": 1074,
+          "url": "https://raw.githubusercontent.com/raman-kumar-kheti/KiCad_Pcb_Skill/5abab30620781c4640ab24b7a21e68422d5a6b50/LICENSE"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "5706f86dea29c917cea747faaa63bb24d744b684",
+          "sha256": "cc9f37165525d760c90ed553edf531dc8e2284cfd46f9021abb293f1a7041026",
+          "bytes": 6118,
+          "url": "https://raw.githubusercontent.com/raman-kumar-kheti/KiCad_Pcb_Skill/5abab30620781c4640ab24b7a21e68422d5a6b50/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "CavanJB/openclaw-pdf-to-cad-agent-skill",
+      "repository_id": 1225608619,
+      "commit": "2548c241ded98f56491a3f975b7933f2b32c9393",
+      "tree": "2a219be6b11edf4f4353f09b7652703b1e439415",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "7e2f8bd54db6e6dd6fb664f5e6c30b0d830eb372",
+          "sha256": "45bbaaeddfe63c522ba6815424bfa427c6ebf9a73cbaa547ec1d44a34d801b98",
+          "bytes": 11302,
+          "url": "https://raw.githubusercontent.com/CavanJB/openclaw-pdf-to-cad-agent-skill/2548c241ded98f56491a3f975b7933f2b32c9393/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "a23fb3b8b153ceafa0cd9bf7afe9651752d6f764",
+          "sha256": "30b72719ad5defb19e1d65458b93bbe6774bc68cb4a481131285c6409d2de784",
+          "bytes": 1089,
+          "url": "https://raw.githubusercontent.com/CavanJB/openclaw-pdf-to-cad-agent-skill/2548c241ded98f56491a3f975b7933f2b32c9393/LICENSE"
+        },
+        {
+          "path": "skills/openclaw-pdf-to-cad/SKILL.md",
+          "blob_sha": "7f2e25d193666cbf679a8a398ddef740a50925a7",
+          "sha256": "584c71ca3bae32de7eb1bf6bb24fc6f31e7707a10e591c8e2e4cca15d87bf173",
+          "bytes": 6114,
+          "url": "https://raw.githubusercontent.com/CavanJB/openclaw-pdf-to-cad-agent-skill/2548c241ded98f56491a3f975b7933f2b32c9393/skills/openclaw-pdf-to-cad/SKILL.md"
+        }
+      ]
+    },
+    {
+      "full_name": "gAmUssA/cadquery-skills",
+      "repository_id": 1329152455,
+      "commit": "c2f1fa7aace37356aab8be526650135784bf500c",
+      "tree": "d61ea9cb65b0e3b46b137daf78f09e6f4799d544",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "3c544fcb3e10de952cc995fb7de029ee658747e8",
+          "sha256": "4108b6aff87fbc09be1bcf4ca0cb81fc9c3c9b4e601a6f6fae11d4a8e9ac8437",
+          "bytes": 3351,
+          "url": "https://raw.githubusercontent.com/gAmUssA/cadquery-skills/c2f1fa7aace37356aab8be526650135784bf500c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "18eeb7e09a9b83db042ce213e0a46048499f4ccb",
+          "sha256": "ba672797686021ef3f8823fefea03476dbabc94e2680fd84582174ec4187deb3",
+          "bytes": 1165,
+          "url": "https://raw.githubusercontent.com/gAmUssA/cadquery-skills/c2f1fa7aace37356aab8be526650135784bf500c/LICENSE"
+        },
+        {
+          "path": "skills/cad-planner/SKILL.md",
+          "blob_sha": "4fb373e7ce1ba54782d04a9c620520ae641e487b",
+          "sha256": "cbf82a041bc7722e7919d41c350dbc66daf3068643e2c507a872cc64d76f11e3",
+          "bytes": 13879,
+          "url": "https://raw.githubusercontent.com/gAmUssA/cadquery-skills/c2f1fa7aace37356aab8be526650135784bf500c/skills/cad-planner/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "75b7a67096ef48e5e4b3ff4fa17ac2e5abd81bbb",
+          "sha256": "a84f2bde22dce43aef46c62bd90d760fdc605d8d57b6d62e801dcab087cb96fc",
+          "bytes": 348,
+          "url": "https://raw.githubusercontent.com/gAmUssA/cadquery-skills/c2f1fa7aace37356aab8be526650135784bf500c/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "dcf3384d999861d7f0cf1bcbda131c055acbc374",
+          "sha256": "90ba954429668fe1e868d508cb10d5a5ef72b7f9136668c884ac2c1bf4bcca07",
+          "bytes": 440,
+          "url": "https://raw.githubusercontent.com/gAmUssA/cadquery-skills/c2f1fa7aace37356aab8be526650135784bf500c/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "haohao-0725/PCB_Layout_with_AGENT_in_KiCAD",
+      "repository_id": 1416531202,
+      "commit": "5096ac03dda7cc4438d9ad5e9a3d2481e923d11f",
+      "tree": "1e1a2bba407c4a4910fd4e98fcbd3a26e921e3e6",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "f0320d8574074524c1060795de359fbf42aceb0c",
+          "sha256": "74136727bc0202829b73adfeb4e2f77d069eb975bf38a6958b78e9fe8a25deff",
+          "bytes": 20646,
+          "url": "https://raw.githubusercontent.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD/5096ac03dda7cc4438d9ad5e9a3d2481e923d11f/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "692d134db9b12ee7af5b4bfd66fe54373318f55b",
+          "sha256": "e16d862e6424dbd8014fe2937b93c1ce7b7ebba7d997fcbab23cae4c45c1b42c",
+          "bytes": 1068,
+          "url": "https://raw.githubusercontent.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD/5096ac03dda7cc4438d9ad5e9a3d2481e923d11f/LICENSE"
+        },
+        {
+          "path": "skills/kicad-clean-pcb/SKILL.md",
+          "blob_sha": "aab783b3c25f697ca10b2378fad368699c934e70",
+          "sha256": "6b25d648a586e0a446190f3abd42f165eb0f6d122cde496a9e3462f4097d8764",
+          "bytes": 28516,
+          "url": "https://raw.githubusercontent.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD/5096ac03dda7cc4438d9ad5e9a3d2481e923d11f/skills/kicad-clean-pcb/SKILL.md"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "blob_sha": "5c8e7d929caa7d347bf781d669ec91d12a2a8bc4",
+          "sha256": "fee67dabd6c22d8c9f68460189d3c126c120a7b9e77b56b4127fc45ea6aa32a3",
+          "bytes": 583,
+          "url": "https://raw.githubusercontent.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD/5096ac03dda7cc4438d9ad5e9a3d2481e923d11f/.claude-plugin/marketplace.json"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob_sha": "bd2ae07b353e709be7cf0ac5e2b2724c945de910",
+          "sha256": "10c985609ee61dea08ef02334323ddfe267833c6ee9131053aa74519199bcf25",
+          "bytes": 1010,
+          "url": "https://raw.githubusercontent.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD/5096ac03dda7cc4438d9ad5e9a3d2481e923d11f/.claude-plugin/plugin.json"
+        }
+      ]
+    },
+    {
+      "full_name": "147c258/TZAucad-skill",
+      "repository_id": 1465552847,
+      "commit": "15d312d2e9c60c666be591b0278984071857c2c1",
+      "tree": "f11122337005e305648d300a0362da6fae210885",
+      "fixed_object_verified": true,
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "62e4f2ffbb657a6165653c69ac902cd4bc06c404",
+          "sha256": "51828b93fb7926b5e7ba731afc81b091058db579f7d3b41875b828dce1061453",
+          "bytes": 2318,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/LICENSE"
+        },
+        {
+          "path": "ppt-master/SKILL.md",
+          "blob_sha": "fb53783e6b75cff35c7048c3af2ee1229b14a809",
+          "sha256": "cda3f1f476a93a48385867dbdb89f661f27c35bfb670f51c7dbd53a3b300c856",
+          "bytes": 10323,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/SKILL.md"
+        },
+        {
+          "path": "ppt-master/LICENSE",
+          "blob_sha": "9c261c3d9a1d3249fa8f18611c950d719d288560",
+          "sha256": "80cefc234c1ec12a8cece4344f16300c634fa03df7891686fcf979e3828f0921",
+          "bytes": 1069,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/LICENSE"
+        },
+        {
+          "path": "ppt-master/scripts/pptx_shapes/data/LICENSE-APACHE-2.0.txt",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/scripts/pptx_shapes/data/LICENSE-APACHE-2.0.txt"
+        },
+        {
+          "path": "ppt-master/scripts/pptx_shapes/data/LICENSE-OPEN-XML-SDK-MIT.txt",
+          "blob_sha": "984713a49622a96da110443c15477613bc12656b",
+          "sha256": "cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310",
+          "bytes": 1116,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/scripts/pptx_shapes/data/LICENSE-OPEN-XML-SDK-MIT.txt"
+        },
+        {
+          "path": "ppt-master/scripts/pptx_shapes/data/NOTICE.md",
+          "blob_sha": "0f1424823026959f8ba871dc8951c883f5cd53bc",
+          "sha256": "57f3e499fbf289e2d03a3a494ea69a5cd1685a707ad8f2618e46144ea1ec88cb",
+          "bytes": 2365,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/scripts/pptx_shapes/data/NOTICE.md"
+        },
+        {
+          "path": "ppt-master/templates/icons/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "1d17c8d9c260e1b00e5ec426641bccc31fb93d29",
+          "sha256": "65595b92371f4d2005e3ee54c8ce6d815c67266e91cc5b050b724224b3ef8b9c",
+          "bytes": 5682,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/templates/icons/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "ppt-master/templates/icons/tabler-outline/license-off.svg",
+          "blob_sha": "31545fedeba02ee5f5604e6c7f55dabb0af90f62",
+          "sha256": "f0e39679636cfc2cf1a33eaf545e0887018b3d079715069d40ba6754e940263c",
+          "bytes": 600,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/templates/icons/tabler-outline/license-off.svg"
+        },
+        {
+          "path": "ppt-master/templates/icons/tabler-outline/license.svg",
+          "blob_sha": "655e6228c0e73392bd22da7221bd4036bd14aad4",
+          "sha256": "48b185fd6c9f8108bd4590ca1258ec905b74cf0a2358c52b37531dd980fbc47b",
+          "bytes": 504,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/templates/icons/tabler-outline/license.svg"
+        },
+        {
+          "path": "ppt-master/templates/sounds/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "1a967ff95a42deacd40fed507f47cf586e655437",
+          "sha256": "a76406ce994483bc96ade9abc1ab8970bf6fef1478b3ce018178e331ac70862e",
+          "bytes": 3204,
+          "url": "https://raw.githubusercontent.com/147c258/TZAucad-skill/15d312d2e9c60c666be591b0278984071857c2c1/ppt-master/templates/sounds/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    }
+  ]
+}
